@@ -7,7 +7,7 @@
 | 仓库路径 | 内容 | 来源 | 处理 |
 | --- | --- | --- | --- |
 | `driver/` | FluffOS `v2026.1101.0`（Windows x86_64 预编译） | 上游 FluffOS 官方构建（<https://github.com/fluffos/fluffos>） | 原样收录；许可文本见 `driver/LICENSE` |
-| `mudlib/` | ZFXX 完整世界（LPC 源码） | 上游 ZFXX 包中的 `zfxx/` 目录 | 复制；排除 `backup/`、`log/`、`run-time data/`、`u/`、`*.o`、重复的 `driver.exe`/`lpcc.exe` |
+| `mudlib/` | ZFXX 完整世界（LPC 源码） | 上游 ZFXX 包中的 `zfxx/` 目录 | 复制；排除 `backup/`、`log/`、`run-time data/`、`u/`、除 `data/e2c_dict.o`（中文技能名词典）外的 `*.o`、重复的 `driver.exe`/`lpcc.exe` |
 | `content/` | 从世界抽取的派生数据 + 抽取工具 | 本项目自研（数据由 mudlib 静态抽取） | AGPL-3.0 |
 | `tools/` | 试运行启动器、AI 网关、局域网发现、客户端补丁、FluffOS 兼容补丁 | 本项目自研 | AGPL-3.0 |
 | `client/` | 打补丁并重签名的安卓客户端 | 由上游客户端 + 本项目补丁工具重建 | 见 §3 |
@@ -32,7 +32,7 @@
 - `TANGMEN/`（另一套上游世界，与本次发布范围无关）；
 - `zfxx_next/legacy/`（原服完整副本）、`zfxx_next/trial_run/`（运行期副本）；
 - 运行期存档与日志：`data/` 下的玩家/账号存档、`log/`、`dump/`、`u/`、`UU/`、`backup/`、`bak/`、`temp/`；
-- 编译缓存 `*.o`、`__pycache__/`、`*.pyc`；
+- 编译缓存 `*.o`（`data/e2c_dict.o` 中文技能名词典除外，已随仓库分发）、`__pycache__/`、`*.pyc`；
 - `accounts.json`、`pids.json`、keystore、私钥、`.env*`；
 - 原版客户端 APK 原件。
 
