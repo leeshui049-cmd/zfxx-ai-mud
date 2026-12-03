@@ -1,0 +1,28 @@
+{
+  "name": "skills_learn",
+  "description": "技能面板 → 请教：北大街拜欧阳克为师 → skills /路径 出 007+009+020（020 内嵌『向欧阳克请教』）→ 从帧里抽 learn 按钮命令 → 001 问次数 → 补次数完成请教。",
+  "account": {"id_prefix": "proto_skill", "password": "pass123", "email": "proto_skill@example.com"},
+  "create": {"gender": "男性", "avatar": "", "nickname": "糖果"},
+  "steps": [
+    {"name": "move_north", "send": "north", "timeout": 2.0},
+    {"name": "apprentice", "send": "bai ouyang ke", "timeout": 2.5},
+    {"name": "skills", "send": "skills /kungfu/class/ouyang/ouyangke", "timeout": 3.0},
+    {
+      "name": "learn_prompt",
+      "extract_send": {
+        "regex": "\\|(learn [a-z0-9-]+ [a-z0-9-]+)",
+        "stage": "skills"
+      },
+      "timeout": 2.0
+    },
+    {
+      "name": "learn_count",
+      "extract_send": {
+        "regex": "(learn [a-z0-9-]+ [a-z0-9-]+)",
+        "stage": "learn_prompt",
+        "template": "{0} 1"
+      },
+      "timeout": 2.5
+    }
+  ]
+}

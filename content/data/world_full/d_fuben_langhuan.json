@@ -1,0 +1,77 @@
+{
+  "area": "d/fuben_langhuan",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {},
+      "file": "d/fuben_langhuan/langhuan7.c",
+      "id": "d/fuben_langhuan/langhuan7",
+      "line": 8,
+      "long": "    这里是琅嬛秘境入口，此处很安全但地面上依然有三三两两的骨骸，周围也只有不变的黑夜。",
+      "notes": [
+        "short 定义了 4 次，取第一个可解析值",
+        "存在多个 heredoc long，取第一个",
+        "long 定义了 4 次",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\":__DIR__ \"langhuan7/\" + x + \",\" + (y + 1) + \",\" + z'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\":__DIR__ \"langhuan7/\" + x + \",\" + (y - 1) + \",\" + z'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\":__DIR__ \"langhuan7/\" + (x - 1) + \",\" + y + \",\" + z'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\":__DIR__ \"langhuan7/\" + (x + 1) + \",\" + y + \",\" + z'"
+      ],
+      "objects": [
+        {
+          "path": "d/fuben_langhuan/npc/mob",
+          "quantity": null,
+          "quantity_raw": "random(3)",
+          "raw": "__DIR__ \"/npc/mob\""
+        },
+        {
+          "path": "d/fuben_langhuan/obj/lhmd",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "__DIR__\"obj/lhmd\""
+        }
+      ],
+      "short": "秘境入口",
+      "source": "d/fuben_langhuan/langhuan7.c:8",
+      "unresolved_exits": [
+        {
+          "direction": "east",
+          "raw": "\"east\":__DIR__ \"langhuan7/\" + (x + 1) + \",\" + y + \",\" + z",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\":__DIR__ \"langhuan7/\" + x + \",\" + (y + 1) + \",\" + z",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\":__DIR__ \"langhuan7/\" + x + \",\" + (y - 1) + \",\" + z",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\":__DIR__ \"langhuan7/\" + (x - 1) + \",\" + y + \",\" + z",
+          "reason": "函数调用/数组"
+        }
+      ]
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/fuben_langhuan/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 4,
+    "exits_dynamic": 0,
+    "exits_resolved": 0,
+    "exits_static": 0,
+    "exits_unresolved": 4,
+    "object_ref_entries": 2,
+    "rooms": 1,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 1,
+    "rooms_with_unresolved_exits": 1,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

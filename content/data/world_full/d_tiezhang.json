@@ -1,0 +1,1361 @@
+{
+  "area": "d/tiezhang",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "south": "d/tiezhang/zoulang-1"
+      },
+      "file": "d/tiezhang/bqshi.c",
+      "id": "d/tiezhang/bqshi",
+      "line": 7,
+      "long": "铁掌帮虽是以掌法、轻功著称，但帮中仍存有大量的兵器。以供武功不\n够的帮众使用。屋内两侧排列的都是兵器架，上面刀、枪、剑、戟、斧、钺\n钩、叉应有尽有。",
+      "objects": [
+        {
+          "path": "d/tiezhang/obj/gangdao",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/gangdao\""
+        },
+        {
+          "path": "d/tiezhang/obj/gangjian",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/gangjian\""
+        },
+        {
+          "path": "d/tiezhang/obj/gangzhang",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/gangzhang\""
+        },
+        {
+          "path": "d/tiezhang/obj/changbian",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/changbian\""
+        }
+      ],
+      "short": "兵器室",
+      "source": "d/tiezhang/bqshi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tiezhang/zoulang-3"
+      },
+      "file": "d/tiezhang/chufang.c",
+      "id": "d/tiezhang/chufang",
+      "line": 5,
+      "long": "这里是铁掌帮内的厨房。你的正面是一个大炉灶，几乎占去了一大半的\n房间。灶上留有很多火眼，可同时做很多种菜。几位帮中的厨子正在来回忙\n碌着。整间屋内弥漫着各种饭菜的香味，闻了让人垂涎欲滴。",
+      "objects": [
+        {
+          "path": "d/tiezhang/obj/hsnr",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/hsnr\""
+        },
+        {
+          "path": "d/tiezhang/obj/ruzhu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/ruzhu\""
+        },
+        {
+          "path": "d/tiezhang/obj/fan",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/fan\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/tiezhang/chufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/tiezhang/dong1",
+        "northup": "d/tiezhang/shanlu-8",
+        "south": "d/tiezhang/sslin-5"
+      },
+      "file": "d/tiezhang/dezj.c",
+      "id": "d/tiezhang/dezj",
+      "item_desc": [
+        {
+          "label": "洞穴",
+          "text": "\u001b[37m一个黑黝黝的山洞。黑暗中偶尔有几点磷光闪过。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 6,
+      "long": "这里已到了中指峰的半山腰了，由于铁掌山排列得象手指一样，每座山\n峰又再分为三截，就如手指的指节一般，因此这里又正是位于第二指节的位\n置。这里离峰顶已近，透过淡淡的云雾，似已可以看到山路的尽头了。左前\n方二十于丈处，黑黝黝的似有一个洞穴(dong)，洞口砌以玉石，修建得极是\n齐整。",
+      "notes": [
+        "short 原文含宏 ['WHT', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "d/tiezhang/npc/mayi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/mayi\""
+        }
+      ],
+      "short": "第二指节",
+      "source": "d/tiezhang/dezj.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/tiezhang/dong2",
+        "out": "d/tiezhang/dezj"
+      },
+      "file": "d/tiezhang/dong1.c",
+      "id": "d/tiezhang/dong1",
+      "line": 8,
+      "long": "一个黑漆漆的山洞，黑沉沉的一眼望不到底。两侧的石壁上生满的\n苔藓，摸起来又湿又滑。这石洞似乎是人工开凿的，从四周的石壁上仍\n能看出斧凿的痕迹。你站在这里，一股恐惧由然而生，似乎身体随时都\n会被这片黑暗吞噬掉。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/tiezhang/dong1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/tiezhang/dong3",
+        "out": "d/tiezhang/dong1"
+      },
+      "file": "d/tiezhang/dong2.c",
+      "id": "d/tiezhang/dong2",
+      "line": 8,
+      "long": "一个黑漆漆的山洞，黑沉沉的一眼望不到底。两侧的石壁上生满的\n苔藓，摸起来又湿又滑。这石洞似乎是人工开凿的，从四周的石壁上仍\n能看出斧凿的痕迹。你站在这里，一股恐惧由然而生，似乎身体随时都\n会被这片黑暗吞噬掉。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/tiezhang/dong2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/tiezhang/trdx",
+        "out": "d/tiezhang/dong2"
+      },
+      "file": "d/tiezhang/dong3.c",
+      "id": "d/tiezhang/dong3",
+      "line": 8,
+      "long": "一个黑漆漆的山洞，黑沉沉的一眼望不到底。两侧的石壁上生满的\n苔藓，摸起来又湿又滑。这石洞似乎是人工开凿的，从四周的石壁上仍\n能看出斧凿的痕迹。你站在这里，一股恐惧由然而生，似乎身体随时都\n会被这片黑暗吞噬掉。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/tiezhang/dong3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/tiezhang/shuijing",
+        "west": "d/tiezhang/guangchang"
+      },
+      "file": "d/tiezhang/guajia.c",
+      "id": "d/tiezhang/guajia",
+      "line": 8,
+      "long": "转过一个小弯，忽然眼前一绿，面前是一片很大的瓜架。在高大的木架\n旁，种植着一些蔬菜和瓜类，架子上已经爬满了各种各样的植物，从茂密的\n叶子中，垂下各种已经成熟的果实，丝瓜，苦瓜，葫芦……还有一些叫不出\n名称的瓜果也缠杂在其中。",
+      "notes": [
+        "short 原文含宏 ['GRN', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "kungfu/class/tiezhang/qiuqianzhang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"tiezhang\") + \"/qiuqianzhang\""
+        }
+      ],
+      "short": "瓜架",
+      "source": "d/tiezhang/guajia.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/guajia",
+        "northup": "d/tiezhang/wztang",
+        "south": "d/tiezhang/shanlu-2",
+        "west": "d/tiezhang/lgfang"
+      },
+      "file": "d/tiezhang/guangchang.c",
+      "id": "d/tiezhang/guangchang",
+      "line": 7,
+      "long": "山路行到这里，忽然变得开阔，你眼前出现了一片很大的广场。一些铁\n掌帮的弟子来回穿梭于其间，显得很忙碌。在广场的周围有很多岩石建的房\n子。正面的这间尤其显得高大雄伟。左面的房子中不时的涌出阵阵热气，其\n间还加杂着鼓风的声音。",
+      "objects": [
+        {
+          "path": "d/tiezhang/npc/huiyi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huiyi\""
+        },
+        {
+          "path": "d/tiezhang/npc/heiyi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/heiyi\""
+        },
+        {
+          "path": "kungfu/class/tiezhang/fen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"tiezhang\") + \"/fen\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/tiezhang/guangchang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/hclu-2",
+        "southeast": "d/tiezhang/pingtai"
+      },
+      "file": "d/tiezhang/hclu.c",
+      "id": "d/tiezhang/hclu",
+      "line": 8,
+      "long": "你走一条荒芜的小路上，两旁荒草齐膝，荆棘遍地，似乎罕有人至。山\n石壁立，遮天蔽日，鸟兽全无，四周笼罩在一片阴暗之中，使这里看起来格\n外深隧幽静。",
+      "objects": [],
+      "short": "荒草路",
+      "source": "d/tiezhang/hclu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/tiezhang/hclu-3",
+        "southdown": "d/tiezhang/hclu"
+      },
+      "file": "d/tiezhang/hclu-2.c",
+      "id": "d/tiezhang/hclu-2",
+      "line": 8,
+      "long": "你走一条荒芜的小路上，两旁荒草齐膝，荆棘遍地，似乎罕有人至。山\n石壁立，遮天蔽日，鸟兽全无，四周笼罩在一片阴暗之中，使这里看起来格\n外深隧幽静。",
+      "objects": [],
+      "short": "荒草路",
+      "source": "d/tiezhang/hclu-2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/hclu-4",
+        "southeast": "d/tiezhang/hclu-2"
+      },
+      "file": "d/tiezhang/hclu-3.c",
+      "id": "d/tiezhang/hclu-3",
+      "line": 8,
+      "long": "你走一条荒芜的小路上，两旁荒草齐膝，荆棘遍地，似乎罕有人至。山\n石壁立，遮天蔽日，鸟兽全无，四周笼罩在一片阴暗之中，使这里看起来格\n外深隧幽静。",
+      "objects": [],
+      "short": "荒草路",
+      "source": "d/tiezhang/hclu-3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/wmfeng",
+        "southdown": "d/tiezhang/hclu-3"
+      },
+      "file": "d/tiezhang/hclu-4.c",
+      "id": "d/tiezhang/hclu-4",
+      "line": 8,
+      "long": "你走一条荒芜的小路上，两旁荒草齐膝，荆棘遍地，似乎罕有人至。山\n石壁立，遮天蔽日，鸟兽全无，四周笼罩在一片阴暗之中，使这里看起来格\n外深隧幽静。",
+      "objects": [],
+      "short": "荒草路",
+      "source": "d/tiezhang/hclu-4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/tiezhang/hhyuan-1"
+      },
+      "file": "d/tiezhang/hhyang-2.c",
+      "id": "d/tiezhang/hhyang-2",
+      "line": 8,
+      "long": "只见这里摆满了茉莉、素馨、麝香藤、朱槿、玉桂、红蕉，都是夏日盛\n开的香花。院墙上又挂了枷木兰、真腊龙诞等香珠，但觉馨意袭人，清芬满\n园。园中桌上放着几盆新藕、甜瓜、枇杷、等鲜果，椅子上丢着把蒲扇，看\n来是帮主休息的地方。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "花圃",
+      "source": "d/tiezhang/hhyang-2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/hhyang-2",
+        "north": "d/tiezhang/shanlu-3",
+        "south": "d/tiezhang/hxfang",
+        "west": "d/tiezhang/hhyuan-3"
+      },
+      "file": "d/tiezhang/hhyuan-1.c",
+      "id": "d/tiezhang/hhyuan-1",
+      "line": 7,
+      "long": "这是一处环境优雅的花园。只见乔松修竹，苍翠蔽天，层峦奇岫，静窈\n幽深。西面有一座假山，东面是大片的花圃。北面是通往山上的路。",
+      "objects": [],
+      "short": "后花园",
+      "source": "d/tiezhang/hhyuan-1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/hhyuan-1"
+      },
+      "file": "d/tiezhang/hhyuan-3.c",
+      "id": "d/tiezhang/hhyuan-3",
+      "line": 8,
+      "long": "你面前矗立着一座巨大的假山，一道瀑布从假山边泻将下来，飞注入\n前面的一座大池塘中，池塘底下想是另有泻水通道，是以塘水却不见满溢。\n铁掌帮为建这个花园，也不知花费了多少人力和物力。",
+      "notes": [
+        "short 原文含宏 ['YEL', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "假山",
+      "source": "d/tiezhang/hhyuan-3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/d/xiangyang/caodi6",
+        "southwest": "d/tiezhang/hunanroad2"
+      },
+      "file": "d/tiezhang/hunanroad1.c",
+      "id": "d/tiezhang/hunanroad1",
+      "line": 5,
+      "long": "你走在湘鄂交界的土路上，偶尔会有人骑着马匆匆而过。这里已经是湖\n南地界，往北进入湖北境内。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xiangyang/caodi6'，按 LPC 规则相对房间目录解析为 d/tiezhang/d/xiangyang/caodi6；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "土路",
+      "source": "d/tiezhang/hunanroad1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/tiezhang/hunanroad1",
+        "south": "d/tiezhang/lx"
+      },
+      "file": "d/tiezhang/hunanroad2.c",
+      "id": "d/tiezhang/hunanroad2",
+      "line": 7,
+      "long": "你走在湘鄂交界的土路上，偶尔会有人骑着马匆匆而过。这里已经是湖\n南地界，往北进入湖北境内。",
+      "objects": [],
+      "short": "土路",
+      "source": "d/tiezhang/hunanroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tiezhang/hhyuan-1",
+        "south": "d/tiezhang/wztang"
+      },
+      "file": "d/tiezhang/hxfang.c",
+      "id": "d/tiezhang/hxfang",
+      "line": 7,
+      "long": "这是大厅后面的一个小房间，虽然也是岩石砌成，但是却布置的非常舒\n适。四壁用挂毯遮住，不露一点石壁的痕迹。屋内转圈摆放了一些椅子，上\n面铺着厚厚的软垫，坐上去一定很舒适。这里是帮主处理帮中日常事务的地\n方。后面通向后花院。",
+      "objects": [
+        {
+          "path": "d/tiezhang/npc/yahuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yahuan\""
+        }
+      ],
+      "short": "后厢房",
+      "source": "d/tiezhang/hxfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/jingji/east",
+        "north": "d/tiezhang/jingji/north",
+        "south": "d/tiezhang/jingji/south",
+        "west": "d/tiezhang/jingji/west"
+      },
+      "file": "d/tiezhang/jingji/center.c",
+      "id": "d/tiezhang/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/tiezhang/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/tiezhang/jingji/north",
+        "southwest": "d/tiezhang/jingji/south",
+        "west": "d/tiezhang/jingji/center"
+      },
+      "file": "d/tiezhang/jingji/east.c",
+      "id": "d/tiezhang/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/tiezhang/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/shanjiao"
+      },
+      "file": "d/tiezhang/jingji/enter.c",
+      "id": "d/tiezhang/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 east 经静态展开解析为 d/tiezhang/shanjiao（原文 '\"east\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/tiezhang/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tiezhang/jingji/center",
+        "southeast": "d/tiezhang/jingji/east",
+        "southwest": "d/tiezhang/jingji/west"
+      },
+      "file": "d/tiezhang/jingji/north.c",
+      "id": "d/tiezhang/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/tiezhang/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tiezhang/jingji/center",
+        "northeast": "d/tiezhang/jingji/east",
+        "northwest": "d/tiezhang/jingji/west"
+      },
+      "file": "d/tiezhang/jingji/south.c",
+      "id": "d/tiezhang/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/tiezhang/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/jingji/center",
+        "northeast": "d/tiezhang/jingji/north",
+        "southeast": "d/tiezhang/jingji/south"
+      },
+      "file": "d/tiezhang/jingji/west.c",
+      "id": "d/tiezhang/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/tiezhang/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/szfeng",
+        "southwest": "d/tiezhang/shangu-2"
+      },
+      "file": "d/tiezhang/juebi-1.c",
+      "id": "d/tiezhang/juebi-1",
+      "line": 5,
+      "long": "你走到这里，发现前面已经没有路了。你面前是一座立陡的山峰，高耸\n入云，看不到尽头。石壁上生长着很多松树，疾风吹来，沙沙作响。",
+      "objects": [],
+      "short": "峭壁",
+      "source": "d/tiezhang/juebi-1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/lx",
+        "up": "d/tiezhang/kedian2"
+      },
+      "file": "d/tiezhang/kedian.c",
+      "id": "d/tiezhang/kedian",
+      "item_desc": [
+        {
+          "label": "牌子",
+          "text": "楼上雅房，每夜五两白银。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一家价钱低廉的客栈，生意非常兴隆。外地游客很多都选择这里落\n脚，你可以在这里打听到各地的风土人情。店小二里里外外忙得团团转，接\n待着南腔北调的客人。",
+      "objects": [
+        {
+          "path": "d/tiezhang/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "客店",
+      "source": "d/tiezhang/kedian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tiezhang/kedian",
+        "enter": "d/tiezhang/kedian3"
+      },
+      "file": "d/tiezhang/kedian2.c",
+      "id": "d/tiezhang/kedian2",
+      "line": 8,
+      "long": "你正走在客店二楼的走廊上，可以听到从客房里不时地呼呼的打酣声一\n阵高过一阵。不时有睡意朦胧的旅客进进出出。",
+      "objects": [],
+      "short": "客店二楼",
+      "source": "d/tiezhang/kedian2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/tiezhang/kedian2"
+      },
+      "file": "d/tiezhang/kedian3.c",
+      "id": "d/tiezhang/kedian3",
+      "line": 8,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，不少客\n人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，你蹑手蹑脚\n地走了过去。",
+      "objects": [],
+      "short": "客房",
+      "source": "d/tiezhang/kedian3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/guangchang"
+      },
+      "file": "d/tiezhang/lgfang.c",
+      "id": "d/tiezhang/lgfang",
+      "item_desc": [
+        {
+          "label": "镬",
+          "text": "\u001b[1;31m\n这是一口巨大的铁锅，锅中盛满铁沙，下面燃着炭火。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 7,
+      "long": "这是一间用花岗岩砌成的石屋。室内一只大炉中燃了洪炭，煮着热气腾\n腾的一镬 (huo)东西，镬旁两个黑衣小童，一个使劲推拉风箱，另一个用铁\n铲翻炒镬中之物，听这沙沙之声，所炒的似是铁沙。几名帮中弟子闭目盘膝\n坐在锅前，或对着腾上的热气吐呐，或把手掌插入(charu)镬中苦练掌法。",
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "d/tiezhang/npc/heiyi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/heiyi\""
+        }
+      ],
+      "short": "练功房",
+      "source": "d/tiezhang/lgfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/tiezhang/road-1",
+        "west": "d/tiezhang/kedian"
+      },
+      "file": "d/tiezhang/lx.c",
+      "id": "d/tiezhang/lx",
+      "line": 7,
+      "long": "这里是湘西的一个小镇。虽然此地地处偏僻，但这里来往的行人仍然很\n多。西面是一间供人休息打尖的小客店。西南方四十里处，就是此处有名的\n猴爪山。",
+      "objects": [],
+      "short": "泸溪",
+      "source": "d/tiezhang/lx.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/tiezhang/hhyuan-3"
+      },
+      "file": "d/tiezhang/mishi.c",
+      "id": "d/tiezhang/mishi",
+      "item_desc": [
+        {
+          "label": "he",
+          "text": "一个四四方方的石盒，上面落满了尘土。\n"
+        }
+      ],
+      "line": 8,
+      "long": "    这是瀑布后面的一间密室，地下尘土堆积，显是长时间无人到来，\n正中孤零零的摆着一张石几，几上有一只两尺见方的石盒(he)，盒口贴了封\n条，此外再无别物。",
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "密室",
+      "source": "d/tiezhang/mishi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/tiezhang/sslu-3"
+      },
+      "file": "d/tiezhang/mzfeng.c",
+      "id": "d/tiezhang/mzfeng",
+      "item_desc": [
+        {
+          "label": "松树",
+          "text": "\u001b[32m\n这棵松树能长得如此奇特，必蕴涵了天地日月之精华。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 7,
+      "long": "拇指峰是铁掌五峰中最为低矮的一峰，名为峰，实则只是一座较高的石\n山罢了。峰顶四周全是又大又圆的岩石，在日晒雨淋下，被风蚀得十分之光\n滑。在岩石的缝隙中，长出许多松树，其中一棵尤其引人注目。相传这棵松\n名曰――并蒂松(song)，乃同根而生，于距地一米高处，忽分为二。这两根\n树干同粗同高，均长得高大挺拔，枝叶茂盛，尤如兄弟一般，因此又名为兄\n弟松。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "拇指峰",
+      "source": "d/tiezhang/mzfeng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/tiezhang/sslu-1",
+        "northeast": "d/tiezhang/shangu-1",
+        "northup": "d/tiezhang/shanlu-6",
+        "northwest": "d/tiezhang/hclu",
+        "southdown": "d/tiezhang/shanlu-4",
+        "westup": "d/tiezhang/shanlu-5"
+      },
+      "file": "d/tiezhang/pingtai.c",
+      "id": "d/tiezhang/pingtai",
+      "item_desc": [
+        {
+          "label": "地图",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_ditu :)"
+        }
+      ],
+      "line": 8,
+      "long": "这里是山间的一块平地。山势在这里开始分支，矗立在面前的有五座高\n耸入云的山峰，型似五指，“铁掌山”之名由此而得。五峰虽同处此山，但\n拇指峰之雄伟，食指峰之险峻，中指峰之高耸，无名峰之奇丽，小指峰之秀\n美，则各有特色，各擅胜场。在平台一侧的大石上，刻着一副地图(map)。",
+      "objects": [
+        {
+          "path": "d/tiezhang/npc/huiyi",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/huiyi\""
+        }
+      ],
+      "short": "山间平台",
+      "source": "d/tiezhang/pingtai.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/tiezhang/sblu-1",
+        "northup": "d/tiezhang/xzfeng"
+      },
+      "file": "d/tiezhang/pubu.c",
+      "id": "d/tiezhang/pubu",
+      "line": 7,
+      "long": "山路行到这里，忽听远处传来隐隐水声，转过一道山梁，只见一道白龙\n似的大瀑布从对面双峰之间奔腾而下，空山寂寂，那水声不断在山谷中激荡\n回响，声势甚是惊人。",
+      "objects": [],
+      "short": "瀑布",
+      "source": "d/tiezhang/pubu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/tiezhang/lx",
+        "southwest": "d/tiezhang/road-2"
+      },
+      "file": "d/tiezhang/road-1.c",
+      "id": "d/tiezhang/road-1",
+      "line": 7,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。这里是川湘的\n交界处，据说经常有土匪出没，不可久留。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/tiezhang/road-1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/tiezhang/road-1",
+        "west": "d/tiezhang/road-3"
+      },
+      "file": "d/tiezhang/road-2.c",
+      "id": "d/tiezhang/road-2",
+      "line": 7,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。这里是川湘的\n交界处，据说经常有土匪出没，不可久留。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/tiezhang/road-2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/road-2",
+        "northwest": "d/tiezhang/shanjiao"
+      },
+      "file": "d/tiezhang/road-3.c",
+      "id": "d/tiezhang/road-3",
+      "line": 7,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。这里是川湘的\n交界处，据说经常有土匪出没，不可久留。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/tiezhang/road-3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/tiezhang/shanlu-5",
+        "westup": "d/tiezhang/pubu"
+      },
+      "file": "d/tiezhang/sblu-1.c",
+      "id": "d/tiezhang/sblu-1",
+      "line": 7,
+      "long": "你走在一条石板铺成的小路上，两旁是高大的垂柳，虽在骄阳似火的夏\n日，依旧凉爽怡人。因为小指峰风光秀美，游人较多，因此这里的路也修砌\n的很好。",
+      "objects": [],
+      "short": "石板路",
+      "source": "d/tiezhang/sblu-1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/tiezhang/shangu-2",
+        "southwest": "d/tiezhang/pingtai"
+      },
+      "file": "d/tiezhang/shangu-1.c",
+      "id": "d/tiezhang/shangu-1",
+      "line": 5,
+      "long": "你走在一条狭窄的山谷之中，两旁山峰壁立，直插云霄。鸟鸣猿啼之声\n回荡在寂静的空谷之中。",
+      "objects": [],
+      "short": "山谷",
+      "source": "d/tiezhang/shangu-1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/tiezhang/juebi-1",
+        "southwest": "d/tiezhang/shangu-1"
+      },
+      "file": "d/tiezhang/shangu-2.c",
+      "id": "d/tiezhang/shangu-2",
+      "line": 5,
+      "long": "你走在一条狭窄的山谷之中，两旁山峰壁立，直插云霄。鸟鸣猿啼之声\n回荡在寂静的空谷之中。",
+      "objects": [],
+      "short": "山谷",
+      "source": "d/tiezhang/shangu-2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/shanmen",
+        "southeast": "d/tiezhang/road-3",
+        "west": "d/tiezhang/jingji/enter"
+      },
+      "file": "d/tiezhang/shanjiao.c",
+      "id": "d/tiezhang/shanjiao",
+      "line": 7,
+      "long": "这里已到了山脚下，此处近看，但见五座山峰峭兀突怒，确似五根手指\n竖立在半空之中。居中一峰尤见挺拔，笔立指天，耸入云表，下临深涧。山\n侧生着一片松林，松梢留雪，树身尽皆向南弯曲，想见北风极烈。",
+      "objects": [],
+      "short": "山脚下",
+      "source": "d/tiezhang/shanjiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tiezhang/shanlu-2",
+        "southdown": "d/tiezhang/shanmen"
+      },
+      "file": "d/tiezhang/shanlu-1.c",
+      "id": "d/tiezhang/shanlu-1",
+      "line": 5,
+      "long": "你走在一条崎岖的山路上，道旁山峰壁立，长草过腰，中间一条羊肠小\n路，仅容一人勉强过去。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/tiezhang/shanlu-1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tiezhang/guangchang",
+        "south": "d/tiezhang/shanlu-1"
+      },
+      "file": "d/tiezhang/shanlu-2.c",
+      "id": "d/tiezhang/shanlu-2",
+      "line": 7,
+      "long": "你走在一条崎岖的山路上，道旁山峰壁立，长草过腰，中间一条羊肠小\n路，仅容一人勉强过去。",
+      "objects": [
+        {
+          "path": "d/tiezhang/npc/huiyi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/huiyi\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/tiezhang/shanlu-2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/shanlu-4",
+        "south": "d/tiezhang/hhyuan-1"
+      },
+      "file": "d/tiezhang/shanlu-3.c",
+      "id": "d/tiezhang/shanlu-3",
+      "line": 7,
+      "long": "你走在一条崎岖的山路上，道旁山峰壁立，长草过腰，中间一条羊肠小\n路，仅容一人勉强过去。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/tiezhang/shanlu-3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/pingtai",
+        "southdown": "d/tiezhang/shanlu-3"
+      },
+      "file": "d/tiezhang/shanlu-4.c",
+      "id": "d/tiezhang/shanlu-4",
+      "line": 7,
+      "long": "你走在一条崎岖的山路上，道旁山峰壁立，长草过腰，中间一条羊肠小\n路，仅容一人勉强过去。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/tiezhang/shanlu-4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/tiezhang/pingtai",
+        "westup": "d/tiezhang/sblu-1"
+      },
+      "file": "d/tiezhang/shanlu-5.c",
+      "id": "d/tiezhang/shanlu-5",
+      "line": 7,
+      "long": "你走在一条石板铺成的小路上，两旁是高大的垂柳，虽在骄阳似火的夏\n日，依旧凉爽怡人。因为小指峰风光秀美，游人较多，因此这里的路也修砌\n的很好。",
+      "objects": [],
+      "short": "石板路",
+      "source": "d/tiezhang/shanlu-5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/shanlu-7",
+        "southdown": "d/tiezhang/pingtai"
+      },
+      "file": "d/tiezhang/shanlu-6.c",
+      "id": "d/tiezhang/shanlu-6",
+      "line": 7,
+      "long": "你走在一条崎岖的山路上，道旁山峰壁立，长草过腰，中间一条羊肠小\n路，仅容一人勉强过去。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/tiezhang/shanlu-6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tiezhang/sslin-1",
+        "southdown": "d/tiezhang/shanlu-6"
+      },
+      "file": "d/tiezhang/shanlu-7.c",
+      "id": "d/tiezhang/shanlu-7",
+      "item_desc": [
+        {
+          "label": "大字",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_dazi :)"
+        }
+      ],
+      "line": 10,
+      "long": "你走在一条崎岖的山路上，道旁山峰壁立，长草过腰，中间一条羊肠小\n路，仅容一人勉强过去。前面有一片茂密的松林。路旁的石壁上刻着几个大\n字(dazi)。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/tiezhang/shanlu-7.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/shanlu-9",
+        "southdown": "d/tiezhang/dezj"
+      },
+      "file": "d/tiezhang/shanlu-8.c",
+      "id": "d/tiezhang/shanlu-8",
+      "line": 7,
+      "long": "你走在一条崎岖的山路上，道旁山峰壁立，长草过腰，中间一条羊肠小\n路，仅容一人勉强过去。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/tiezhang/shanlu-8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/zzfeng",
+        "southdown": "d/tiezhang/shanlu-8"
+      },
+      "file": "d/tiezhang/shanlu-9.c",
+      "id": "d/tiezhang/shanlu-9",
+      "line": 7,
+      "long": "你走在一条崎岖的山路上，道旁山峰壁立，长草过腰，中间一条羊肠小\n路，仅容一人勉强过去。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/tiezhang/shanlu-9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/shanlu-1",
+        "southdown": "d/tiezhang/shanjiao"
+      },
+      "file": "d/tiezhang/shanmen.c",
+      "id": "d/tiezhang/shanmen",
+      "item_desc": [
+        {
+          "label": "牌子",
+          "text": "擅入者--死"
+        }
+      ],
+      "line": 7,
+      "long": "    这里就是江湖上闻风丧胆的“铁掌帮”。自从“铁掌歼衡山”一役\n将衡山派打得一蹶不振之后，帮主铁掌水上漂的名头威震江湖。这里是进山\n的必经之路，曲的小路通向山里。路的一侧立着一块牌子(paizi) 。两旁的\n树林内不时传出一些响声，似乎有人在暗中监视。",
+      "objects": [
+        {
+          "path": "d/tiezhang/npc/heiyi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/heiyi\""
+        }
+      ],
+      "short": "山门",
+      "source": "d/tiezhang/shanmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/tiezhang/shijie-2",
+        "out": "d/tiezhang/wmfeng"
+      },
+      "file": "d/tiezhang/shijie-1.c",
+      "id": "d/tiezhang/shijie-1",
+      "line": 7,
+      "long": "只见一排石阶盘旋而下，消失在浓浓的黑暗中。石阶上长满的绿色的青\n苔，滑不留脚。远处黑暗的尽头似乎有点昏黄的光亮。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/tiezhang/shijie-1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/tiezhang/shijie-3",
+        "westup": "d/tiezhang/shijie-1"
+      },
+      "file": "d/tiezhang/shijie-2.c",
+      "id": "d/tiezhang/shijie-2",
+      "line": 7,
+      "long": "只见一排石阶盘旋而下，消失在浓浓的黑暗中。石阶上长满的绿色的青\n苔，滑不留脚。远处黑暗的尽头似乎有点昏黄的光亮。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/tiezhang/shijie-2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/tiezhang/shijie-2",
+        "westdown": "d/tiezhang/shishi"
+      },
+      "file": "d/tiezhang/shijie-3.c",
+      "id": "d/tiezhang/shijie-3",
+      "line": 7,
+      "long": "只见一排石阶盘旋而下，消失在浓浓的黑暗中。石阶上长满的绿色的青\n苔，滑不留脚。远处黑暗的尽头似乎有点昏黄的光亮。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/tiezhang/shijie-3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/tiezhang/shijie-3"
+      },
+      "file": "d/tiezhang/shishi.c",
+      "id": "d/tiezhang/shishi",
+      "item_desc": [
+        {
+          "label": "shizhuo",
+          "text": "\u001b[37m\n一座石桌，桌身好象是和石屋连在一起的，上面重重的印着两个手印。\n \u001b[2;37;0m"
+        },
+        {
+          "label": "shouyin",
+          "text": "\u001b[37m\n一双在石桌上的手印，你可以试着把双手嵌(qian)进去。\n \u001b[2;37;0m"
+        }
+      ],
+      "line": 7,
+      "long": "这是一间在山腹中凿成的小石屋，中间有一座石桌 (shizhuo)，桌上摆\n放着一盏油灯，散发出暗淡昏黄的光亮。屋内光线很暗，四周还散发着一股\n腐烂霉臭的味道。",
+      "notes": [
+        "short 原文含宏 ['WHT', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "石室",
+      "source": "d/tiezhang/shishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/tiezhang/guajia"
+      },
+      "file": "d/tiezhang/shuijing.c",
+      "id": "d/tiezhang/shuijing",
+      "line": 7,
+      "long": "在向前行，一路上嫣红姹紫，遍山遍野都是鲜花。春光烂漫已极。转过\n一树花丛，眼前出现一眼泉水，泉水清澈见底，散发出一种沁人心脾的清凉。\n泉水的旁边，飞舞一群群的蝴蝶，或花或白，或黑或紫，翩翩起舞。蝴蝶并\n不畏人，飞近时便在人们的身上停留。",
+      "notes": [
+        "short 原文含宏 ['HIM', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "蝴蝶泉",
+      "source": "d/tiezhang/shuijing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/sslin-2",
+        "north": "d/tiezhang/sslin-1",
+        "south": "d/tiezhang/shanlu-7",
+        "west": "d/tiezhang/sslin-1"
+      },
+      "file": "d/tiezhang/sslin-1.c",
+      "id": "d/tiezhang/sslin-1",
+      "line": 7,
+      "long": "你走进一片黑压压的松树林，这里的松树枝繁叶茂，树冠相叠，遮天蔽\n日。几素阳光从树梢间照射下来，在淡淡的雾气中，形成一条条白色的光柱，\n煞是好看。你走着走着，忽然发现自己已迷失在这片松林中，找不到出去的\n路了。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/tiezhang/sslin-1（原文 '\"west\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/tiezhang/sslin-1（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/tiezhang/sslin-1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/sslin-2",
+        "north": "d/tiezhang/sslin-3",
+        "south": "d/tiezhang/sslin-2",
+        "west": "d/tiezhang/sslin-1"
+      },
+      "file": "d/tiezhang/sslin-2.c",
+      "id": "d/tiezhang/sslin-2",
+      "line": 7,
+      "long": "你走进一片黑压压的松树林，这里的松树枝繁叶茂，树冠相叠，遮天蔽\n日。几素阳光从树梢间照射下来，在淡淡的雾气中，形成一条条白色的光柱，\n煞是好看。你走着走着，忽然发现自己已迷失在这片松林中，找不到出去的\n路了。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/tiezhang/sslin-2（原文 '\"south\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/tiezhang/sslin-2（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/tiezhang/sslin-2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/sslin-3",
+        "north": "d/tiezhang/sslin-3",
+        "south": "d/tiezhang/sslin-2",
+        "west": "d/tiezhang/sslin-4"
+      },
+      "file": "d/tiezhang/sslin-3.c",
+      "id": "d/tiezhang/sslin-3",
+      "line": 5,
+      "long": "你走进一片黑压压的松树林，这里的松树枝繁叶茂，树冠\n相叠，遮天蔽日。几素阳光从树梢间照射下来，在淡淡的雾气\n中，形成一条条白色的光柱，煞是好看。你走着走着，忽然发\n现自己已迷失在这片松林中，找不到出去的路了。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/tiezhang/sslin-3（原文 '\"east\"  : __FILE__'）",
+        "出口 north 经静态展开解析为 d/tiezhang/sslin-3（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/tiezhang/sslin-3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/sslin-3",
+        "north": "d/tiezhang/sslin-5",
+        "south": "d/tiezhang/sslin-4",
+        "west": "d/tiezhang/sslin-4"
+      },
+      "file": "d/tiezhang/sslin-4.c",
+      "id": "d/tiezhang/sslin-4",
+      "line": 7,
+      "long": "你走进一片黑压压的松树林，这里的松树枝繁叶茂，树冠相叠，遮天蔽\n日。几素阳光从树梢间照射下来，在淡淡的雾气中，形成一条条白色的光柱，\n煞是好看。你走着走着，忽然发现自己已迷失在这片松林中，找不到出去的\n路了。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/tiezhang/sslin-4（原文 '\"south\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/tiezhang/sslin-4（原文 '\"west\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/tiezhang/sslin-4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/sslin-5",
+        "north": "d/tiezhang/dezj",
+        "south": "d/tiezhang/sslin-4",
+        "west": "d/tiezhang/sslin-5"
+      },
+      "file": "d/tiezhang/sslin-5.c",
+      "id": "d/tiezhang/sslin-5",
+      "line": 7,
+      "long": "你走进一片黑压压的松树林，这里的松树枝繁叶茂，树冠相叠，遮天蔽\n日。几素阳光从树梢间照射下来，在淡淡的雾气中，形成一条条白色的光柱，\n煞是好看。你走着走着，忽然发现自己已迷失在这片松林中，找不到出去的\n路了。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/tiezhang/sslin-5（原文 '\"west\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/tiezhang/sslin-5（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/tiezhang/sslin-5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/tiezhang/sslu-2",
+        "westdown": "d/tiezhang/pingtai"
+      },
+      "file": "d/tiezhang/sslu-1.c",
+      "id": "d/tiezhang/sslu-1",
+      "line": 5,
+      "long": "你走在一条用碎石铺成的小路上。两旁山势低缓，长满了翠绿的毛竹，\n阵阵微风吹过，耳旁便响起一片沙沙声。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/tiezhang/sslu-1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/tiezhang/sslu-3",
+        "westdown": "d/tiezhang/sslu-1"
+      },
+      "file": "d/tiezhang/sslu-2.c",
+      "id": "d/tiezhang/sslu-2",
+      "line": 5,
+      "long": "你走在一条用碎石铺成的小路上。两旁山势低缓，长满了翠绿的毛竹，\n阵阵微风吹过，耳旁便响起一片沙沙声。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/tiezhang/sslu-2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/tiezhang/mzfeng",
+        "westdown": "d/tiezhang/sslu-2"
+      },
+      "file": "d/tiezhang/sslu-3.c",
+      "id": "d/tiezhang/sslu-3",
+      "line": 5,
+      "long": "你走在一条用碎石铺成的小路上。两旁山势低缓，长满了翠绿的毛竹，\n阵阵微风吹过，耳旁便响起一片沙沙声。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/tiezhang/sslu-3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/tiezhang/juebi-1"
+      },
+      "file": "d/tiezhang/szfeng.c",
+      "id": "d/tiezhang/szfeng",
+      "line": 6,
+      "long": "你终于爬上了峰顶，已经累得气喘吁吁了。这里只有丈许方圆的一小块\n地方，寸草不生，到处都是光秃秃的岩石。一阵狂风呼啸而过，吹得你一个\n趔趄，差点摔倒，看来还是赶快离开这里的好。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "食指峰",
+      "source": "d/tiezhang/szfeng.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/tiezhang/dong3"
+      },
+      "file": "d/tiezhang/trdx.c",
+      "id": "d/tiezhang/trdx",
+      "item_desc": [
+        {
+          "label": "石碑",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_bei :)"
+        }
+      ],
+      "line": 11,
+      "long": "这石洞系天然生成，较之外面人工开凿的石室大了十来倍。放眼望\n去，洞内共有十余具骸骨，或做或卧，神态各有不同，有的骸骨散开在\n地，有的却仍具完好人形，更有些骨坛灵位之属。每具骸骨之旁都放着\n兵刃，暗器，用具，珍宝等物。洞口处立着一座石碑(bei)。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "d/tiezhang/obj/haigu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/haigu\""
+        }
+      ],
+      "short": "天然洞穴",
+      "source": "d/tiezhang/trdx.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/tiezhang/hclu-4"
+      },
+      "file": "d/tiezhang/wmfeng.c",
+      "id": "d/tiezhang/wmfeng",
+      "item_desc": [
+        {
+          "label": "墓碑",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_bei :)"
+        }
+      ],
+      "line": 10,
+      "long": "跨过路上的荆棘和荒草，你终于登上了五指山无名峰的峰顶。由于这里\n地处五峰之中，四周有其它山峰阻挡，因此风势很小，常年笼罩在一片云雾\n之中。峰顶长满了齐腰的荒草，怪石嶙峋，一片荒凉景色。在山峰顶部的正\n中赫然矗立着一座岩石砌就的坟墓，坟墓的前面立着一块一人多高的花岗岩\n的墓碑(bei)。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "无名峰",
+      "source": "d/tiezhang/wmfeng.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/zoulang-1",
+        "north": "d/tiezhang/hxfang",
+        "southdown": "d/tiezhang/guangchang",
+        "west": "d/tiezhang/zoulang-2"
+      },
+      "file": "d/tiezhang/wztang.c",
+      "id": "d/tiezhang/wztang",
+      "item_desc": [
+        {
+          "label": "横匾",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_bian :)"
+        }
+      ],
+      "line": 8,
+      "long": "这是一间完全用花岗岩砌成的大厅，透出阵阵逼人的寒气。整座房内没\n有窗户，显得阴森黑暗。两旁的墙壁上插着松油制的火把，散发出昏黄色的\n光亮，寂静的大厅中不时响起火把噼啪的燃烧声。大厅的正中摆放着帮主的\n宝座，两旁分列着十几把椅子，只有遇到帮中大事时，帮主才会在这里与部\n下商议。在正面的墙上挂着一面缕金的横匾(bian)。北面有一扇小门通向后\n面。",
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "kungfu/class/tiezhang/qiuqianren",
+          "quantity": 1,
+          "raw": "CLASS_D(\"tiezhang\") + \"/qiuqianren\""
+        },
+        {
+          "path": "d/tiezhang/npc/xiaotong",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiaotong\""
+        }
+      ],
+      "short": "五指堂",
+      "source": "d/tiezhang/wztang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tiezhang/zoulang-4"
+      },
+      "file": "d/tiezhang/xxs.c",
+      "id": "d/tiezhang/xxs",
+      "line": 6,
+      "long": "这是一个黑不透光的大房间。所有的窗户都用厚厚的帘子遮住，不露丝\n毫光亮。屋内整齐的排列着十几张木板搭成的床铺，可以让练功后的帮众及\n时得到休息。这里静悄悄的，黑暗中偶尔传来清微的鼾声。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/tiezhang/xxs.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/tiezhang/pubu"
+      },
+      "file": "d/tiezhang/xzfeng.c",
+      "id": "d/tiezhang/xzfeng",
+      "line": 8,
+      "long": "你已登上了小指峰的峰顶。纵目远眺，但见远处四峰已淹没在浓浓的迷\n雾之中。这里的高度恰在云雾之中，你只能看清身前几米的景物。不知不觉\n中你的衣服已被水气沁湿，凉风袭来，冻得你瑟瑟发抖。",
+      "notes": [
+        "short 原文含宏 ['RED', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "小指峰",
+      "source": "d/tiezhang/xzfeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/zoulang-4",
+        "north": "d/tiezhang/bqshi",
+        "west": "d/tiezhang/wztang"
+      },
+      "file": "d/tiezhang/zoulang-1.c",
+      "id": "d/tiezhang/zoulang-1",
+      "line": 7,
+      "long": "你走在一条走廊上。北面的屋内传来阵阵金属的声音。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/tiezhang/zoulang-1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/wztang",
+        "west": "d/tiezhang/zoulang-3"
+      },
+      "file": "d/tiezhang/zoulang-2.c",
+      "id": "d/tiezhang/zoulang-2",
+      "line": 7,
+      "long": "你走在一条走廊上，北面似乎有翻书的哗哗声。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/tiezhang/zoulang-2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tiezhang/zoulang-2",
+        "north": "d/tiezhang/chufang"
+      },
+      "file": "d/tiezhang/zoulang-3.c",
+      "id": "d/tiezhang/zoulang-3",
+      "line": 7,
+      "long": "你走在一条走廊上。北面传来阵阵饭菜的香味。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/tiezhang/zoulang-3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tiezhang/xxs",
+        "west": "d/tiezhang/zoulang-1"
+      },
+      "file": "d/tiezhang/zoulang-4.c",
+      "id": "d/tiezhang/zoulang-4",
+      "line": 6,
+      "long": "你走在一条走廊上。北面似乎有个黑暗的小屋，还隐隐传来一些酣声。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/tiezhang/zoulang-4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/tiezhang/shanlu-9"
+      },
+      "file": "d/tiezhang/zzfeng.c",
+      "id": "d/tiezhang/zzfeng",
+      "line": 7,
+      "long": "这里就是铁掌山的最高峰――中指峰。由于山势太高，峰顶仍存有大量\n的积雪，白雪皑皑，在阳光的照射下，泛起一片耀眼的银光。纵目远眺，湘\n西几百里景色尽收眼底，泸溪，辰溪如两条玉带，从山下缓缓流过。远处那\n条白色的亮线，就是湘西的大江――沅江。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "中指峰",
+      "source": "d/tiezhang/zzfeng.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/tiezhang/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 162,
+    "exits_dynamic": 0,
+    "exits_resolved": 162,
+    "exits_static": 162,
+    "exits_unresolved": 0,
+    "object_ref_entries": 21,
+    "rooms": 75,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 13,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

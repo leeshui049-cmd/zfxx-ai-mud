@@ -1,0 +1,634 @@
+{
+  "area": "d/yihua",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "west": "d/yihua/changlang"
+      },
+      "file": "d/yihua/bingqi.c",
+      "id": "d/yihua/bingqi",
+      "line": 5,
+      "long": "这里是移花宫的兵器房，四周放这几个兵器架，上面是移花宫各\n弟子平时练剑用的剑。",
+      "objects": [
+        {
+          "path": "clone/weapon/changjian",
+          "quantity": 5,
+          "raw": "\"/clone/weapon/changjian.c\""
+        }
+      ],
+      "short": "雨花阁",
+      "source": "d/yihua/bingqi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/bingqi",
+        "north": "d/yihua/yihua_ge",
+        "south": "d/yihua/changlang1",
+        "west": "d/yihua/foodroom"
+      },
+      "file": "d/yihua/changlang.c",
+      "id": "d/yihua/changlang",
+      "line": 6,
+      "long": "这是通往宫主寝宫的长廊，柱子和栏杆上都缠满了美丽的桂\n花，左边有一间房间，从里面传来很嘈杂的声音，似乎有很多人。",
+      "objects": [],
+      "short": "桂花廊",
+      "source": "d/yihua/changlang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/yaoyue",
+        "north": "d/yihua/changlang",
+        "west": "d/yihua/lianxing"
+      },
+      "file": "d/yihua/changlang1.c",
+      "id": "d/yihua/changlang1",
+      "line": 6,
+      "long": "这是通往二位宫主寝宫的长廊，柱子和栏杆上都缠满了美丽的桂\n花，左边有一间房间是涟星宫主的寝室，右面是邀月宫主的寝室。",
+      "objects": [],
+      "short": "玫瑰廊",
+      "source": "d/yihua/changlang1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yihua/yihua_out",
+        "south": "d/yihua/yihua_ge",
+        "west": "d/yihua/jingji/enter"
+      },
+      "file": "d/yihua/damen.c",
+      "id": "d/yihua/damen",
+      "line": 6,
+      "long": "这就是通向『移花宫』的大门。大门左右各有一片鲜花,香味\n袭人，通过大门看进去，里面很多鲜花,你真的忍不住想要进去看看。",
+      "objects": [
+        {
+          "path": "kungfu/class/yihua/huanu",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/yihua/huanu\""
+        }
+      ],
+      "short": "移花宫宫门",
+      "source": "d/yihua/damen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/changlang"
+      },
+      "file": "d/yihua/foodroom.c",
+      "id": "d/yihua/foodroom",
+      "line": 5,
+      "long": "这里是移花宫的用餐室，地方虽然不大，但是里面却坐满了很多用餐的\n女弟子。也许练了一天的功，大家都很累了，只有这里可以放松一下，所以\n女孩子们都在互相打闹着。如果你也想吃点什么,也可以 (order)一份。",
+      "objects": [],
+      "short": "桃花厅",
+      "source": "d/yihua/foodroom.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/yihua/yanfeng",
+        "west": "d/yihua/hubian"
+      },
+      "file": "d/yihua/gudi.c",
+      "id": "d/yihua/gudi",
+      "line": 8,
+      "long": "但听得耳边轰聋聋的响声越来越大，山崖也逐渐变得倾斜，而不\n再象上面那么陡峭笔立了，终于到达谷底了。只见上面的上崖一条大\n瀑布如玉龙悬空，滚滚而下，倾入了一座清澈异常的大湖之中。甚为\n壮观。",
+      "objects": [],
+      "short": "谷底",
+      "source": "d/yihua/gudi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/gudi",
+        "west": "d/yihua/shandao"
+      },
+      "file": "d/yihua/hubian.c",
+      "id": "d/yihua/hubian",
+      "line": 8,
+      "long": "这个就是谷底的大湖，湖水一平入镜，月光映入湖中，湖心也是\n一轮皎洁的圆月。湖畔还生着一丛丛的各式各样的茶花。在月光下摇\n曳生姿。此湖呈椭圆形状，大部分隐入了花树丛中。东南西北全是岩\n石(stone) 和悬崖(xuanya) ，但是悬崖十分陡峭，即使是绝顶的高手，\n也无法攀缘而上。",
+      "objects": [],
+      "short": "湖边",
+      "source": "d/yihua/hubian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/jingji/east",
+        "north": "d/yihua/jingji/north",
+        "south": "d/yihua/jingji/south",
+        "west": "d/yihua/jingji/west"
+      },
+      "file": "d/yihua/jingji/center.c",
+      "id": "d/yihua/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/yihua/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/yihua/jingji/north",
+        "southwest": "d/yihua/jingji/south",
+        "west": "d/yihua/jingji/center"
+      },
+      "file": "d/yihua/jingji/east.c",
+      "id": "d/yihua/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/yihua/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/damen"
+      },
+      "file": "d/yihua/jingji/enter.c",
+      "id": "d/yihua/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 east 经静态展开解析为 d/yihua/damen（原文 '\"east\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/yihua/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/yihua/jingji/center",
+        "southeast": "d/yihua/jingji/east",
+        "southwest": "d/yihua/jingji/west"
+      },
+      "file": "d/yihua/jingji/north.c",
+      "id": "d/yihua/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/yihua/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yihua/jingji/center",
+        "northeast": "d/yihua/jingji/east",
+        "northwest": "d/yihua/jingji/west"
+      },
+      "file": "d/yihua/jingji/south.c",
+      "id": "d/yihua/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/yihua/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/jingji/center",
+        "northeast": "d/yihua/jingji/north",
+        "southeast": "d/yihua/jingji/south"
+      },
+      "file": "d/yihua/jingji/west.c",
+      "id": "d/yihua/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/yihua/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/yihua/shandao2"
+      },
+      "file": "d/yihua/juebi.c",
+      "id": "d/yihua/juebi",
+      "item_desc": [
+        {
+          "label": "石碑",
+          "text": "『移花宫』禁止男子进入,违者杀无赦！\n"
+        }
+      ],
+      "line": 10,
+      "long": null,
+      "notes": [
+        "long 无法静态解析：'\"\\n山道到此突然消失，在你面前是一条绝壁，往下看去云雾缭绕，你根\\n本无法看清谷底。你向下\"ZJURL(\"cmds:jump down\")ZJSIZE(20)HIR\"望去\"NOR\"什么也看不见，旁边有一块石碑(bei)。\"'",
+        "long 缺失"
+      ],
+      "objects": [],
+      "short": "绝壁",
+      "source": "d/yihua/juebi.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/yihua_ge"
+      },
+      "file": "d/yihua/liangong.c",
+      "id": "d/yihua/liangong",
+      "line": 7,
+      "long": "这里是移花宫弟子练功的地方。有几个妙龄女子正在专心致致地练\n武,可能是因为移花宫的武功特别难练,或是因为怕移花宫主责骂，所以\n她们练得很投入。",
+      "objects": [],
+      "short": "莲花阁",
+      "source": "d/yihua/liangong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/xiaojing2"
+      },
+      "file": "d/yihua/lianhuachi.c",
+      "id": "d/yihua/lianhuachi",
+      "line": 6,
+      "long": "这里是移花宫内的一个莲花池，池内开满了莲花，忍\n不住想伸手去摘一朵。不过这个池内传言淹死过无数的人！",
+      "objects": [],
+      "short": "莲花池",
+      "source": "d/yihua/lianhuachi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yihua/lianhuachi"
+      },
+      "file": "d/yihua/lianhuachi1.c",
+      "id": "d/yihua/lianhuachi1",
+      "item_desc": [
+        {
+          "label": "CAI",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_CAI :)"
+        }
+      ],
+      "line": 6,
+      "long": "这里是移花宫内的一个莲花池，池内开满了莲花，忍不住想伸手\n去摘一朵。不过这个池内传言淹死过无数的人！",
+      "objects": [],
+      "short": "莲花池",
+      "source": "d/yihua/lianhuachi1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/yihua/lianhuachi"
+      },
+      "file": "d/yihua/lianhuachi2.c",
+      "id": "d/yihua/lianhuachi2",
+      "item_desc": [
+        {
+          "label": "CAI",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_CAI :)"
+        }
+      ],
+      "line": 6,
+      "long": "这里是移花宫内的一个莲花池，池内开满了莲花，忍不住想伸手\n去摘一朵。不过这个池内传言淹死过无数的人！",
+      "objects": [],
+      "short": "莲花池",
+      "source": "d/yihua/lianhuachi2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/changlang1",
+        "southeast": "d/yihua/woshi"
+      },
+      "file": "d/yihua/lianxing.c",
+      "id": "d/yihua/lianxing",
+      "line": 5,
+      "long": "这是邀月宫主休息的地方，只见一个身材奇好,貌美如花的女子站立在\n花丛中,她就是武功奇高,身份神秘的移花宫大宫主。以前因为她的姐姐邀月\n宫主被燕南天抛弃所以她非常恨男人，如果你是男人最好不要接近她。",
+      "objects": [
+        {
+          "path": "kungfu/class/yihua/lianxing",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/yihua/lianxing\""
+        }
+      ],
+      "short": "涟星宫",
+      "source": "d/yihua/lianxing.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/midao",
+        "north": "d/yihua/midao",
+        "south": "d/yihua/midao",
+        "up": "d/yihua/woshi",
+        "west": "d/yihua/midao"
+      },
+      "file": "d/yihua/midao.c",
+      "id": "d/yihua/midao",
+      "line": 8,
+      "long": "在密道中阴风逼人。光线极暗，什么也看不清。",
+      "notes": [
+        "出口 north 经静态展开解析为 d/yihua/midao（原文 '\"north\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/yihua/midao（原文 '\"south\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/yihua/midao（原文 '\"west\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/yihua/midao（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密道",
+      "source": "d/yihua/midao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/yihua/midao",
+        "west": "d/yihua/xiaojing2"
+      },
+      "file": "d/yihua/midao_out.c",
+      "id": "d/yihua/midao_out",
+      "item_desc": [
+        {
+          "label": "石匣",
+          "text": "你仔细看了一下石匣，发现里面似乎放着两本书，似乎可以试着拿出来(pick book)。"
+        },
+        {
+          "label": "石壁",
+          "text": "石壁(bi)上好像刻画着什么功法的图案，你盯着图案不禁领悟(lingwu)了起来。"
+        }
+      ],
+      "line": 8,
+      "long": "你正处在一个密洞中。这里光线很暗，只能隐隐约约看出地上有些其花异草。\n花丛之中的一块石头上好象放着一个宝匣(xia)。 你突然闻到一股奇异的香味，你\n真不知道你在什么地方了。",
+      "objects": [
+        {
+          "path": "d/yihua/npc/huawuque",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huawuque\""
+        }
+      ],
+      "short": "密洞",
+      "source": "d/yihua/midao_out.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/huashan/sheshen"
+      },
+      "file": "d/yihua/pubu.c",
+      "id": "d/yihua/pubu",
+      "line": 9,
+      "long": "你猛听得水声响亮，轰轰隆隆，便如潮水大至一般，抬头一看，\n只见一条大瀑布，犹如银河倒悬，从高崖上直泻下来。下面是万丈深\n渊，云雾弥漫，望不到尽头。。。。",
+      "objects": [],
+      "short": "瀑布",
+      "source": "d/yihua/pubu.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/hubian",
+        "northup": "d/yihua/shandao1"
+      },
+      "file": "d/yihua/shandao.c",
+      "id": "d/yihua/shandao",
+      "line": 8,
+      "long": "\t这是一条宽阔的铺满了鲜花的山道，向北延伸。北边\n影雾弥漫，让人有种神秘的感觉。在花丛之间依稀可见蜜蜂飞\n来飞去,你向上望去只见云雾当中一座高大的宫殿依稀可见。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/yihua/shandao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/yihua/shandao2",
+        "southdown": "d/yihua/shandao"
+      },
+      "file": "d/yihua/shandao1.c",
+      "id": "d/yihua/shandao1",
+      "line": 8,
+      "long": "\t这是一条宽阔的铺满了鲜花的山道，向北延伸。北边影雾\n弥漫，让人有种神秘的感觉。在花丛之间依稀可见蜜蜂飞来飞去,你\n向上望去只见云雾当中一座高大的宫殿依稀可见。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/yihua/shandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/yihua/juebi",
+        "southdown": "d/yihua/shandao1"
+      },
+      "file": "d/yihua/shandao2.c",
+      "id": "d/yihua/shandao2",
+      "line": 8,
+      "long": "这是一条好似水晶铺成的宽敞大道,每块都是长约八尺，宽约三尺\n，甚是整齐，堪称巧夺天工。道旁是郁郁葱葱的玫瑰丛，不时可以看到\n一两只野兔蹦蹦跳跳地跃向丛中深处。往北望去，一座巨大的宫殿巍然\n耸立。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/yihua/shandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/yihua/yihua_ge"
+      },
+      "file": "d/yihua/sleeproom.c",
+      "id": "d/yihua/sleeproom",
+      "line": 7,
+      "long": "这里是移花宫弟子睡觉的地方，一进门就闻到一阵悠悠的香气，仔细一看\n才发现里面的床全是由鲜花扎成，你不由得佩服扎这个花床的工人的手艺简直\n是巧夺天工。",
+      "objects": [],
+      "short": "玫瑰阁",
+      "source": "d/yihua/sleeproom.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/yihua/yaoyue",
+        "northwest": "d/yihua/lianxing"
+      },
+      "file": "d/yihua/woshi.c",
+      "id": "d/yihua/woshi",
+      "item_desc": [
+        {
+          "label": "床",
+          "text": null,
+          "text_kind": "unresolved",
+          "text_raw": "\"一张普普通通的床，但是你仔细的看了一下，似乎能移动。\\n\"\n               ZJURL(\"cmds:push bed left\")ZJSIZE(15)\"向左\"NOR\"\\n\"\n               ZJURL(\"cmds:push bed right\")ZJSIZE(15)\"向右\"NOR\"\\n\""
+        }
+      ],
+      "line": 6,
+      "long": "这里是移花宫两位宫主的卧室。这里到处都充满了花香，使你陶醉其中。\n床铺也是装饰的像花床一样。你仔细的看了一下床，似乎有点不对劲，\n你凑上前去看了一下。",
+      "objects": [],
+      "short": "移花宫宫主卧室",
+      "source": "d/yihua/woshi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/yihua/yihua_in",
+        "up": "d/yihua/juebi",
+        "west": "d/yihua/d/xuantian/dadao"
+      },
+      "file": "d/yihua/xiaojin.c",
+      "id": "d/yihua/xiaojin",
+      "line": 6,
+      "long": "你滑落谷地,突然一阵香气避人,使人陶醉其中,似乎有两个美\n貌如花的女子站在路中,你不竟想起了天使.你往前看去之间在\n鲜花从中似乎有座城堡!",
+      "notes": [
+        "出口 west 使用纯相对名 'd/xuantian/dadao'，按 LPC 规则相对房间目录解析为 d/yihua/d/xuantian/dadao；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "小径",
+      "source": "d/yihua/xiaojin.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/midao_out",
+        "west": "d/yihua/lianhuachi"
+      },
+      "file": "d/yihua/xiaojing2.c",
+      "id": "d/yihua/xiaojing2",
+      "line": 6,
+      "long": "突然一阵莲花的香气避人,你顺着香气看去，右面居\n然是一片莲花池，左面是莲花阁！地上长满了鲜花，十分\n美丽!",
+      "objects": [],
+      "short": "小径",
+      "source": "d/yihua/xiaojing2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yihua/damen",
+        "out": "d/yihua/hubian"
+      },
+      "file": "d/yihua/yandong.c",
+      "id": "d/yihua/yandong",
+      "line": 8,
+      "long": "这里四周没有丝毫的光亮，每前进一步，都要先试探个虚实，但\n是却觉得脚下平整，便似走在石板路上一般，只见道路不断地往下倾\n斜，越走越低。",
+      "objects": [],
+      "short": "岩洞",
+      "source": "d/yihua/yandong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/yihua/gudi",
+        "up": "d/huashan/sheshen"
+      },
+      "file": "d/yihua/yanfeng.c",
+      "id": "d/yihua/yanfeng",
+      "line": 8,
+      "long": "忽然，你感觉到被什么东西钩了一下，原来是一棵横着伸出悬崖\n的古松止住了下坠之势，细看山崖中裂开了一条大缝，似乎可以攀缘\n而下。",
+      "objects": [],
+      "short": "岩缝",
+      "source": "d/yihua/yanfeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/yihua/woshi",
+        "west": "d/yihua/changlang1"
+      },
+      "file": "d/yihua/yaoyue.c",
+      "id": "d/yihua/yaoyue",
+      "line": 5,
+      "long": "这是邀月宫主休息的地方，只见一个身材奇好, 貌美如花的女子站立在\n花丛中,她就是武功奇高,身份神秘的移花宫大宫主。以前因为被燕南天抛弃\n所以她非常恨男人，如果你是男人最好不要接近她。",
+      "objects": [
+        {
+          "path": "kungfu/class/yihua/yaoyue",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/yihua/yaoyue\""
+        }
+      ],
+      "short": "邀月宫",
+      "source": "d/yihua/yaoyue.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/yihua0",
+        "north": "d/yihua/yihua0",
+        "south": "d/yihua/yihua0",
+        "west": "d/yihua/yihua0"
+      },
+      "file": "d/yihua/yihua0.c",
+      "id": "d/yihua/yihua0",
+      "line": 8,
+      "long": "这是一片谷底的小路。四周一望无际，全是盛开的鲜花。微风拂过，\n蜜蜂到飞舞。香气逼人。往北是一片玫瑰花，往南则是一片紫罗兰。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/yihua/yihua0（原文 '\"east\" :  __FILE__'）",
+        "出口 west 经静态展开解析为 d/yihua/yihua0（原文 '\"west\" :  __FILE__'）",
+        "出口 south 经静态展开解析为 d/yihua/yihua0（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/yihua/yihua0（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "花径",
+      "source": "d/yihua/yihua0.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yihua/sleeproom",
+        "north": "d/yihua/damen",
+        "south": "d/yihua/changlang",
+        "west": "d/yihua/liangong"
+      },
+      "file": "d/yihua/yihua_ge.c",
+      "id": "d/yihua/yihua_ge",
+      "line": 7,
+      "long": "这就是『移花宫』的花海阁。房间里到处都是鲜花，这里大概\n有上百种鲜花有名贵的，也有一些叫不出名的奇花异草，令人称奇。",
+      "objects": [
+        {
+          "path": "kungfu/class/yihua/yuenu",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/yihua/yuenu\""
+        }
+      ],
+      "short": "花海阁",
+      "source": "d/yihua/yihua_ge.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yihua/yihua0",
+        "south": "d/yihua/xiaojin"
+      },
+      "file": "d/yihua/yihua_in.c",
+      "id": "d/yihua/yihua_in",
+      "line": 8,
+      "long": "这是一片谷底的小路。四周一望无际，全是盛开的鲜花。微风拂过，\n蜜蜂到飞舞。香气逼人。往北是一片玫瑰花，往南则是一片紫罗兰。",
+      "objects": [],
+      "short": "花径",
+      "source": "d/yihua/yihua_in.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yihua/xiaojin",
+        "south": "d/yihua/damen"
+      },
+      "file": "d/yihua/yihua_out.c",
+      "id": "d/yihua/yihua_out",
+      "line": 8,
+      "long": "这是一片谷底的小路。四周一望无际，全是盛开的鲜花。微风拂过，\n蜜蜂到飞舞。香气逼人。往北是一片玫瑰花，往南则是一片紫罗兰。",
+      "objects": [],
+      "short": "花径",
+      "source": "d/yihua/yihua_out.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/yihua/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 80,
+    "exits_dynamic": 0,
+    "exits_resolved": 80,
+    "exits_static": 80,
+    "exits_unresolved": 0,
+    "object_ref_entries": 6,
+    "rooms": 36,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 6,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

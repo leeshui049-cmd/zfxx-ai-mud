@@ -1,0 +1,11 @@
+{
+  "name": "combat",
+  "description": "战斗开战：中央广场向南到南大街（非 no_fight）→ fight 小混混，开战文案 + 心跳 ESC012 战斗状态栏（$6,6,25,40#，含『我：』『敌：小混混』『忙乱』）→ halt 收回平时状态栏（$5,5,25,40#）。settle 覆盖 1s 状态心跳。",
+  "account": {"id_prefix": "proto_fight", "password": "pass123", "email": "proto_fight@example.com"},
+  "create": {"gender": "男性", "avatar": "", "nickname": "糖果"},
+  "steps": [
+    {"name": "move_south", "send": "south", "timeout": 2.0},
+    {"name": "fight", "send": "fight hunhun", "settle": 1.5},
+    {"name": "halt", "send": "halt", "settle": 1.2}
+  ]
+}

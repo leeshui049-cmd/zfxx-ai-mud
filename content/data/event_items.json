@@ -1,0 +1,124 @@
+{
+  "items": {
+    "clone/shizhe/avipcard": {
+      "combined": false,
+      "field_sources": {
+        "ids": "clone/shizhe/avipcard.c:6",
+        "name": "clone/shizhe/avipcard.c:6",
+        "no_drop": "clone/shizhe/avipcard.c:15",
+        "no_give": "clone/shizhe/avipcard.c:16",
+        "no_sell": "clone/shizhe/avipcard.c:14",
+        "unit": "clone/shizhe/avipcard.c:12",
+        "value": "clone/shizhe/avipcard.c:10",
+        "yuanbao": "clone/shizhe/avipcard.c:11"
+      },
+      "file": "clone/shizhe/avipcard.c",
+      "ids": [
+        "month card"
+      ],
+      "name": "\u001b[1;31mVIP月卡\u001b[2;37;0m",
+      "no_drop": true,
+      "no_give": true,
+      "no_sell": true,
+      "path": "clone/shizhe/avipcard",
+      "source": "clone/shizhe/avipcard.c:6",
+      "unit": "张",
+      "unresolved": [
+        {
+          "field": "long",
+          "path": "clone/shizhe/avipcard",
+          "reason": "文本字段不是字符串常量",
+          "source": "clone/shizhe/avipcard.c:13"
+        }
+      ],
+      "value": 20000,
+      "yuanbao": 200
+    },
+    "clone/shizhe/baozhu": {
+      "base_unit": "节",
+      "base_value": 50000,
+      "base_weight": 1,
+      "combined": true,
+      "field_sources": {
+        "base_unit": "clone/shizhe/baozhu.c:28",
+        "base_value": "clone/shizhe/baozhu.c:30",
+        "base_weight": "clone/shizhe/baozhu.c:31",
+        "ids": "clone/shizhe/baozhu.c:22",
+        "long": "clone/shizhe/baozhu.c:26",
+        "name": "clone/shizhe/baozhu.c:22",
+        "no_drop": "clone/shizhe/baozhu.c:33",
+        "no_get": "clone/shizhe/baozhu.c:32",
+        "no_give": "clone/shizhe/baozhu.c:34",
+        "no_sell": "clone/shizhe/baozhu.c:35",
+        "yuanbao": "clone/shizhe/baozhu.c:29"
+      },
+      "file": "clone/shizhe/baozhu.c",
+      "ids": [
+        "bao zhu"
+      ],
+      "long": "传闻有一种叫\u001b[1;31m年\u001b[2;37;0m的怪兽，头长触角，凶猛异常，长年深居海底，每到除夕才爬上岸，吞食牲畜伤害人命。后来有人偶然点燃竹子发出“噼里啪啦”的响声惊走了年兽，因此各种“爆竹”慢慢传了下来，形成了中华大地上的一种传统。\n",
+      "name": "\u001b[1;31m爆竹\u001b[2;37;0m",
+      "no_drop": true,
+      "no_get": true,
+      "no_give": true,
+      "no_sell": true,
+      "path": "clone/shizhe/baozhu",
+      "source": "clone/shizhe/baozhu.c:22",
+      "unresolved": [],
+      "yuanbao": 5
+    },
+    "clone/shizhe/nianshoujiao": {
+      "combined": false,
+      "field_sources": {
+        "ids": "clone/shizhe/nianshoujiao.c:9",
+        "long": "clone/shizhe/nianshoujiao.c:14",
+        "name": "clone/shizhe/nianshoujiao.c:9",
+        "nianshoujiao": "clone/shizhe/nianshoujiao.c:17",
+        "unit": "clone/shizhe/nianshoujiao.c:15",
+        "value": "clone/shizhe/nianshoujiao.c:16",
+        "weight": "clone/shizhe/nianshoujiao.c:10"
+      },
+      "file": "clone/shizhe/nianshoujiao.c",
+      "ids": [
+        "nianshou jiao",
+        "nianshou",
+        "jiao"
+      ],
+      "long": "\u001b[1;33m这是个年兽击杀掉落角，可以找专人兑换炮竹去扬州广场炸年兽王获得奖励。\n\u001b[2;37;0m",
+      "name": "\u001b[1;33m年兽角\u001b[2;37;0m",
+      "nianshoujiao": 1,
+      "path": "clone/shizhe/nianshoujiao",
+      "source": "clone/shizhe/nianshoujiao.c:9",
+      "unit": "个",
+      "unresolved": [],
+      "value": 100000,
+      "weight": 100
+    }
+  },
+  "schema": "zfxx-next-event-items/1",
+  "source_root": "mudlib",
+  "sources": {
+    "avipcard": "clone/shizhe/avipcard.c:6,10-16（long:13 含 ZJURL/ZJSIZE/NOR 宏拼接，进 unresolved）",
+    "avipcard_use": "clone/shizhe/avipcard.c:21-41（init:21-25 add_action；on_used:27-41 只认 week card）",
+    "baozhu": "clone/shizhe/baozhu.c:3,22-35",
+    "colors": "include/ansi.h（HIY/HIR/NOR，经 extract_items.ANSI 展开）",
+    "combined": "inherit COMBINED_ITEM（include/globals.h:170 / inherit/item/combined.c）",
+    "command": "cmds/usr/dui.c:7-35",
+    "exchange": "cmds/usr/dui.c:23-33（present/destruct/new×3/write）",
+    "gate_order": "cmds/usr/dui.c:11-22（born → busy → fighting → ghost → prison → doing）",
+    "nianshoujiao": "clone/shizhe/nianshoujiao.c:9-17"
+  },
+  "stats": {
+    "files": 3,
+    "items": 3,
+    "unresolved": 1
+  },
+  "unresolved": [
+    {
+      "field": "long",
+      "path": "clone/shizhe/avipcard",
+      "reason": "文本字段不是字符串常量",
+      "source": "clone/shizhe/avipcard.c:13"
+    }
+  ]
+}

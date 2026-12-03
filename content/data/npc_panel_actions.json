@@ -1,0 +1,5994 @@
+{
+  "schema": "zfxx-npc-panel-actions/1",
+  "generated_by": "content/tools/extract_npc_panel_actions.py",
+  "source_root": "mudlib",
+  "read_only_source": true,
+  "panel_rules": {
+    "esc008": {
+      "builder": "cmds/std/look.c:1085-1124 desinq()",
+      "header": "ZJOBACTS（ESC008）+ ZJMENUF(1,4,10,32) = $1,4,10,32#",
+      "sources": [
+        "NPC query(\"inquiry\") mapping 的每个 key（strcmp 排序）",
+        "is_quester() -> 历练 / 首席奖励",
+        "is_knower() -> 打听消息"
+      ],
+      "command": "ask <NPC id> about <inquiry key>",
+      "label": "去掉 key 的 #<数字>- 前缀（look.c:1098-1099）",
+      "separator": "$zj#",
+      "empty": "无任何来源时 desinq 返回空串，不下发 ESC008 帧"
+    },
+    "esc009": {
+      "builder": "cmds/std/look.c:1126-1232 getact()",
+      "header": "ZJOBACTS2（ESC009）+ ZJMENUF(3,4,10,32) 或 (4,4,10,32)",
+      "menu_rule": "有 inquiry/quester/knower 时三列 $3,4,10,32#，否则四列 $4,4,10,32#（look.c:1132-1135）",
+      "sources": [
+        "is_vendor() -> 购物:list",
+        "create_family() 写入 query(\"family\") -> 拜师:bai <id>",
+        "is_quester() -> 领取任务:quest <id>",
+        "playerp(me) 通用项与房间/临时态条件项"
+      ],
+      "separator": "$zj#",
+      "wizard": "wizardp(me) 分支（look.c:1211-1229）只登记规则，不进入 NPC 数据"
+    }
+  },
+  "conditional_actions": [
+    {
+      "id": "skills",
+      "label": "查看技能",
+      "command_template": "skills {file_name}",
+      "when": "playerp(me) 恒真；file_name(obj) 带克隆号 #N，静态不可知",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1172",
+      "kind": "unknown"
+    },
+    {
+      "id": "vote_chblk",
+      "label": "禁言",
+      "command_template": "vote chblk {file_name}",
+      "when": "playerp(me) 恒真；file_name(obj) 带克隆号 #N，静态不可知",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1174",
+      "kind": "unknown"
+    },
+    {
+      "id": "team_with",
+      "label": "组队",
+      "command_template": "team with {file_name}",
+      "when": "playerp(me) 恒真；file_name(obj) 带克隆号 #N，静态不可知",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1175",
+      "kind": "unknown"
+    },
+    {
+      "id": "fight",
+      "label": "切磋",
+      "command_template": "fight {id}",
+      "when": "同房间且 environment(obj)->query(\"no_fight\") 为假",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1194-1199",
+      "kind": "unknown"
+    },
+    {
+      "id": "touxi",
+      "label": "偷袭",
+      "command_template": "touxi {id}",
+      "when": "同房间且房间 no_fight 为假",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1198",
+      "kind": "unknown"
+    },
+    {
+      "id": "kill",
+      "label": "战斗",
+      "command_template": "kill {id}",
+      "when": "同房间且房间 no_fight 为假",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1199",
+      "kind": "unknown"
+    },
+    {
+      "id": "team_kill",
+      "label": "全队攻击",
+      "command_template": "team kill {id}",
+      "when": "同房间、房间 no_fight 为假且 me->is_team_leader()",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1200-1201",
+      "kind": "unknown"
+    },
+    {
+      "id": "learnto_master",
+      "label": "请安",
+      "command_template": "learnto master {file_name}",
+      "when": "me->query(\"p_master/id\") == NPC id",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1145-1147",
+      "kind": "unknown"
+    },
+    {
+      "id": "learnto_dizi",
+      "label": "指点",
+      "command_template": "learnto dizi {file_name}",
+      "when": "NPC->query(\"p_master/id\") == 玩家 id",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1149-1151",
+      "kind": "unknown"
+    },
+    {
+      "id": "caxie",
+      "label": "擦鞋",
+      "command_template": "caxie {id}",
+      "when": "玩家同时携带 shua zi 与 xie you",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1141-1143",
+      "kind": "unknown"
+    },
+    {
+      "id": "pretend",
+      "label": "面具易容",
+      "command_template": "pretend {id}",
+      "when": "玩家携带 mian ju、pretending>0，NPC 为人类且非 userp",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1205-1207",
+      "kind": "unknown"
+    },
+    {
+      "id": "pretend_none",
+      "label": "停止易容",
+      "command_template": "pretend none",
+      "when": "同「面具易容」",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1207",
+      "kind": "unknown"
+    },
+    {
+      "id": "guard_cancel",
+      "label": "取消守护",
+      "command_template": "guard cancel",
+      "when": "me->query_temp(\"guardfor\") == NPC",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1179-1180",
+      "kind": "unknown"
+    },
+    {
+      "id": "assist",
+      "label": "协助任务",
+      "command_template": "assist {id}",
+      "when": "玩家与 NPC 同门派、同房间且无进行中的协助",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1184-1185",
+      "kind": "unknown"
+    },
+    {
+      "id": "assist_cancel",
+      "label": "取消协助",
+      "command_template": "assist cancel",
+      "when": "me->query_temp(\"quest/assist\") 存在",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1187-1188",
+      "kind": "unknown"
+    },
+    {
+      "id": "give_head",
+      "label": "献首级",
+      "command_template": "give head to {id}",
+      "when": "NPC id == me->query(\"quest/master_id\")",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1162-1164",
+      "kind": "unknown"
+    },
+    {
+      "id": "quest_cancel",
+      "label": "取消任务",
+      "command_template": "quest cancel",
+      "when": "NPC id == me->query(\"quest/master_id\")",
+      "panel": "esc009",
+      "source": "cmds/std/look.c:1165",
+      "kind": "unknown"
+    }
+  ],
+  "wizard_only_actions": [
+    {
+      "label": "更新NPC",
+      "command_template": "gengnpc {id}",
+      "source": "cmds/std/look.c:1213",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "查看信息",
+      "command_template": "info {id}",
+      "source": "cmds/std/look.c:1214",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "抓他过来",
+      "command_template": "summon {id}",
+      "source": "cmds/std/look.c:1216",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "到他身边",
+      "command_template": "goto {id}",
+      "source": "cmds/std/look.c:1217",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "恢复状态",
+      "command_template": "full {id}",
+      "source": "cmds/std/look.c:1219",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "复制武功",
+      "command_template": "copyskill {id}",
+      "source": "cmds/std/look.c:1220",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "劈他秒杀",
+      "command_template": "smash {id}",
+      "source": "cmds/std/look.c:1221",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "超级禁言",
+      "command_template": "noblk {id}",
+      "source": "cmds/std/look.c:1223",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "解除禁言",
+      "command_template": "yesblk {id}",
+      "source": "cmds/std/look.c:1225",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "踢人下线",
+      "command_template": "kickout {id}",
+      "source": "cmds/std/look.c:1226",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    },
+    {
+      "label": "快速回档",
+      "command_template": "huidang {id}",
+      "source": "cmds/std/look.c:1227",
+      "kind": "wizard_only",
+      "panel": "esc009"
+    }
+  ],
+  "stats": {
+    "curated_total": 36,
+    "npcs_written": 36,
+    "npcs_unknown": 0,
+    "npcs_no_npc_specific_actions": 3,
+    "npcs_with_inquiry": 25,
+    "npcs_vendor": 7,
+    "npcs_quester": 13,
+    "npcs_knower": 2,
+    "npcs_family": 22,
+    "inquiry_topics_total": 133,
+    "actions_total": 383,
+    "actions_by_kind": {
+      "family": 22,
+      "inquiry": 133,
+      "knower": 2,
+      "player": 180,
+      "quester_reward": 26,
+      "quester_task": 13,
+      "vendor": 7
+    },
+    "actions_by_panel": {
+      "esc008": 161,
+      "esc009": 222
+    },
+    "unknown_actions_total": 538,
+    "conditional_catalog": 17,
+    "wizard_only_catalog": 11,
+    "menu_columns_3": 27,
+    "menu_columns_4": 9,
+    "npcs_with_unresolved": 0
+  },
+  "npcs": {
+    "kungfu/class/ouyang/ouyangke": {
+      "name": "欧阳克",
+      "ids": [
+        "ouyang ke",
+        "ouyang",
+        "ke"
+      ],
+      "id": "ouyang ke",
+      "source": "kungfu/class/ouyang/ouyangke.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/ouyang/ouyangke.c:7",
+          "via": "kungfu/class/ouyang/ouyangke.c:7"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/ouyang/ouyangke.c:6",
+          "via": "kungfu/class/ouyang/ouyangke.c:6"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "欧阳世家",
+        "line": 71,
+        "src": "kungfu/class/ouyang/ouyangke.c:71"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "引路神蛇",
+        "神蛇"
+      ],
+      "actions": [
+        {
+          "label": "引路神蛇",
+          "command": "ask ouyang ke about 引路神蛇",
+          "kind": "inquiry",
+          "source": "kungfu/class/ouyang/ouyangke.c:81",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "神蛇",
+          "command": "ask ouyang ke about 神蛇",
+          "kind": "inquiry",
+          "source": "kungfu/class/ouyang/ouyangke.c:82",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai ouyang ke",
+          "kind": "family",
+          "source": "kungfu/class/ouyang/ouyangke.c:71",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give ouyang ke",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm ouyang ke",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow ouyang ke",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox ouyang ke test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard ouyang ke",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/npc/liapo": {
+      "name": "李阿婆",
+      "ids": [
+        "li apo",
+        "li",
+        "apo"
+      ],
+      "id": "li apo",
+      "source": "d/city/npc/liapo.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/city/npc/liapo.c:3",
+          "via": "d/city/npc/liapo.c:3"
+        },
+        "vendor": {
+          "value": true,
+          "src": "d/city/npc/liapo.c:4",
+          "via": "d/city/npc/liapo.c:4"
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "购物",
+          "command": "list",
+          "kind": "vendor",
+          "source": "d/city/npc/liapo.c:4",
+          "rule": "cmds/std/look.c:1137-1140",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give li apo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm li apo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow li apo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox li apo test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard li apo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "adm/npc/tiaoz": {
+      "name": "挑战使",
+      "ids": [
+        "fu ben",
+        "fu",
+        "ben"
+      ],
+      "id": "fu ben",
+      "source": "adm/npc/tiaoz.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "adm/npc/tiaoz.c:6",
+          "via": "adm/npc/tiaoz.c:6"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "万年火龟",
+        "九头妖蛇",
+        "九爪孽龙",
+        "射影沙龙",
+        "心魔",
+        "独臂雪人"
+      ],
+      "actions": [
+        {
+          "label": "万年火龟",
+          "command": "ask fu ben about 万年火龟",
+          "kind": "inquiry",
+          "source": "adm/npc/tiaoz.c:36",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "九头妖蛇",
+          "command": "ask fu ben about 九头妖蛇",
+          "kind": "inquiry",
+          "source": "adm/npc/tiaoz.c:34",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "九爪孽龙",
+          "command": "ask fu ben about 九爪孽龙",
+          "kind": "inquiry",
+          "source": "adm/npc/tiaoz.c:35",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "射影沙龙",
+          "command": "ask fu ben about 射影沙龙",
+          "kind": "inquiry",
+          "source": "adm/npc/tiaoz.c:37",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "心魔",
+          "command": "ask fu ben about 心魔",
+          "kind": "inquiry",
+          "source": "adm/npc/tiaoz.c:38",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "独臂雪人",
+          "command": "ask fu ben about 独臂雪人",
+          "kind": "inquiry",
+          "source": "adm/npc/tiaoz.c:33",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "给予",
+          "command": "give fu ben",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm fu ben",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow fu ben",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox fu ben test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard fu ben",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/npc/xiaoer": {
+      "name": "店小二",
+      "ids": [
+        "xiao er",
+        "xiao",
+        "waiter"
+      ],
+      "id": "xiao er",
+      "source": "d/city/npc/xiaoer.c",
+      "status": "no_npc_specific_actions",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/city/npc/xiaoer.c:5",
+          "via": "d/city/npc/xiaoer.c:5"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "给予",
+          "command": "give xiao er",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm xiao er",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow xiao er",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox xiao er test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard xiao er",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/npc/baozang": {
+      "name": "五福任务",
+      "ids": [
+        "wufu renwu"
+      ],
+      "id": "wufu renwu",
+      "source": "d/city/npc/baozang.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/city/npc/baozang.c:3",
+          "via": "d/city/npc/baozang.c:3"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "领取任务"
+      ],
+      "actions": [
+        {
+          "label": "领取任务",
+          "command": "ask wufu renwu about 领取任务",
+          "kind": "inquiry",
+          "source": "d/city/npc/baozang.c:17",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "给予",
+          "command": "give wufu renwu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm wufu renwu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow wufu renwu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox wufu renwu test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard wufu renwu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "adm/npc/shizhe": {
+      "name": "福利老头",
+      "ids": [
+        "fu li"
+      ],
+      "id": "fu li",
+      "source": "adm/npc/shizhe.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "adm/npc/shizhe.c:2",
+          "via": "adm/npc/shizhe.c:2"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "历练",
+        "护心丹",
+        "新人助力",
+        "新人礼包",
+        "结束",
+        "重启补偿"
+      ],
+      "actions": [
+        {
+          "label": "历练",
+          "command": "ask fu li about 历练",
+          "kind": "inquiry",
+          "source": "adm/npc/shizhe.c:37",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "护心丹",
+          "command": "ask fu li about 护心丹",
+          "kind": "inquiry",
+          "source": "adm/npc/shizhe.c:39",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "新人助力",
+          "command": "ask fu li about 新人助力",
+          "kind": "inquiry",
+          "source": "adm/npc/shizhe.c:44",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "新人礼包",
+          "command": "ask fu li about 新人礼包",
+          "kind": "inquiry",
+          "source": "adm/npc/shizhe.c:41",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "结束",
+          "command": "ask fu li about 结束",
+          "kind": "inquiry",
+          "source": "adm/npc/shizhe.c:38",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "重启补偿",
+          "command": "ask fu li about 重启补偿",
+          "kind": "inquiry",
+          "source": "adm/npc/shizhe.c:45",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "给予",
+          "command": "give fu li",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm fu li",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow fu li",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox fu li test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard fu li",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "adm/npc/youxun": {
+      "name": "游讯",
+      "ids": [
+        "you xun",
+        "you",
+        "xun",
+        "youxun"
+      ],
+      "id": "you xun",
+      "source": "adm/npc/youxun.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "adm/npc/youxun.c:5",
+          "via": "adm/npc/youxun.c:5"
+        },
+        "vendor": {
+          "value": true,
+          "src": "adm/npc/youxun.c:6",
+          "via": "adm/npc/youxun.c:6"
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "发呆神功",
+        "打听",
+        "收费",
+        "谣言"
+      ],
+      "actions": [
+        {
+          "label": "发呆神功",
+          "command": "ask you xun about 发呆神功",
+          "kind": "inquiry",
+          "source": "adm/npc/youxun.c:38",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "打听",
+          "command": "ask you xun about 打听",
+          "kind": "inquiry",
+          "source": "adm/npc/youxun.c:37",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "收费",
+          "command": "ask you xun about 收费",
+          "kind": "inquiry",
+          "source": "adm/npc/youxun.c:36",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "谣言",
+          "command": "ask you xun about 谣言",
+          "kind": "inquiry",
+          "source": "adm/npc/youxun.c:35",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "购物",
+          "command": "list",
+          "kind": "vendor",
+          "source": "adm/npc/youxun.c:6",
+          "rule": "cmds/std/look.c:1137-1140",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give you xun",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm you xun",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow you xun",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox you xun test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard you xun",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/npc/huoji": {
+      "name": "药铺伙计",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "id": "yaopu huoji",
+      "source": "d/city/npc/huoji.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/city/npc/huoji.c:3",
+          "via": "d/city/npc/huoji.c:3"
+        },
+        "vendor": {
+          "value": true,
+          "src": "d/city/npc/huoji.c:4",
+          "via": "d/city/npc/huoji.c:4"
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "购物",
+          "command": "list",
+          "kind": "vendor",
+          "source": "d/city/npc/huoji.c:4",
+          "rule": "cmds/std/look.c:1137-1140",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give yaopu huoji",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm yaopu huoji",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow yaopu huoji",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox yaopu huoji test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard yaopu huoji",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/npc/sell_yao": {
+      "name": "内药铺伙计",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "id": "yaopu huoji",
+      "source": "d/city/npc/sell_yao.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/city/npc/sell_yao.c:4",
+          "via": "d/city/npc/sell_yao.c:4"
+        },
+        "vendor": {
+          "value": true,
+          "src": "d/city/npc/sell_yao.c:5",
+          "via": "d/city/npc/sell_yao.c:5"
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "购物",
+          "command": "list",
+          "kind": "vendor",
+          "source": "d/city/npc/sell_yao.c:5",
+          "rule": "cmds/std/look.c:1137-1140",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give yaopu huoji",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm yaopu huoji",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow yaopu huoji",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox yaopu huoji test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard yaopu huoji",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/npc/smith": {
+      "name": "铁匠",
+      "ids": [
+        "tie jiang",
+        "tie",
+        "smith"
+      ],
+      "id": "tie jiang",
+      "source": "d/city/npc/smith.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "inherit/char/smith.c:5",
+          "via": "d/city/npc/smith.c:3"
+        },
+        "vendor": {
+          "value": true,
+          "src": "inherit/char/smith.c:6",
+          "via": "d/city/npc/smith.c:3"
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "血海无边"
+      ],
+      "actions": [
+        {
+          "label": "血海无边",
+          "command": "ask tie jiang about 血海无边",
+          "kind": "inquiry",
+          "source": "d/city/npc/smith.c:33",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "购物",
+          "command": "list",
+          "kind": "vendor",
+          "source": "inherit/char/smith.c:6",
+          "rule": "cmds/std/look.c:1137-1140",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give tie jiang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm tie jiang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow tie jiang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox tie jiang test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard tie jiang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/npc/qiantaiyuan": {
+      "name": "健身女教练",
+      "ids": [
+        "nv jiaolian",
+        "fuwu",
+        "fuwugirl"
+      ],
+      "id": "nv jiaolian",
+      "source": "d/city/npc/qiantaiyuan.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/city/npc/qiantaiyuan.c:5",
+          "via": "d/city/npc/qiantaiyuan.c:5"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "健身会员卡"
+      ],
+      "actions": [
+        {
+          "label": "健身会员卡",
+          "command": "ask nv jiaolian about 健身会员卡",
+          "kind": "inquiry",
+          "source": "d/city/npc/qiantaiyuan.c:27",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "给予",
+          "command": "give nv jiaolian",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm nv jiaolian",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow nv jiaolian",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox nv jiaolian test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard nv jiaolian",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/wuguan/npc/jiaotou": {
+      "name": "武馆教头",
+      "ids": [
+        "wuguan jiaotou",
+        "jiaotou"
+      ],
+      "id": "wuguan jiaotou",
+      "source": "d/city/wuguan/npc/jiaotou.c",
+      "status": "no_npc_specific_actions",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/city/wuguan/npc/jiaotou.c:2",
+          "via": "d/city/wuguan/npc/jiaotou.c:2"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "给予",
+          "command": "give wuguan jiaotou",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm wuguan jiaotou",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow wuguan jiaotou",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox wuguan jiaotou test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard wuguan jiaotou",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/city/npc/hongniang": {
+      "name": "红娘",
+      "ids": [
+        "hong niang",
+        "hong"
+      ],
+      "id": "hong niang",
+      "source": "d/city/npc/hongniang.c",
+      "status": "no_npc_specific_actions",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/city/npc/hongniang.c:3",
+          "via": "d/city/npc/hongniang.c:3"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "给予",
+          "command": "give hong niang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm hong niang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow hong niang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox hong niang test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard hong niang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/wudu/npc/sun": {
+      "name": "孙二娘",
+      "ids": [
+        "sun erniang",
+        "sun",
+        "waiter"
+      ],
+      "id": "sun erniang",
+      "source": "d/wudu/npc/sun.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/wudu/npc/sun.c:3",
+          "via": "d/wudu/npc/sun.c:3"
+        },
+        "vendor": {
+          "value": true,
+          "src": "d/wudu/npc/sun.c:4",
+          "via": "d/wudu/npc/sun.c:4"
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": true,
+          "src": "d/wudu/npc/sun.c:3",
+          "via": "d/wudu/npc/sun.c:3"
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "打听消息",
+          "command": "quest_renwu",
+          "kind": "knower",
+          "source": "d/wudu/npc/sun.c:3",
+          "rule": "cmds/std/look.c:1113-1118",
+          "panel": "esc008"
+        },
+        {
+          "label": "购物",
+          "command": "list",
+          "kind": "vendor",
+          "source": "d/wudu/npc/sun.c:4",
+          "rule": "cmds/std/look.c:1137-1140",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give sun erniang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm sun erniang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow sun erniang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox sun erniang test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard sun erniang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "d/xiangyang/npc/wudunru": {
+      "name": "武敦儒",
+      "ids": [
+        "wu dunru",
+        "wu",
+        "dunru"
+      ],
+      "id": "wu dunru",
+      "source": "d/xiangyang/npc/wudunru.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "d/xiangyang/npc/wudunru.c:5",
+          "via": "d/xiangyang/npc/wudunru.c:5"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": true,
+          "src": "d/xiangyang/npc/wudunru.c:5",
+          "via": "d/xiangyang/npc/wudunru.c:5"
+        },
+        "master": {
+          "value": false,
+          "src": null,
+          "via": null
+        }
+      },
+      "family": {
+        "value": false,
+        "name": null,
+        "line": null,
+        "src": null
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "郭靖",
+        "黄蓉"
+      ],
+      "actions": [
+        {
+          "label": "郭靖",
+          "command": "ask wu dunru about 郭靖",
+          "kind": "inquiry",
+          "source": "d/xiangyang/npc/wudunru.c:24",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "黄蓉",
+          "command": "ask wu dunru about 黄蓉",
+          "kind": "inquiry",
+          "source": "d/xiangyang/npc/wudunru.c:23",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "打听消息",
+          "command": "quest_renwu",
+          "kind": "knower",
+          "source": "d/xiangyang/npc/wudunru.c:5",
+          "rule": "cmds/std/look.c:1113-1118",
+          "panel": "esc008"
+        },
+        {
+          "label": "给予",
+          "command": "give wu dunru",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm wu dunru",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow wu dunru",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox wu dunru test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard wu dunru",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/wudang/zhang": {
+      "name": "张三丰",
+      "ids": [
+        "zhang sanfeng",
+        "zhang"
+      ],
+      "id": "zhang sanfeng",
+      "source": "kungfu/class/wudang/zhang.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/wudang/zhang.c:8",
+          "via": "kungfu/class/wudang/zhang.c:8"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/wudang/zhang.c:10",
+          "via": "kungfu/class/wudang/zhang.c:10"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/wudang/zhang.c:9",
+          "via": "kungfu/class/wudang/zhang.c:9"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "武当派",
+        "line": 79,
+        "src": "kungfu/class/wudang/zhang.c:79"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "两仪剑法",
+        "太极图",
+        "真武剑",
+        "真武除邪",
+        "绝招"
+      ],
+      "actions": [
+        {
+          "label": "两仪剑法",
+          "command": "ask zhang sanfeng about 两仪剑法",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudang/zhang.c:87",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "太极图",
+          "command": "ask zhang sanfeng about 太极图",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudang/zhang.c:86",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "真武剑",
+          "command": "ask zhang sanfeng about 真武剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudang/zhang.c:83",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "真武除邪",
+          "command": "ask zhang sanfeng about 真武除邪",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudang/zhang.c:85",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝招",
+          "command": "ask zhang sanfeng about 绝招",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudang/zhang.c:84",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask zhang sanfeng about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/wudang/zhang.c:10",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask zhang sanfeng about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/wudang/zhang.c:10",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai zhang sanfeng",
+          "kind": "family",
+          "source": "kungfu/class/wudang/zhang.c:79",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest zhang sanfeng",
+          "kind": "quester_task",
+          "source": "kungfu/class/wudang/zhang.c:10",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give zhang sanfeng",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm zhang sanfeng",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow zhang sanfeng",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox zhang sanfeng test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard zhang sanfeng",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/wudang/song": {
+      "name": "宋远桥",
+      "ids": [
+        "song yuanqiao",
+        "song"
+      ],
+      "id": "song yuanqiao",
+      "source": "kungfu/class/wudang/song.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/wudang/song.c:4",
+          "via": "kungfu/class/wudang/song.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/wudang/song.c:5",
+          "via": "kungfu/class/wudang/song.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "武当派",
+        "line": 77,
+        "src": "kungfu/class/wudang/song.c:77"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "武当药理",
+        "神门刺",
+        "秘籍"
+      ],
+      "actions": [
+        {
+          "label": "武当药理",
+          "command": "ask song yuanqiao about 武当药理",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudang/song.c:81",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "神门刺",
+          "command": "ask song yuanqiao about 神门刺",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudang/song.c:82",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "秘籍",
+          "command": "ask song yuanqiao about 秘籍",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudang/song.c:80",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai song yuanqiao",
+          "kind": "family",
+          "source": "kungfu/class/wudang/song.c:77",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give song yuanqiao",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm song yuanqiao",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow song yuanqiao",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox song yuanqiao test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard song yuanqiao",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/shaolin/da-mo": {
+      "name": "达摩老祖",
+      "ids": [
+        "da mo",
+        "da",
+        "mo"
+      ],
+      "id": "da mo",
+      "source": "kungfu/class/shaolin/da-mo.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/shaolin/da-mo.c:4",
+          "via": "kungfu/class/shaolin/da-mo.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/shaolin/da-mo.c:5",
+          "via": "kungfu/class/shaolin/da-mo.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "少林派",
+        "line": 122,
+        "src": "kungfu/class/shaolin/da-mo.c:122"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "乱气剑",
+        "伤神剑",
+        "折元剑",
+        "清心剑",
+        "绝技",
+        "绝招",
+        "达摩乱气剑",
+        "达摩伤神剑",
+        "达摩折元剑",
+        "达摩清心剑"
+      ],
+      "actions": [
+        {
+          "label": "乱气剑",
+          "command": "ask da mo about 乱气剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:115",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "伤神剑",
+          "command": "ask da mo about 伤神剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:117",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "折元剑",
+          "command": "ask da mo about 折元剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:119",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "清心剑",
+          "command": "ask da mo about 清心剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:113",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝技",
+          "command": "ask da mo about 绝技",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:111",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝招",
+          "command": "ask da mo about 绝招",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:110",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "达摩乱气剑",
+          "command": "ask da mo about 达摩乱气剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:114",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "达摩伤神剑",
+          "command": "ask da mo about 达摩伤神剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:116",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "达摩折元剑",
+          "command": "ask da mo about 达摩折元剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:118",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "达摩清心剑",
+          "command": "ask da mo about 达摩清心剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/shaolin/da-mo.c:112",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai da mo",
+          "kind": "family",
+          "source": "kungfu/class/shaolin/da-mo.c:122",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give da mo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm da mo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow da mo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox da mo test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard da mo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/gaibang/hong": {
+      "name": "洪七公",
+      "ids": [
+        "hong qigong",
+        "hong",
+        "qigong"
+      ],
+      "id": "hong qigong",
+      "source": "kungfu/class/gaibang/hong.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/gaibang/hong.c:5",
+          "via": "kungfu/class/gaibang/hong.c:5"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/gaibang/hong.c:7",
+          "via": "kungfu/class/gaibang/hong.c:7"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/gaibang/hong.c:6",
+          "via": "kungfu/class/gaibang/hong.c:6"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "丐帮",
+        "line": 86,
+        "src": "kungfu/class/gaibang/hong.c:86"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "天下无狗",
+        "打狗棒"
+      ],
+      "actions": [
+        {
+          "label": "天下无狗",
+          "command": "ask hong qigong about 天下无狗",
+          "kind": "inquiry",
+          "source": "kungfu/class/gaibang/hong.c:39",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "打狗棒",
+          "command": "ask hong qigong about 打狗棒",
+          "kind": "inquiry",
+          "source": "kungfu/class/gaibang/hong.c:40",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask hong qigong about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/gaibang/hong.c:7",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask hong qigong about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/gaibang/hong.c:7",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai hong qigong",
+          "kind": "family",
+          "source": "kungfu/class/gaibang/hong.c:86",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest hong qigong",
+          "kind": "quester_task",
+          "source": "kungfu/class/gaibang/hong.c:7",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give hong qigong",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm hong qigong",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow hong qigong",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox hong qigong test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard hong qigong",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/gaibang/qiu-wanjia": {
+      "name": "裘万家",
+      "ids": [
+        "qiu wanjia",
+        "qiu",
+        "wanjia"
+      ],
+      "id": "qiu wanjia",
+      "source": "kungfu/class/gaibang/qiu-wanjia.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/gaibang/qiu-wanjia.c:4",
+          "via": "kungfu/class/gaibang/qiu-wanjia.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/gaibang/qiu-wanjia.c:5",
+          "via": "kungfu/class/gaibang/qiu-wanjia.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "丐帮",
+        "line": 41,
+        "src": "kungfu/class/gaibang/qiu-wanjia.c:41"
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "拜师",
+          "command": "bai qiu wanjia",
+          "kind": "family",
+          "source": "kungfu/class/gaibang/qiu-wanjia.c:41",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give qiu wanjia",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm qiu wanjia",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow qiu wanjia",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox qiu wanjia test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard qiu wanjia",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/emei/miejue": {
+      "name": "灭绝师太",
+      "ids": [
+        "miejue shitai",
+        "miejue",
+        "shitai"
+      ],
+      "id": "miejue shitai",
+      "source": "kungfu/class/emei/miejue.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/emei/miejue.c:4",
+          "via": "kungfu/class/emei/miejue.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/emei/miejue.c:6",
+          "via": "kungfu/class/emei/miejue.c:6"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/emei/miejue.c:5",
+          "via": "kungfu/class/emei/miejue.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "峨嵋派",
+        "line": 88,
+        "src": "kungfu/class/emei/miejue.c:88"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "云海明灯",
+        "佛光普照",
+        "出家",
+        "剃度",
+        "回风拂柳",
+        "绝技",
+        "绝招",
+        "还俗"
+      ],
+      "actions": [
+        {
+          "label": "云海明灯",
+          "command": "ask miejue shitai about 云海明灯",
+          "kind": "inquiry",
+          "source": "kungfu/class/emei/miejue.c:39",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "佛光普照",
+          "command": "ask miejue shitai about 佛光普照",
+          "kind": "inquiry",
+          "source": "kungfu/class/emei/miejue.c:40",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "出家",
+          "command": "ask miejue shitai about 出家",
+          "kind": "inquiry",
+          "source": "kungfu/class/emei/miejue.c:34",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "剃度",
+          "command": "ask miejue shitai about 剃度",
+          "kind": "inquiry",
+          "source": "kungfu/class/emei/miejue.c:33",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "回风拂柳",
+          "command": "ask miejue shitai about 回风拂柳",
+          "kind": "inquiry",
+          "source": "kungfu/class/emei/miejue.c:38",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝技",
+          "command": "ask miejue shitai about 绝技",
+          "kind": "inquiry",
+          "source": "kungfu/class/emei/miejue.c:37",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝招",
+          "command": "ask miejue shitai about 绝招",
+          "kind": "inquiry",
+          "source": "kungfu/class/emei/miejue.c:36",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "还俗",
+          "command": "ask miejue shitai about 还俗",
+          "kind": "inquiry",
+          "source": "kungfu/class/emei/miejue.c:35",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask miejue shitai about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/emei/miejue.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask miejue shitai about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/emei/miejue.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai miejue shitai",
+          "kind": "family",
+          "source": "kungfu/class/emei/miejue.c:88",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest miejue shitai",
+          "kind": "quester_task",
+          "source": "kungfu/class/emei/miejue.c:6",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give miejue shitai",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm miejue shitai",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow miejue shitai",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox miejue shitai test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard miejue shitai",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/huashan/yue-buqun": {
+      "name": "岳不群",
+      "ids": [
+        "yue buqun",
+        "yue"
+      ],
+      "id": "yue buqun",
+      "source": "kungfu/class/huashan/yue-buqun.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/huashan/yue-buqun.c:4",
+          "via": "kungfu/class/huashan/yue-buqun.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/huashan/yue-buqun.c:7",
+          "via": "kungfu/class/huashan/yue-buqun.c:7"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/huashan/yue-buqun.c:5",
+          "via": "kungfu/class/huashan/yue-buqun.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "华山派",
+        "line": 95,
+        "src": "kungfu/class/huashan/yue-buqun.c:95"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "夺命连环三仙剑",
+        "巡山",
+        "秘籍",
+        "紫霞神功",
+        "紫霞秘籍"
+      ],
+      "actions": [
+        {
+          "label": "夺命连环三仙剑",
+          "command": "ask yue buqun about 夺命连环三仙剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/huashan/yue-buqun.c:59",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "巡山",
+          "command": "ask yue buqun about 巡山",
+          "kind": "inquiry",
+          "source": "kungfu/class/huashan/yue-buqun.c:55",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "秘籍",
+          "command": "ask yue buqun about 秘籍",
+          "kind": "inquiry",
+          "source": "kungfu/class/huashan/yue-buqun.c:58",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "紫霞神功",
+          "command": "ask yue buqun about 紫霞神功",
+          "kind": "inquiry",
+          "source": "kungfu/class/huashan/yue-buqun.c:56",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "紫霞秘籍",
+          "command": "ask yue buqun about 紫霞秘籍",
+          "kind": "inquiry",
+          "source": "kungfu/class/huashan/yue-buqun.c:57",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask yue buqun about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/huashan/yue-buqun.c:7",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask yue buqun about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/huashan/yue-buqun.c:7",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai yue buqun",
+          "kind": "family",
+          "source": "kungfu/class/huashan/yue-buqun.c:95",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest yue buqun",
+          "kind": "quester_task",
+          "source": "kungfu/class/huashan/yue-buqun.c:7",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give yue buqun",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm yue buqun",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow yue buqun",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox yue buqun test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard yue buqun",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/mingjiao/yintianzheng": {
+      "name": "殷天正",
+      "ids": [
+        "yin tianzheng",
+        "yin",
+        "tianzheng"
+      ],
+      "id": "yin tianzheng",
+      "source": "kungfu/class/mingjiao/yintianzheng.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/mingjiao/yintianzheng.c:7",
+          "via": "kungfu/class/mingjiao/yintianzheng.c:7"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/mingjiao/yintianzheng.c:8",
+          "via": "kungfu/class/mingjiao/yintianzheng.c:8"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "明教",
+        "line": 83,
+        "src": "kungfu/class/mingjiao/yintianzheng.c:83"
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "拜师",
+          "command": "bai yin tianzheng",
+          "kind": "family",
+          "source": "kungfu/class/mingjiao/yintianzheng.c:83",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give yin tianzheng",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm yin tianzheng",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow yin tianzheng",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox yin tianzheng test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard yin tianzheng",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/gumu/longnv": {
+      "name": "小龙女",
+      "ids": [
+        "long nv",
+        "long"
+      ],
+      "id": "long nv",
+      "source": "kungfu/class/gumu/longnv.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/gumu/longnv.c:1",
+          "via": "kungfu/class/gumu/longnv.c:1"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/gumu/longnv.c:3",
+          "via": "kungfu/class/gumu/longnv.c:3"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/gumu/longnv.c:2",
+          "via": "kungfu/class/gumu/longnv.c:2"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "古墓派",
+        "line": 76,
+        "src": "kungfu/class/gumu/longnv.c:76"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "剑",
+        "杨过",
+        "玉女剑法",
+        "玉女心经",
+        "玉蜂针",
+        "过儿",
+        "银索金铃",
+        "风神诀"
+      ],
+      "actions": [
+        {
+          "label": "剑",
+          "command": "ask long nv about 剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/gumu/longnv.c:86",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "杨过",
+          "command": "ask long nv about 杨过",
+          "kind": "inquiry",
+          "source": "kungfu/class/gumu/longnv.c:84",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "玉女剑法",
+          "command": "ask long nv about 玉女剑法",
+          "kind": "inquiry",
+          "source": "kungfu/class/gumu/longnv.c:87",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "玉女心经",
+          "command": "ask long nv about 玉女心经",
+          "kind": "inquiry",
+          "source": "kungfu/class/gumu/longnv.c:88",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "玉蜂针",
+          "command": "ask long nv about 玉蜂针",
+          "kind": "inquiry",
+          "source": "kungfu/class/gumu/longnv.c:89",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "过儿",
+          "command": "ask long nv about 过儿",
+          "kind": "inquiry",
+          "source": "kungfu/class/gumu/longnv.c:83",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "银索金铃",
+          "command": "ask long nv about 银索金铃",
+          "kind": "inquiry",
+          "source": "kungfu/class/gumu/longnv.c:90",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "风神诀",
+          "command": "ask long nv about 风神诀",
+          "kind": "inquiry",
+          "source": "kungfu/class/gumu/longnv.c:85",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask long nv about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/gumu/longnv.c:3",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask long nv about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/gumu/longnv.c:3",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai long nv",
+          "kind": "family",
+          "source": "kungfu/class/gumu/longnv.c:76",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest long nv",
+          "kind": "quester_task",
+          "source": "kungfu/class/gumu/longnv.c:3",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give long nv",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm long nv",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow long nv",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox long nv test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard long nv",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/duan/yideng": {
+      "name": "一灯大师",
+      "ids": [
+        "yideng dashi",
+        "yideng",
+        "dashi"
+      ],
+      "id": "yideng dashi",
+      "source": "kungfu/class/duan/yideng.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/duan/yideng.c:3",
+          "via": "kungfu/class/duan/yideng.c:3"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/duan/yideng.c:1",
+          "via": "kungfu/class/duan/yideng.c:1"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "段氏皇族",
+        "line": 88,
+        "src": "kungfu/class/duan/yideng.c:88"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "一阳指",
+        "传授",
+        "王重阳",
+        "瑛姑",
+        "老顽童",
+        "郭靖",
+        "黄蓉"
+      ],
+      "actions": [
+        {
+          "label": "一阳指",
+          "command": "ask yideng dashi about 一阳指",
+          "kind": "inquiry",
+          "source": "kungfu/class/duan/yideng.c:82",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "传授",
+          "command": "ask yideng dashi about 传授",
+          "kind": "inquiry",
+          "source": "kungfu/class/duan/yideng.c:81",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "王重阳",
+          "command": "ask yideng dashi about 王重阳",
+          "kind": "inquiry",
+          "source": "kungfu/class/duan/yideng.c:76",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "瑛姑",
+          "command": "ask yideng dashi about 瑛姑",
+          "kind": "inquiry",
+          "source": "kungfu/class/duan/yideng.c:77",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "老顽童",
+          "command": "ask yideng dashi about 老顽童",
+          "kind": "inquiry",
+          "source": "kungfu/class/duan/yideng.c:78",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "郭靖",
+          "command": "ask yideng dashi about 郭靖",
+          "kind": "inquiry",
+          "source": "kungfu/class/duan/yideng.c:79",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "黄蓉",
+          "command": "ask yideng dashi about 黄蓉",
+          "kind": "inquiry",
+          "source": "kungfu/class/duan/yideng.c:80",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai yideng dashi",
+          "kind": "family",
+          "source": "kungfu/class/duan/yideng.c:88",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give yideng dashi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm yideng dashi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow yideng dashi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox yideng dashi test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard yideng dashi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/xingxiu/ding": {
+      "name": "丁春秋",
+      "ids": [
+        "ding chunqiu",
+        "ding"
+      ],
+      "id": "ding chunqiu",
+      "source": "kungfu/class/xingxiu/ding.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/xingxiu/ding.c:5",
+          "via": "kungfu/class/xingxiu/ding.c:5"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/xingxiu/ding.c:8",
+          "via": "kungfu/class/xingxiu/ding.c:8"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/xingxiu/ding.c:6",
+          "via": "kungfu/class/xingxiu/ding.c:6"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "星宿派",
+        "line": 105,
+        "src": "kungfu/class/xingxiu/ding.c:105"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "三笑逍遥散",
+        "夺魂",
+        "夺魂绝迹",
+        "星宿毒经",
+        "毒经",
+        "碧磷针",
+        "绝招",
+        "逍遥三笑散",
+        "香料"
+      ],
+      "actions": [
+        {
+          "label": "三笑逍遥散",
+          "command": "ask ding chunqiu about 三笑逍遥散",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:88",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "夺魂",
+          "command": "ask ding chunqiu about 夺魂",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:85",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "夺魂绝迹",
+          "command": "ask ding chunqiu about 夺魂绝迹",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:86",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "星宿毒经",
+          "command": "ask ding chunqiu about 星宿毒经",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:82",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "毒经",
+          "command": "ask ding chunqiu about 毒经",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:81",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "碧磷针",
+          "command": "ask ding chunqiu about 碧磷针",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:83",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝招",
+          "command": "ask ding chunqiu about 绝招",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:87",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "逍遥三笑散",
+          "command": "ask ding chunqiu about 逍遥三笑散",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:89",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "香料",
+          "command": "ask ding chunqiu about 香料",
+          "kind": "inquiry",
+          "source": "kungfu/class/xingxiu/ding.c:84",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask ding chunqiu about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/xingxiu/ding.c:8",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask ding chunqiu about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/xingxiu/ding.c:8",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai ding chunqiu",
+          "kind": "family",
+          "source": "kungfu/class/xingxiu/ding.c:105",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest ding chunqiu",
+          "kind": "quester_task",
+          "source": "kungfu/class/xingxiu/ding.c:8",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give ding chunqiu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm ding chunqiu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow ding chunqiu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox ding chunqiu test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard ding chunqiu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/xuedao/laozu": {
+      "name": "血刀老祖",
+      "ids": [
+        "xuedao laozu",
+        "xue dao",
+        "laozu"
+      ],
+      "id": "xuedao laozu",
+      "source": "kungfu/class/xuedao/laozu.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/xuedao/laozu.c:4",
+          "via": "kungfu/class/xuedao/laozu.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/xuedao/laozu.c:6",
+          "via": "kungfu/class/xuedao/laozu.c:6"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/xuedao/laozu.c:5",
+          "via": "kungfu/class/xuedao/laozu.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "血刀门",
+        "line": 79,
+        "src": "kungfu/class/xuedao/laozu.c:79"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "密道",
+        "祭血神刀",
+        "秘道",
+        "绝技",
+        "绝招",
+        "血刀",
+        "血刀秘籍",
+        "血刀经"
+      ],
+      "actions": [
+        {
+          "label": "密道",
+          "command": "ask xuedao laozu about 密道",
+          "kind": "inquiry",
+          "source": "kungfu/class/xuedao/laozu.c:86",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "祭血神刀",
+          "command": "ask xuedao laozu about 祭血神刀",
+          "kind": "inquiry",
+          "source": "kungfu/class/xuedao/laozu.c:83",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "秘道",
+          "command": "ask xuedao laozu about 秘道",
+          "kind": "inquiry",
+          "source": "kungfu/class/xuedao/laozu.c:87",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝技",
+          "command": "ask xuedao laozu about 绝技",
+          "kind": "inquiry",
+          "source": "kungfu/class/xuedao/laozu.c:85",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝招",
+          "command": "ask xuedao laozu about 绝招",
+          "kind": "inquiry",
+          "source": "kungfu/class/xuedao/laozu.c:84",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "血刀",
+          "command": "ask xuedao laozu about 血刀",
+          "kind": "inquiry",
+          "source": "kungfu/class/xuedao/laozu.c:90",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "血刀秘籍",
+          "command": "ask xuedao laozu about 血刀秘籍",
+          "kind": "inquiry",
+          "source": "kungfu/class/xuedao/laozu.c:89",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "血刀经",
+          "command": "ask xuedao laozu about 血刀经",
+          "kind": "inquiry",
+          "source": "kungfu/class/xuedao/laozu.c:88",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask xuedao laozu about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/xuedao/laozu.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask xuedao laozu about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/xuedao/laozu.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai xuedao laozu",
+          "kind": "family",
+          "source": "kungfu/class/xuedao/laozu.c:79",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest xuedao laozu",
+          "kind": "quester_task",
+          "source": "kungfu/class/xuedao/laozu.c:6",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give xuedao laozu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm xuedao laozu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow xuedao laozu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox xuedao laozu test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard xuedao laozu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/xueshan/jiumozhi": {
+      "name": "鸠摩智",
+      "ids": [
+        "jiumo zhi",
+        "zhi",
+        "ming wang"
+      ],
+      "id": "jiumo zhi",
+      "source": "kungfu/class/xueshan/jiumozhi.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/xueshan/jiumozhi.c:4",
+          "via": "kungfu/class/xueshan/jiumozhi.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/xueshan/jiumozhi.c:6",
+          "via": "kungfu/class/xueshan/jiumozhi.c:6"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/xueshan/jiumozhi.c:5",
+          "via": "kungfu/class/xueshan/jiumozhi.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "雪山寺",
+        "line": 68,
+        "src": "kungfu/class/xueshan/jiumozhi.c:68"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "焚身",
+        "绝技",
+        "绝招"
+      ],
+      "actions": [
+        {
+          "label": "焚身",
+          "command": "ask jiumo zhi about 焚身",
+          "kind": "inquiry",
+          "source": "kungfu/class/xueshan/jiumozhi.c:74",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝技",
+          "command": "ask jiumo zhi about 绝技",
+          "kind": "inquiry",
+          "source": "kungfu/class/xueshan/jiumozhi.c:73",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝招",
+          "command": "ask jiumo zhi about 绝招",
+          "kind": "inquiry",
+          "source": "kungfu/class/xueshan/jiumozhi.c:72",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask jiumo zhi about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/xueshan/jiumozhi.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask jiumo zhi about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/xueshan/jiumozhi.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai jiumo zhi",
+          "kind": "family",
+          "source": "kungfu/class/xueshan/jiumozhi.c:68",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest jiumo zhi",
+          "kind": "quester_task",
+          "source": "kungfu/class/xueshan/jiumozhi.c:6",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give jiumo zhi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm jiumo zhi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow jiumo zhi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox jiumo zhi test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard jiumo zhi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/xiaoyao/xiaoyaozi": {
+      "name": "逍遥子",
+      "ids": [
+        "xiaoyao zi",
+        "xiaoyao",
+        "zi"
+      ],
+      "id": "xiaoyao zi",
+      "source": "kungfu/class/xiaoyao/xiaoyaozi.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/xiaoyao/xiaoyaozi.c:4",
+          "via": "kungfu/class/xiaoyao/xiaoyaozi.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/xiaoyao/xiaoyaozi.c:5",
+          "via": "kungfu/class/xiaoyao/xiaoyaozi.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "逍遥派",
+        "line": 65,
+        "src": "kungfu/class/xiaoyao/xiaoyaozi.c:65"
+      },
+      "menu": {
+        "esc008": null,
+        "esc009": "$4,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "拜师",
+          "command": "bai xiaoyao zi",
+          "kind": "family",
+          "source": "kungfu/class/xiaoyao/xiaoyaozi.c:65",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give xiaoyao zi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm xiaoyao zi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow xiaoyao zi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox xiaoyao zi test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard xiaoyao zi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/lingjiu/xuzhu": {
+      "name": "虚竹",
+      "ids": [
+        "xu zhu",
+        "xu",
+        "zhu"
+      ],
+      "id": "xu zhu",
+      "source": "kungfu/class/lingjiu/xuzhu.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/lingjiu/xuzhu.c:3",
+          "via": "kungfu/class/lingjiu/xuzhu.c:3"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/lingjiu/xuzhu.c:6",
+          "via": "kungfu/class/lingjiu/xuzhu.c:6"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/lingjiu/xuzhu.c:4",
+          "via": "kungfu/class/lingjiu/xuzhu.c:4"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "灵鹫宫",
+        "line": 64,
+        "src": "kungfu/class/lingjiu/xuzhu.c:64"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [],
+      "actions": [
+        {
+          "label": "历练",
+          "command": "ask xu zhu about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/lingjiu/xuzhu.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask xu zhu about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/lingjiu/xuzhu.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai xu zhu",
+          "kind": "family",
+          "source": "kungfu/class/lingjiu/xuzhu.c:64",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest xu zhu",
+          "kind": "quester_task",
+          "source": "kungfu/class/lingjiu/xuzhu.c:6",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give xu zhu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm xu zhu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow xu zhu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox xu zhu test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard xu zhu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/taohua/huang": {
+      "name": "黄药师",
+      "ids": [
+        "huang yaoshi",
+        "huang",
+        "yaoshi"
+      ],
+      "id": "huang yaoshi",
+      "source": "kungfu/class/taohua/huang.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/taohua/huang.c:3",
+          "via": "kungfu/class/taohua/huang.c:3"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/taohua/huang.c:6",
+          "via": "kungfu/class/taohua/huang.c:6"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/taohua/huang.c:4",
+          "via": "kungfu/class/taohua/huang.c:4"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "桃花岛",
+        "line": 127,
+        "src": "kungfu/class/taohua/huang.c:127"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "九花玉露丸",
+        "九阴真经",
+        "兰花手",
+        "制药",
+        "吹箫",
+        "天地情长",
+        "弹指神通",
+        "旋风扫叶腿法",
+        "无常丹",
+        "桃花药理",
+        "玉萧剑法",
+        "碧波神功",
+        "离岛",
+        "秘籍",
+        "箫谱",
+        "绝技",
+        "绝招",
+        "黄蓉"
+      ],
+      "actions": [
+        {
+          "label": "九花玉露丸",
+          "command": "ask huang yaoshi about 九花玉露丸",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:122",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "九阴真经",
+          "command": "ask huang yaoshi about 九阴真经",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:111",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "兰花手",
+          "command": "ask huang yaoshi about 兰花手",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:112",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "制药",
+          "command": "ask huang yaoshi about 制药",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:121",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "吹箫",
+          "command": "ask huang yaoshi about 吹箫",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:116",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "天地情长",
+          "command": "ask huang yaoshi about 天地情长",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:117",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "弹指神通",
+          "command": "ask huang yaoshi about 弹指神通",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:113",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "旋风扫叶腿法",
+          "command": "ask huang yaoshi about 旋风扫叶腿法",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:107",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "无常丹",
+          "command": "ask huang yaoshi about 无常丹",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:123",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "桃花药理",
+          "command": "ask huang yaoshi about 桃花药理",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:120",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "玉萧剑法",
+          "command": "ask huang yaoshi about 玉萧剑法",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:114",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "碧波神功",
+          "command": "ask huang yaoshi about 碧波神功",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:115",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "离岛",
+          "command": "ask huang yaoshi about 离岛",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:109",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "秘籍",
+          "command": "ask huang yaoshi about 秘籍",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:108",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "箫谱",
+          "command": "ask huang yaoshi about 箫谱",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:124",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝技",
+          "command": "ask huang yaoshi about 绝技",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:119",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝招",
+          "command": "ask huang yaoshi about 绝招",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:118",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "黄蓉",
+          "command": "ask huang yaoshi about 黄蓉",
+          "kind": "inquiry",
+          "source": "kungfu/class/taohua/huang.c:110",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask huang yaoshi about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/taohua/huang.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask huang yaoshi about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/taohua/huang.c:6",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai huang yaoshi",
+          "kind": "family",
+          "source": "kungfu/class/taohua/huang.c:127",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest huang yaoshi",
+          "kind": "quester_task",
+          "source": "kungfu/class/taohua/huang.c:6",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give huang yaoshi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm huang yaoshi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow huang yaoshi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox huang yaoshi test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard huang yaoshi",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/murong/murongbo": {
+      "name": "慕容博",
+      "ids": [
+        "murong bo",
+        "murong",
+        "bo"
+      ],
+      "id": "murong bo",
+      "source": "kungfu/class/murong/murongbo.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/murong/murongbo.c:6",
+          "via": "kungfu/class/murong/murongbo.c:6"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/murong/murongbo.c:8",
+          "via": "kungfu/class/murong/murongbo.c:8"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/murong/murongbo.c:7",
+          "via": "kungfu/class/murong/murongbo.c:7"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "慕容世家",
+        "line": 140,
+        "src": "kungfu/class/murong/murongbo.c:140"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "斗转星移",
+        "武学修养",
+        "紫徽心法"
+      ],
+      "actions": [
+        {
+          "label": "斗转星移",
+          "command": "ask murong bo about 斗转星移",
+          "kind": "inquiry",
+          "source": "kungfu/class/murong/murongbo.c:133",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "武学修养",
+          "command": "ask murong bo about 武学修养",
+          "kind": "inquiry",
+          "source": "kungfu/class/murong/murongbo.c:134",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "紫徽心法",
+          "command": "ask murong bo about 紫徽心法",
+          "kind": "inquiry",
+          "source": "kungfu/class/murong/murongbo.c:132",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask murong bo about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/murong/murongbo.c:8",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask murong bo about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/murong/murongbo.c:8",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai murong bo",
+          "kind": "family",
+          "source": "kungfu/class/murong/murongbo.c:140",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest murong bo",
+          "kind": "quester_task",
+          "source": "kungfu/class/murong/murongbo.c:8",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give murong bo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm murong bo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow murong bo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox murong bo test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard murong bo",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/quanzhen/ma": {
+      "name": "马钰",
+      "ids": [
+        "ma yu",
+        "ma"
+      ],
+      "id": "ma yu",
+      "source": "kungfu/class/quanzhen/ma.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/quanzhen/ma.c:7",
+          "via": "kungfu/class/quanzhen/ma.c:7"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/quanzhen/ma.c:10",
+          "via": "kungfu/class/quanzhen/ma.c:10"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/quanzhen/ma.c:8",
+          "via": "kungfu/class/quanzhen/ma.c:8"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "全真教",
+        "line": 81,
+        "src": "kungfu/class/quanzhen/ma.c:81"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "全真教",
+        "金雁功",
+        "金雁图谱"
+      ],
+      "actions": [
+        {
+          "label": "全真教",
+          "command": "ask ma yu about 全真教",
+          "kind": "inquiry",
+          "source": "kungfu/class/quanzhen/ma.c:85",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "金雁功",
+          "command": "ask ma yu about 金雁功",
+          "kind": "inquiry",
+          "source": "kungfu/class/quanzhen/ma.c:86",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "金雁图谱",
+          "command": "ask ma yu about 金雁图谱",
+          "kind": "inquiry",
+          "source": "kungfu/class/quanzhen/ma.c:87",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask ma yu about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/quanzhen/ma.c:10",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask ma yu about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/quanzhen/ma.c:10",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai ma yu",
+          "kind": "family",
+          "source": "kungfu/class/quanzhen/ma.c:81",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest ma yu",
+          "kind": "quester_task",
+          "source": "kungfu/class/quanzhen/ma.c:10",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give ma yu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm ma yu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow ma yu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox ma yu test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard ma yu",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/kunlun/hetaichong": {
+      "name": "何太冲",
+      "ids": [
+        "he taichong",
+        "he",
+        "taichong"
+      ],
+      "id": "he taichong",
+      "source": "kungfu/class/kunlun/hetaichong.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/kunlun/hetaichong.c:7",
+          "via": "kungfu/class/kunlun/hetaichong.c:7"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": true,
+          "src": "kungfu/class/kunlun/hetaichong.c:10",
+          "via": "kungfu/class/kunlun/hetaichong.c:10"
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/kunlun/hetaichong.c:8",
+          "via": "kungfu/class/kunlun/hetaichong.c:8"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "昆仑派",
+        "line": 78,
+        "src": "kungfu/class/kunlun/hetaichong.c:78"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "剑经",
+        "域外梵音",
+        "损筋诀",
+        "无声无色",
+        "流星电闪",
+        "玉碎昆冈",
+        "石破天惊",
+        "绝技",
+        "迅雷一击",
+        "迅雷剑经",
+        "铁琴剑"
+      ],
+      "actions": [
+        {
+          "label": "剑经",
+          "command": "ask he taichong about 剑经",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:91",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "域外梵音",
+          "command": "ask he taichong about 域外梵音",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:88",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "损筋诀",
+          "command": "ask he taichong about 损筋诀",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:83",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "无声无色",
+          "command": "ask he taichong about 无声无色",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:84",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "流星电闪",
+          "command": "ask he taichong about 流星电闪",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:86",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "玉碎昆冈",
+          "command": "ask he taichong about 玉碎昆冈",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:89",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "石破天惊",
+          "command": "ask he taichong about 石破天惊",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:85",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "绝技",
+          "command": "ask he taichong about 绝技",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:82",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "迅雷一击",
+          "command": "ask he taichong about 迅雷一击",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:87",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "迅雷剑经",
+          "command": "ask he taichong about 迅雷剑经",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:92",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "铁琴剑",
+          "command": "ask he taichong about 铁琴剑",
+          "kind": "inquiry",
+          "source": "kungfu/class/kunlun/hetaichong.c:90",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "历练",
+          "command": "ask he taichong about 历练",
+          "kind": "quester_reward",
+          "source": "kungfu/class/kunlun/hetaichong.c:10",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "首席奖励",
+          "command": "ask he taichong about 首席奖励",
+          "kind": "quester_reward",
+          "source": "kungfu/class/kunlun/hetaichong.c:10",
+          "rule": "cmds/std/look.c:1104-1108",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai he taichong",
+          "kind": "family",
+          "source": "kungfu/class/kunlun/hetaichong.c:78",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "领取任务",
+          "command": "quest he taichong",
+          "kind": "quester_task",
+          "source": "kungfu/class/kunlun/hetaichong.c:10",
+          "rule": "cmds/std/look.c:1158-1161",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give he taichong",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm he taichong",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow he taichong",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox he taichong test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard he taichong",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel",
+        "give_head",
+        "quest_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/tiezhang/qiuqianzhang": {
+      "name": "裘千丈",
+      "ids": [
+        "qiu qianzhang",
+        "qiu",
+        "qianzhang",
+        "zhang"
+      ],
+      "id": "qiu qianzhang",
+      "source": "kungfu/class/tiezhang/qiuqianzhang.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/tiezhang/qiuqianzhang.c:4",
+          "via": "kungfu/class/tiezhang/qiuqianzhang.c:4"
+        },
+        "vendor": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/tiezhang/qiuqianzhang.c:5",
+          "via": "kungfu/class/tiezhang/qiuqianzhang.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "铁掌帮",
+        "line": 59,
+        "src": "kungfu/class/tiezhang/qiuqianzhang.c:59"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "姓名",
+        "这里",
+        "闹鬼"
+      ],
+      "actions": [
+        {
+          "label": "姓名",
+          "command": "ask qiu qianzhang about 姓名",
+          "kind": "inquiry",
+          "source": "kungfu/class/tiezhang/qiuqianzhang.c:71",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "这里",
+          "command": "ask qiu qianzhang about 这里",
+          "kind": "inquiry",
+          "source": "kungfu/class/tiezhang/qiuqianzhang.c:72",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "闹鬼",
+          "command": "ask qiu qianzhang about 闹鬼",
+          "kind": "inquiry",
+          "source": "kungfu/class/tiezhang/qiuqianzhang.c:73",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "拜师",
+          "command": "bai qiu qianzhang",
+          "kind": "family",
+          "source": "kungfu/class/tiezhang/qiuqianzhang.c:59",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give qiu qianzhang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm qiu qianzhang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow qiu qianzhang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox qiu qianzhang test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard qiu qianzhang",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    },
+    "kungfu/class/wudu/daoshi": {
+      "name": "游方道人",
+      "ids": [
+        "dao ren",
+        "dao",
+        "daoren"
+      ],
+      "id": "dao ren",
+      "source": "kungfu/class/wudu/daoshi.c",
+      "status": "static",
+      "flags": {
+        "npc": {
+          "value": true,
+          "src": "kungfu/class/wudu/daoshi.c:4",
+          "via": "kungfu/class/wudu/daoshi.c:4"
+        },
+        "vendor": {
+          "value": true,
+          "src": "kungfu/class/wudu/daoshi.c:6",
+          "via": "kungfu/class/wudu/daoshi.c:6"
+        },
+        "quester": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "knower": {
+          "value": false,
+          "src": null,
+          "via": null
+        },
+        "master": {
+          "value": true,
+          "src": "kungfu/class/wudu/daoshi.c:5",
+          "via": "kungfu/class/wudu/daoshi.c:5"
+        }
+      },
+      "family": {
+        "value": true,
+        "name": "五毒教",
+        "line": 56,
+        "src": "kungfu/class/wudu/daoshi.c:56"
+      },
+      "menu": {
+        "esc008": "$1,4,10,32#",
+        "esc009": "$3,4,10,32#"
+      },
+      "ask_topics": [
+        "五毒教",
+        "回五毒教",
+        "回去",
+        "回教"
+      ],
+      "actions": [
+        {
+          "label": "五毒教",
+          "command": "ask dao ren about 五毒教",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudu/daoshi.c:50",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "回五毒教",
+          "command": "ask dao ren about 回五毒教",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudu/daoshi.c:53",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "回去",
+          "command": "ask dao ren about 回去",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudu/daoshi.c:51",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "回教",
+          "command": "ask dao ren about 回教",
+          "kind": "inquiry",
+          "source": "kungfu/class/wudu/daoshi.c:52",
+          "rule": "cmds/std/look.c:1093-1102",
+          "panel": "esc008"
+        },
+        {
+          "label": "购物",
+          "command": "list",
+          "kind": "vendor",
+          "source": "kungfu/class/wudu/daoshi.c:6",
+          "rule": "cmds/std/look.c:1137-1140",
+          "panel": "esc009"
+        },
+        {
+          "label": "拜师",
+          "command": "bai dao ren",
+          "kind": "family",
+          "source": "kungfu/class/wudu/daoshi.c:56",
+          "rule": "cmds/std/look.c:1153-1156",
+          "panel": "esc009"
+        },
+        {
+          "label": "给予",
+          "command": "give dao ren",
+          "kind": "player",
+          "source": "cmds/std/look.c:1170-1171",
+          "rule": "cmds/std/look.c:1170-1171",
+          "panel": "esc009"
+        },
+        {
+          "label": "查看装备",
+          "command": "arm dao ren",
+          "kind": "player",
+          "source": "cmds/std/look.c:1173",
+          "rule": "cmds/std/look.c:1173",
+          "panel": "esc009"
+        },
+        {
+          "label": "跟随",
+          "command": "follow dao ren",
+          "kind": "player",
+          "source": "cmds/std/look.c:1176-1177",
+          "rule": "cmds/std/look.c:1176-1177",
+          "panel": "esc009"
+        },
+        {
+          "label": "私聊",
+          "command": "send_siliao fabox dao ren test",
+          "kind": "player",
+          "source": "cmds/std/look.c:1178",
+          "rule": "cmds/std/look.c:1178",
+          "panel": "esc009"
+        },
+        {
+          "label": "守护",
+          "command": "guard dao ren",
+          "kind": "player",
+          "source": "cmds/std/look.c:1179-1183",
+          "rule": "cmds/std/look.c:1179-1183",
+          "panel": "esc009"
+        }
+      ],
+      "unknown": [
+        "skills",
+        "vote_chblk",
+        "team_with",
+        "fight",
+        "touxi",
+        "kill",
+        "team_kill",
+        "learnto_master",
+        "learnto_dizi",
+        "caxie",
+        "pretend",
+        "pretend_none",
+        "guard_cancel",
+        "assist",
+        "assist_cancel"
+      ],
+      "unresolved": []
+    }
+  }
+}

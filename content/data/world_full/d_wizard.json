@@ -1,0 +1,60 @@
+{
+  "area": "d/wizard",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "southeast": "d/city/wumiao"
+      },
+      "file": "d/wizard/guest_room.c",
+      "id": "d/wizard/guest_room",
+      "line": 11,
+      "long": "这是巫师会客的地方。",
+      "objects": [
+        {
+          "path": "adm/npc/wizard",
+          "quantity": 1,
+          "raw": "\"/adm/npc/wizard\""
+        },
+        {
+          "path": "clone/misc/msgd",
+          "quantity": 1,
+          "raw": "\"/clone/misc/msgd\""
+        }
+      ],
+      "short": "巫师会客室",
+      "source": "d/wizard/guest_room.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/wizard/guest_room"
+      },
+      "file": "d/wizard/wizard_room.c",
+      "id": "d/wizard/wizard_room",
+      "line": 7,
+      "long": "这里就是地狱巫师的休息所在，刚粉刷过的四周墙壁上光秃秃的\n什么都没有，屋子的正中央放着一张楠木桌，上面摆着一本巫师留言\n簿(board)。地上则是零零碎碎的一些BUG，到处乱爬。",
+      "objects": [],
+      "short": "巫师休息室",
+      "source": "d/wizard/wizard_room.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/wizard/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 2,
+    "exits_dynamic": 0,
+    "exits_resolved": 2,
+    "exits_static": 2,
+    "exits_unresolved": 0,
+    "object_ref_entries": 2,
+    "rooms": 2,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 1,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

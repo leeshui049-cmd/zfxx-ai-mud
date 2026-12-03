@@ -1,0 +1,90 @@
+{
+  "schema": "zfxx-world-load-metrics/1",
+  "generator": "content/tools/extract_districts.py",
+  "note": "tracemalloc 峰值是 Python 堆分配，不是进程 RSS；总耗时含解释器启动。",
+  "metrics": {
+    "state": "ok",
+    "city": {
+      "state": "ok",
+      "path": ".\\content\\data\\city_rooms.json",
+      "file_bytes": 173452,
+      "samples": [
+        {
+          "load_ms": 39.82060000998899,
+          "peak_bytes": 2531252,
+          "rooms": 217,
+          "log": [
+            "边界短名 sidecar 已载入：.\\content\\data\\border_shorts.json（命中 15 / 缺失原文 5）"
+          ],
+          "total_ms": 307.90099999285303
+        },
+        {
+          "load_ms": 45.14320002635941,
+          "peak_bytes": 2531311,
+          "rooms": 217,
+          "log": [
+            "边界短名 sidecar 已载入：.\\content\\data\\border_shorts.json（命中 15 / 缺失原文 5）"
+          ],
+          "total_ms": 448.46500002313405
+        },
+        {
+          "load_ms": 51.83129999204539,
+          "peak_bytes": 2531311,
+          "rooms": 217,
+          "log": [
+            "边界短名 sidecar 已载入：.\\content\\data\\border_shorts.json（命中 15 / 缺失原文 5）"
+          ],
+          "total_ms": 366.2774999975227
+        }
+      ],
+      "total_ms_median": 366.2774999975227,
+      "load_ms_median": 45.14320002635941,
+      "peak_bytes_max": 2531311,
+      "rooms": 217,
+      "log": [
+        "边界短名 sidecar 已载入：.\\content\\data\\border_shorts.json（命中 15 / 缺失原文 5）"
+      ]
+    },
+    "world": {
+      "state": "ok",
+      "path": ".\\content\\data\\world_rooms.json",
+      "file_bytes": 595133,
+      "samples": [
+        {
+          "load_ms": 141.89279999118298,
+          "peak_bytes": 3748356,
+          "rooms": 908,
+          "log": [
+            "边界短名 sidecar 已载入：.\\content\\data\\world_border_shorts.json（命中 37 / 缺失原文 10）"
+          ],
+          "total_ms": 484.6197000006214
+        },
+        {
+          "load_ms": 85.07309999549761,
+          "peak_bytes": 3748356,
+          "rooms": 908,
+          "log": [
+            "边界短名 sidecar 已载入：.\\content\\data\\world_border_shorts.json（命中 37 / 缺失原文 10）"
+          ],
+          "total_ms": 411.45529999630526
+        },
+        {
+          "load_ms": 80.86370001547039,
+          "peak_bytes": 3748356,
+          "rooms": 908,
+          "log": [
+            "边界短名 sidecar 已载入：.\\content\\data\\world_border_shorts.json（命中 37 / 缺失原文 10）"
+          ],
+          "total_ms": 384.0656999964267
+        }
+      ],
+      "total_ms_median": 411.45529999630526,
+      "load_ms_median": 85.07309999549761,
+      "peak_bytes_max": 3748356,
+      "rooms": 908,
+      "log": [
+        "边界短名 sidecar 已载入：.\\content\\data\\world_border_shorts.json（命中 37 / 缺失原文 10）"
+      ]
+    }
+  }
+}

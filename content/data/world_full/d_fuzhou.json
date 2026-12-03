@@ -1,0 +1,1203 @@
+{
+  "area": "d/fuzhou",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "northup": "d/fuzhou/pingshan",
+        "south": "d/fuzhou/dongjiekou"
+      },
+      "file": "d/fuzhou/beidajie.c",
+      "id": "d/fuzhou/beidajie",
+      "line": 8,
+      "long": "街道两侧，榕木参天。福州盛夏苦热，广植榕树以纳凉\n爽，别名“榕城”。南面是一个大路口，北上就是屏山。",
+      "objects": [],
+      "short": "北大街",
+      "source": "d/fuzhou/beidajie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/biaojudy",
+        "south": "d/fuzhou/xidajie"
+      },
+      "file": "d/fuzhou/biaoju.c",
+      "id": "d/fuzhou/biaoju",
+      "line": 8,
+      "long": "朱漆大门上茶杯大小的铜钉闪闪发光，门顶匾额写着“\n福威镖局”四个金漆大字，下面横书“总号”两个小字。进\n门处两排长凳，分坐八名劲装汉子，个个腰板笔挺，显出一\n股英悍之气。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/chenqi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chenqi\""
+        },
+        {
+          "path": "d/fuzhou/npc/baier",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baier\""
+        }
+      ],
+      "short": "福威镖局",
+      "source": "d/fuzhou/biaoju.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/biaojuzt",
+        "south": "d/fuzhou/biaoju"
+      },
+      "file": "d/fuzhou/biaojudy.c",
+      "id": "d/fuzhou/biaojudy",
+      "line": 6,
+      "long": "大院里显得有些凌乱，趟子手和镖师们进进出出，似乎\n都在满地里忙碌着什么。一棵很大的榕树栽在院子中央，给\n火辣辣的福州带来一点凉爽。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/shi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shi\""
+        }
+      ],
+      "short": "镖局大院",
+      "source": "d/fuzhou/biaojudy.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuzhou/biaojuzt"
+      },
+      "file": "d/fuzhou/biaojuhy.c",
+      "id": "d/fuzhou/biaojuhy",
+      "line": 6,
+      "long": "镖局后院是平常镖师们打拳练功之所，除了几个木桩石\n锁外，别无它物。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/zheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zheng\""
+        }
+      ],
+      "short": "镖局后院",
+      "source": "d/fuzhou/biaojuhy.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/biaojuzt"
+      },
+      "file": "d/fuzhou/biaojunz.c",
+      "id": "d/fuzhou/biaojunz",
+      "line": 8,
+      "long": "福威镖局内宅装点的十分华贵。花梨木桌上放着一尊精\n致的振鬃长嘶的玉马，右首太师椅上好大一张豹皮把整张椅\n子遮得严严实实。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/wang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wang\""
+        }
+      ],
+      "short": "内宅",
+      "source": "d/fuzhou/biaojunz.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/biaojuhy",
+        "south": "d/fuzhou/biaojudy",
+        "west": "d/fuzhou/biaojunz"
+      },
+      "file": "d/fuzhou/biaojuzt.c",
+      "id": "d/fuzhou/biaojuzt",
+      "line": 8,
+      "long": "这里是福威镖局的正厅，几只太师椅一字排开，正中央\n坐着总镖头，手持烟袋杆正在闭目沉思。墙上挂着几幅字画\n和一把宝剑。",
+      "objects": [
+        {
+          "path": "d/fuzhou/hubiao/linzhennan",
+          "quantity": 1,
+          "raw": "__DIR__\"hubiao/linzhennan\""
+        }
+      ],
+      "short": "正厅",
+      "source": "d/fuzhou/biaojuzt.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuzhou/weizhongwei"
+      },
+      "file": "d/fuzhou/chufang.c",
+      "id": "d/fuzhou/chufang",
+      "line": 6,
+      "long": "这是味中味后面的厨房，几个大水池前面有不少的伙计在摘菜和\n清洗碗碟，还有一些伙计站在油烟直冒的油锅面前努力的翻炒着各色\n菜肴，而一个粗手大脚的中年厨娘大声吆喝，指手画脚的却不干活。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/chuniang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chuniang\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/fuzhou/chufang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/dongxiaojie",
+        "north": "d/fuzhou/rongcheng",
+        "southup": "d/fuzhou/yushan",
+        "west": "d/fuzhou/dongjiekou"
+      },
+      "file": "d/fuzhou/dongdajie.c",
+      "id": "d/fuzhou/dongdajie",
+      "line": 8,
+      "long": "街道两侧，榕木参天。福州盛夏苦热，广植榕树以纳凉\n爽，别名“榕城”。北面是客店，南面通往山上。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "东大街",
+      "source": "d/fuzhou/dongdajie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/dongdajie",
+        "north": "d/fuzhou/beidajie",
+        "south": "d/fuzhou/nandajie",
+        "west": "d/fuzhou/xidajie"
+      },
+      "file": "d/fuzhou/dongjiekou.c",
+      "id": "d/fuzhou/dongjiekou",
+      "line": 6,
+      "long": "这里是福州的中心。向东通往鼓山，向南经泉州出海可\n去台湾，北去屏山，向西经延平府直达中原。街边沉沉郁郁\n的都是榕树，福州又称“榕城”即以其遍地植榕而名。\n    街上几个混混嬉皮笑脸地调戏过往行人。",
+      "objects": [
+        {
+          "path": "d/city/npc/liumangtou",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/liumangtou\""
+        },
+        {
+          "path": "d/city/npc/liumang",
+          "quantity": 3,
+          "raw": "\"/d/city/npc/liumang\""
+        }
+      ],
+      "short": "东街口",
+      "source": "d/fuzhou/dongjiekou.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/shulin",
+        "west": "d/fuzhou/dongxiaojie"
+      },
+      "file": "d/fuzhou/dongmen.c",
+      "id": "d/fuzhou/dongmen",
+      "line": 6,
+      "long": "东门外是福州平原。从这里看去，可以见到密密的丛林。\n出东门十里地就是鼓山了。",
+      "objects": [],
+      "short": "福州东门",
+      "source": "d/fuzhou/dongmen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/dongmen",
+        "west": "d/fuzhou/dongdajie"
+      },
+      "file": "d/fuzhou/dongxiaojie.c",
+      "id": "d/fuzhou/dongxiaojie",
+      "line": 8,
+      "long": "街道两侧，榕木参天。福州盛夏苦热，广植榕树以纳凉\n爽，别名“榕城”。东面就出城了，西面是城中心。",
+      "objects": [],
+      "short": "东小街",
+      "source": "d/fuzhou/dongxiaojie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/fzroad1",
+        "southdown": "d/fuzhou/fzroad2",
+        "west": "d/fuzhou/kedian"
+      },
+      "file": "d/fuzhou/erbapu.c",
+      "id": "d/fuzhou/erbapu",
+      "line": 6,
+      "long": "廿八铺高居仙霞岭上，四望群山连绵，长风振岗，十分爽利。\n这里是个很小的小村落，虽然南来北往的客商繁多，可是也只有\n一家小小客店。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/haoke",
+          "quantity": 2,
+          "raw": "\"/d/huashan/npc/haoke\""
+        }
+      ],
+      "short": "廿八铺",
+      "source": "d/fuzhou/erbapu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/quanzhou/qzroad4",
+        "south": "d/fuzhou/erbapu"
+      },
+      "file": "d/fuzhou/fzroad1.c",
+      "id": "d/fuzhou/fzroad1",
+      "line": 6,
+      "long": "这里就是闽浙分水的仙霞岭。向阳的坡面郁郁葱葱，长满了\n长长的马尾松。沿途的山路十分难行，来往的口音也渐渐带有闽\n音，越来越难以辩识了。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/yetu",
+          "quantity": 2,
+          "raw": "\"/d/wudang/npc/yetu\""
+        }
+      ],
+      "short": "仙霞岭",
+      "source": "d/fuzhou/fzroad1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuzhou/fzroad9"
+      },
+      "file": "d/fuzhou/fzroad10.c",
+      "id": "d/fuzhou/fzroad10",
+      "line": 6,
+      "long": "酒店门口一个酒招子半拉子挂着，店主人老蔡却不见了。两\n间茅屋的小店显得十分空落，只有一个青袍年轻憨子靠在酒炉上\n冷冷地瞧着你。",
+      "objects": [
+        {
+          "path": "d/qingcheng/npc/yuyan",
+          "quantity": 1,
+          "raw": "\"/d/qingcheng/npc/yuyan\""
+        }
+      ],
+      "short": "酒肆",
+      "source": "d/fuzhou/fzroad10.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/ximen",
+        "west": "d/fuzhou/fzroad9"
+      },
+      "file": "d/fuzhou/fzroad11.c",
+      "id": "d/fuzhou/fzroad11",
+      "line": 6,
+      "long": "这里密迩城郊，来往行人也渐渐都了起来。福州的官话听起\n来刺耳难懂，可是抑扬顿挫，别有一番风味。",
+      "objects": [],
+      "short": "闽中大道",
+      "source": "d/fuzhou/fzroad11.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/fuzhou/erbapu",
+        "southup": "d/fuzhou/fzroad3",
+        "west": "d/fuzhou/wuyishan1"
+      },
+      "file": "d/fuzhou/fzroad2.c",
+      "id": "d/fuzhou/fzroad2",
+      "line": 6,
+      "long": "你走在窄窄的武夷山小道上，山路崎岖，密林森森，常有长\n虫野兽出没。所谓“闽道更比蜀道难”，诚不相欺。西面隔着崇\n阳溪，就是奇秀甲于东南的武夷山了。",
+      "objects": [],
+      "short": "武夷山道",
+      "source": "d/fuzhou/fzroad2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/fuzhou/fzroad2",
+        "southdown": "d/fuzhou/yanping"
+      },
+      "file": "d/fuzhou/fzroad3.c",
+      "id": "d/fuzhou/fzroad3",
+      "line": 6,
+      "long": "自古入闽无敞途。往来货运全靠肩挑背扛，逶迤入闽，车马\n不通。古道号称“三千八百坎”，宽仅三尺，青石砌就，行商头\n脚相继。下到坎底，就是延平府城了。",
+      "objects": [
+        {
+          "path": "d/taishan/npc/tiao-fu",
+          "quantity": 2,
+          "raw": "\"/d/taishan/npc/tiao-fu\""
+        }
+      ],
+      "short": "闽浙古道",
+      "source": "d/fuzhou/fzroad3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/fuzhou/yanping",
+        "southwest": "d/fuzhou/fzroad5"
+      },
+      "file": "d/fuzhou/fzroad4.c",
+      "id": "d/fuzhou/fzroad4",
+      "line": 8,
+      "long": "福建境内数不尽的山坎相连。密林幽谷相继，终日不见天光。\n山中毒虫猛兽出没无常，行路艰辛。",
+      "objects": [
+        {
+          "path": "clone/beast/wubushe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/wubushe\""
+        }
+      ],
+      "short": "闽赣古道",
+      "source": "d/fuzhou/fzroad4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/fuzhou/fzroad4",
+        "westup": "d/fuzhou/fzroad6"
+      },
+      "file": "d/fuzhou/fzroad5.c",
+      "id": "d/fuzhou/fzroad5",
+      "line": 8,
+      "long": "福建境内数不尽的山坎相连。密林幽谷相继，终日不见天光。\n山中毒虫猛兽出没无常，行路艰辛。",
+      "objects": [],
+      "short": "闽赣古道",
+      "source": "d/fuzhou/fzroad5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/fuzhou/fzroad5",
+        "westdown": "d/fuzhou/fzroad7"
+      },
+      "file": "d/fuzhou/fzroad6.c",
+      "id": "d/fuzhou/fzroad6",
+      "line": 8,
+      "long": "福建境内数不尽的山坎相连。密林幽谷相继，终日不见天光。\n山中毒虫猛兽出没无常，行路艰辛。一个粗豪汉子站在当道。",
+      "objects": [
+        {
+          "path": "d/qingcheng/npc/yu",
+          "quantity": 1,
+          "raw": "\"/d/qingcheng/npc/yu\""
+        }
+      ],
+      "short": "闽赣古道",
+      "source": "d/fuzhou/fzroad6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/fuzhou/fzroad6",
+        "northwest": "d/henshan/hsroad2"
+      },
+      "file": "d/fuzhou/fzroad7.c",
+      "id": "d/fuzhou/fzroad7",
+      "line": 8,
+      "long": "进入江西，还是不尽的山坎和密林幽谷，终日不见天光。放眼\n山中毒虫猛兽出没无常，行路艰辛。一到这里就闻到一股腥风扑鼻\n而来。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/huananhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huananhu\""
+        }
+      ],
+      "short": "闽赣古道",
+      "source": "d/fuzhou/fzroad7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/fuzhou/yanping",
+        "southeast": "d/fuzhou/fzroad9"
+      },
+      "file": "d/fuzhou/fzroad8.c",
+      "id": "d/fuzhou/fzroad8",
+      "line": 6,
+      "long": "自延福门放江而下，两岸青山夹翠，游鱼泛波，小舟穿行险\n滩之中，耳畔哗哗水响，自延平到福州三百六十里水路，朝发夕\n至。",
+      "objects": [],
+      "short": "闽江",
+      "source": "d/fuzhou/fzroad8.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/fzroad11",
+        "north": "d/fuzhou/fzroad10",
+        "northwest": "d/fuzhou/fzroad8"
+      },
+      "file": "d/fuzhou/fzroad9.c",
+      "id": "d/fuzhou/fzroad9",
+      "line": 6,
+      "long": "你走在闽江北岸大道上。福建境内无山不青，无水不翠，山\n陡林深少行人，不禁让你惴惴。北面有股青烟冒起，似乎有家野\n店。",
+      "objects": [
+        {
+          "path": "d/qingcheng/npc/jia",
+          "quantity": 1,
+          "raw": "\"/d/qingcheng/npc/jia\""
+        }
+      ],
+      "short": "闽中大道",
+      "source": "d/fuzhou/fzroad9.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/yongquan",
+        "westdown": "d/fuzhou/shulin"
+      },
+      "file": "d/fuzhou/gushan.c",
+      "id": "d/fuzhou/gushan",
+      "line": 6,
+      "long": "鼓山以山上有石形如鼓，扣之如擂鼓而得名，非只山势\n如鼓覆地。山上苍松滴翠，岩秀谷幽，风景秀丽，四季如春。\n有晋以来，即为“八闽二绝”之一。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/monkey",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/monkey\""
+        }
+      ],
+      "short": "鼓山",
+      "source": "d/fuzhou/gushan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/fuzhou/well"
+      },
+      "file": "d/fuzhou/houyuan.c",
+      "id": "d/fuzhou/houyuan",
+      "item_desc": [
+        {
+          "label": "men",
+          "text": "这扇门已被挡住无法通行，除非你打破(break)它。\n"
+        },
+        {
+          "label": "tai",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:look_tai:)"
+        }
+      ],
+      "line": 11,
+      "long": "这里是向阳老宅的后院。满地是发出朽烂霉气的落叶。院子的中\n央有一口井，井台(tai) 上刻着些字。 院子南面有一扇门(men)，但\n已被坍塌的砖瓦挡住了。",
+      "objects": [],
+      "short": "老宅后院",
+      "source": "d/fuzhou/houyuan.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/erbapu"
+      },
+      "file": "d/fuzhou/kedian.c",
+      "id": "d/fuzhou/kedian",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "即日起只供应吃喝，不留宿。\n"
+        }
+      ],
+      "line": 5,
+      "long": "山野客店十分简陋。一个小二临台买卖，一片破门扇扑在地\n上，显得相当忙乱。柜台上贴着个牌子。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "客店",
+      "source": "d/fuzhou/kedian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuzhou/xiangyang"
+      },
+      "file": "d/fuzhou/laozhai.c",
+      "id": "d/fuzhou/laozhai",
+      "item_desc": [
+        {
+          "label": "men",
+          "text": "这扇门已被挡住无法通行，除非你打破(break)它。\n"
+        }
+      ],
+      "line": 11,
+      "long": "这里是福威镖局总镖头林震南在福建的旧居。室内的家具横七竖\n八地倒在地上。房间的一角结着一张蜘蛛网，屋里到处是尘土，显然\n是已经很久没有人住了。房间的尽头有一扇门(men)， 但已被坍塌的\n砖瓦挡住了。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/bo",
+          "quantity": 1,
+          "raw": "\"/d/songshan/npc/bo\""
+        }
+      ],
+      "short": "向阳老宅",
+      "source": "d/fuzhou/laozhai.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/fuzhou/mishi"
+      },
+      "file": "d/fuzhou/liang.c",
+      "id": "d/fuzhou/liang",
+      "line": 10,
+      "long": "你现在在密室的房梁上四下观瞧，周围都是些烂木头破砖瓦。",
+      "objects": [],
+      "short": "密室房梁",
+      "source": "d/fuzhou/liang.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuzhou/rongcheng"
+      },
+      "file": "d/fuzhou/majiu.c",
+      "id": "d/fuzhou/majiu",
+      "line": 9,
+      "long": "这是榕城驿的马厩，常年供应新鲜草料。福州民风淳朴，\n马夫们会把马牵到马厩好生照看，将它们喂饱饮足，再洗刷得\n干乾净净，一直伺候到客人上路。马厩雨檐下的烂木柱上钉着\n一块破木牌(paizi)。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/fuzhou/majiu.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/fuzhou/well"
+      },
+      "file": "d/fuzhou/midao.c",
+      "id": "d/fuzhou/midao",
+      "item_desc": [
+        {
+          "label": "tieban",
+          "text": "铁板歪歪斜斜地写着：方人智到此一游，空手悻悻而归。\n"
+        }
+      ],
+      "line": 11,
+      "long": "这是水井里的一个密道。周围都是些机关，只有出口很明显在哪里。\n湿漉漉的墙壁上有四块石板，分别刻着１、２、３、４。旁边还有一个\n铁板(tieban)扔在地上。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/fuzhou/midao.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/fuzhou/midao"
+      },
+      "file": "d/fuzhou/mishi.c",
+      "id": "d/fuzhou/mishi",
+      "item_desc": [
+        {
+          "label": "zhuan",
+          "text": "砖头烂得一塌糊涂。\n"
+        },
+        {
+          "label": "liang",
+          "text": "房梁是上好的楠木做的，可惜年代太久，已经腐烂得不成样子了。\n"
+        }
+      ],
+      "line": 12,
+      "long": "这是一间黑黢黢的小房间，墙上的砖头(zhuan)已经掉渣子了，房梁\n(liang)也已经朽烂不堪。墙脚处有一个铁箱子，上面积满了尘土。",
+      "objects": [
+        {
+          "path": "d/fuzhou/obj/tiexiang",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/tiexiang\""
+        }
+      ],
+      "short": "密室",
+      "source": "d/fuzhou/mishi.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/weizhongwei",
+        "north": "d/fuzhou/dongjiekou",
+        "south": "d/fuzhou/nanmendou",
+        "west": "d/fuzhou/yamen"
+      },
+      "file": "d/fuzhou/nandajie.c",
+      "id": "d/fuzhou/nandajie",
+      "line": 8,
+      "long": "街道两侧，榕木参天。福州盛夏苦热，广植榕树以纳凉\n爽，别名“榕城”。西面是府衙，东面是一家闽菜馆。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/xiaofan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaofan\""
+        }
+      ],
+      "short": "南大街",
+      "source": "d/fuzhou/nandajie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/nanmendou",
+        "south": "d/fuzhou/zhongzhou"
+      },
+      "file": "d/fuzhou/nanmen.c",
+      "id": "d/fuzhou/nanmen",
+      "line": 6,
+      "long": "这里是福州南门，似乎没什么人来往，也没有官兵在这里把守。",
+      "objects": [],
+      "short": "福州南门",
+      "source": "d/fuzhou/nanmen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/xiaochang",
+        "north": "d/fuzhou/nandajie",
+        "south": "d/fuzhou/nanmen",
+        "west": "d/fuzhou/shiqiao"
+      },
+      "file": "d/fuzhou/nanmendou.c",
+      "id": "d/fuzhou/nanmendou",
+      "item_desc": [
+        {
+          "label": "【榕树】",
+          "text": "一颗巨大的古榕，下边树根部有一个深邃幽暗的洞穴。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "南门兜中央有一株巨大古榕，根繁叶茂，浓荫遮盖树亩，\n将整个街口遮闭严实不漏日光。大榕树下有一小洞，\n深藏根下。",
+      "objects": [],
+      "short": "南门兜",
+      "source": "d/fuzhou/nanmendou.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/fuzhou/beidajie"
+      },
+      "file": "d/fuzhou/pingshan.c",
+      "id": "d/fuzhou/pingshan",
+      "line": 8,
+      "long": "屏山古称越王山，横亘福州城北，山下华林寺，构法考\n究。屏山上俯瞰榕城，历历如画。",
+      "objects": [],
+      "short": "福州屏山",
+      "source": "d/fuzhou/pingshan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/zhongzhou",
+        "south": "d/quanzhou/beimen"
+      },
+      "file": "d/fuzhou/puxian.c",
+      "id": "d/fuzhou/puxian",
+      "line": 6,
+      "long": "你走在莆仙平原上。这里物产丰饶，人烟稠密，望北就\n是福州府城了。往南就进入闽南。",
+      "objects": [],
+      "short": "莆仙平原",
+      "source": "d/fuzhou/puxian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/majiu",
+        "south": "d/fuzhou/dongdajie",
+        "up": "d/fuzhou/rongcheng2"
+      },
+      "file": "d/fuzhou/rongcheng.c",
+      "id": "d/fuzhou/rongcheng",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "楼上雅房，每夜五十两白银。\n"
+        }
+      ],
+      "line": 6,
+      "long": "榕城驿是全省最大的客店，生意非常兴隆。外地游客多\n选择这里落脚，你可以在这里打听到本省的风土人情。店小\n二里里外外忙得团团转，福州的方言你是实在听不顺耳。还\n是上楼睡觉去。墙上挂着一个牌子(paizi)。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "榕城驿",
+      "source": "d/fuzhou/rongcheng.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/fuzhou/rongcheng"
+      },
+      "file": "d/fuzhou/rongcheng2.c",
+      "id": "d/fuzhou/rongcheng2",
+      "line": 7,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张\n小木床，不少客人正和衣而卧，满屋子都是呼呼的打酣声。\n你看到西边有张床是空的，就蹑手蹑脚地走了过去。",
+      "objects": [],
+      "short": "榕城驿二楼",
+      "source": "d/fuzhou/rongcheng2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/nanmendou",
+        "west": "d/fuzhou/xiangyang"
+      },
+      "file": "d/fuzhou/shiqiao.c",
+      "id": "d/fuzhou/shiqiao",
+      "line": 8,
+      "long": "这是城里一条普普通通的石桥。大概总有几百年历史\n了，桥侧生满青苔，桥下有小孩戏水，岸边洗衣的母亲大\n声呵斥着自己的孩子。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/sha",
+          "quantity": 1,
+          "raw": "\"/d/songshan/npc/sha\""
+        }
+      ],
+      "short": "石桥",
+      "source": "d/fuzhou/shiqiao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/fuzhou/gushan",
+        "north": "d/fuzhou/wuxiang",
+        "west": "d/fuzhou/dongmen"
+      },
+      "file": "d/fuzhou/shulin.c",
+      "id": "d/fuzhou/shulin",
+      "line": 6,
+      "long": "你走在福州东门外密林中。林中时时传来虫鸟的啼鸣。\n北边林深处似乎有一小庙。东边一山，其形如鼓。卧在平坦\n平原上。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/fuzhou/shulin.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/chufang",
+        "west": "d/fuzhou/nandajie"
+      },
+      "file": "d/fuzhou/weizhongwei.c",
+      "id": "d/fuzhou/weizhongwei",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "\n佛跳墙(Fotiaoqiang)   ：五两白银\n福建老酒(Jiuping)     ：二两白银\n"
+        }
+      ],
+      "line": 6,
+      "long": "提起“楼外楼”方圆百里无人不知。这里各式闽菜均是\n福州一绝。来游湖的人们都一定会来这里尝尝。整个大堂闹\n哄哄的挤满了各式人等。店小儿跑来跑去，忙着招呼客人。\n墙上挂着价格牌子。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/xiaoer3",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer3\""
+        }
+      ],
+      "short": "味中味",
+      "source": "d/fuzhou/weizhongwei.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/fuzhou/well1",
+        "up": "d/fuzhou/houyuan"
+      },
+      "file": "d/fuzhou/well.c",
+      "id": "d/fuzhou/well",
+      "line": 11,
+      "long": "这是在一口枯井中。光线极暗，什么也看不清。",
+      "objects": [],
+      "short": "井中",
+      "source": "d/fuzhou/well.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/fuzhou/well"
+      },
+      "file": "d/fuzhou/well1.c",
+      "id": "d/fuzhou/well1",
+      "line": 11,
+      "long": "这是在一口枯井的井底。光线极暗，什么也看不清。",
+      "objects": [],
+      "short": "井底",
+      "source": "d/fuzhou/well1.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/fuzhou/xidajie"
+      },
+      "file": "d/fuzhou/wushan.c",
+      "id": "d/fuzhou/wushan",
+      "line": 8,
+      "long": "福州古城三山，以城内乌山、于山和屏山三山恃立之故\n也。乌山上有乌塔。",
+      "objects": [],
+      "short": "福州乌山",
+      "source": "d/fuzhou/wushan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuzhou/shulin"
+      },
+      "file": "d/fuzhou/wuxiang.c",
+      "id": "d/fuzhou/wuxiang",
+      "line": 8,
+      "long": "一个小小庵堂。",
+      "objects": [],
+      "short": "无相庵",
+      "source": "d/fuzhou/wuxiang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/fzroad2",
+        "west": "d/fuzhou/wuyishan2"
+      },
+      "file": "d/fuzhou/wuyishan1.c",
+      "id": "d/fuzhou/wuyishan1",
+      "line": 8,
+      "long": "武夷山方圆两百四十里，九曲溪盘流群山之中，沿溪森列三\n十六峰，碧水丹山，风光旖丽。奇峰云海，山清水秀，号称“三\n三水，六六峰”。",
+      "objects": [],
+      "short": "武夷山",
+      "source": "d/fuzhou/wuyishan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/wuyishan1",
+        "northup": "d/fuzhou/wuyishan6",
+        "south": "d/fuzhou/wuyishan7",
+        "west": "d/fuzhou/wuyishan5"
+      },
+      "file": "d/fuzhou/wuyishan2.c",
+      "id": "d/fuzhou/wuyishan2",
+      "line": 8,
+      "long": "九曲溪依山而流，九曲九折，穿梭丹岩之中，水色碧透，掬\n手可饮，“曲曲山回转，峰峰水抱流”，山光水色，融为一体。\n沿岸大王峰巍峨，玉女峰俏立，备极景致。",
+      "objects": [],
+      "short": "九曲溪",
+      "source": "d/fuzhou/wuyishan2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/fuzhou/wuyishan5"
+      },
+      "file": "d/fuzhou/wuyishan3.c",
+      "id": "d/fuzhou/wuyishan3",
+      "line": 8,
+      "long": "天游峰为武夷第一胜地，山势陡峭，石阶因山而凿，极为险\n峻，山峰巍然屹立，登顶远眺，武夷山全景尽收眼底。只见大王\n玉女遥遥相望，默默伤情。",
+      "objects": [],
+      "short": "天游峰",
+      "source": "d/fuzhou/wuyishan3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/fuzhou/wuyishan5"
+      },
+      "file": "d/fuzhou/wuyishan4.c",
+      "id": "d/fuzhou/wuyishan4",
+      "line": 8,
+      "long": "天心岩为武夷名胜，岩下永乐寺为天下著名禅林。山腰“大\n红袍”岩茶为天下极品，驰名海内外。",
+      "objects": [],
+      "short": "天心岩",
+      "source": "d/fuzhou/wuyishan4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/wuyishan2",
+        "northup": "d/fuzhou/wuyishan3",
+        "northwest": "d/fuzhou/wuyishan4"
+      },
+      "file": "d/fuzhou/wuyishan5.c",
+      "id": "d/fuzhou/wuyishan5",
+      "line": 8,
+      "long": "盈盈一水，折为九曲。两岸树绿竹翠，奇峰突兀，真是“溪\n流九曲泻云液，山光倒浸清涟漪”。",
+      "objects": [],
+      "short": "九曲溪",
+      "source": "d/fuzhou/wuyishan5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/fuzhou/wuyishan2"
+      },
+      "file": "d/fuzhou/wuyishan6.c",
+      "id": "d/fuzhou/wuyishan6",
+      "line": 8,
+      "long": "大王峰又称纱帽峰，山形如宦者纱帽，独具王仪而得名。四\n周悬崖壁立，上丰下敛，气势雄浑。远远望去，宛若擎天巨柱，\n与玉女遥遥相望。石壁上刻有“居高思危”四字。",
+      "objects": [],
+      "short": "大王峰",
+      "source": "d/fuzhou/wuyishan6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/wuyishan2"
+      },
+      "file": "d/fuzhou/wuyishan7.c",
+      "id": "d/fuzhou/wuyishan7",
+      "line": 8,
+      "long": "玉女峰亭亭如少女玉立，突兀挺拔。峰顶花卉参簇，恰似山\n花插鬓。岩壁秀润光滑，宛如玉肌清凉。俏立溪畔，凛然不可侵\n犯，无路攀登。“插花临水一奇峰，玉骨冰肌处女容”即其写照。\n峰下浴香潭，为玉女沐浴处。峰东圆石如镜，是为梳妆台。",
+      "objects": [],
+      "short": "玉女峰",
+      "source": "d/fuzhou/wuyishan7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/shiqiao",
+        "north": "d/fuzhou/laozhai",
+        "west": "d/fuzhou/zahuopu"
+      },
+      "file": "d/fuzhou/xiangyang.c",
+      "id": "d/fuzhou/xiangyang",
+      "line": 8,
+      "long": "这里是福州城西向阳巷。北面有一所破败的宅子。西\n面有一家杂货铺，专卖女人家用的东西，男人不可以进去。",
+      "objects": [],
+      "short": "向阳巷",
+      "source": "d/fuzhou/xiangyang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/fuzhou/nanmendou"
+      },
+      "file": "d/fuzhou/xiaochang.c",
+      "id": "d/fuzhou/xiaochang",
+      "line": 7,
+      "long": "福州校场为福建水师校场。场中点将楼上高挂“施”字\n黑锈金边帅旗，刀枪耀日生辉。水师提督施琅施大人亲率十\n万雄兵，隔海相望，壮心不已。",
+      "objects": [],
+      "short": "校场",
+      "source": "d/fuzhou/xiaochang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/ximendajie"
+      },
+      "file": "d/fuzhou/xichansi.c",
+      "id": "d/fuzhou/xichansi",
+      "line": 8,
+      "long": "西禅寺始建于梁朝，寺中玉佛楼玉佛为整玉雕就，宝相\n庄严，从来香火不绝。香客往来，但有所求，多得灵验。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/guest\""
+        }
+      ],
+      "short": "西禅寺",
+      "source": "d/fuzhou/xichansi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/dongjiekou",
+        "north": "d/fuzhou/biaoju",
+        "southup": "d/fuzhou/wushan",
+        "west": "d/fuzhou/ximendajie"
+      },
+      "file": "d/fuzhou/xidajie.c",
+      "id": "d/fuzhou/xidajie",
+      "line": 8,
+      "long": "大街北面，一座结构宏伟的建筑前，左右石坛上各插着\n一根两丈多高的旗杆，杆上青旗飘扬。右首旗子用金线绣着\n一头张牙舞爪的狮子，旗风招展，奕奕如生。雄狮上头有一\n对黑丝线绣的蝙蝠展翅飞翔。左首旗子上写着“福威镖局”\n四个黑字，银钩铁划，刚劲非凡。",
+      "objects": [],
+      "short": "西大街",
+      "source": "d/fuzhou/xidajie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuzhou/ximendajie"
+      },
+      "file": "d/fuzhou/xihu.c",
+      "id": "d/fuzhou/xihu",
+      "line": 8,
+      "long": "福州西湖原为灌溉疏浚之利而掘，汇一郭之水以为滋农\n时。而今，春水环绿岛，长柳戏游鱼，已有十分景致。",
+      "objects": [],
+      "short": "西湖",
+      "source": "d/fuzhou/xihu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/ximendajie",
+        "west": "d/fuzhou/fzroad11"
+      },
+      "file": "d/fuzhou/ximen.c",
+      "id": "d/fuzhou/ximen",
+      "line": 6,
+      "long": "这里是福州西门。出此门向西可达中原。",
+      "objects": [],
+      "short": "福州西门",
+      "source": "d/fuzhou/ximen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/xidajie",
+        "north": "d/fuzhou/xihu",
+        "south": "d/fuzhou/xichansi",
+        "west": "d/fuzhou/ximen"
+      },
+      "file": "d/fuzhou/ximendajie.c",
+      "id": "d/fuzhou/ximendajie",
+      "line": 8,
+      "long": "青石板路笔直地伸展出去，直通西门。街北望去，一片\n的潋滟水色，街南却是一片丛林，佛号钟呤，悠远传音。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/cui",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cui\""
+        }
+      ],
+      "short": "西门大街",
+      "source": "d/fuzhou/ximendajie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/nandajie"
+      },
+      "file": "d/fuzhou/yamen.c",
+      "id": "d/fuzhou/yamen",
+      "line": 8,
+      "long": "这里是衙门大门，两扇朱木大门紧紧关闭着。“肃静”\n“回避”的牌子分放两头石狮子的旁边。前面有一个大鼓，\n几名戈什哈站在门前。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/geshiha",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/geshiha\""
+        }
+      ],
+      "short": "提督衙门",
+      "source": "d/fuzhou/yamen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/fuzhou/fzroad3",
+        "southeast": "d/fuzhou/fzroad8",
+        "southwest": "d/fuzhou/fzroad4"
+      },
+      "file": "d/fuzhou/yanping.c",
+      "id": "d/fuzhou/yanping",
+      "line": 6,
+      "long": "延平府廛市繁华，占溪山之雄，当水陆之会，向为入闽之咽\n喉。周遭山势壁立，深湍饶郭，易守难攻，为省城屏障，故关防\n严密不轻怠。隆武天子以国姓爷食栗此方，赐封延平郡王。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/wujiang\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "延平府",
+      "source": "d/fuzhou/yanping.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuzhou/gushan"
+      },
+      "file": "d/fuzhou/yongquan.c",
+      "id": "d/fuzhou/yongquan",
+      "line": 6,
+      "long": "涌泉寺为闽中第一丛林。构筑宏伟，气势磅礴，工艺精\n巧，冠绝一时。寺东胜境灵源深处，悬崖峭壁，峥嵘奇巧，\n古树参天，宁静幽雅，其中千载碑林，多朱熹、蔡襄遗墨。\n寺北绝顶峰，远望东海烟波，近瞰闽江流带，福州平原一派\n田园风光尽收眼底。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/seng",
+          "quantity": 1,
+          "raw": "\"/d/hangzhou/npc/seng\""
+        }
+      ],
+      "short": "涌泉寺",
+      "source": "d/fuzhou/yongquan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/fuzhou/dongdajie"
+      },
+      "file": "d/fuzhou/yushan.c",
+      "id": "d/fuzhou/yushan",
+      "line": 8,
+      "long": "于山因战国时于越族在此居住而得名。相传闽越王无诸\n曾于九月九日大宴于此，又称“九日山”，于山之麓的白塔，\n又称定光塔，系唐王审知为了向死去的父母报恩而建。登上\n白塔榕城历历如画。",
+      "objects": [],
+      "short": "福州于山",
+      "source": "d/fuzhou/yushan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuzhou/xiangyang"
+      },
+      "file": "d/fuzhou/zahuopu.c",
+      "id": "d/fuzhou/zahuopu",
+      "line": 8,
+      "long": "这里是一家专卖女人用的东西的小铺子。",
+      "objects": [
+        {
+          "path": "d/fuzhou/npc/chen",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chen\""
+        }
+      ],
+      "short": "杂货铺",
+      "source": "d/fuzhou/zahuopu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuzhou/nanmen",
+        "south": "d/fuzhou/puxian"
+      },
+      "file": "d/fuzhou/zhongzhou.c",
+      "id": "d/fuzhou/zhongzhou",
+      "line": 7,
+      "long": "中洲桥横越闽江，桥面平整，桥下水花喧闹。中洲为一\n小岛，尽是水上人家。",
+      "objects": [],
+      "short": "中洲桥",
+      "source": "d/fuzhou/zhongzhou.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/fuzhou/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 126,
+    "exits_dynamic": 0,
+    "exits_resolved": 126,
+    "exits_static": 126,
+    "exits_unresolved": 0,
+    "object_ref_entries": 37,
+    "rooms": 65,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 31,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

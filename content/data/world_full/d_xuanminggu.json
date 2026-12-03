@@ -1,0 +1,321 @@
+{
+  "area": "d/xuanminggu",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/xuanminggu/jingji/east",
+        "north": "d/xuanminggu/jingji/north",
+        "south": "d/xuanminggu/jingji/south",
+        "west": "d/xuanminggu/jingji/west"
+      },
+      "file": "d/xuanminggu/jingji/center.c",
+      "id": "d/xuanminggu/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/xuanminggu/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xuanminggu/jingji/north",
+        "southwest": "d/xuanminggu/jingji/south",
+        "west": "d/xuanminggu/jingji/center"
+      },
+      "file": "d/xuanminggu/jingji/east.c",
+      "id": "d/xuanminggu/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/xuanminggu/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xuanminggu/xiaolu1"
+      },
+      "file": "d/xuanminggu/jingji/enter.c",
+      "id": "d/xuanminggu/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/xuanminggu/xiaolu1（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/xuanminggu/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xuanminggu/jingji/center",
+        "southeast": "d/xuanminggu/jingji/east",
+        "southwest": "d/xuanminggu/jingji/west"
+      },
+      "file": "d/xuanminggu/jingji/north.c",
+      "id": "d/xuanminggu/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/xuanminggu/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xuanminggu/jingji/center",
+        "northeast": "d/xuanminggu/jingji/east",
+        "northwest": "d/xuanminggu/jingji/west"
+      },
+      "file": "d/xuanminggu/jingji/south.c",
+      "id": "d/xuanminggu/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/xuanminggu/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuanminggu/jingji/center",
+        "northeast": "d/xuanminggu/jingji/north",
+        "southeast": "d/xuanminggu/jingji/south"
+      },
+      "file": "d/xuanminggu/jingji/west.c",
+      "id": "d/xuanminggu/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/xuanminggu/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuanminggu/xiaolu1",
+        "northwest": "d/xuanminggu/shanlu1"
+      },
+      "file": "d/xuanminggu/shanjiao.c",
+      "id": "d/xuanminggu/shanjiao",
+      "line": 5,
+      "long": "这是玄冥峰山脚，再往前走就是玄冥谷了。四周树木葱绿，绿草深\n长。山鸡野兔肆意奔跑。",
+      "objects": [],
+      "short": "玄冥峰山脚",
+      "source": "d/xuanminggu/shanjiao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xuanminggu/xiaolu2",
+        "southeast": "d/xuanminggu/shanjiao"
+      },
+      "file": "d/xuanminggu/shanlu1.c",
+      "id": "d/xuanminggu/shanlu1",
+      "line": 5,
+      "long": "这是玄冥峰的山路，四周树木高耸，走兽成群。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuanminggu/shanlu1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xuanminggu/shanlu3",
+        "southeast": "d/xuanminggu/zulin1"
+      },
+      "file": "d/xuanminggu/shanlu2.c",
+      "id": "d/xuanminggu/shanlu2",
+      "line": 5,
+      "long": "这是玄冥峰的山路，四周树木高耸，走兽成群。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuanminggu/shanlu2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xuanminggu/xuanminggu",
+        "southdown": "d/xuanminggu/shanlu2"
+      },
+      "file": "d/xuanminggu/shanlu3.c",
+      "id": "d/xuanminggu/shanlu3",
+      "line": 5,
+      "long": "这是玄冥峰的山路，四周树木高耸，走兽成群。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuanminggu/shanlu3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xuanminggu/xuanmingfeng",
+        "southeast": "d/xuanminggu/xuanminggu"
+      },
+      "file": "d/xuanminggu/shanlu4.c",
+      "id": "d/xuanminggu/shanlu4",
+      "line": 5,
+      "long": "这是玄冥峰的山路，四周树木高耸，走兽成群。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuanminggu/shanlu4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuanminggu/jingji/enter",
+        "westup": "d/xuanminggu/shanjiao"
+      },
+      "file": "d/xuanminggu/xiaolu1.c",
+      "id": "d/xuanminggu/xiaolu1",
+      "line": 5,
+      "long": "这是陡坡上的一条杂草丛生的羊肠小路，看起来平时没什\n么人迹，路边开着不知名野花，两边松树依然高大挺拔。阳光\n透下来照的你身上是斑斑驳驳的影子。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/xuanminggu/xiaolu1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/xuanminggu/shanlu1",
+        "westup": "d/xuanminggu/xiaolu3"
+      },
+      "file": "d/xuanminggu/xiaolu2.c",
+      "id": "d/xuanminggu/xiaolu2",
+      "line": 5,
+      "long": "这是陡坡上的一条杂草丛生的羊肠小路，看起来平时没什\n么人迹，路边开着不知名野花，两边松树依然高大挺拔。阳光\n透下来照的你身上是斑斑驳驳的影子。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/xuanminggu/xiaolu2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuanminggu/xiaolu2",
+        "westup": "d/xuanminggu/zulin1"
+      },
+      "file": "d/xuanminggu/xiaolu3.c",
+      "id": "d/xuanminggu/xiaolu3",
+      "line": 5,
+      "long": "这是陡坡上的一条杂草丛生的羊肠小路，看起来平时没什\n么人迹，路边开着不知名野花，两边松树依然高大挺拔。阳光\n透下来照的你身上是斑斑驳驳的影子。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/xuanminggu/xiaolu3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/xuanminggu/xuanminggu"
+      },
+      "file": "d/xuanminggu/xiaowu.c",
+      "id": "d/xuanminggu/xiaowu",
+      "line": 8,
+      "long": "这里是玄冥谷中的一间茅草屋，供平时休息之用。此处虽\n然简陋了点，但也还算景色宜人，比之豪华的卧房更有一分清\n新脱俗的感觉。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/xuanminggu/xiaowu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/xuanminggu/shanlu4"
+      },
+      "file": "d/xuanminggu/xuanmingfeng.c",
+      "id": "d/xuanminggu/xuanmingfeng",
+      "line": 5,
+      "long": "这里便是玄冥峰了，只见四周白雪覆盖，远处群山却是葱\n绿一片。举目四望，但见不远处玄冥谷中炊烟了了，偶有猴子\n松鼠之类小生灵忽而跃出，而后又隐没与群山之间。",
+      "objects": [
+        {
+          "path": "kungfu/class/xuanming/bai",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/xuanming/bai\""
+        }
+      ],
+      "short": "玄冥峰",
+      "source": "d/xuanminggu/xuanmingfeng.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/xuanminggu/xiaowu",
+        "northwest": "d/xuanminggu/shanlu4",
+        "southup": "d/xuanminggu/shanlu3"
+      },
+      "file": "d/xuanminggu/xuanminggu.c",
+      "id": "d/xuanminggu/xuanminggu",
+      "item_desc": [
+        {
+          "label": "茅草屋",
+          "text": "\u001b[2;37;0m\u001b[33m一间简陋的茅草屋，可以在里面休息练功。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 6,
+      "long": "这是玄冥谷了，但见四周群峰围绕，山石掩映，前方不远\n处有几间小屋(room)，偶有山鹿追逐嬉戏，飞鸟齐鸣，犹如置\n身于世外桃源一般。远远望见玄冥峰上白雪一片，云雾缭绕于\n四周，令人心旷神怡。",
+      "objects": [
+        {
+          "path": "kungfu/class/xuanming/lu",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/xuanming/lu\""
+        }
+      ],
+      "short": "玄冥谷",
+      "source": "d/xuanminggu/xuanminggu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuanminggu/xiaolu3",
+        "northwest": "d/xuanminggu/shanlu2",
+        "westup": "d/xuanminggu/zulin2"
+      },
+      "file": "d/xuanminggu/zulin1.c",
+      "id": "d/xuanminggu/zulin1",
+      "line": 5,
+      "long": "这是玄冥峰山腰的一片翠竹林，四处青翠掩映，鸟语花香。",
+      "objects": [],
+      "short": "翠竹林",
+      "source": "d/xuanminggu/zulin1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuanminggu/zulin1"
+      },
+      "file": "d/xuanminggu/zulin2.c",
+      "id": "d/xuanminggu/zulin2",
+      "line": 5,
+      "long": "这是玄冥峰山腰的一片翠竹林，四处青翠掩映，鸟语花香。\n此处比之竹林入口处景色更佳，竹子的幽香气息扑鼻而来。实在\n是练武静思之宝地。",
+      "objects": [
+        {
+          "path": "kungfu/class/xuanming/he",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/xuanming/he\""
+        }
+      ],
+      "short": "翠竹林",
+      "source": "d/xuanminggu/zulin2.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/xuanminggu/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 42,
+    "exits_dynamic": 0,
+    "exits_resolved": 42,
+    "exits_static": 42,
+    "exits_unresolved": 0,
+    "object_ref_entries": 3,
+    "rooms": 19,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 3,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

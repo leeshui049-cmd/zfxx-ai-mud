@@ -1,0 +1,40 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_trailing_br_paizi",
+  "description": "look 【牌子】：原服 007 无尾分隔符，已去掉多余尾 $br#。",
+  "gap_id": "text/trailing-br-paizi",
+  "gap_kind": "text",
+  "oracle_steps": [
+    6
+  ],
+  "oracle_categories": [
+    "文案差异"
+  ],
+  "account": {
+    "id_prefix": "reg_paizi",
+    "password": "pass123",
+    "email": "reg_paizi@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "move_north",
+      "send": "north",
+      "timeout": 2.0
+    },
+    {
+      "name": "move_east",
+      "send": "east",
+      "timeout": 2.0
+    },
+    {
+      "name": "look_paizi",
+      "send": "look 【牌子】",
+      "timeout": 2.5
+    }
+  ]
+}

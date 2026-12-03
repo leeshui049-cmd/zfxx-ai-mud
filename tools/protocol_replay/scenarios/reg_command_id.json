@@ -1,0 +1,33 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_command_id",
+  "description": "id：原服无参列背包，空背包回「你身上没有任何东西。」，已按 id.c 修复。",
+  "gap_id": "command-gap/id",
+  "gap_kind": "command_gap",
+  "oracle_steps": [
+    11,
+    21,
+    33,
+    44
+  ],
+  "oracle_categories": [
+    "文案差异"
+  ],
+  "account": {
+    "id_prefix": "reg_id",
+    "password": "pass123",
+    "email": "reg_id@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "id",
+      "send": "id",
+      "timeout": 1.5
+    }
+  ]
+}

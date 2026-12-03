@@ -1,0 +1,59 @@
+{
+  "name": "login_create",
+  "description": "握手 → 版本门 → 登录 → 建角 → 首屏关键帧顺序；18B telnet 协商、0008/0007 机器码、006/021/002/003/004/100 全部逐段断言。",
+  "version_line": "客户端任意一行",
+  "account": {
+    "id": "hcli_login",
+    "password": "pass123",
+    "version_key": "byz0rmpISExtQ",
+    "email": "hcli_login@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "糖果"
+  },
+  "handshake": {
+    "greeting": {
+      "timeout": 1.5,
+      "raw_prefix_hex": "fffd18fffd1ffffd27fffb56fffb46fffb2a",
+      "contains": ["ver1.0:"],
+      "not_contains": ["版本验证成功"]
+    },
+    "version_gate": {
+      "timeout": 1.5,
+      "contains": ["版本验证成功"]
+    },
+    "login": {
+      "timeout": 1.5,
+      "channels": [0],
+      "contains": ["0008"],
+      "not_contains": ["0007"]
+    },
+    "create_immediate": {
+      "timeout": 1.5,
+      "channels": [0],
+      "contains": ["0007"],
+      "not_contains": ["0008"]
+    },
+    "create_world": {
+      "timeout": 4.0,
+      "channels": [2, 3, 4, 6, 21, 100],
+      "sequence": [6, 21, 2, 4, 3, 100],
+      "contains": ["中央广场", "糖果"],
+      "not_contains": ["0008"]
+    }
+  },
+  "steps": [
+    {
+      "name": "look-after-world",
+      "send": "look",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [2, 3, 4],
+        "contains": ["中央广场"]
+      }
+    }
+  ]
+}

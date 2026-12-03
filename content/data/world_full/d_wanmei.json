@@ -1,0 +1,748 @@
+{
+  "area": "d/wanmei",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/wanmei/playground",
+        "north": "d/wanmei/kitchen",
+        "south": "d/wanmei/bathroom",
+        "west": "d/wanmei/center"
+      },
+      "file": "d/wanmei/backyard.c",
+      "id": "d/wanmei/backyard",
+      "item_desc": [
+        {
+          "label": "切口儿",
+          "text": "\n这切口儿一看就是高手所削．．．\n"
+        },
+        {
+          "label": "青穗剑",
+          "text": "\n这青穗剑已经锈死在木桩里，再也拔不出了．．\n"
+        }
+      ],
+      "line": 7,
+      "long": "松软的黄土铺满后院，显然是用来练习武功的。院中零星地立着几根\n一尺粗细的木桩，其中一根被斜削为两截，切口儿古怪。又一根被一剑洞\n穿，一柄青穗剑尚未拔出。",
+      "objects": [],
+      "short": "山庄后院",
+      "source": "d/wanmei/backyard.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanmei/backyard"
+      },
+      "file": "d/wanmei/bathroom.c",
+      "id": "d/wanmei/bathroom",
+      "line": 7,
+      "long": "茅厕通风良好，干净清爽。几个带盖的白玉小马桶整齐地排列在墙边。\n每个马桶上还有一个挂钩，好象是可以挂在扁担上的。墙上挂着一个马鬃\n木刷还正在滴着水。",
+      "objects": [
+        {
+          "path": "d/wanmei/obj/matong",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/matong\""
+        },
+        {
+          "path": "d/wanmei/obj/brush",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/brush\""
+        }
+      ],
+      "short": "小茅厕",
+      "source": "d/wanmei/bathroom.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/backyard",
+        "west": "d/wanmei/yard"
+      },
+      "file": "d/wanmei/center.c",
+      "id": "d/wanmei/center",
+      "line": 7,
+      "long": "此阁甚大，且由少而珍贵的白梅木精雕细琢而成。白梅木纹理清晰，木质\n洁白并坚硬如大理石，且散发出一股淡淡的清香，经年不衰。厅中四凳一桌，\n亦白梅木打造。整个伟阁白晰高雅，再以木纹加以点缀，别具一格。",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/master",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/master\""
+        }
+      ],
+      "short": "白梅阁",
+      "source": "d/wanmei/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/wanmei/centercave.c",
+      "id": "d/wanmei/centercave",
+      "item_desc": [
+        {
+          "label": "寒冰",
+          "text": "\n除非把寒冰化开（ｐｏｕｒ），根本没办法进入山腹中。\n"
+        }
+      ],
+      "line": 8,
+      "long": "洞口很小，须低头侧身方可进入。刚一进入就听到了里面隐约的滴水声，抬头\n望去，水是从洞壁渗出来的。再侧耳聆听，洞壁之后竟然有依稀的“隆隆”声，仿\n佛是一股暗流在冲击着洞壁。洞壁上还是寒冰密布！",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/wanmei/obj/blackthorn",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/blackthorn\""
+        },
+        {
+          "path": "d/wanmei/obj/silk_cloth",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/silk_cloth\""
+        }
+      ],
+      "short": "中间小洞",
+      "source": "d/wanmei/centercave.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wanmei/yard"
+      },
+      "file": "d/wanmei/cleft.c",
+      "id": "d/wanmei/cleft",
+      "item_desc": [
+        {
+          "label": "梅树",
+          "text": "\n你似乎可以砍（ｃｈｏｐ）几根下来。\n                        \n"
+        }
+      ],
+      "line": 7,
+      "long": "院中种满了梅树幼苗。每棵都在茁壮成长，显然有人精心照顾。梅苗\n之间还有人工开垦的小河沟，半尺深的渠水绕树而淌，灌溉着每一棵幼苗。\n土壤黑而酥松，显然是饱含营养的肥土。",
+      "objects": [],
+      "short": "左偏院",
+      "source": "d/wanmei/cleft.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanmei/yard"
+      },
+      "file": "d/wanmei/cright.c",
+      "id": "d/wanmei/cright",
+      "line": 7,
+      "long": "这是一个可爱的小草坪，草坪上有一圆石桌，桌边有石凳。桌面是精致\n大理石，石上刻着一个棋盘。盘上还放着一局未完的残棋。桌上还有两杯残\n酒，尚有余温。",
+      "objects": [
+        {
+          "path": "d/wanmei/obj/book1",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/book1\""
+        }
+      ],
+      "short": "右偏院",
+      "source": "d/wanmei/cright.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/road2"
+      },
+      "file": "d/wanmei/entrance_road.c",
+      "id": "d/wanmei/entrance_road",
+      "item_desc": [
+        {
+          "label": "无名小花",
+          "text": "路边的野花好美呀．．．采（ｐｉｃｋ）一朵吧！\n"
+        },
+        {
+          "label": "小花",
+          "text": "路边的野花好美呀．．．采（ｐｉｃｋ）一朵吧！\n"
+        }
+      ],
+      "line": 8,
+      "long": "一条踏出的小路盘旋曲折。路边的梅树下一朵朵无名小花份外妖窈。\n花有兰有紫，有些还有浇灌过的痕迹。繁密的梅枝间透下点点日光，\n枝条摇摆，忽明忽暗。",
+      "objects": [],
+      "short": "梅林小路",
+      "source": "d/wanmei/entrance_road.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/meidang",
+        "north": "d/wanmei/woodroom",
+        "northeast": "d/wanmei/left",
+        "south": "d/wanmei/woodhouse",
+        "southeast": "d/wanmei/right",
+        "west": "d/wanmei/gate"
+      },
+      "file": "d/wanmei/frontyard.c",
+      "id": "d/wanmei/frontyard",
+      "item_desc": [
+        {
+          "label": "蔬菜",
+          "text": "好青好绿的蔬菜呀！你如果不怕人骂，拔（ｐｕｌｌ）一棵吧！\n"
+        },
+        {
+          "label": "木柴",
+          "text": "快干了的木材，拿（ｐｉｃｋ）几根儿？\n"
+        },
+        {
+          "label": "小井",
+          "text": "小井很滑，但你可以试着爬（ｃｌｉｍｂ）下去。\n"
+        }
+      ],
+      "line": 8,
+      "long": "十丈方园的院子两侧种着几排翠绿的蔬菜。院角有一口小井。\n井口有一木桶，桶上系着麻绳，显然是用来汲水的。院子另一边\n堆着的几捆刚砍下来的木柴正在太阳下慢慢晒干。",
+      "objects": [],
+      "short": "山庄前院",
+      "source": "d/wanmei/frontyard.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/frontyard",
+        "south": "d/wanmei/jingji/enter",
+        "west": "d/wanmei/village"
+      },
+      "file": "d/wanmei/gate.c",
+      "id": "d/wanmei/gate",
+      "line": 8,
+      "long": "一扇用干枯的梅枝扎结的庄门虚掩着。门上扎着一个紫铜风铃。\n门随风开合，风铃发出断断续续的叮咚之声。门上隶书一行：\n                无剑为上",
+      "objects": [],
+      "short": "风铃梅枝门",
+      "source": "d/wanmei/gate.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/jingji/east",
+        "north": "d/wanmei/jingji/north",
+        "south": "d/wanmei/jingji/south",
+        "west": "d/wanmei/jingji/west"
+      },
+      "file": "d/wanmei/jingji/center.c",
+      "id": "d/wanmei/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/wanmei/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wanmei/jingji/north",
+        "southwest": "d/wanmei/jingji/south",
+        "west": "d/wanmei/jingji/center"
+      },
+      "file": "d/wanmei/jingji/east.c",
+      "id": "d/wanmei/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/wanmei/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanmei/gate"
+      },
+      "file": "d/wanmei/jingji/enter.c",
+      "id": "d/wanmei/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 north 经静态展开解析为 d/wanmei/gate（原文 '\"north\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/wanmei/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wanmei/jingji/center",
+        "southeast": "d/wanmei/jingji/east",
+        "southwest": "d/wanmei/jingji/west"
+      },
+      "file": "d/wanmei/jingji/north.c",
+      "id": "d/wanmei/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/wanmei/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanmei/jingji/center",
+        "northeast": "d/wanmei/jingji/east",
+        "northwest": "d/wanmei/jingji/west"
+      },
+      "file": "d/wanmei/jingji/south.c",
+      "id": "d/wanmei/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/wanmei/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/jingji/center",
+        "northeast": "d/wanmei/jingji/north",
+        "southeast": "d/wanmei/jingji/south"
+      },
+      "file": "d/wanmei/jingji/west.c",
+      "id": "d/wanmei/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/wanmei/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/lake",
+        "south": "d/wanmei/upriver"
+      },
+      "file": "d/wanmei/jungle.c",
+      "id": "d/wanmei/jungle",
+      "line": 7,
+      "long": "这里的灌木低而杂乱且生有倒刺儿。山风吹来，阴冷而又腥臭，使人不寒\n而颤，不再带有后山坡草坪的清香。再往前走则是峭壁如削的万丈悬崖，令人\n望而生畏，止步不前。",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/bihu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bihu\""
+        }
+      ],
+      "short": "灌木丛",
+      "source": "d/wanmei/jungle.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wanmei/backyard"
+      },
+      "file": "d/wanmei/kitchen.c",
+      "id": "d/wanmei/kitchen",
+      "line": 8,
+      "long": "一盏昏暗的油灯在陈旧的灶台上发出幽弱的光。灶下还有几根半焦的\n干柴，缓缓地燃烧着。灶上锅内的山参野鸡汤发出诱人的香味，丝丝白气\n从锅内的缝中飘出，令人垂涎欲滴。",
+      "objects": [],
+      "short": "后厨房",
+      "source": "d/wanmei/kitchen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/waterfall",
+        "west": "d/wanmei/jungle"
+      },
+      "file": "d/wanmei/lake.c",
+      "id": "d/wanmei/lake",
+      "line": 7,
+      "long": "湖水清澈见底，暗绿色的水草随波摇摆。尾尾小鱼缓缓游动，穿梭在水草\n之间。一席瀑布泻入湖中，发出隆隆之声，回荡于群山，震耳欲聋。小湖又延\n伸出来，形成一条小溪，流向山下。",
+      "objects": [],
+      "short": "山中巨湖",
+      "source": "d/wanmei/lake.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/wanmei/yard",
+        "southwest": "d/wanmei/frontyard"
+      },
+      "file": "d/wanmei/left.c",
+      "id": "d/wanmei/left",
+      "line": 7,
+      "long": "一边的墙上布满了蔓藤，点缀着小花，密而不高。刚好使阳光\n透过窗口射入枯梅堂。地下铺的是上好的红砖，被砖缝里一丝丝青\n苔衬托着分外好看。",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/cat",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cat\""
+        },
+        {
+          "path": "d/wanmei/npc/ass",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/ass\""
+        }
+      ],
+      "short": "左弄堂",
+      "source": "d/wanmei/left.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/wanmei/leftcave.c",
+      "id": "d/wanmei/leftcave",
+      "item_desc": [
+        {
+          "label": "寒冰",
+          "text": "\n除非把寒冰化开（ｐｏｕｒ），根本没办法进入山腹中。\n"
+        }
+      ],
+      "line": 8,
+      "long": "钻进洞中抬头望去，黑暗中依稀看到山洞顶部凹凸不平，上面有许多草藤交\n织成的巢穴，也不知是如何固定在上面的，刚好有一只小鸟从穴中飞出，沿洞壁\n盘旋一周，鸣叫着又钻了回去。到处都是寒冰！",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/wanmei/obj/icy_boot",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/icy_boot\""
+        },
+        {
+          "path": "d/wanmei/obj/icy_cloth",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/icy_cloth\""
+        },
+        {
+          "path": "d/wanmei/obj/icy_girth",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/icy_girth\""
+        },
+        {
+          "path": "d/wanmei/obj/icy_ribbon",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/icy_ribbon\""
+        }
+      ],
+      "short": "左边小洞",
+      "source": "d/wanmei/leftcave.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wanmei/playground"
+      },
+      "file": "d/wanmei/lowriver.c",
+      "id": "d/wanmei/lowriver",
+      "line": 7,
+      "long": "这里的河床极窄，水流湍急。无风但河浪汹涌，走在河边，稍有不慎就会\n被河浪卷走。只有武功极高之人才敢涉足。\n......水流越来越急，几乎已经立不住足了......",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/cor",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/cor\""
+        }
+      ],
+      "short": "小河流下游",
+      "source": "d/wanmei/lowriver.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/yard",
+        "west": "d/wanmei/frontyard"
+      },
+      "file": "d/wanmei/meidang.c",
+      "id": "d/wanmei/meidang",
+      "line": 8,
+      "long": "堂中洁净如洗，檀香飘渺。此堂虽以枯梅命名，却实为上好\n檀香木打造。房顶很高，上挂八盏油灯，灯芯闪烁散发出袅袅白\n烟。阳光映射白烟，留下条条光痕。",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/oldman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/oldman\""
+        }
+      ],
+      "short": "枯梅堂",
+      "source": "d/wanmei/meidang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wanmei/waterfall"
+      },
+      "file": "d/wanmei/outcave.c",
+      "id": "d/wanmei/outcave",
+      "item_desc": [
+        {
+          "label": "寒冰",
+          "text": "除非把寒冰化开（ｐｏｕｒ），根本没办法进入山腹中。\n"
+        }
+      ],
+      "line": 8,
+      "long": "飞流的水珠不时地溅入山洞，地下布满冰碴，又硌又扎。山洞内很暗，但\n隐约还可看出里面空间很大，慢慢往前走去，发现前面有几个矮小的洞分别通\n向更深的山腹中。但是由于洞内极冷，洞口都被寒冰盖住了。",
+      "objects": [
+        {
+          "path": "obj/money/thousand-cash",
+          "quantity": 1,
+          "raw": "\"/obj/money/thousand-cash\""
+        }
+      ],
+      "short": "瀑后山洞",
+      "source": "d/wanmei/outcave.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wanmei/backyard"
+      },
+      "file": "d/wanmei/playground.c",
+      "id": "d/wanmei/playground",
+      "line": 7,
+      "long": "这里是万梅山庄的后山坡。除了漫山遍野的梅树之外就是一望无垠的\n绿草坪，被各色各样的野花儿点缀着，充满无限生机。一条小河横穿而过，\n河里的小鱼不时欢快地跃出水面。",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/child",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/child\""
+        },
+        {
+          "path": "d/wanmei/obj/river",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/river\""
+        }
+      ],
+      "short": "后山坡",
+      "source": "d/wanmei/playground.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wanmei/yard",
+        "northwest": "d/wanmei/frontyard"
+      },
+      "file": "d/wanmei/right.c",
+      "id": "d/wanmei/right",
+      "line": 7,
+      "long": "透过枯梅堂挂着竹帘的偏窗，依稀可以看到堂内的景象。堂内\n的白烟从竹帘的缝隙流出，随即被微微山风吹散，整个正堂沉浸在\n烟雾飘渺之中。",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/cat",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cat\""
+        },
+        {
+          "path": "d/wanmei/npc/ass",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/ass\""
+        }
+      ],
+      "short": "右弄堂",
+      "source": "d/wanmei/right.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/wanmei/rightcave.c",
+      "id": "d/wanmei/rightcave",
+      "item_desc": [
+        {
+          "label": "寒冰",
+          "text": "\n除非把寒冰化开（ｐｏｕｒ），根本没办法进入山腹中。\n"
+        }
+      ],
+      "line": 8,
+      "long": "这间小洞的空间却很大，好象也因此明亮一些。仔细看时，里面长满了大大\n小小，高高低低的石笋，有一些显然是从上面吊下来的。石笋发出的幽幽的光使\n这里显得格外阴森恐怖。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/wanmei/npc/luxiaofeng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/luxiaofeng\""
+        }
+      ],
+      "short": "右边小洞",
+      "source": "d/wanmei/rightcave.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wanmei/playground"
+      },
+      "file": "d/wanmei/river.c",
+      "id": "d/wanmei/river",
+      "line": 7,
+      "long": "这里是小河流的中央，河流虽浅但水流湍急。水面波涛起伏与日光辉映，\n发出鱼鳞般的光芒。几条小鱼偶尔跃出又复落水中，圈圈水波打破了宁静和\n谐的溪面。",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/snake",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/snake\""
+        }
+      ],
+      "short": "小河流",
+      "source": "d/wanmei/river.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/village",
+        "west": "d/wanmei/entrance_road"
+      },
+      "file": "d/wanmei/road2.c",
+      "id": "d/wanmei/road2",
+      "line": 8,
+      "long": "脚下枯枝断碎，发出吱吱声。枯叶随风飘舞，盘旋落下。\n偶尔一两声茑叫，划破宁静。密林深处，似有重重人影晃动。\n远方一幡白旗随风翻飞摆动。",
+      "objects": [],
+      "short": "梅林之中",
+      "source": "d/wanmei/road2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/wanmei/woodhouse"
+      },
+      "file": "d/wanmei/roof.c",
+      "id": "d/wanmei/roof",
+      "line": 8,
+      "long": "一个扁平的乌木箱几乎占据了整个屋顶。乌木箱制作精细，滴水\n不漏，箱中灌满泉水。每当夏日骄阳直射，箱中泉水就被晒热，再由\n竹管流下，供人沐浴。",
+      "objects": [
+        {
+          "path": "d/wanmei/npc/dodo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dodo\""
+        }
+      ],
+      "short": "小木屋顶",
+      "source": "d/wanmei/roof.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanmei/jungle",
+        "south": "d/wanmei/playground"
+      },
+      "file": "d/wanmei/upriver.c",
+      "id": "d/wanmei/upriver",
+      "line": 7,
+      "long": "这里的河床较宽，水流缓慢。河边的芦苇随风起伏荡漾，发出沙沙的声音，\n偶尔还夹杂着野鸭的嘎嘎声。河边有几条依稀的小径蜿蜒地伸向远方，几块嶙\n峋的怪石耸立在小径旁。",
+      "objects": [],
+      "short": "小河流上游",
+      "source": "d/wanmei/upriver.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/gate",
+        "west": "d/wanmei/road2"
+      },
+      "file": "d/wanmei/village.c",
+      "id": "d/wanmei/village",
+      "line": 8,
+      "long": "在你面前是枝桠交叉的梅林，每当白雪皑皑之冬，遍山梅花\n竟相开放。北风之中，雪花与红梅相映成辉，美不胜收。梅枝掩\n映之中，风铃叮咚，忽隐忽现。",
+      "objects": [],
+      "short": "万梅山庄",
+      "source": "d/wanmei/village.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wanmei/lake"
+      },
+      "file": "d/wanmei/waterfall.c",
+      "id": "d/wanmei/waterfall",
+      "item_desc": [
+        {
+          "label": "巨石",
+          "text": "\n这巨石上似乎又个脚印，你也需可以借一踏之力（ｃｈａｒｇｅ）冲向瀑布．\n"
+        }
+      ],
+      "line": 7,
+      "long": "瀑布从百丈悬崖直泻而下，如万马齐奔，带着千斤之力坠入湖中，激起千层\n巨浪。白色的泡沫被冲入湖底，久久不起。瀑布边的岩石被冲得光洁如镜，滑不\n留手。瀑布直泻入湖处有一巨石，石形似有一人正在打坐。",
+      "objects": [],
+      "short": "万梅瀑布",
+      "source": "d/wanmei/waterfall.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanmei/frontyard"
+      },
+      "file": "d/wanmei/woodhouse.c",
+      "id": "d/wanmei/woodhouse",
+      "item_desc": [
+        {
+          "label": "木塞子",
+          "text": "你似乎可以把它拔（ｐｕｌｌ）下来！\n"
+        }
+      ],
+      "line": 8,
+      "long": "木屋只有半边顶，一棵老梅树盖住了那半边。墙上挂着几条浴巾，\n阳光透过树枝照在浴巾上。一条竹管从房顶垂下，竹管的尽头塞着一个\n木塞子，偶尔还有水珠滴下。",
+      "objects": [
+        {
+          "path": "d/wanmei/obj/towel",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/towel\""
+        }
+      ],
+      "short": "小木屋",
+      "source": "d/wanmei/woodhouse.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wanmei/frontyard"
+      },
+      "file": "d/wanmei/woodroom.c",
+      "id": "d/wanmei/woodroom",
+      "line": 8,
+      "long": "一间小而简陋的木屋，但并不漏雨。墙角整齐地堆着一捆捆\n干柴。墙上钉着一个木架，架上挂着一些砍柴用的工具。一条长\n凳放在屋子中央。",
+      "objects": [
+        {
+          "path": "d/wanmei/obj/chair",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chair\""
+        },
+        {
+          "path": "d/wanmei/obj/rope",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/rope\""
+        },
+        {
+          "path": "d/wanmei/obj/drywoods",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/drywoods\""
+        }
+      ],
+      "short": "小柴房",
+      "source": "d/wanmei/woodroom.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanmei/center",
+        "north": "d/wanmei/cleft",
+        "northwest": "d/wanmei/left",
+        "south": "d/wanmei/cright",
+        "southwest": "d/wanmei/right",
+        "west": "d/wanmei/meidang"
+      },
+      "file": "d/wanmei/yard.c",
+      "id": "d/wanmei/yard",
+      "line": 7,
+      "long": "正院的前方是庄主会客的雪梅阁，另一方则是枯梅堂的后门。\n山风穿堂而过，枯梅堂的白烟笼罩于雪梅阁。阁前白玉石阶布满\n了各色的花瓣。",
+      "objects": [],
+      "short": "山庄正院",
+      "source": "d/wanmei/yard.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/wanmei/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 67,
+    "exits_dynamic": 0,
+    "exits_resolved": 67,
+    "exits_static": 67,
+    "exits_unresolved": 0,
+    "object_ref_entries": 27,
+    "rooms": 35,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 17,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 3
+  },
+  "strict_exits": false
+}

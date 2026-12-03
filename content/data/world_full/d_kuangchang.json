@@ -1,0 +1,103 @@
+{
+  "area": "d/kuangchang",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/kuangchang/kqjd"
+      },
+      "file": "d/kuangchang/guwu.c",
+      "id": "d/kuangchang/guwu",
+      "line": 6,
+      "long": "这里谷物工厂，各种加工粮食的机器应有尽有！\n",
+      "notes": [
+        "short 原文含宏 ['YEL', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "谷物工厂",
+      "source": "d/kuangchang/guwu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kuangchang/tieliao",
+        "north": "d/kuangchang/shulin",
+        "south": "d/kuangchang/guwu",
+        "west": "d/kuangchang/shiliao"
+      },
+      "file": "d/kuangchang/kqjd.c",
+      "id": "d/kuangchang/kqjd",
+      "line": 6,
+      "long": "这里四周都是采取资源的好地方，快去探索一下吧！\n",
+      "objects": [],
+      "short": "矿区基地",
+      "source": "d/kuangchang/kqjd.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kuangchang/kqjd"
+      },
+      "file": "d/kuangchang/shiliao.c",
+      "id": "d/kuangchang/shiliao",
+      "line": 6,
+      "long": "这里石料矿场，到处是石石灰粉十分肮脏！\n",
+      "notes": [
+        "short 原文含宏 ['WHT', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "石料矿场",
+      "source": "d/kuangchang/shiliao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/kuangchang/kqjd"
+      },
+      "file": "d/kuangchang/shulin.c",
+      "id": "d/kuangchang/shulin",
+      "line": 6,
+      "long": "这里四周都是百年大树，一颗便有百丈之高！\n",
+      "notes": [
+        "short 原文含宏 ['CYN', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "私人树林",
+      "source": "d/kuangchang/shulin.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/kuangchang/kqjd"
+      },
+      "file": "d/kuangchang/tieliao.c",
+      "id": "d/kuangchang/tieliao",
+      "line": 6,
+      "long": "这里铁料矿洞，工人们拿着铁镐在凿击着坚硬的铁矿！\n",
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "铁料矿洞",
+      "source": "d/kuangchang/tieliao.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/kuangchang/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 8,
+    "exits_dynamic": 0,
+    "exits_resolved": 8,
+    "exits_static": 8,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 5,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

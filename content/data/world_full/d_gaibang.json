@@ -1,0 +1,1101 @@
+{
+  "area": "d/gaibang",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/gaibang/bjandao2",
+        "south": "d/gaibang/undertre"
+      },
+      "file": "d/gaibang/bjandao1.c",
+      "id": "d/gaibang/bjandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/bjandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gaibang/underbj",
+        "south": "d/gaibang/bjandao1"
+      },
+      "file": "d/gaibang/bjandao2.c",
+      "id": "d/gaibang/bjandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/quan-gq",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/quan-gq\""
+        }
+      ],
+      "short": "暗道",
+      "source": "d/gaibang/bjandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undertre",
+        "southwest": "d/gaibang/cdandao2"
+      },
+      "file": "d/gaibang/cdandao1.c",
+      "id": "d/gaibang/cdandao1",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/cdandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/cdandao1",
+        "southwest": "d/gaibang/undercd"
+      },
+      "file": "d/gaibang/cdandao2.c",
+      "id": "d/gaibang/cdandao2",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/cdandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/gaibang/undertre",
+        "west": "d/gaibang/mishi"
+      },
+      "file": "d/gaibang/chuchang.c",
+      "id": "d/gaibang/chuchang",
+      "line": 7,
+      "long": "这里是丐帮的储藏室，你现在只能看见一个个锁着的箱子。",
+      "objects": [],
+      "short": "储藏室",
+      "source": "d/gaibang/chuchang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undertre",
+        "southwest": "d/gaibang/dlandao2"
+      },
+      "file": "d/gaibang/dlandao1.c",
+      "id": "d/gaibang/dlandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/dlandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/dlandao1",
+        "southwest": "d/gaibang/underdl"
+      },
+      "file": "d/gaibang/dlandao2.c",
+      "id": "d/gaibang/dlandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/dlandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undertre",
+        "southwest": "d/gaibang/fsandao2"
+      },
+      "file": "d/gaibang/fsandao1.c",
+      "id": "d/gaibang/fsandao1",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/fsandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/fsandao1",
+        "southwest": "d/gaibang/underfs"
+      },
+      "file": "d/gaibang/fsandao2.c",
+      "id": "d/gaibang/fsandao2",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/fsandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/undertre",
+        "southeast": "d/gaibang/fzandao2"
+      },
+      "file": "d/gaibang/fzandao1.c",
+      "id": "d/gaibang/fzandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/fzandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/fzandao1",
+        "southeast": "d/gaibang/underfz"
+      },
+      "file": "d/gaibang/fzandao2.c",
+      "id": "d/gaibang/fzandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/fzandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/gwandao2",
+        "southwest": "d/gaibang/undertre"
+      },
+      "file": "d/gaibang/gwandao1.c",
+      "id": "d/gaibang/gwandao1",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/gwandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undergw",
+        "southwest": "d/gaibang/gwandao1"
+      },
+      "file": "d/gaibang/gwandao2.c",
+      "id": "d/gaibang/gwandao2",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/gwandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/hsandao2",
+        "southeast": "d/gaibang/undertre"
+      },
+      "file": "d/gaibang/hsandao1.c",
+      "id": "d/gaibang/hsandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/hsandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/underhs",
+        "southeast": "d/gaibang/hsandao1"
+      },
+      "file": "d/gaibang/hsandao2.c",
+      "id": "d/gaibang/hsandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/hsandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/undertre",
+        "southeast": "d/gaibang/hzandao2"
+      },
+      "file": "d/gaibang/hzandao1.c",
+      "id": "d/gaibang/hzandao1",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/hzandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/hzandao1",
+        "southeast": "d/gaibang/underhz"
+      },
+      "file": "d/gaibang/hzandao2.c",
+      "id": "d/gaibang/hzandao2",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/hzandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gaibang/d/gaibang/jingji/enter",
+        "out": "d/gaibang/d/city/guangchang"
+      },
+      "file": "d/gaibang/inhole.c",
+      "id": "d/gaibang/inhole",
+      "item_desc": [
+        {
+          "label": "【木牌】",
+          "text": "富人地狱，穷人天堂。\n\u001b009暗号:say 天堂有路你不走呀\n"
+        }
+      ],
+      "line": 8,
+      "long": "这是杨州城中央广场的老榕树内部，也是丐帮秘密的地下通道的总交\n汇处。树洞里丢满了各种垃圾，弭漫着一股臭哄哄的味道。树洞壁上钉着\n一块非常醒目的木牌。",
+      "notes": [
+        "出口 north 使用纯相对名 'd/gaibang/jingji/enter'，按 LPC 规则相对房间目录解析为 d/gaibang/d/gaibang/jingji/enter；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 out 使用纯相对名 'd/city/guangchang'，按 LPC 规则相对房间目录解析为 d/gaibang/d/city/guangchang；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/zuo-qu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/zuo-qu\""
+        }
+      ],
+      "short": "树洞内部",
+      "source": "d/gaibang/inhole.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gaibang/jingji/east",
+        "north": "d/gaibang/jingji/north",
+        "south": "d/gaibang/jingji/south",
+        "west": "d/gaibang/jingji/west"
+      },
+      "file": "d/gaibang/jingji/center.c",
+      "id": "d/gaibang/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/gaibang/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/jingji/north",
+        "southwest": "d/gaibang/jingji/south",
+        "west": "d/gaibang/jingji/center"
+      },
+      "file": "d/gaibang/jingji/east.c",
+      "id": "d/gaibang/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/gaibang/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/gaibang/inhole"
+      },
+      "file": "d/gaibang/jingji/enter.c",
+      "id": "d/gaibang/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/gaibang/inhole（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/gaibang/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/gaibang/jingji/center",
+        "southeast": "d/gaibang/jingji/east",
+        "southwest": "d/gaibang/jingji/west"
+      },
+      "file": "d/gaibang/jingji/north.c",
+      "id": "d/gaibang/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/gaibang/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gaibang/jingji/center",
+        "northeast": "d/gaibang/jingji/east",
+        "northwest": "d/gaibang/jingji/west"
+      },
+      "file": "d/gaibang/jingji/south.c",
+      "id": "d/gaibang/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/gaibang/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gaibang/jingji/center",
+        "northeast": "d/gaibang/jingji/north",
+        "southeast": "d/gaibang/jingji/south"
+      },
+      "file": "d/gaibang/jingji/west.c",
+      "id": "d/gaibang/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/gaibang/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/lzandao2",
+        "southeast": "d/gaibang/undertre"
+      },
+      "file": "d/gaibang/lzandao1.c",
+      "id": "d/gaibang/lzandao1",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/lzandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/underlz",
+        "southeast": "d/gaibang/lzandao1"
+      },
+      "file": "d/gaibang/lzandao2.c",
+      "id": "d/gaibang/lzandao2",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/lzandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gaibang/chuchang"
+      },
+      "file": "d/gaibang/mishi.c",
+      "id": "d/gaibang/mishi",
+      "item_desc": [
+        {
+          "label": "【杉墙】",
+          "text": "一堵斑剥淋漓的墙。\n\u001b009推墙:break wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是一间光线阴暗的密室，从地上厚厚的灰尘看得出来这里很少有\n人出入，靠西边的地上放着一副脚镣，连着一条铁链镶在墙上，不知道\n是用来锁什麽人，南面的墙(wall)是用红杉木做的，跟另外三面的灰土\n墙比起来显得有些不寻常。",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/bai",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/bai\""
+        }
+      ],
+      "short": "密室",
+      "source": "d/gaibang/mishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/undertre",
+        "southeast": "d/gaibang/qzandao2"
+      },
+      "file": "d/gaibang/qzandao1.c",
+      "id": "d/gaibang/qzandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/qzandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/qzandao1",
+        "southeast": "d/gaibang/underqz"
+      },
+      "file": "d/gaibang/qzandao2.c",
+      "id": "d/gaibang/qzandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [
+        {
+          "path": "d/city/obj/jitui",
+          "quantity": 3,
+          "raw": "\"/d/city/obj/jitui\""
+        },
+        {
+          "path": "d/city/obj/jiudai",
+          "quantity": 1,
+          "raw": "\"/d/city/obj/jiudai\""
+        }
+      ],
+      "short": "暗道",
+      "source": "d/gaibang/qzandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/city/pomiao"
+      },
+      "file": "d/gaibang/sheyuan.c",
+      "id": "d/gaibang/sheyuan",
+      "line": 6,
+      "long": "这里是丐帮弟子的蛇园。丐帮弟子生活俭朴，随地坐卧，不免常\n受蛇虫侵犯。日久天长，渐渐摸索出驯养之道。",
+      "objects": [
+        {
+          "path": "clone/beast/jinshe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/jinshe\""
+        },
+        {
+          "path": "clone/beast/dushe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/dushe\""
+        },
+        {
+          "path": "clone/beast/fushe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/fushe\""
+        },
+        {
+          "path": "clone/beast/qingshe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/qingshe\""
+        },
+        {
+          "path": "clone/beast/wubushe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/wubushe\""
+        }
+      ],
+      "short": "蛇园",
+      "source": "d/gaibang/sheyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city/pomiao"
+      },
+      "file": "d/gaibang/shoushe.c",
+      "id": "d/gaibang/shoushe",
+      "line": 6,
+      "long": "这里是丐帮弟子的兽舍。这里豢养了各种猛兽，以供出道的丐帮\n弟子使用。兽舍里猛兽长声嘶嚎，老远都听得见。尤其是夜晚听来，\n更有是撕心裂肺的惨烈。",
+      "objects": [
+        {
+          "path": "d/baituo/npc/fox",
+          "quantity": 1,
+          "raw": "\"/d/baituo/npc/fox\""
+        },
+        {
+          "path": "d/baituo/npc/wolf",
+          "quantity": 1,
+          "raw": "\"/d/baituo/npc/wolf\""
+        },
+        {
+          "path": "d/baituo/npc/tiger",
+          "quantity": 1,
+          "raw": "\"/d/baituo/npc/tiger\""
+        },
+        {
+          "path": "d/baituo/npc/lion",
+          "quantity": 1,
+          "raw": "\"/d/baituo/npc/lion\""
+        }
+      ],
+      "short": "兽舍",
+      "source": "d/gaibang/shoushe.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/slandao2",
+        "southwest": "d/gaibang/undertre"
+      },
+      "file": "d/gaibang/slandao1.c",
+      "id": "d/gaibang/slandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/slandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undersl",
+        "southwest": "d/gaibang/slandao1"
+      },
+      "file": "d/gaibang/slandao2.c",
+      "id": "d/gaibang/slandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/slandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/beijing/caroad_e1",
+        "south": "d/gaibang/bjandao2"
+      },
+      "file": "d/gaibang/underbj.c",
+      "id": "d/gaibang/underbj",
+      "line": 9,
+      "long": "这是北京城一条偏僻街边的狗洞里。四周丢满了各种杂物，\n还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。\n这里居然还摆着几个油腻腻的木人，不知道是打哪儿偷来的。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "街边狗洞",
+      "source": "d/gaibang/underbj.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/cdandao2",
+        "out": "d/city3/wuhouci"
+      },
+      "file": "d/gaibang/undercd.c",
+      "id": "d/gaibang/undercd",
+      "line": 8,
+      "long": "这是成都武侯祠底下的小洞。里面破破烂烂的，丢满了各种杂物，\n还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。 ",
+      "objects": [],
+      "short": "武侯祠下",
+      "source": "d/gaibang/undercd.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/dlandao2",
+        "out": "d/dali/dahejieeast"
+      },
+      "file": "d/gaibang/underdl.c",
+      "id": "d/gaibang/underdl",
+      "line": 7,
+      "long": "这是大理城中大和街边上的大树洞。里面破破烂烂的，丢满了各种\n杂物，还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。\n令人惊讶的是这里居然摆了几个木人，不过上面到处是油腻腻的手印，\n地上还零零碎碎的扔着一些鸡腿骨头。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        },
+        {
+          "path": "d/city/obj/bone",
+          "quantity": 2,
+          "raw": "\"/d/city/obj/bone\""
+        }
+      ],
+      "short": "大和街边",
+      "source": "d/gaibang/underdl.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/fsandao2",
+        "out": "d/foshan/beidimiao"
+      },
+      "file": "d/gaibang/underfs.c",
+      "id": "d/gaibang/underfs",
+      "line": 8,
+      "long": "这是佛山北帝庙底下的小洞。里面破破烂烂的，丢满了各种杂物，\n还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。 ",
+      "objects": [],
+      "short": "北帝庙下",
+      "source": "d/gaibang/underfs.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/fzandao2",
+        "out": "d/fuzhou/nanmendou"
+      },
+      "file": "d/gaibang/underfz.c",
+      "id": "d/gaibang/underfz",
+      "line": 9,
+      "long": "这是福州大榕树下的小洞。里面破破烂烂的，丢满了各种杂物，还\n有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。",
+      "objects": [],
+      "short": "大榕树下",
+      "source": "d/gaibang/underfz.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/gaibang/zlandao2",
+        "up": "d/city/pomiao"
+      },
+      "file": "d/gaibang/undergb.c",
+      "id": "d/gaibang/undergb",
+      "line": 9,
+      "long": "这是丐帮重要密道之一。由此上往，可直达破庙。四周光线昏暗，\n似乎有几个黑暗的洞口在你身边。脚下地上扔满了垃圾，踩上去悉悉\n索索地响。",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/xi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/xi\""
+        }
+      ],
+      "short": "破庙密室",
+      "source": "d/gaibang/undergb.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/guanwai/tuwu",
+        "southwest": "d/gaibang/gwandao2"
+      },
+      "file": "d/gaibang/undergw.c",
+      "id": "d/gaibang/undergw",
+      "line": 8,
+      "long": "这是关外小土屋底下的小洞。里面破破烂烂的，丢满了各种杂物，\n还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。 ",
+      "objects": [],
+      "short": "小土屋下",
+      "source": "d/gaibang/undergw.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/huashan/sheshen",
+        "southeast": "d/gaibang/hsandao2"
+      },
+      "file": "d/gaibang/underhs.c",
+      "id": "d/gaibang/underhs",
+      "line": 9,
+      "long": "这是华山舍身崖下的小山洞，里面破破烂烂的，丢满了各种杂\n物，还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/li-futou",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/li-futou\""
+        }
+      ],
+      "short": "舍身崖下",
+      "source": "d/gaibang/underhs.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/hzandao2",
+        "out": "d/hangzhou/xilingqiao"
+      },
+      "file": "d/gaibang/underhz.c",
+      "id": "d/gaibang/underhz",
+      "line": 8,
+      "long": "这是杭州西泠桥底下的小洞。里面破破烂烂的，丢满了各种杂物，\n还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。 ",
+      "objects": [],
+      "short": "西泠桥下",
+      "source": "d/gaibang/underhz.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/lingzhou/dawu",
+        "southeast": "d/gaibang/lzandao2"
+      },
+      "file": "d/gaibang/underlz.c",
+      "id": "d/gaibang/underlz",
+      "line": 8,
+      "long": "这是灵州林中大屋下的小洞。里面破破烂烂的，丢满了各种杂物，\n还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。 ",
+      "objects": [],
+      "short": "大屋下",
+      "source": "d/gaibang/underlz.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gaibang/qzandao2",
+        "out": "d/quanzhou/tieqiang"
+      },
+      "file": "d/gaibang/underqz.c",
+      "id": "d/gaibang/underqz",
+      "line": 9,
+      "long": "这是嘉兴铁枪庙下的小洞。里面破破烂烂的，丢满了各种杂物，还\n有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/ma",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/ma\""
+        }
+      ],
+      "short": "铁枪庙下",
+      "source": "d/gaibang/underqz.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/gaibang/slandao2",
+        "up": "d/shaolin/chufang2"
+      },
+      "file": "d/gaibang/undersl.c",
+      "id": "d/gaibang/undersl",
+      "line": 10,
+      "long": "这是老乔家厨房大木柴堆下面。里面破破烂烂的，丢满了各种杂\n物，还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。\n这里还立着几个木人，已经颇为陈旧，看样子象是从少林寺里面偷出\n来的，地上丢着几个鸡腿和牛皮酒袋，也不知道是谁扔在这里的。",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/he-bj",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/he-bj\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        },
+        {
+          "path": "d/city/obj/jitui",
+          "quantity": 3,
+          "raw": "\"/d/city/obj/jitui\""
+        },
+        {
+          "path": "d/city/obj/jiudai",
+          "quantity": 2,
+          "raw": "\"/d/city/obj/jiudai\""
+        }
+      ],
+      "short": "屋角边",
+      "source": "d/gaibang/undersl.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/gaibang/chuchang",
+        "up": "d/gaibang/inhole",
+        "west": "d/city/gbxiaowu"
+      },
+      "file": "d/gaibang/undertre.c",
+      "id": "d/gaibang/undertre",
+      "item_desc": [
+        {
+          "label": "【密道】",
+          "text": "请选择想要去的地方：\n\u001b009$4,4,7,26#北京:goto 1$zj#嵩山:goto 2$zj#关外:goto 3$zj#杭州:goto 4$zj#嘉兴:goto 5$zj#福州:goto 6$zj#佛山:goto 7$zj#武功:goto 8$zj#雪山:goto 9$zj#星宿:goto a$zj#灵州:goto b$zj#大理:goto c$zj#成都:goto d$zj#华山:goto e$zj#武当:goto f\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是老槐树底部，四周光线昏暗，人影晃晃，似乎有几个黑暗的洞口 \n在你身边，通向四面八方。一位老乞丐大咧咧地坐在正中的地上。不经 \n意中你发现墙壁上画着幅粗糙的路线草图。 ",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/liang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/liang\""
+        },
+        {
+          "path": "kungfu/class/gaibang/ma-jw",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/ma-jw\""
+        }
+      ],
+      "short": "树洞下",
+      "source": "d/gaibang/undertre.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/wdandao2",
+        "out": "d/wudang/tufeiwo1"
+      },
+      "file": "d/gaibang/underwd.c",
+      "id": "d/gaibang/underwd",
+      "line": 9,
+      "long": "这是武当山下土匪窝边上的小山洞。里面破破烂烂的，丢满了各种\n杂物，还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/li-sh",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/li-sh\""
+        }
+      ],
+      "short": "土匪窝边",
+      "source": "d/gaibang/underwd.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/wgandao2",
+        "out": "d/quanzhen/xiaomiao"
+      },
+      "file": "d/gaibang/underwg.c",
+      "id": "d/gaibang/underwg",
+      "line": 8,
+      "long": "这是武功镇土地庙下的小洞。里面破破烂烂的，丢满了各种杂物，\n还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通道。 ",
+      "objects": [],
+      "short": "土地庙下",
+      "source": "d/gaibang/underwg.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/gaibang/xcandao2",
+        "up": "d/village/square"
+      },
+      "file": "d/gaibang/underxc.c",
+      "id": "d/gaibang/underxc",
+      "line": 9,
+      "long": "这是谷场槐树边的谷堆，四周都是大谷堆。四周丢满了各种\n杂物，还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密\n通道。",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/ma-jw",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/ma-jw\""
+        }
+      ],
+      "short": "谷场槐树边",
+      "source": "d/gaibang/underxc.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/xsandao2",
+        "out": "d/gaibang/d/xuedao/hollow"
+      },
+      "file": "d/gaibang/underxs.c",
+      "id": "d/gaibang/underxs",
+      "line": 9,
+      "long": "这里是大雪山雪坑下的一个密洞。里面破破烂烂的，丢满各种\n杂物，还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通\n道。",
+      "notes": [
+        "出口 out 使用纯相对名 'd/xuedao/hollow'，按 LPC 规则相对房间目录解析为 d/gaibang/d/xuedao/hollow；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "雪坑小洞",
+      "source": "d/gaibang/underxs.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gaibang/xxandao2",
+        "west": "d/gaibang/d/xingxiu/silk4"
+      },
+      "file": "d/gaibang/underxx.c",
+      "id": "d/gaibang/underxx",
+      "line": 9,
+      "long": "这里是沙丘石碑下的一个密洞。里面破破烂烂的，丢满了各种\n杂物，还有丐帮弟子收集的破铜烂铁等。从这里通往丐帮的秘密通\n道。",
+      "notes": [
+        "出口 west 使用纯相对名 'd/xingxiu/silk4'，按 LPC 规则相对房间目录解析为 d/gaibang/d/xingxiu/silk4；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/yu-hx",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gaibang\") + \"/yu-hx\""
+        }
+      ],
+      "short": "沙丘小洞",
+      "source": "d/gaibang/underxx.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undertre",
+        "southwest": "d/gaibang/wdandao2"
+      },
+      "file": "d/gaibang/wdandao1.c",
+      "id": "d/gaibang/wdandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/wdandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/wdandao1",
+        "southwest": "d/gaibang/underwd"
+      },
+      "file": "d/gaibang/wdandao2.c",
+      "id": "d/gaibang/wdandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/wdandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undertre",
+        "southwest": "d/gaibang/wgandao2"
+      },
+      "file": "d/gaibang/wgandao1.c",
+      "id": "d/gaibang/wgandao1",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/wgandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/wgandao1",
+        "southwest": "d/gaibang/underwg"
+      },
+      "file": "d/gaibang/wgandao2.c",
+      "id": "d/gaibang/wgandao2",
+      "line": 8,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。  ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/wgandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gaibang/xcandao2",
+        "south": "d/gaibang/undertre"
+      },
+      "file": "d/gaibang/xcandao1.c",
+      "id": "d/gaibang/xcandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/xcandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gaibang/underxc",
+        "south": "d/gaibang/xcandao1"
+      },
+      "file": "d/gaibang/xcandao2.c",
+      "id": "d/gaibang/xcandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/xcandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undertre",
+        "southwest": "d/gaibang/xsandao2"
+      },
+      "file": "d/gaibang/xsandao1.c",
+      "id": "d/gaibang/xsandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/xsandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/xsandao1",
+        "southwest": "d/gaibang/underxs"
+      },
+      "file": "d/gaibang/xsandao2.c",
+      "id": "d/gaibang/xsandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/xsandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gaibang/undertre",
+        "west": "d/gaibang/xxandao2"
+      },
+      "file": "d/gaibang/xxandao1.c",
+      "id": "d/gaibang/xxandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/xxandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gaibang/xxandao1",
+        "west": "d/gaibang/underxx"
+      },
+      "file": "d/gaibang/xxandao2.c",
+      "id": "d/gaibang/xxandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/xxandao2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/zlandao2",
+        "southwest": "d/gaibang/undertre"
+      },
+      "file": "d/gaibang/zlandao1.c",
+      "id": "d/gaibang/zlandao1",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/zlandao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gaibang/undergb",
+        "southwest": "d/gaibang/zlandao1"
+      },
+      "file": "d/gaibang/zlandao2.c",
+      "id": "d/gaibang/zlandao2",
+      "line": 9,
+      "long": "这是丐帮极其秘密的地下通道，乃用丐帮几辈人之心血掘成。 ",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/gaibang/zlandao2.c:9",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/gaibang/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 129,
+    "exits_dynamic": 0,
+    "exits_resolved": 129,
+    "exits_static": 129,
+    "exits_unresolved": 0,
+    "object_ref_entries": 29,
+    "rooms": 63,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 16,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

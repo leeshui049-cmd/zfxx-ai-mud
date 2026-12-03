@@ -1,0 +1,71 @@
+{
+  "area": "d/aaa",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {},
+      "file": "d/aaa/killroom.c",
+      "id": "d/aaa/killroom",
+      "line": 7,
+      "long": "这是一个战斗场景！",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "战斗场景",
+      "source": "d/aaa/killroom.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/aaa/main.c",
+      "id": "d/aaa/main",
+      "line": 6,
+      "long": "这是一个战斗场景，输入指令：exit 即可退出战斗。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "战斗场景",
+      "source": "d/aaa/main.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/aaa/qilindong.c",
+      "id": "d/aaa/qilindong",
+      "line": 6,
+      "long": "这里是麒麟洞，输入指令：exit 即可退出战斗。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "麒麟洞",
+      "source": "d/aaa/qilindong.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/aaa/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 0,
+    "exits_dynamic": 0,
+    "exits_resolved": 0,
+    "exits_static": 0,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 3,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 3
+  },
+  "strict_exits": false
+}

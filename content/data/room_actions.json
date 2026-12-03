@@ -1,0 +1,2542 @@
+{
+  "schema": "zfxx-room-actions/1",
+  "source_root": "mudlib",
+  "world": "content/data/world_rooms.json",
+  "generator": "content/tools/extract_room_actions.py",
+  "note": "action_list 的 key 是按钮标签，value 是点击后发送的命令；look.c:277-289 输出 command:label。静态移动只收录能从源码证明单一目标与文案的条目。",
+  "stats": {
+    "scanned_rooms": 908,
+    "rooms_with_action_list": 45,
+    "entries": 61,
+    "command_kinds": {
+      "ascii": 55,
+      "mixed": 6,
+      "chinese": 0
+    },
+    "movement_static": 12,
+    "movement_dynamic": 4,
+    "menu": 12,
+    "interaction": 26,
+    "global_command": 7,
+    "unresolved": 0,
+    "implemented": 12,
+    "wired": 10,
+    "unimplemented": 39
+  },
+  "rooms": {
+    "cmds/bz/zhong": {
+      "file": "cmds/bz/zhong.c",
+      "actions": [
+        {
+          "action_id": "cmds/bz/zhong#0",
+          "label": "报名帮战",
+          "command": "bmbz",
+          "verb": "bmbz",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "cmds/bz/zhong.c:24",
+          "action_list_line": 23,
+          "handler": "do_bmbz",
+          "handler_file": "cmds/bz/zhong.c",
+          "handler_line": 31,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        },
+        {
+          "action_id": "cmds/bz/zhong#1",
+          "label": "查看资源",
+          "command": "lookzy",
+          "verb": "lookzy",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "cmds/bz/zhong.c:25",
+          "action_list_line": 23,
+          "handler": "do_lookzy",
+          "handler_file": "cmds/bz/zhong.c",
+          "handler_line": 32,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "还没有任何帮派报名！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "!mapp(room->query(\"bzbm\"))",
+            "!room->query(\"bangzhan_start\")"
+          ],
+          "condition": null,
+          "effects": [],
+          "reason": "menu-only"
+        }
+      ]
+    },
+    "d/changan/prison": {
+      "file": "d/changan/prison.c",
+      "actions": [
+        {
+          "action_id": "d/changan/prison#0",
+          "label": "打点狱卒",
+          "command": "maitong",
+          "verb": "maitong",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/changan/prison.c:12",
+          "action_list_line": 11,
+          "handler": "maitong_yuzu",
+          "handler_file": "d/changan/prison.c",
+          "handler_line": 21,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "命令格式错误！\n",
+            "起码也得10个金币才拿得出手吧！\n",
+            "你钱庄的存款没那么多钱！\n",
+            "你身上没带那么多钱！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "!arg",
+            "sscanf(arg,\"%s %d\",type,cost)!=2",
+            "arg != \"现金\" && arg != \"存款\"",
+            "cost == 0",
+            "cost < 10",
+            "type == \"存款\"",
+            "me->query(\"balance\")<cost*10000",
+            "type == \"现金\"",
+            "!MONEY_D->player_pay(me,cost*10000)",
+            "cost==num"
+          ],
+          "condition": null,
+          "effects": [
+            "add×1"
+          ],
+          "reason": "menu-then-runtime-move",
+          "note": "maitong 无参先出付费菜单；maitong 现金/存款 金额 才 leave_prison()，移动目标由 query_time_to_leave 与付费金额决定"
+        },
+        {
+          "action_id": "d/changan/prison#1",
+          "label": "查看时间",
+          "command": "ptime",
+          "verb": "ptime",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/changan/prison.c:13",
+          "action_list_line": 11,
+          "handler": "cha_ptime",
+          "handler_file": "d/changan/prison.c",
+          "handler_line": 20,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你马上就能出去了，别急。\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "this_player()->query_time_to_leave()>1"
+          ],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/bang/a1": {
+      "file": "d/city/bang/a1.c",
+      "actions": [
+        {
+          "action_id": "d/city/bang/a1#0",
+          "label": "占据圣地",
+          "command": "zaoh",
+          "verb": "zaoh",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/bang/a1.c:18",
+          "action_list_line": 17,
+          "handler": "do_list",
+          "handler_file": "d/city/bang/a1.c",
+          "handler_line": 26,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/banghui": {
+      "file": "d/city/banghui.c",
+      "actions": [
+        {
+          "action_id": "d/city/banghui#0",
+          "label": "建立帮会",
+          "command": "banghui create",
+          "verb": "banghui",
+          "args": "create",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/banghui.c:15",
+          "action_list_line": 14,
+          "handler": "banghui",
+          "handler_file": "cmds/usr/banghui.c",
+          "handler_line": 0,
+          "handler_kind": "global-command",
+          "kind": "global_command",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": "global-command-not-ported"
+        }
+      ]
+    },
+    "d/city/gbxiaowu": {
+      "file": "d/city/gbxiaowu.c",
+      "actions": [
+        {
+          "action_id": "d/city/gbxiaowu#0",
+          "label": "武学真解",
+          "command": "zhenjie dragon-strike",
+          "verb": "zhenjie",
+          "args": "dragon-strike",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/gbxiaowu.c:25",
+          "action_list_line": 24,
+          "handler": "zhenjie",
+          "handler_file": "cmds/usr/zhenjie.c",
+          "handler_line": 0,
+          "handler_kind": "global-command",
+          "kind": "global_command",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": "global-command-not-ported"
+        }
+      ]
+    },
+    "d/city/guangchang": {
+      "file": "d/city/guangchang.c",
+      "actions": [
+        {
+          "action_id": "d/city/guangchang#0",
+          "label": "开服助力",
+          "command": "kaifu_zhuli",
+          "verb": "kaifu_zhuli",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/guangchang.c:25",
+          "action_list_line": 24,
+          "handler": "do_kaifu",
+          "handler_file": "d/city/guangchang.c",
+          "handler_line": 59,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [
+            "你今天已经助力了，明天再来吧！\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg",
+            "localtime(time())[3] == localtime(last)[3]"
+          ],
+          "condition": null,
+          "effects": [
+            "add×2"
+          ],
+          "reason": "menu-only"
+        }
+      ]
+    },
+    "d/city/heishi": {
+      "file": "d/city/heishi.c",
+      "actions": [
+        {
+          "action_id": "d/city/heishi#0",
+          "label": "寄售物品",
+          "command": "jishou",
+          "verb": "jishou",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/heishi.c:14",
+          "action_list_line": 13,
+          "handler": "do_stock",
+          "handler_file": "d/city/heishi.c",
+          "handler_line": 31,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/heishi#1",
+          "label": "物品列表",
+          "command": "jylist",
+          "verb": "jylist",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/heishi.c:15",
+          "action_list_line": 13,
+          "handler": "do_list",
+          "handler_file": "d/city/heishi.c",
+          "handler_line": 33,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "!arg"
+          ],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/heishi#2",
+          "label": "购买图纸",
+          "command": "shoptuzhi",
+          "verb": "shoptuzhi",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/heishi.c:17",
+          "action_list_line": 13,
+          "handler": "shoptuzhi",
+          "handler_file": "cmds/usr/shoptuzhi.c",
+          "handler_line": 0,
+          "handler_kind": "global-command",
+          "kind": "global_command",
+          "status": "wired",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/kedian": {
+      "file": "d/city/kedian.c",
+      "actions": [
+        {
+          "action_id": "d/city/kedian#0",
+          "label": "新手拜师",
+          "command": "do_fly",
+          "verb": "do_fly",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/kedian.c:33",
+          "action_list_line": 32,
+          "handler": "do_fly",
+          "handler_file": "d/city/kedian.c",
+          "handler_line": 53,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "wired",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/mingrt": {
+      "file": "d/city/mingrt.c",
+      "actions": [
+        {
+          "action_id": "d/city/mingrt#0",
+          "label": "江湖留名",
+          "command": "mrt",
+          "verb": "mrt",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/mingrt.c:17",
+          "action_list_line": 16,
+          "handler": "mrt",
+          "handler_file": "cmds/usr/mrt.c",
+          "handler_line": 0,
+          "handler_kind": "global-command",
+          "kind": "global_command",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": "global-command-not-ported"
+        }
+      ]
+    },
+    "d/city/mrtroom": {
+      "file": "d/city/mrtroom.c",
+      "actions": [
+        {
+          "action_id": "d/city/mrtroom#0",
+          "label": "退出挑战",
+          "command": "exit",
+          "verb": "exit",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/mrtroom.c:9",
+          "action_list_line": 8,
+          "handler": "do_exit",
+          "handler_file": "d/city/mrtroom.c",
+          "handler_line": 16,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/mingrt",
+          "success_message": "你退出了挑战！！！\n",
+          "messages_before": [
+            "你退出了挑战！！！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null,
+          "note": "do_exit(): 先 write 再 move(/d/city/mingrt)；命令名与全局 quit 别名冲突，房间动作优先"
+        }
+      ]
+    },
+    "d/city/shengxiantang": {
+      "file": "d/city/shengxiantang.c",
+      "actions": [
+        {
+          "action_id": "d/city/shengxiantang#0",
+          "label": "寻求师傅",
+          "command": "xunshi",
+          "verb": "xunshi",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/shengxiantang.c:18",
+          "action_list_line": 17,
+          "handler": "do_xunshi",
+          "handler_file": "d/city/shengxiantang.c",
+          "handler_line": 36,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "目前尚无玩家导师在线！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "!arg",
+            "sscanf(arg, \"%d\", ye)==1",
+            "ob->is_character()&&ob->query(\"zjvip/daoshizg\")",
+            "ob->query(\"zjvip/daoshizg\")>5",
+            "ob->query(\"zjvip/daoshizg\")==5",
+            "ob->query(\"zjvip/daoshizg\")==4",
+            "ob->query(\"zjvip/daoshizg\")==3",
+            "ob->query(\"zjvip/daoshizg\")==2",
+            "ob->query(\"zjvip/daoshizg\")==1",
+            "!sizeof(str)",
+            "sizeof(str)%10",
+            "ye<1",
+            "ye>yeall",
+            "i >= sizeof(str)",
+            "yeall>1"
+          ],
+          "condition": null,
+          "effects": [],
+          "reason": "menu-only"
+        },
+        {
+          "action_id": "d/city/shengxiantang#1",
+          "label": "导师认证",
+          "command": "daoshizg",
+          "verb": "daoshizg",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/shengxiantang.c:19",
+          "action_list_line": 17,
+          "handler": "do_daoshizg",
+          "handler_file": "d/city/shengxiantang.c",
+          "handler_line": 37,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [
+            "你现在还没有做玩家导师的资格\n至少要100w经验才能收徒！\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->query(\"combat_exp\")<500000",
+            "!me->query(\"zjvip/daoshizg\")",
+            "me->query(\"zjvip/daoshi_exp\")>49&&me->query(\"zjvip/daoshizg\")<6&&!me->query(\"p_master\")",
+            "me->query(\"zjvip/daoshi_exp\")>19&&me->query(\"zjvip/daoshizg\")<5&&!me->query(\"p_master\")",
+            "me->query(\"zjvip/daoshi_exp\")>9&&me->query(\"zjvip/daoshizg\")<4&&!me->query(\"p_master\")",
+            "me->query(\"zjvip/daoshi_exp\")>4&&me->query(\"zjvip/daoshizg\")<3&&!me->query(\"p_master\")",
+            "me->query(\"zjvip/daoshi_exp\")>2&&me->query(\"zjvip/daoshizg\")<2 && !me->query(\"p_master\")",
+            "!me->query(\"p_dizi\")"
+          ],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/shengxiantang#2",
+          "label": "行出师礼",
+          "command": "chushili",
+          "verb": "chushili",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/shengxiantang.c:20",
+          "action_list_line": 17,
+          "handler": "do_chushili",
+          "handler_file": "d/city/shengxiantang.c",
+          "handler_line": 32,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "出师仪式完成，你获得了一个出师礼包！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "一百万经验才有资格出师。\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->query(\"combat_exp\")<1000000",
+            "me->query(\"zjvip/out_master\")",
+            "!me->query(\"p_master\")",
+            "!me->query(\"zjvip/out_master\")"
+          ],
+          "condition": null,
+          "effects": [
+            "delete×1",
+            "new×1",
+            "add×1"
+          ],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/shengxiantang#3",
+          "label": "管理弟子",
+          "command": "quzhu",
+          "verb": "quzhu",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/shengxiantang.c:21",
+          "action_list_line": 17,
+          "handler": "do_quzhu",
+          "handler_file": "d/city/shengxiantang.c",
+          "handler_line": 34,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你没有这个徒弟！\n",
+            "玩家数据错误！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你还没有弟子呢！\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg",
+            "!mapp(user=me->query(\"p_dizi\"))",
+            "!sizeof(dizi)",
+            "sscanf(arg,\"%s yes\",arg)!=1",
+            "!FINGER_D->get_name(arg)",
+            "!objectp(obj=find_player(arg))",
+            "obj->restore()",
+            "!me->query(\"p_dizi/\"+obj->query(\"id\"))",
+            "!me->query(\"p_dizi/\"+obj->query(\"id\"))"
+          ],
+          "condition": null,
+          "effects": [
+            "delete×6",
+            "new×1"
+          ],
+          "reason": "menu-only"
+        },
+        {
+          "action_id": "d/city/shengxiantang#4",
+          "label": "脱离关系",
+          "command": "tuoli",
+          "verb": "tuoli",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/shengxiantang.c:22",
+          "action_list_line": 17,
+          "handler": "do_tuoli",
+          "handler_file": "d/city/shengxiantang.c",
+          "handler_line": 35,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你还没有跟任何玩家保持师徒关系，无需脱离！\n",
+            "你没有这个师傅！\n",
+            "玩家数据错误！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "!stringp(str=me->query(\"p_master/id\"))",
+            "!stringp(str=me->query(\"zjvip/master\"))",
+            "arg!=\"yes\"",
+            "!stringp(me->query(\"p_master/id\"))",
+            "!objectp(obj=find_player(str))",
+            "obj->restore()",
+            "me->query(\"p_master/id\")!=obj->query(\"id\")",
+            "me->query(\"p_master/id\")!=obj->query(\"id\")"
+          ],
+          "condition": null,
+          "effects": [
+            "delete×7",
+            "new×1"
+          ],
+          "reason": "menu-only"
+        }
+      ]
+    },
+    "d/city/wudou": {
+      "file": "d/city/wudou.c",
+      "actions": [
+        {
+          "action_id": "d/city/wudou#0",
+          "label": "进入擂台",
+          "command": "wudou",
+          "verb": "wudou",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wudou.c:13",
+          "action_list_line": 12,
+          "handler": "wudou",
+          "handler_file": "d/city/wudou.c",
+          "handler_line": 22,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/leitai2",
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [
+            "set_temp×3",
+            "clear_condition×1"
+          ],
+          "reason": null,
+          "note": "wudou(): 直接 move(/d/city/leitai2)；另有 set_temp/条件备份"
+        }
+      ]
+    },
+    "d/city/wuguan/caidi": {
+      "file": "d/city/wuguan/caidi.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/caidi#0",
+          "label": "锄草",
+          "command": "chu 草",
+          "verb": "chu",
+          "args": "草",
+          "verb_aliases": [
+            "锄"
+          ],
+          "command_kind": "mixed",
+          "source": "d/city/wuguan/caidi.c:26",
+          "action_list_line": 25,
+          "handler": "do_chu",
+          "handler_file": "d/city/wuguan/caidi.c",
+          "handler_line": 33,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "wired",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "$N手一松，不小心锄在自己的脚上。\n",
+            "菜地管事说道：「干的不错，好了，你可以到大师兄鲁坤那里去覆命了！」\n",
+            "你挥起锄头，对着地上的杂草锄了起来。\n",
+            "你在锄草中对于杖的用法有些体会!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你要锄什么？\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg || arg != \"草\"",
+            "me->query_temp(\"job_name\")!=\"锄草\"",
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!weapon || weapon->query(\"id\") != \"chu tou\"",
+            "me->query(\"jing\") < costj || me->query(\"qi\") < costq",
+            "me->query_temp(\"mark/锄\") > 15 + random(5) || me->query_temp(\"mark/完了\")",
+            "me->query_skill(\"staff\", 1) < 30 && random(10) > 6"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "add_temp×1",
+            "start_busy×1",
+            "add×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wuguan/caiyuan": {
+      "file": "d/city/wuguan/caiyuan.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/caiyuan#0",
+          "label": "浇水",
+          "command": "jiao 水",
+          "verb": "jiao",
+          "args": "水",
+          "verb_aliases": [
+            "浇"
+          ],
+          "command_kind": "mixed",
+          "source": "d/city/wuguan/caiyuan.c:27",
+          "action_list_line": 26,
+          "handler": "do_jiao",
+          "handler_file": "d/city/wuguan/caiyuan.c",
+          "handler_line": 34,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "$N弯腰到大缸里舀水，结果失足栽到缸里。\n",
+            "菜园管事说道：「干的不错，好了，你可以到大师兄鲁坤那里去覆命了！」\n",
+            "你用瓢从缸里舀起水，在菜地里浇起水来。 \n",
+            "你在浇水中对于内功的用法有些体会!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你要浇什么？\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg || arg != \"水\"",
+            "me->query_temp(\"job_name\") != \"灌溉菜地\"",
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!weapon || weapon->query(\"id\") != \"piao\"",
+            "me->query(\"jing\") < costj || me->query(\"qi\") < costq",
+            "me->query_temp(\"mark/浇\") > (15 + random(5)) || me->query_temp(\"mark/完了\")",
+            "me->query_skill(\"force\", 1) < 30 && random(10) > 6"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "add_temp×1",
+            "start_busy×1",
+            "add×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wuguan/chaifang": {
+      "file": "d/city/wuguan/chaifang.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/chaifang#0",
+          "label": "劈柴",
+          "command": "pi 柴",
+          "verb": "pi",
+          "args": "柴",
+          "verb_aliases": [
+            "劈"
+          ],
+          "command_kind": "mixed",
+          "source": "d/city/wuguan/chaifang.c:27",
+          "action_list_line": 26,
+          "handler": "do_pi",
+          "handler_file": "d/city/wuguan/chaifang.c",
+          "handler_line": 34,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "$N手一歪，不小心劈在自己的腿上\n",
+            "柴房管事说道：「干的不错，好了，你可以到大师兄鲁坤那里去覆命了！」\n",
+            "你摆正一块木头，一刀劈了下去，“哐”的一声，木头被劈为两片。\n",
+            "你在劈柴中对于刀的用法有些体会!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你要劈什么？劈人吗？\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg || arg != \"柴\"",
+            "me->query_temp(\"job_name\")!=\"劈柴\"",
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!weapon || weapon->query(\"id\") != \"chai dao\"",
+            "me->query(\"jing\") < costj || me->query(\"qi\") < costq",
+            "me->query_temp(\"mark/劈\") > 15 + random(5) || me->query_temp(\"mark/完了\")",
+            "me->query_skill(\"blade\", 1) < 30 && random(10) > 6"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "add_temp×1",
+            "start_busy×1",
+            "add×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wuguan/citang": {
+      "file": "d/city/wuguan/citang.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/citang#0",
+          "label": "钻洞",
+          "command": "zuan dong",
+          "verb": "zuan",
+          "args": "dong",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/citang.c:23",
+          "action_list_line": 22,
+          "handler": "do_enter",
+          "handler_file": "d/city/wuguan/citang.c",
+          "handler_line": 29,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/wuguan/houyuan2",
+          "success_message": "\n$N萎在一个角落里，竟然找到一个黑乎乎的洞口。\n$N慢慢探下身来，从洞口爬了进去。\n",
+          "messages_before": [
+            "\n你无论怎么钻，发现都还在原地!\n",
+            "\n$N萎在一个角落里，竟然找到一个黑乎乎的洞口。\n$N慢慢探下身来，从洞口爬了进去。\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "arg == \"dong\"",
+            "!(room = find_object(__DIR__\"houyuan2\"))",
+            "!room"
+          ],
+          "condition": null,
+          "effects": [
+            "start_busy×1"
+          ],
+          "reason": null,
+          "note": "do_enter: arg==dong；无其它门槛"
+        }
+      ]
+    },
+    "d/city/wuguan/houyuan2": {
+      "file": "d/city/wuguan/houyuan2.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/houyuan2#0",
+          "label": "跳窗",
+          "command": "tiao chuang",
+          "verb": "tiao",
+          "args": "chuang",
+          "verb_aliases": [
+            "jump"
+          ],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/houyuan2.c:17",
+          "action_list_line": 16,
+          "handler": "do_jump",
+          "handler_file": "d/city/wuguan/houyuan2.c",
+          "handler_line": 24,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/wuguan/woshi",
+          "success_message": "\n$N吸了一口气，乘万震山不注意，突然直接从窗口跳了进去。\n",
+          "messages_before": [
+            "\n$N吸了一口气，想从窗口跳出去。\n",
+            "\n你无论怎么跳，发现都还在原地!\n",
+            "\n$N吸了一口气，乘万震山不注意，突然直接从窗口跳了进去。\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "万震山上前把手一伸：这位{respect}，你要干什么？！"
+          ],
+          "failure_messages": [
+            "\n$N吸了一口气，想从窗口跳出去。\n"
+          ],
+          "conditions": [
+            "arg == \"chuang\" || arg == \"window\" || arg == \"chuanghu\" || arg == \"chuangkou\"",
+            "me->query_skill(\"dodge\")<100",
+            "!(room = find_object(__DIR__\"woshi\"))",
+            "!room"
+          ],
+          "condition": "dodge>=100",
+          "effects": [
+            "start_busy×1"
+          ],
+          "reason": null,
+          "note": "do_jump: arg∈{chuang,window,chuanghu,chuangkou}；query_skill(dodge)<100 时先播提示再拒绝"
+        },
+        {
+          "action_id": "d/city/wuguan/houyuan2#1",
+          "label": "钻洞",
+          "command": "zuan dong",
+          "verb": "zuan",
+          "args": "dong",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/houyuan2.c:18",
+          "action_list_line": 16,
+          "handler": "do_enter",
+          "handler_file": "d/city/wuguan/houyuan2.c",
+          "handler_line": 25,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/wuguan/citang",
+          "success_message": "\n$N慢慢探下身来，从洞口爬了进去。\n",
+          "messages_before": [
+            "\n你无论怎么钻，发现都还在原地!\n",
+            "\n$N慢慢探下身来，从洞口爬了进去。\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "arg == \"dong\"",
+            "!(room = find_object(__DIR__\"citang\"))",
+            "!room"
+          ],
+          "condition": null,
+          "effects": [
+            "start_busy×1"
+          ],
+          "reason": null,
+          "note": "do_enter: arg==dong；无其它门槛"
+        }
+      ]
+    },
+    "d/city/wuguan/mafang": {
+      "file": "d/city/wuguan/mafang.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/mafang#0",
+          "label": "打扫马房",
+          "command": "clean 马房",
+          "verb": "clean",
+          "args": "马房",
+          "verb_aliases": [
+            "sao"
+          ],
+          "command_kind": "mixed",
+          "source": "d/city/wuguan/mafang.c:25",
+          "action_list_line": 24,
+          "handler": "do_sao",
+          "handler_file": "d/city/wuguan/mafang.c",
+          "handler_line": 32,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "$N脚一滑，不小心滑倒在马粪里。\n",
+            "马房管事说道：「干的不错，好了，你可以到大师兄鲁坤那里去覆命了！」\n",
+            "你找了个地方开始扫了起来，真够臭的，你不由闭紧了呼吸。\n",
+            "你在扫地中对于棍的用法有些体会!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你要打扫什么？\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg || arg != \"马房\"",
+            "me->query_temp(\"job_name\")!=\"打扫马房\"",
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!weapon || weapon->query(\"id\") != \"sao zhou\"",
+            "me->query(\"jing\") < costj || me->query(\"qi\") < costq",
+            "me->query_temp(\"mark/扫\") > 15 + random(5) || me->query_temp(\"mark/完了\")",
+            "me->query_skill(\"club\", 1) < 30 && random(10) > 6"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "add_temp×1",
+            "start_busy×1",
+            "add×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wuguan/mufang": {
+      "file": "d/city/wuguan/mufang.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/mufang#0",
+          "label": "锯木头",
+          "command": "ju 木头",
+          "verb": "ju",
+          "args": "木头",
+          "verb_aliases": [
+            "锯"
+          ],
+          "command_kind": "mixed",
+          "source": "d/city/wuguan/mufang.c:26",
+          "action_list_line": 25,
+          "handler": "do_ju",
+          "handler_file": "d/city/wuguan/mufang.c",
+          "handler_line": 33,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "木头断了，$N一没留神让掉下来的木头砸在了脚上。\n",
+            "木房管事说道：「干的不错，好了，你可以去大师兄鲁坤那覆命了！」\n",
+            "你摆正一根木头，慢慢锯了起来。\n",
+            "你在锯木头的推拉中对基本手法有些体会!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你要锯什么？\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg || arg != \"木头\"",
+            "me->query_temp(\"job_name\")!=\"锯木头\"",
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!weapon || weapon->query(\"id\") != \"ju zi\"",
+            "me->query(\"jing\") < costj || me->query(\"jing\") < costq",
+            "me->query_temp(\"mark/锯\") > 15 + random(5) || me->query_temp(\"mark/完了\")",
+            "me->query_skill(\"hand\", 1) < 30 && random(10) > 6"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "add_temp×1",
+            "start_busy×1",
+            "add×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wuguan/qianting": {
+      "file": "d/city/wuguan/qianting.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/qianting#0",
+          "label": "武馆训练",
+          "command": "ask_job 1",
+          "verb": "ask_job",
+          "args": "1",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/qianting.c:37",
+          "action_list_line": 36,
+          "handler": "ask_job",
+          "handler_file": "d/city/wuguan/qianting.c",
+          "handler_line": 49,
+          "handler_kind": "room",
+          "kind": "dynamic_move",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "此副本属于低级副本，经验高于500万，不能挑战了！\n",
+            "你想干什么！\n",
+            "你是杀人犯?！\n",
+            "不支持组队！\n",
+            "你正在进行武馆训练副本\n",
+            "你今天的任务次数已经没有了\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你好像受伤了，不适合副本。\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->query(\"combat_exp\")>5000000",
+            "!arg || (arg !=\"1\" && arg !=\"2\" && arg !=\"3\")",
+            "to_int(arg) < 1 || to_int(arg)>3",
+            "me->query_condition(\"killer\")",
+            "me->query(\"eff_qi\")<me->query(\"max_qi\")",
+            "me->query(\"eff_jing\")<me->query(\"max_jing\")",
+            "userp(ob[i])",
+            "to_int(local[4])+1 == 1 && local[3] >= 1 && local[3] <= 1",
+            "last[7]!=localtime(time())[7]",
+            "last[7]==localtime(time())[7]&&times>=2+ok && !wizardp(me)",
+            "me->query(\"fuben/wuguan/mun\") <= cs"
+          ],
+          "condition": null,
+          "effects": [
+            "delete_temp×1",
+            "new×1",
+            "add×2"
+          ],
+          "reason": "indirect-daemon-move",
+          "note": "ask_job(arg=1) → new(/adm/daemons/fuben_wuguan)->init(me)；玩家移动在 daemon 内，另有 combat_exp/killer/受伤/次数门槛"
+        }
+      ]
+    },
+    "d/city/wuguan/shuifang": {
+      "file": "d/city/wuguan/shuifang.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/shuifang#0",
+          "label": "挑水",
+          "command": "tiao 水",
+          "verb": "tiao",
+          "args": "水",
+          "verb_aliases": [
+            "挑"
+          ],
+          "command_kind": "mixed",
+          "source": "d/city/wuguan/shuifang.c:31",
+          "action_list_line": 30,
+          "handler": "do_tiao",
+          "handler_file": "d/city/wuguan/shuifang.c",
+          "handler_line": 38,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "$N手一抖，不小心水桶砸在自己身上。\n",
+            "水房管事说道：「干的不错，好了，你可以到大师兄鲁坤那里去覆命了！」\n",
+            "你慢慢将水桶中的水蓄满，然后倒入水缸中。\n",
+            "你在挑水中对于招架的用法有些体会!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你要挑什么？\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg || arg != \"水\"",
+            "me->query_temp(\"job_name\") != \"挑水\"",
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!weapon || weapon->query(\"id\") != \"shui tong\"",
+            "me->query(\"jing\") < costj || me->query(\"qi\") < costq",
+            "me->query_temp(\"mark/挑\") > 15 + random(5) || me->query_temp(\"mark/完了\")",
+            "me->query_skill(\"parry\", 1) < 30 && random(10) > 6"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "add_temp×1",
+            "start_busy×1",
+            "add×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wuguan/woshi": {
+      "file": "d/city/wuguan/woshi.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/woshi#0",
+          "label": "跳窗",
+          "command": "tiao chuang",
+          "verb": "tiao",
+          "args": "chuang",
+          "verb_aliases": [
+            "jump"
+          ],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/woshi.c:22",
+          "action_list_line": 21,
+          "handler": "do_jump",
+          "handler_file": "d/city/wuguan/woshi.c",
+          "handler_line": 28,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/wuguan/houyuan2",
+          "success_message": "\n$N吸了一口气，乘万震山不注意，突然直接从窗口跳了出去。\n",
+          "messages_before": [
+            "\n$N吸了一口气，想从窗口跳出去。\n",
+            "\n你无论怎么跳，发现都还在原地!\n",
+            "\n$N吸了一口气，乘万震山不注意，突然直接从窗口跳了出去。\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "万震山上前把手一伸：{respect}你要干什么？！"
+          ],
+          "failure_messages": [
+            "\n$N吸了一口气，想从窗口跳出去。\n"
+          ],
+          "conditions": [
+            "arg == \"chuang\" || arg == \"window\" || arg == \"chuanghu\" || arg == \"chuangkou\"",
+            "me->query_skill(\"dodge\")<100",
+            "!(room = find_object(__DIR__\"houyuan2\"))",
+            "!room"
+          ],
+          "condition": "dodge>=100",
+          "effects": [
+            "start_busy×1"
+          ],
+          "reason": null,
+          "note": "do_jump: arg∈{chuang,window,chuanghu,chuangkou}；query_skill(dodge)<100 时先播提示再拒绝"
+        }
+      ]
+    },
+    "d/city/wuguan/wuchang1": {
+      "file": "d/city/wuguan/wuchang1.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/wuchang1#0",
+          "label": "打桩",
+          "command": "da zhuang",
+          "verb": "da",
+          "args": "zhuang",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/wuchang1.c:40",
+          "action_list_line": 39,
+          "handler": "do_da",
+          "handler_file": "d/city/wuguan/wuchang1.c",
+          "handler_line": 47,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "wired",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "$N马步一松，一不小心撞在了木桩上!\n",
+            "$N站好马步，运气于拳，和木桩对打起来。\n",
+            "你在和木人桩的对打中领悟了不少基本拳法!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你现在正忙着呢!\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!living(me)",
+            "objectp( me->query_temp(\"weapon\"))",
+            "!arg || arg != \"zhuang\"",
+            "(int)me->query(\"jing\") < costj || (int)me->query(\"qi\") < costq",
+            "(int)me->query_skill(\"cuff\", 1) < 20 && random(10)>6"
+          ],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wuguan/wuchang2": {
+      "file": "d/city/wuguan/wuchang2.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/wuchang2#0",
+          "label": "戳沙袋",
+          "command": "chuo shadai",
+          "verb": "chuo",
+          "args": "shadai",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/wuchang2.c:41",
+          "action_list_line": 40,
+          "handler": "do_chuo",
+          "handler_file": "d/city/wuguan/wuchang2.c",
+          "handler_line": 51,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你现在正忙着呢!\n",
+            "你正在战斗中,无法专心干活!\n",
+            "你伸出食指在空中乱戳一通，好象在鬼画符!\n",
+            "$N用力过猛, 一个不小心,戳在墙上!\n",
+            "$N运气于指，向沙袋戳去。\n",
+            "沙袋左右摇晃，你不知不觉中领悟了些基本指法!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你发疯了? \n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!living(me)",
+            "objectp( me->query_temp(\"weapon\"))",
+            "!arg || arg != \"shadai\"",
+            "(int)me->query(\"jing\") < costj || (int)me->query(\"qi\") < costq",
+            "(int)me->query_skill(\"finger\", 1) < 20 && random(10)>6"
+          ],
+          "condition": null,
+          "effects": [
+            "add×1"
+          ],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/wuguan/wuchang2#1",
+          "label": "拍沙袋",
+          "command": "pai shadai",
+          "verb": "pai",
+          "args": "shadai",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/wuchang2.c:42",
+          "action_list_line": 40,
+          "handler": "do_pai",
+          "handler_file": "d/city/wuguan/wuchang2.c",
+          "handler_line": 52,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你现在正忙着呢!\n",
+            "你正在战斗中,无法专心干活!\n",
+            "你伸手乱拍，打在了旁边人的身上!\n",
+            "$N用力不当，控制不住，一下拍空，摔了一跤!\n",
+            "$N运气于掌，向沙袋拍去。\n",
+            "你把沙袋拍的荡来荡去，觉得自己的基本掌法有了提高!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你发疯了? \n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!living(me)",
+            "!arg || arg != \"shadai\"",
+            "(int)me->query(\"jing\") < costj || (int)me->query(\"qi\") < costq",
+            "(int)me->query_skill(\"strike\", 1) < 20 && random(10)>6"
+          ],
+          "condition": null,
+          "effects": [
+            "add×1"
+          ],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/wuguan/wuchang2#2",
+          "label": "打沙袋",
+          "command": "da shadai",
+          "verb": "da",
+          "args": "shadai",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/wuchang2.c:43",
+          "action_list_line": 40,
+          "handler": "do_da",
+          "handler_file": "d/city/wuguan/wuchang2.c",
+          "handler_line": 53,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你现在正忙着呢!\n",
+            "你正在战斗中,无法专心干活!\n",
+            "你在空中乱踢一阵，旁边人看着你大笑起来!\n",
+            "$N用力过猛, 一个不小心踢了个空,摔在地上!\n",
+            "$N运气手和脚之上，向沙袋拳打脚踢而去。\n",
+            "你把沙袋打的摆来摆去，觉的自己的基本拳脚有了提高!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你发疯了? \n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!living(me)",
+            "!arg || arg != \"shadai\"",
+            "(int)me->query(\"jing\") < costj || (int)me->query(\"qi\") < costq",
+            "(int)me->query_skill(\"unarmed\", 1) < 20 && random(10)>6"
+          ],
+          "condition": null,
+          "effects": [
+            "add×1"
+          ],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/wuguan/wuchang2#3",
+          "label": "抓沙袋",
+          "command": "zhua shadai",
+          "verb": "zhua",
+          "args": "shadai",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/wuchang2.c:44",
+          "action_list_line": 40,
+          "handler": "do_zhua",
+          "handler_file": "d/city/wuguan/wuchang2.c",
+          "handler_line": 54,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你现在正忙着呢!\n",
+            "你正在战斗中,无法专心干活!\n",
+            "你双手乱抓，把周围的人吓了一跳!\n",
+            "$N用力过猛, 一个不留神,抓在自己身上!\n",
+            "$N运气于指，向沙袋抓去。\n",
+            "你不断的抓着沙袋，觉的自己的基本抓法有了提高!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你发疯了? \n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!living(me)",
+            "!arg || arg != \"shadai\"",
+            "(int)me->query(\"jing\") < costj || (int)me->query(\"qi\") < costq",
+            "(int)me->query_skill(\"claw\", 1) < 30 && random(10)>6"
+          ],
+          "condition": null,
+          "effects": [
+            "add×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wuguan/wuchang3": {
+      "file": "d/city/wuguan/wuchang3.c",
+      "actions": [
+        {
+          "action_id": "d/city/wuguan/wuchang3#0",
+          "label": "跳沙坑",
+          "command": "tiao shakeng",
+          "verb": "tiao",
+          "args": "shakeng",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wuguan/wuchang3.c:41",
+          "action_list_line": 40,
+          "handler": "do_tiao",
+          "handler_file": "d/city/wuguan/wuchang3.c",
+          "handler_line": 48,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你现在正忙着呢!\n",
+            "你正在战斗中,无法专心干活!\n",
+            "你在场子里蹦蹦跳跳了半天，别人还以为你发神经！\n",
+            "$N奋力一跳，脚一滑，在沙坑里摔了个狗吃屎!\n",
+            "你气从丹田提升，奋力一跳。\n",
+            "你不断的在沙坑中跳着，自己的基本轻功有了提高!\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你发疯了? \n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "me->is_busy()",
+            "me->is_fighting()",
+            "!living(me)",
+            "!arg || arg != \"shakeng\"",
+            "(int)me->query(\"jing\") < costj || (int)me->query(\"qi\") < costq",
+            "(int)me->query_skill(\"dodge\", 1) < 20 && random(10)>6"
+          ],
+          "condition": null,
+          "effects": [
+            "add×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/wumiao": {
+      "file": "d/city/wumiao.c",
+      "actions": [
+        {
+          "action_id": "d/city/wumiao#0",
+          "label": "每日签到",
+          "command": "getreward -daysign",
+          "verb": "getreward",
+          "args": "-daysign",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wumiao.c:32",
+          "action_list_line": 31,
+          "handler": "getreward",
+          "handler_file": "cmds/usr/getreward.c",
+          "handler_line": 0,
+          "handler_kind": "global-command",
+          "kind": "global_command",
+          "status": "wired",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/wumiao#1",
+          "label": "功德箱",
+          "command": "gong",
+          "verb": "gong",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wumiao.c:33",
+          "action_list_line": 31,
+          "handler": "do_sign",
+          "handler_file": "d/city/wumiao.c",
+          "handler_line": 54,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [
+            "你的元宝不够哦。\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg",
+            "arg==\"q\"",
+            "arg==\"r\"",
+            "arg==\"rr\"",
+            "me->query(\"yuanbao\")< 50",
+            "time()/86400 == last/86400",
+            "arg==\"qq\"",
+            "time()/86400 == last/86400"
+          ],
+          "condition": null,
+          "effects": [
+            "new×2",
+            "add×1"
+          ],
+          "reason": "menu-only"
+        }
+      ]
+    },
+    "d/city/wumiao2": {
+      "file": "d/city/wumiao2.c",
+      "actions": [
+        {
+          "action_id": "d/city/wumiao2#0",
+          "label": "更换性格",
+          "command": "xingge",
+          "verb": "xingge",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wumiao2.c:26",
+          "action_list_line": 25,
+          "handler": "do_xingge",
+          "handler_file": "d/city/wumiao2.c",
+          "handler_line": 33,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": "menu-only"
+        },
+        {
+          "action_id": "d/city/wumiao2#1",
+          "label": "重新洗点",
+          "command": "xidian",
+          "verb": "xidian",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/wumiao2.c:27",
+          "action_list_line": 25,
+          "handler": "do_uses",
+          "handler_file": "d/city/wumiao2.c",
+          "handler_line": 35,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你当前可以免费试用一次。\n",
+            "你有一项输入不在(13-60)(根骨50)范围之内。\n",
+            "你想分配的先天点数不等于目前的总先天属性。\n",
+            "身体重塑成功，请再操作升级一次天赋！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你的元宝不够。\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!me->query(\"xidian\")",
+            "me->query(\"xidian\") && me->query(\"yuanbao\") < 200",
+            "!arg",
+            "arg == \"-yes\"",
+            "sscanf(arg, \"-yes %d %d %d %d\", tmpstr, tmpint, tmpcon, tmpdex) == 4",
+            "tmpstr < 13 || tmpstr >60|| tmpint < 13 || tmpint >60|| tmpcon < 13 || tmpcon >50|| tmpdex < 13 || tmpdex >60",
+            "tmpstr+ tmpint+ tmpcon+ tmpdex != max_sx",
+            "me->query(\"xidian\")",
+            "sscanf(arg, \"%d %d %d %d\", tmpstr, tmpint, tmpcon, tmpdex) == 4"
+          ],
+          "condition": null,
+          "effects": [
+            "add×1"
+          ],
+          "reason": "menu-only"
+        }
+      ]
+    },
+    "d/city/xiaohuayuan": {
+      "file": "d/city/xiaohuayuan.c",
+      "actions": [
+        {
+          "action_id": "d/city/xiaohuayuan#0",
+          "label": "种花",
+          "command": "zhonghua",
+          "verb": "zhonghua",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/xiaohuayuan.c:23",
+          "action_list_line": 22,
+          "handler": "do_zhonghua",
+          "handler_file": "d/city/npc/obj/zhongzhi.c",
+          "handler_line": 33,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "wired",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null,
+          "note": "房间 action_list 只登记按钮；命令由花种物品 d/city/npc/obj/zhongzhi.c:26-51 的 init() 注册，持有花种才成立。"
+        },
+        {
+          "action_id": "d/city/xiaohuayuan#1",
+          "label": "浇花",
+          "command": "jiaoshui",
+          "verb": "jiaoshui",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/xiaohuayuan.c:24",
+          "action_list_line": 22,
+          "handler": "do_jiaoshui",
+          "handler_file": "d/city/xiaohuayuan.c",
+          "handler_line": 34,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你气色不好，还是休息休息吧。\n",
+            "你正忙着呢，别着急。\n",
+            "你是来捣乱吗？没事干浇什么水啊！\n",
+            "$N得到了翡翠兰。\n",
+            "$N把它摘了下来，拿在手里。\n",
+            "$N笨手笨脚的拿起水壶给小坑里浇水，结果水洒的太多把花给毁了。\n",
+            "$N拿起水壶给小坑浇了一些水。\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "me->query(\"jing\") < 70",
+            "me->is_busy()",
+            "! me->query_temp(\"peiyu\") == 1",
+            "me->query_temp(\"peiyu\") == 2",
+            "random(14) == 1",
+            "random(15) == 1",
+            "random(10000) == 1",
+            "me->query_temp(\"jiaoshui\") == 1"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "delete_temp×9",
+            "start_busy×1",
+            "new×7",
+            "add×6"
+          ],
+          "reason": null
+        },
+        {
+          "action_id": "d/city/xiaohuayuan#2",
+          "label": "培育",
+          "command": "peiyu",
+          "verb": "peiyu",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/xiaohuayuan.c:25",
+          "action_list_line": 22,
+          "handler": "do_peiyu",
+          "handler_file": "d/city/xiaohuayuan.c",
+          "handler_line": 35,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你种子都没有，还想种花？\n",
+            "你已经完成了培育这道程序，现在可以浇水(jiaoshui)。\n",
+            "以你的身份大概不适合在小花园种花吧！\n",
+            "$N一幅气喘吁吁的样子，怎么能种花呢！\n",
+            "$N把土坑周围好好地修整了一下，使土壤更加适合花的生长。\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "! me->query_temp(\"zhonghua\")",
+            "me->query_temp(\"jiaoshui\") == 1",
+            "me->query(\"combat_exp\") > 150000 || me->query(\"combat_exp\") < 10000",
+            "me->query(\"jing\") < 70"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×2",
+            "start_busy×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/city/yamen": {
+      "file": "d/city/yamen.c",
+      "actions": [
+        {
+          "action_id": "d/city/yamen#0",
+          "label": "悬赏通缉",
+          "command": "xuanshang",
+          "verb": "xuanshang",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/city/yamen.c:22",
+          "action_list_line": 21,
+          "handler": "xuanshang",
+          "handler_file": "d/city/yamen.c",
+          "handler_line": 29,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你钱庄里没有那么多的黄金去悬赏人！\n",
+            "几个狱卒看到金灿灿的黄金，眉开眼笑的对你说：放心吧，只要犯人被带来，我保证让他把牢底坐穿！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "目前没有可悬赏通缉的对象！\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!arg",
+            "!sizeof(ob)",
+            "i<(sizeof(ob)-1)",
+            "sscanf(arg,\"%s %d\",arg,money)!=2",
+            "!objectp(killer=find_player(arg))",
+            "!killer->query_condition(\"killer\")",
+            "!objectp(killer=find_player(arg))",
+            "!killer->query_condition(\"killer\")",
+            "money>1000||money<1",
+            "me->query(\"balance\")<money*10000"
+          ],
+          "condition": null,
+          "effects": [
+            "add×1"
+          ],
+          "reason": "menu-only"
+        }
+      ]
+    },
+    "d/fuben/qianchipu/qianchipu": {
+      "file": "d/fuben/qianchipu/qianchipu.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/qianchipu/qianchipu#0",
+          "label": "逆流而上",
+          "command": "niliu",
+          "verb": "niliu",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/qianchipu/qianchipu.c:20",
+          "action_list_line": 19,
+          "handler": "niliu",
+          "handler_file": "d/fuben/qianchipu/qianchipu.c",
+          "handler_line": 27,
+          "handler_kind": "room",
+          "kind": "dynamic_move",
+          "status": "wired",
+          "target": null,
+          "success_message": "你本次冲击已结束，请明天再来！\n",
+          "messages_before": [
+            "你的实战经验太低，不能在这里试炼！\n",
+            "你正在被通缉，不能在这里试炼！\n",
+            "你本次冲击已结束，请明天再来！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [
+            "me->query(\"combat_exp\")<800000",
+            "me->query_condition(\"killer\")",
+            "me->query(\"last_qianchi\")",
+            "now[7]==last[7]&&!this_player()->query(\"qianchi\")",
+            "slrooms[i]->query(\"owner\")==me->query(\"id\")",
+            "!slroom",
+            "!me->query(\"qianchi\")",
+            "lvl<1",
+            "objectp(slnpc)"
+          ],
+          "condition": null,
+          "effects": [
+            "new×2"
+          ],
+          "reason": "runtime-target"
+        }
+      ]
+    },
+    "d/fuben/qianchipu/qianchipu2": {
+      "file": "d/fuben/qianchipu/qianchipu2.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/qianchipu/qianchipu2#0",
+          "label": "结束挑战",
+          "command": "slover",
+          "verb": "slover",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/qianchipu/qianchipu2.c:17",
+          "action_list_line": 16,
+          "handler": "slover",
+          "handler_file": "d/fuben/qianchipu/qianchipu2.c",
+          "handler_line": 25,
+          "handler_kind": "room",
+          "kind": "menu",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "你确定要结束本轮冲击么？\n确定:slover1\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": "menu-only"
+        }
+      ]
+    },
+    "d/fuben/shenshou/ruko": {
+      "file": "d/fuben/shenshou/ruko.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/shenshou/ruko#0",
+          "label": "神兽试炼",
+          "command": "tiaozhan",
+          "verb": "tiaozhan",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/shenshou/ruko.c:22",
+          "action_list_line": 21,
+          "handler": "tiaozhan",
+          "handler_file": "d/fuben/shenshou/ruko.c",
+          "handler_line": 29,
+          "handler_kind": "room",
+          "kind": "dynamic_move",
+          "status": "wired",
+          "target": null,
+          "success_message": "你没有神兽令牌，不能进行挑战！\n",
+          "messages_before": [
+            "你没有神兽令牌，不能进行挑战！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你想干什么？\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!objectp(ling=present(\"shenshou ling\",me))",
+            "!arg",
+            "i<(sizeof(names)-1)",
+            "atoi(arg)>sizeof(names)||atoi(arg)<1"
+          ],
+          "condition": null,
+          "effects": [
+            "add_amount×1",
+            "new×2",
+            "present×1",
+            "set_heart_beat×1"
+          ],
+          "reason": "runtime-target"
+        }
+      ]
+    },
+    "d/fuben/tiaozhan/enter": {
+      "file": "d/fuben/tiaozhan/enter.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/tiaozhan/enter#0",
+          "label": "退出挑战",
+          "command": "quits",
+          "verb": "quits",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/tiaozhan/enter.c:17",
+          "action_list_line": 16,
+          "handler": "do_quit",
+          "handler_file": "d/fuben/tiaozhan/enter.c",
+          "handler_line": 24,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/guangchang",
+          "success_message": "退出成功\n",
+          "messages_before": [],
+          "messages_after": [
+            "退出成功\n"
+          ],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null,
+          "note": "do_quit(): move(/d/city/guangchang) 后 write 退出成功"
+        }
+      ]
+    },
+    "d/fuben/tiaozhan/enter1": {
+      "file": "d/fuben/tiaozhan/enter1.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/tiaozhan/enter1#0",
+          "label": "退出挑战",
+          "command": "quits",
+          "verb": "quits",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/tiaozhan/enter1.c:17",
+          "action_list_line": 16,
+          "handler": "do_quit",
+          "handler_file": "d/fuben/tiaozhan/enter1.c",
+          "handler_line": 24,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/guangchang",
+          "success_message": "退出成功\n",
+          "messages_before": [],
+          "messages_after": [
+            "退出成功\n"
+          ],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null,
+          "note": "do_quit(): move(/d/city/guangchang) 后 write 退出成功"
+        }
+      ]
+    },
+    "d/fuben/tiaozhan/enter2": {
+      "file": "d/fuben/tiaozhan/enter2.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/tiaozhan/enter2#0",
+          "label": "退出挑战",
+          "command": "quits",
+          "verb": "quits",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/tiaozhan/enter2.c:17",
+          "action_list_line": 16,
+          "handler": "do_quit",
+          "handler_file": "d/fuben/tiaozhan/enter2.c",
+          "handler_line": 24,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/guangchang",
+          "success_message": "退出成功\n",
+          "messages_before": [],
+          "messages_after": [
+            "退出成功\n"
+          ],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null,
+          "note": "do_quit(): move(/d/city/guangchang) 后 write 退出成功"
+        }
+      ]
+    },
+    "d/fuben/tiaozhan/enter3": {
+      "file": "d/fuben/tiaozhan/enter3.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/tiaozhan/enter3#0",
+          "label": "退出挑战",
+          "command": "quits",
+          "verb": "quits",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/tiaozhan/enter3.c:17",
+          "action_list_line": 16,
+          "handler": "do_quit",
+          "handler_file": "d/fuben/tiaozhan/enter3.c",
+          "handler_line": 24,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/guangchang",
+          "success_message": "退出成功\n",
+          "messages_before": [],
+          "messages_after": [
+            "退出成功\n"
+          ],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null,
+          "note": "do_quit(): move(/d/city/guangchang) 后 write 退出成功"
+        }
+      ]
+    },
+    "d/fuben/tiaozhan/enter4": {
+      "file": "d/fuben/tiaozhan/enter4.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/tiaozhan/enter4#0",
+          "label": "退出挑战",
+          "command": "quits",
+          "verb": "quits",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/tiaozhan/enter4.c:17",
+          "action_list_line": 16,
+          "handler": "do_quit",
+          "handler_file": "d/fuben/tiaozhan/enter4.c",
+          "handler_line": 24,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/guangchang",
+          "success_message": "退出成功\n",
+          "messages_before": [],
+          "messages_after": [
+            "退出成功\n"
+          ],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null,
+          "note": "do_quit(): move(/d/city/guangchang) 后 write 退出成功"
+        }
+      ]
+    },
+    "d/fuben/tiaozhan/enter5": {
+      "file": "d/fuben/tiaozhan/enter5.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/tiaozhan/enter5#0",
+          "label": "退出挑战",
+          "command": "quits",
+          "verb": "quits",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/tiaozhan/enter5.c:17",
+          "action_list_line": 16,
+          "handler": "do_quit",
+          "handler_file": "d/fuben/tiaozhan/enter5.c",
+          "handler_line": 24,
+          "handler_kind": "room",
+          "kind": "static_move",
+          "status": "implemented",
+          "target": "d/city/guangchang",
+          "success_message": "退出成功\n",
+          "messages_before": [],
+          "messages_after": [
+            "退出成功\n"
+          ],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": null,
+          "note": "do_quit(): move(/d/city/guangchang) 后 write 退出成功"
+        }
+      ]
+    },
+    "d/fuben/xixia/jiaochang": {
+      "file": "d/fuben/xixia/jiaochang.c",
+      "actions": [
+        {
+          "action_id": "d/fuben/xixia/jiaochang#0",
+          "label": "校场挑战",
+          "command": "tiaozhan",
+          "verb": "tiaozhan",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/fuben/xixia/jiaochang.c:22",
+          "action_list_line": 21,
+          "handler": "tiaozhan",
+          "handler_file": "d/fuben/xixia/jiaochang.c",
+          "handler_line": 29,
+          "handler_kind": "room",
+          "kind": "dynamic_move",
+          "status": "wired",
+          "target": null,
+          "success_message": "你没有挑战令牌，不能进行挑战！\n",
+          "messages_before": [
+            "你没有挑战令牌，不能进行挑战！\n"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你想干什么？\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "!objectp(ling=present(\"tiaozhan ling\",me))",
+            "!arg",
+            "i<(sizeof(names)-1)",
+            "atoi(arg)>sizeof(names)||atoi(arg)<1"
+          ],
+          "condition": null,
+          "effects": [
+            "add_amount×1",
+            "new×2",
+            "present×1",
+            "set_heart_beat×1"
+          ],
+          "reason": "runtime-target"
+        }
+      ]
+    },
+    "d/gaibang/jingji/enter": {
+      "file": "d/gaibang/jingji/enter.c",
+      "actions": [
+        {
+          "action_id": "d/gaibang/jingji/enter#0",
+          "label": "活动报名",
+          "command": "jjsign",
+          "verb": "jjsign",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/gaibang/jingji/enter.c:20",
+          "action_list_line": 19,
+          "handler": "jjsign",
+          "handler_file": "include/jjenter.h",
+          "handler_line": 22,
+          "handler_kind": "include",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "set wimpy 0"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你年纪尚小，还是把功夫练好再来吧。\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "localtime(now)[6]!=MENPAI_DAY||localtime(now)[2]!=MENPAI_HOUR||localtime(now)[1]>MENPAI_PRE",
+            "!me->query(\"family/family_name\")||me->query(\"family/family_name\")!=FAMILY",
+            "me->query(\"age\")<18 || me->query(\"combat_exp\",1)<200000"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "set_heart_beat×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/guiyun/yixing": {
+      "file": "d/guiyun/yixing.c",
+      "actions": [
+        {
+          "action_id": "d/guiyun/yixing#0",
+          "label": "割草",
+          "command": "kan grass",
+          "verb": "kan",
+          "args": "grass",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/guiyun/yixing.c:26",
+          "action_list_line": 25,
+          "handler": "do_kan",
+          "handler_file": "d/guiyun/yixing.c",
+          "handler_line": 35,
+          "handler_kind": "room",
+          "kind": "interaction",
+          "status": "wired",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [
+            "你的动作还没有完成，不能移动。\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "! arg || arg == \"\"",
+            "me->is_busy()",
+            "objectp(ob = present(\"quest grass\",me))&&ob->query_amount()>=10"
+          ],
+          "condition": null,
+          "effects": [
+            "start_busy×1",
+            "new×1",
+            "present×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/shaolin/fzlou2": {
+      "file": "d/shaolin/fzlou2.c",
+      "actions": [
+        {
+          "action_id": "d/shaolin/fzlou2#0",
+          "label": "武学真解",
+          "command": "zhenjie jingang-bore",
+          "verb": "zhenjie",
+          "args": "jingang-bore",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/shaolin/fzlou2.c:18",
+          "action_list_line": 17,
+          "handler": "zhenjie",
+          "handler_file": "cmds/usr/zhenjie.c",
+          "handler_line": 0,
+          "handler_kind": "global-command",
+          "kind": "global_command",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": "global-command-not-ported"
+        }
+      ]
+    },
+    "d/shaolin/jingji/enter": {
+      "file": "d/shaolin/jingji/enter.c",
+      "actions": [
+        {
+          "action_id": "d/shaolin/jingji/enter#0",
+          "label": "活动报名",
+          "command": "jjsign",
+          "verb": "jjsign",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/shaolin/jingji/enter.c:20",
+          "action_list_line": 19,
+          "handler": "jjsign",
+          "handler_file": "include/jjenter.h",
+          "handler_line": 22,
+          "handler_kind": "include",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "set wimpy 0"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你年纪尚小，还是把功夫练好再来吧。\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "localtime(now)[6]!=MENPAI_DAY||localtime(now)[2]!=MENPAI_HOUR||localtime(now)[1]>MENPAI_PRE",
+            "!me->query(\"family/family_name\")||me->query(\"family/family_name\")!=FAMILY",
+            "me->query(\"age\")<18 || me->query(\"combat_exp\",1)<200000"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "set_heart_beat×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/wudang/jingji/enter": {
+      "file": "d/wudang/jingji/enter.c",
+      "actions": [
+        {
+          "action_id": "d/wudang/jingji/enter#0",
+          "label": "活动报名",
+          "command": "jjsign",
+          "verb": "jjsign",
+          "args": "",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/wudang/jingji/enter.c:20",
+          "action_list_line": 19,
+          "handler": "jjsign",
+          "handler_file": "include/jjenter.h",
+          "handler_line": 22,
+          "handler_kind": "include",
+          "kind": "interaction",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [
+            "set wimpy 0"
+          ],
+          "messages_after": [],
+          "blocked_messages": [
+            "你年纪尚小，还是把功夫练好再来吧。\n"
+          ],
+          "failure_messages": [],
+          "conditions": [
+            "localtime(now)[6]!=MENPAI_DAY||localtime(now)[2]!=MENPAI_HOUR||localtime(now)[1]>MENPAI_PRE",
+            "!me->query(\"family/family_name\")||me->query(\"family/family_name\")!=FAMILY",
+            "me->query(\"age\")<18 || me->query(\"combat_exp\",1)<200000"
+          ],
+          "condition": null,
+          "effects": [
+            "set_temp×1",
+            "set_heart_beat×1"
+          ],
+          "reason": null
+        }
+      ]
+    },
+    "d/wudang/xiaoyuan": {
+      "file": "d/wudang/xiaoyuan.c",
+      "actions": [
+        {
+          "action_id": "d/wudang/xiaoyuan#0",
+          "label": "武学真解",
+          "command": "zhenjie liangyi-sword",
+          "verb": "zhenjie",
+          "args": "liangyi-sword",
+          "verb_aliases": [],
+          "command_kind": "ascii",
+          "source": "d/wudang/xiaoyuan.c:24",
+          "action_list_line": 23,
+          "handler": "zhenjie",
+          "handler_file": "cmds/usr/zhenjie.c",
+          "handler_line": 0,
+          "handler_kind": "global-command",
+          "kind": "global_command",
+          "status": "unimplemented",
+          "target": null,
+          "success_message": null,
+          "messages_before": [],
+          "messages_after": [],
+          "blocked_messages": [],
+          "failure_messages": [],
+          "conditions": [],
+          "condition": null,
+          "effects": [],
+          "reason": "global-command-not-ported"
+        }
+      ]
+    }
+  },
+  "unresolved": []
+}

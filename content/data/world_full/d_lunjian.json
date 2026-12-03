@@ -1,0 +1,51 @@
+{
+  "area": "d/lunjian",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "south": "d/fuben/qianchipu/qianchipu"
+      },
+      "file": "d/lunjian/enter.c",
+      "id": "d/lunjian/enter",
+      "line": 30,
+      "long": "这里是华山之巅，也是天下群雄争夺武林至尊的竞技之地。",
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "出口 south 经静态展开解析为 d/fuben/qianchipu/qianchipu（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "华山之巅",
+      "source": "d/lunjian/enter.c:30",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/lunjian/jingji.c",
+      "id": "d/lunjian/jingji",
+      "line": 6,
+      "long": "这里是华山论剑的比武竞技场。",
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/lunjian/jingji.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/lunjian/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 1,
+    "exits_dynamic": 0,
+    "exits_resolved": 1,
+    "exits_static": 1,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 2,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

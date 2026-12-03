@@ -1,0 +1,1348 @@
+{
+  "area": "d/baiyun",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "down": "d/baiyun/hetang",
+        "southeast": "d/baiyun/shuige"
+      },
+      "file": "d/baiyun/9bridge.c",
+      "id": "d/baiyun/9bridge",
+      "line": 6,
+      "long": "荷塘南行，须经过一座蜿蜒盘绕的九曲桥，而四周彷佛在一个空谷中，唯有远\n远望去的一盏灯火若隐若现，荷塘四周远远近近，高高低低都是树，树色一例是阴\n阴的，乍看像一团烟雾，一切似乎笼罩在梦中一般，缥缈不定。走过九曲桥，不远\n处便是一个彷佛建在池塘上的朱栏绿瓦的水阁。",
+      "objects": [],
+      "short": "九曲桥",
+      "source": "d/baiyun/9bridge.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/baiyun/anliu1",
+        "up": "d/baiyun/qianlonghu"
+      },
+      "file": "d/baiyun/anliu.c",
+      "id": "d/baiyun/anliu",
+      "line": 6,
+      "long": "自潭底而下，热流汩汩，水势颇急，而四下一片漆黑，而水深处浮力甚强，若\n气息一个不顺，便会被冲上去。急沉而下似乎较远处有些许亮光，一股急流卷着身\n子不由自主冲了过去。",
+      "objects": [],
+      "short": "暗流",
+      "source": "d/baiyun/anliu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/baiyun/shuidao1",
+        "up": "d/baiyun/anliu"
+      },
+      "file": "d/baiyun/anliu1.c",
+      "id": "d/baiyun/anliu1",
+      "line": 6,
+      "long": "自潭底而下，热流汩汩，水势颇急，而四下一片漆黑，而水深处浮力甚强，若\n气息一个不顺，便会被冲上去。急沉而下似乎较远处有些许亮光，一股急流卷着身\n子不由自主冲了过去，光亮处果然似乎是个石洞。",
+      "objects": [],
+      "short": "暗流",
+      "source": "d/baiyun/anliu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/matou",
+        "south": "d/baiyun/huangsha1"
+      },
+      "file": "d/baiyun/baiyundu.c",
+      "id": "d/baiyun/baiyundu",
+      "line": 7,
+      "long": "白云幽幽，海天一线。这里，就是白云岛了，但见阳光灿烂，岛边沙滩洁白柔细，\n海水湛蓝如碧，浪涛带着新鲜美丽的白沫轻拍着海岸，晴空万里无云，岛上满眼翠绿。\n一切有如仙境一般。往东去靠着岸边是个不大的码头，停靠着来往白云岛的船只，嘹亮\n的呼声此起彼落。",
+      "objects": [],
+      "short": "白云渡",
+      "source": "d/baiyun/baiyundu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/huangsha1",
+        "southeast": "d/baiyun/pailangya",
+        "southwest": "d/baiyun/flowerroad2"
+      },
+      "file": "d/baiyun/baiyunentrance.c",
+      "id": "d/baiyun/baiyunentrance",
+      "line": 7,
+      "long": "你极目远望，发觉白云岛宽广十数里，中心地带林木参天，宛若原始森林。山中 \n凸案处，但见琼楼玉宇，神秘古香，远远瞧来又似人间仙境。或见云雾飞来，掩埋岛 \n案，更显仙气十足。小岛东面怪石嶙峋，海浪拍击，乱石崩云，惊涛裂岸。西面却是 \n百花争艳，绿草覆地，煞是好看，更因岛上终年白云缭绕，所以世人谓之白云岛。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/xiu1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiu1\""
+        },
+        {
+          "path": "d/baiyun/npc/xiu2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiu2\""
+        },
+        {
+          "path": "d/baiyun/obj/ding_wm",
+          "quantity": 1,
+          "raw": "\"/d/baiyun/obj/ding_wm\""
+        }
+      ],
+      "short": "白云岛入口",
+      "source": "d/baiyun/baiyunentrance.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/changlang3"
+      },
+      "file": "d/baiyun/baiyunguan.c",
+      "id": "d/baiyun/baiyunguan",
+      "line": 7,
+      "long": "这里乃是叶孤城所居住的地方。叶孤城魈图皇位已久。是以白云城处处以皇宫为 \n图本造筑。唯有此处甚为淡雅。小小的道观内，一桌，一椅，一圃而已。墙上一副字 \n联，上书：一剑东来，天外飞仙！",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/master",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/master\""
+        }
+      ],
+      "short": "白云观",
+      "source": "d/baiyun/baiyunguan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/baiyun/hillroad2",
+        "south": "d/baiyun/skystreet"
+      },
+      "file": "d/baiyun/baiyunwall.c",
+      "id": "d/baiyun/baiyunwall",
+      "line": 7,
+      "long": "远远望去，城墙坚厚，威严耸立。一道金水河婉蜒绕城，冉冉而行。城垣之上， \n又有楼亭。城门之上气势不凡的篆刻着三个金字： \n白        云         城 ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/guard5",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guard5\""
+        },
+        {
+          "path": "d/baiyun/npc/guard4",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guard4\""
+        }
+      ],
+      "short": "白云城",
+      "source": "d/baiyun/baiyunwall.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/beach2",
+        "north": "d/baiyun/southsearoad1",
+        "west": "d/baiyun/beach1"
+      },
+      "file": "d/baiyun/beach.c",
+      "id": "d/baiyun/beach",
+      "line": 7,
+      "long": "在这里，你已分不清天上人间。阳光灿烂，沙滩洁白柔细，海水湛蓝如碧，浪涛 \n带着新鲜美丽的白沫轻拍着海岸。极目而望，海中有天，天中有海。仰视碧空，但见 \n天做沧海，云做轻帆。听着浪涛轻拂海岸，你早已忘了今生何世。 ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/yueyang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yueyang\""
+        },
+        {
+          "path": "d/baiyun/npc/husheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/husheng\""
+        }
+      ],
+      "short": "海岸",
+      "source": "d/baiyun/beach.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/beach",
+        "west": "d/baiyun/beach3"
+      },
+      "file": "d/baiyun/beach1.c",
+      "id": "d/baiyun/beach1",
+      "item_desc": [
+        {
+          "label": "海水",
+          "text": "透过清澈碧蓝的海水，你可以看到在水中嘻戏的鱼虾，还有随著海浪婆娑起舞的海藻。\n"
+        }
+      ],
+      "line": 6,
+      "long": "在这里，你已分不清天上人间。阳光灿烂，沙滩洁白柔细，海水湛蓝如碧，浪涛\n带着新鲜美丽的白沫轻拍着海岸。极目而望，海中有天，天中有海。仰视碧空，但见\n天做沧海，云做轻帆。沙滩上摆放着几张渔网，三两个渔家姑娘正在一边修补渔网，\n一边哼着渔家小调。海水荡漾下，软软的沙子踏上去格外舒服。",
+      "objects": [
+        {
+          "path": "d/baiyun/obj/sand",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/sand\""
+        },
+        {
+          "path": "d/baiyun/npc/fishman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fishman\""
+        },
+        {
+          "path": "d/baiyun/npc/fishwoman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fishwoman\""
+        }
+      ],
+      "short": "沙滩",
+      "source": "d/baiyun/beach1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/seaside",
+        "west": "d/baiyun/beach"
+      },
+      "file": "d/baiyun/beach2.c",
+      "id": "d/baiyun/beach2",
+      "line": 7,
+      "long": "在这里，你已分不清天上人间。阳光灿烂，沙滩洁白柔细，海水湛蓝如碧，浪涛 \n带着新鲜美丽的白沫轻拍着海岸。极目而望，海中有天，天中有海。仰视碧空，但见 \n天做沧海，云做轻帆。听着浪涛轻拂海岸，你早已忘了今生何世。 ",
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/baiyun/beach2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/beach1"
+      },
+      "file": "d/baiyun/beach3.c",
+      "id": "d/baiyun/beach3",
+      "item_desc": [
+        {
+          "label": "海水",
+          "text": "透过清澈碧蓝的海水，你可以看到在水中嘻戏的鱼虾，还有随著海浪婆娑起舞的海藻。\n"
+        }
+      ],
+      "line": 6,
+      "long": "在这里，你已分不清天上人间。阳光灿烂，沙滩洁白柔细，海水湛蓝如碧，浪涛\n带着新鲜美丽的白沫轻拍着海岸。极目而望，海中有天，天中有海。仰视碧空，但见\n天做沧海，云做轻帆。沙滩上摆放着几张渔网，三两个渔家姑娘正在一边修补渔网，\n一边哼着渔家小调。海水荡漾下，软软的沙子踏上去格外舒服。",
+      "objects": [
+        {
+          "path": "d/baiyun/obj/sand",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/sand\""
+        },
+        {
+          "path": "d/baiyun/npc/xian3",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xian3\""
+        }
+      ],
+      "short": "沙滩",
+      "source": "d/baiyun/beach3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/baiyun/boat.c",
+      "id": "d/baiyun/boat",
+      "line": 8,
+      "long": "一叶轻盈的小舟，可以用来航海（ｓａｉｌ）。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "一叶小舟中",
+      "source": "d/baiyun/boat.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/jietiandian",
+        "south": "d/baiyun/changlang2"
+      },
+      "file": "d/baiyun/changlang.c",
+      "id": "d/baiyun/changlang",
+      "line": 8,
+      "long": "接天楼背靠绝壁，谁也无法想象绝壁之中竟然有如此一条笔直而幽长的甬道，两\n旁点着不灭的长明灯，光线虽不很亮，但也可辨道路，似乎本是依着山腹中天然洞穴\n修凿而成，人工开凿处甚是狭窄，有时却豁然开阔，只觉渐行渐低，道中出现了流水\n之声，琮琮铮铮，清脆悦耳，如击玉罄。而前方似乎有些许灯光忽明忽暗。",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/baiyun/changlang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/changlang",
+        "south": "d/baiyun/changlang3"
+      },
+      "file": "d/baiyun/changlang2.c",
+      "id": "d/baiyun/changlang2",
+      "line": 7,
+      "long": "接天楼背靠绝壁，谁也无法想象绝壁之中竟然有如此一条笔直而幽长的甬道，两\n旁点着不灭的长明灯，光线虽不很亮，但也可辨道路，似乎本是依着山腹中天然洞穴\n修凿而成，人工开凿处甚是狭窄，有时却豁然开阔，只觉渐行渐低，道中出现了流水\n之声，琮琮铮铮，清脆悦耳，如击玉罄。而前方似乎有些许灯光忽明忽暗。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/jianchi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jianchi\""
+        }
+      ],
+      "short": "甬道",
+      "source": "d/baiyun/changlang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/jingji/enter",
+        "north": "d/baiyun/changlang2",
+        "south": "d/baiyun/baiyunguan"
+      },
+      "file": "d/baiyun/changlang3.c",
+      "id": "d/baiyun/changlang3",
+      "line": 7,
+      "long": "接天楼背靠绝壁，谁也无法想象绝壁之中竟然有如此一条笔直而幽长的甬道，两\n旁点着不灭的长明灯，光线虽不很亮，但也可辨道路，似乎本是依着山腹中天然洞穴\n修凿而成，人工开凿处甚是狭窄，有时却豁然开阔，只觉渐行渐低，道中出现了流水\n之声，琮琮铮铮，清脆悦耳，如击玉罄。而前方似乎有些许灯光忽明忽暗。",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/baiyun/changlang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/baiyun/shuidao2",
+        "south": "d/baiyun/shishi"
+      },
+      "file": "d/baiyun/didao1.c",
+      "id": "d/baiyun/didao1",
+      "line": 6,
+      "long": "地道中虽然也很阴森，但相比那如同地狱般的水道而言，却已无异到了天堂。\n地道的尽头，是道铁门。门上居然没有锁。似乎推开就可以进去。",
+      "objects": [],
+      "short": "地道",
+      "source": "d/baiyun/didao1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/baiyun/feixianting",
+        "southup": "d/baiyun/yanchilou"
+      },
+      "file": "d/baiyun/dragonplace.c",
+      "id": "d/baiyun/dragonplace",
+      "line": 7,
+      "long": "路旁的白石座上千百个清晰的螭首的投影，犹如一幅色彩明快的水彩画。雨天， \n三层螭首的千龙吐水，胜似喷泉，更蔚为奇观。一个白衣狂客踏水放歌：\n三尺青锋\n千载壮志                                                           ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/jiandan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiandan\""
+        }
+      ],
+      "short": "龙台",
+      "source": "d/baiyun/dragonplace.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/baiyun/yanchilou",
+        "southup": "d/baiyun/hillroad"
+      },
+      "file": "d/baiyun/duixiuhill.c",
+      "id": "d/baiyun/duixiuhill",
+      "line": 7,
+      "long": "倚墙而筑的石山恰似“堆秀”，山势险峻，磴道陡峭，甚为新穎。山石，採用了 \n不同的堆垒技巧，既有单树的奇石，又有成群的山峦，崖谷峻峭，洞壑幽邃，同周围\n的建築物相配合，給人以华美、精巧的印象。 ",
+      "objects": [],
+      "short": "堆秀山",
+      "source": "d/baiyun/duixiuhill.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/baiyun/yuhuage",
+        "southup": "d/baiyun/dragonplace"
+      },
+      "file": "d/baiyun/feixianting.c",
+      "id": "d/baiyun/feixianting",
+      "line": 7,
+      "long": "你不知到了什么所在。但见红花绿树间，有亭翼然。一缕流泉自亭畔倒泄而下。 \n飞珠溅玉。被夕阳一映更是七彩生光。艳丽不可方物。你骤然到了这个地方。几疑置 \n身天上。淡淡的晚风吹来，你不禁有些痴了。许久，方回过神来。亭间有匾：\n瑶琴弄巧 \n空山话雨                                                                            ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/qinxin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/qinxin\""
+        }
+      ],
+      "short": "飞仙亭",
+      "source": "d/baiyun/feixianting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/skystreet",
+        "south": "d/baiyun/yuequedian"
+      },
+      "file": "d/baiyun/fightdoor.c",
+      "id": "d/baiyun/fightdoor",
+      "line": 7,
+      "long": "狭長的天街一变而为宽阔的庭院。庭院周围的门户也和天街的不同，都建在一人 \n多高的台基之上。由於周围有高台环绕，更显得建筑物的高大，人置身其間，顿觉渺 \n小。庭圆中心，五座飞虹拱桥和玉帶般的內金水河的纵横交织，皎白的石栏杆穿插其 \n间。 ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/guard1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guard1\""
+        }
+      ],
+      "short": "武门",
+      "source": "d/baiyun/fightdoor.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/baiyun/flowerroad2",
+        "southup": "d/baiyun/yuhuage"
+      },
+      "file": "d/baiyun/flowerroad.c",
+      "id": "d/baiyun/flowerroad",
+      "line": 7,
+      "long": "海风习习，微微有些咸味之中夹着扑鼻花香，远远望去，蜿蜒曲折的小径上郁郁\n葱葱，一团绿、一团红、一团黄、一团紫，端的是繁花似锦，落英缤纷。白云岛因天\n地之宜，终年暖湿，树木长绿，花草繁茂，而岛上可爱的少女更是健康而可爱，纤手\n轻扬。花香满径，人比花香。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/flowergirl",
+          "quantity": null,
+          "quantity_raw": "random(3)",
+          "raw": "__DIR__\"npc/flowergirl\""
+        },
+        {
+          "path": "d/baiyun/npc/xiaofan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaofan\""
+        }
+      ],
+      "short": "花径",
+      "source": "d/baiyun/flowerroad.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/baiyun/baiyunentrance",
+        "southwest": "d/baiyun/flowerroad"
+      },
+      "file": "d/baiyun/flowerroad2.c",
+      "id": "d/baiyun/flowerroad2",
+      "line": 7,
+      "long": "海风习习，微微有些咸味之中夹着扑鼻花香，远远望去，蜿蜒曲折的小径上郁郁\n葱葱，一团绿、一团红、一团黄、一团紫，端的是繁花似锦，落英缤纷。白云岛因天\n地之宜，终年暖湿，树木长绿，花草繁茂，而岛上可爱的少女更是健康而可爱，纤手\n轻扬。花香满径，人比花香。",
+      "objects": [],
+      "short": "花径",
+      "source": "d/baiyun/flowerroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/baiyun/southsearoad"
+      },
+      "file": "d/baiyun/foxdangpu.c",
+      "id": "d/baiyun/foxdangpu",
+      "item_desc": [
+        {
+          "label": "【牌】",
+          "text": "狐记当铺，目前我们提供的服务有： \n \npawn        典当货物。 \nvalue       估价货物。 \nsell        卖断货物。 \nredeem      赎回货物。 \n \n童叟无欺！欢迎再次光临本店铺。^_^ "
+        }
+      ],
+      "line": 7,
+      "long": "此当铺是专为对面的狐狸窝所设，以方便手头不宽的嫖客和急于翻本的赌徒。出 \n海的商客们也经常光顾这里，把随身携带的贵重物品典当在此，等出海回来之后再赎 \n回，以防在海上丢失。当然狐狸窝里的姑娘们也经常来此典当或是卖掉客人们高兴之 \n余所赏赐的小玩意儿。当铺挂有牌（ｓｉｇｎ）一块。 ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/hockowner",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hockowner\""
+        }
+      ],
+      "short": "狐记当铺",
+      "source": "d/baiyun/foxdangpu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/southsearoad"
+      },
+      "file": "d/baiyun/foxhotel.c",
+      "id": "d/baiyun/foxhotel",
+      "line": 7,
+      "long": "终年飘浮在海上的人们，提起“狐狸窝”这三个字，就会露出神秘而愉快的微笑，\n心里也会觉得火辣辣的，就好像刚喝了杯烈酒。只要男人们能想得到的事，在狐狸窝\n里都可以找得到。用木板搭成的屋子已很破旧，但是没人在乎。温暖潮湿的海风从窗\n外的海上吹过来，带着种令人愉快的咸味。屋子里烟雾腾腾，女人头上的刨花油香味\n和烧鱼的味道混合在―起，足以激起男人们的各种欲望。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/niuroutang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/niuroutang\""
+        }
+      ],
+      "short": "狐狸窝",
+      "source": "d/baiyun/foxhotel.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/baiyun/jianlin",
+        "southwest": "d/baiyun/hillroad"
+      },
+      "file": "d/baiyun/guajianbei.c",
+      "id": "d/baiyun/guajianbei",
+      "line": 7,
+      "long": "路行至此，可俯视岛下碧海黄沙，也可远眺岛上白云孤城，而白云朵朵似乎就在\n身边，可谓得白云岛天地之菁华所在，叶孤城立碑于此，尽抒其志： \n君临天下                          ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/guard2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guard2\""
+        },
+        {
+          "path": "d/baiyun/npc/guard3",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guard3\""
+        }
+      ],
+      "short": "挂剑碑",
+      "source": "d/baiyun/guajianbei.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/baiyun/shishi",
+        "up": "d/baiyun/9bridge"
+      },
+      "file": "d/baiyun/hetang.c",
+      "id": "d/baiyun/hetang",
+      "line": 6,
+      "long": "荷塘四面，长着许多树，蓊蓊郁郁的。曲曲折折的荷塘上面，弥望的是田田的\n叶子。叶子底下是脉脉的流水，不能见一些颜色，而叶子却更见风致了。层层的叶\n子中间，零星地点缀着些白花，袅袅挪娜地开着。微风过处，送来缕缕清香，一切\n神秘而幽寂。",
+      "objects": [],
+      "short": "荷塘",
+      "source": "d/baiyun/hetang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/baiyun/duixiuhill",
+        "northeast": "d/baiyun/guajianbei",
+        "southup": "d/baiyun/hillroad2"
+      },
+      "file": "d/baiyun/hillroad.c",
+      "id": "d/baiyun/hillroad",
+      "line": 7,
+      "long": "行不至远，地势突起，遂又低伏。如此反复数次。你眼前猛然一亮。山势已作平 \n地。豁然开朗. 但见青山绿水掩映之下，赫然是一座山城。 ",
+      "objects": [],
+      "short": "山行道",
+      "source": "d/baiyun/hillroad.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/baiyun/baiyunwall",
+        "northdown": "d/baiyun/hillroad"
+      },
+      "file": "d/baiyun/hillroad2.c",
+      "id": "d/baiyun/hillroad2",
+      "line": 7,
+      "long": "行不至远，地势突起，遂又低伏。如此反复数次。你眼前猛然一亮。山势已作平 \n地。豁然开朗. 但见青山绿水掩映之下，赫然是一座山城。 ",
+      "objects": [],
+      "short": "山行道",
+      "source": "d/baiyun/hillroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/shuige",
+        "southwest": "d/baiyun/tengluoxi"
+      },
+      "file": "d/baiyun/huajin1.c",
+      "id": "d/baiyun/huajin1",
+      "line": 6,
+      "long": "绿草如茵的山坡下，有条鲜花小径，种满着不知名的奇花异草，似乎不常有人\n行走，时常有几只可爱的小白兔好奇地看着你，走出花径还是花径，穿过花丛还是\n花丛，四面山峰滴翠，晴空一碧如洗，前面半顷荷塘上的九曲桥头，有个朱栏绿瓦\n的水阁。",
+      "objects": [],
+      "short": "鲜花小径",
+      "source": "d/baiyun/huajin1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/baiyundu",
+        "south": "d/baiyun/baiyunentrance"
+      },
+      "file": "d/baiyun/huangsha1.c",
+      "id": "d/baiyun/huangsha1",
+      "line": 7,
+      "long": "放眼望去，海天相接，虹霞绚烂，洒满了天地之间，海面上也荡起千万片多彩的\n波浪。一只海鸥，冲天飞起，冲人了海天深处，像是人们的青春一般，一去不再回头。\n海边是金灿灿的黄沙，几个岛上的渔童赤着脚丫，欢唱着不知名的童谣，清脆的歌声\n随着海浪起伏回旋。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/fishboy",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/fishboy\""
+        }
+      ],
+      "short": "碧海黄沙",
+      "source": "d/baiyun/huangsha1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/baiyun/jintaoting",
+        "southup": "d/baiyun/guajianbei",
+        "westdown": "d/baiyun/qianlonghu"
+      },
+      "file": "d/baiyun/jianlin.c",
+      "id": "d/baiyun/jianlin",
+      "line": 7,
+      "long": "此处虽名为林，却只是一方硕大无比的空旷石岩，三面环山，岩石表面被打磨得\n十分光滑，乃是白云城弟子朝夕练剑习武之处，白云城主虽为一极其洒脱，鄙夷世俗\n之人，但对门下弟子习武要求极严，因此白云城弟子皆刻苦练剑，不敢有丝毫滞惰，\n剑林石壁上插满了各式各样断折的长剑，白云城主有谓：剑于剑士，可谓十指于心。\n即便断折的废剑，也要妥善处置。此处名为剑林，实为剑冢。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/jiannu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiannu\""
+        },
+        {
+          "path": "d/baiyun/d/guanwai/obj/junksword",
+          "quantity": 3,
+          "raw": "\"d/guanwai/obj/junksword\""
+        }
+      ],
+      "short": "剑林",
+      "source": "d/baiyun/jianlin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/yuequedian",
+        "south": "d/baiyun/changlang"
+      },
+      "file": "d/baiyun/jietiandian.c",
+      "id": "d/baiyun/jietiandian",
+      "line": 7,
+      "long": "危乎高哉！接天而立，比天之高！叶孤城心怀天下，立志有朝一日逐鹿中原。而\n此楼地处白云岛最高之处，仿佛一柄利剑划破长空遥指中原九州。楼上别无他物，一\n座高台上汉白玉雕成的龙椅面北迎风。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/jiankuang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiankuang\""
+        }
+      ],
+      "short": "接天楼",
+      "source": "d/baiyun/jietiandian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/jingji/east",
+        "north": "d/baiyun/jingji/north",
+        "south": "d/baiyun/jingji/south",
+        "west": "d/baiyun/jingji/west"
+      },
+      "file": "d/baiyun/jingji/center.c",
+      "id": "d/baiyun/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/baiyun/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/baiyun/jingji/north",
+        "southwest": "d/baiyun/jingji/south",
+        "west": "d/baiyun/jingji/center"
+      },
+      "file": "d/baiyun/jingji/east.c",
+      "id": "d/baiyun/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/baiyun/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/baiyun/changlang3"
+      },
+      "file": "d/baiyun/jingji/enter.c",
+      "id": "d/baiyun/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/baiyun/changlang3（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/baiyun/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/baiyun/jingji/center",
+        "southeast": "d/baiyun/jingji/east",
+        "southwest": "d/baiyun/jingji/west"
+      },
+      "file": "d/baiyun/jingji/north.c",
+      "id": "d/baiyun/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/baiyun/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/jingji/center",
+        "northeast": "d/baiyun/jingji/east",
+        "northwest": "d/baiyun/jingji/west"
+      },
+      "file": "d/baiyun/jingji/south.c",
+      "id": "d/baiyun/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/baiyun/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/jingji/center",
+        "northeast": "d/baiyun/jingji/north",
+        "southeast": "d/baiyun/jingji/south"
+      },
+      "file": "d/baiyun/jingji/west.c",
+      "id": "d/baiyun/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/baiyun/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/baiyun/pailangya",
+        "southeast": "d/baiyun/jianlin"
+      },
+      "file": "d/baiyun/jintaoting.c",
+      "id": "d/baiyun/jintaoting",
+      "line": 7,
+      "long": "这一处地方相当宽敞，左右两侧和後面都是更高的石壁，而竟然在此石壁之中，\n悬空建了这一惊涛亭，亭的下方便是汹涌彭湃的海浪激流，而石壁也终年受海水侵蚀\n而千疮百孔，青苔密布。惊涛亭倚海而建，因海而险，但凡海潮来时，据说白云城主\n便会亲临至此观潮数日，年年如此。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/master2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/master2\""
+        },
+        {
+          "path": "d/baiyun/npc/xiu3",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiu3\""
+        },
+        {
+          "path": "d/baiyun/npc/xiu4",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiu4\""
+        }
+      ],
+      "short": "惊涛亭",
+      "source": "d/baiyun/jintaoting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/qingbi",
+        "southwest": "d/baiyun/shangu"
+      },
+      "file": "d/baiyun/longqiu.c",
+      "id": "d/baiyun/longqiu",
+      "line": 6,
+      "long": "随着潺潺的流水声愈来愈响，眼前峰回路转，岚影山光；飞瀑声声，彩虹横空；\n潭水碧蓝，树绿花红；而四面环山中一线白练般的瀑布飞泻而下，但见五丈以上尚\n是水，十丈以下全是烟，况复百丈至千丈，水云烟雾难分焉。山涧似玉龙横空，滚\n滚而下，倾入一方不大的深潭之中，潭水却不漫溢，但一股寒意却无孔不入，沁人\n心髓。",
+      "objects": [],
+      "short": "白龙湫",
+      "source": "d/baiyun/longqiu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/baiyun/baiyundu"
+      },
+      "file": "d/baiyun/matou.c",
+      "id": "d/baiyun/matou",
+      "line": 7,
+      "long": "白云岛跟南海互有来往，单单是每月的海产渔业生意就已经足够白云岛上上下下\n花费使用，所以白云城主虽然挑剔奢华，但白云城内外还是歌舞升平。而南海的商人\n为满足白云岛居民的生活需要，亦会不时派遣船只到彼岸来销售琳琅满目的吃喝玩乐\n的商品。岛上需要外出的人，也可以乘搭这些回航的船过渡。",
+      "objects": [
+        {
+          "path": "d/baiyun/obj/boat",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/boat\""
+        }
+      ],
+      "short": "码头",
+      "source": "d/baiyun/matou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/baiyun/shiliang"
+      },
+      "file": "d/baiyun/nujiao.c",
+      "id": "d/baiyun/nujiao",
+      "line": 7,
+      "long": "在整个白云岛中，唯独怒礁孑然傲立，值水涨之际，巨浪冲上外围的礁石，不住\n发出使人心颤神荡，惊天巨响，不肯有一刻放缓下来。这里长年受狂风刮蚀，海水冲\n刷，悬岩陡峭，石色赭赤的礁石巍然不动。走至怒礁尽头，但觉两耳风生，放眼则是\n海天茫茫，怒浪惊涛中不时有几只海鸟翱翔搏击。怒浪，彩霞，青天、大海、鸥影、\n孤帆，求索于天地之间，不禁怆然泣下。",
+      "objects": [
+        {
+          "path": "d/baiyun/obj/rock",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/rock\""
+        },
+        {
+          "path": "d/baiyun/npc/baiyunxian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baiyunxian\""
+        }
+      ],
+      "short": "怒礁",
+      "source": "d/baiyun/nujiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/shiliang",
+        "northwest": "d/baiyun/baiyunentrance",
+        "southup": "d/baiyun/jintaoting"
+      },
+      "file": "d/baiyun/pailangya.c",
+      "id": "d/baiyun/pailangya",
+      "line": 7,
+      "long": "但见浪涛不断地冲击着岩石，浪花飞溅，在阳光照射之下，发出千万金光，远方\n也是光鳞万点，无涯无际，蔚为奇观。飒飒的海风把岩石上行人的衣袂，拂得猎猎有\n声。这儿离海面约有三四十丈，极是高峭，身後虽还有更高的岩石峭壁，不过，当站\n在这一块巨大的岩石上之时，除了天上的浮云比你更高之外，连海鸥也很少飞上来，\n俯视着大海、浪花、海鸥……胸中豪情激荡，热血如沸。",
+      "objects": [],
+      "short": "排浪崖",
+      "source": "d/baiyun/pailangya.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/woodsroad",
+        "south": "d/baiyun/southsearoad"
+      },
+      "file": "d/baiyun/plainroad.c",
+      "id": "d/baiyun/plainroad",
+      "line": 7,
+      "long": "大道自北向南，地势渐平。路面铺着小石子，一条条车痕向南方和北方伸展，光 \n脚走在上面，觉得颇为硌脚。道两旁的树木越来越少，骄阳似火，令人真想找个地方 \n休息一下。 ",
+      "objects": [],
+      "short": "平原路",
+      "source": "d/baiyun/plainroad.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/baiyun/jianlin"
+      },
+      "file": "d/baiyun/qianlonghu.c",
+      "id": "d/baiyun/qianlonghu",
+      "line": 8,
+      "long": "剑林西行，蜿蜒盘亘的是一条溪流，汩汩得冒着热气，千万年前白云本为火山，\n千载而下，火山不再，但地热丰富，其中夹杂着许多世人不能参晓的物质，不过白\n云岛的岛民和白云城的弟子倒也经常来这条形状宛如龙盘的泉水中沐浴，时日一久\n更加发觉这汩汩热流着实功用非凡。",
+      "objects": [],
+      "short": "潜龙泉",
+      "source": "d/baiyun/qianlonghu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/tengluoxi2",
+        "south": "d/baiyun/longqiu"
+      },
+      "file": "d/baiyun/qingbi.c",
+      "id": "d/baiyun/qingbi",
+      "line": 6,
+      "long": "越过瀑布，竟然别有洞天，看上去只是个很狭窄的山缝，额头一不小心便会和\n石壁相撞，四周生满了不知名的低矮草木，而一面爬满藤萝的石壁上，密密麻麻尽\n是青绿的藤萝。",
+      "objects": [],
+      "short": "青壁",
+      "source": "d/baiyun/qingbi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/baiyun/raft.c",
+      "id": "d/baiyun/raft",
+      "line": 8,
+      "long": "一只简陋的木筏，似乎可以用来航海（ｓａｉｌ）。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "木筏上",
+      "source": "d/baiyun/raft.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/baiyun/southsearoad1"
+      },
+      "file": "d/baiyun/rentingboat.c",
+      "id": "d/baiyun/rentingboat",
+      "item_desc": [
+        {
+          "label": "【价格牌】",
+          "text": "本字号提供的租船服务有： \n木筏 (raft)：简易轻便，搏击海浪，回归自然，古朴风情，只需50 两白银。\n小舟 (boat)：一叶扁舟，随波逐流，情人合乘，浪漫风情，只需5000 两白银。\n海船 (ship)：豪华之旅，劈波斩浪，如履平川，宫廷风情，只需50000 两白银。;"
+        }
+      ],
+      "line": 6,
+      "long": "本船行专门为各位出海人士提供各种价格合理、服务一流的海船出租业务，具体\n细节请各位参看价格牌。在船行的大厅中间挂有价格牌（ｓｉｇｎ）一块。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/boatowner",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boatowner\""
+        }
+      ],
+      "short": "船行",
+      "source": "d/baiyun/rentingboat.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/baiyun/seabutton1.c",
+      "id": "d/baiyun/seabutton1",
+      "line": 7,
+      "long": "海水之下。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/shark",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/shark\""
+        }
+      ],
+      "short": "海底",
+      "source": "d/baiyun/seabutton1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/baiyun/seaship.c",
+      "id": "d/baiyun/seaship",
+      "line": 9,
+      "long": "一艘高桅、坚固、耐用的大海船，船身吃水很重，船上显然载满了货。货装得越 \n多，船走起来越稳，就算你没有出过海，也绝不会晕船的。只要你一声令下，就可以 \n把你安全的带到你想去的地方（ｏｒｄｅｒ）。 ",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "大海船",
+      "source": "d/baiyun/seaship.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/baiyun/beach2"
+      },
+      "file": "d/baiyun/seaside.c",
+      "id": "d/baiyun/seaside",
+      "line": 8,
+      "long": "这里是南海最大的码头，许许多多的海船停靠在此，岸上人来人往，热闹非凡。 \n很多人正忙着往船上搬运货物，这些货物将会经海路运往全国各大港口，甚至远赴 \n重洋。 ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/oldfox",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/oldfox\""
+        },
+        {
+          "path": "d/baiyun/npc/sailor",
+          "quantity": 5,
+          "raw": "__DIR__\"npc/sailor\""
+        }
+      ],
+      "short": "南海码头",
+      "source": "d/baiyun/seaside.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/baiyun/longqiu",
+        "south": "d/baiyun/xiaowu"
+      },
+      "file": "d/baiyun/shangu.c",
+      "id": "d/baiyun/shangu",
+      "line": 6,
+      "long": "岛中有山，山中有谷，四面的山却也不高，游目四顾，只见繁花青草，便如同\n一个极大的花园，花影摇曳，幽谷无人，树木似乎四季常春，青翠欲滴，鲜花竞相\n绽放，有如仙境，但前前后后望去似乎竟是青翠，一时间，出谷的路竟消失在雾中。\n山谷中除了偶尔鸟虫的啁啾低鸣外，便只有若有若无的流水之声传来。",
+      "objects": [],
+      "short": "青山谷",
+      "source": "d/baiyun/shangu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/shatan",
+        "north": "d/baiyun/xiaowu",
+        "west": "d/baiyun/shatan"
+      },
+      "file": "d/baiyun/shatan.c",
+      "id": "d/baiyun/shatan",
+      "line": 6,
+      "long": "放眼望去，海天相接，一片空蒙，在这里，你已分不清天上人间。沙滩洁白柔\n细，海水湛蓝如碧，浪涛带着新鲜美丽的白沫轻拍着海岸。潮涨潮落时，竟然会有\n些零碎的物件飘来。方圆百里似乎人烟皆无，往北是一大片平野，而尽头处却是起\n伏环绕的群山碧水，一间破陋的小屋在海风中摇摇晃晃。",
+      "objects": [],
+      "short": "碧海蓝天",
+      "source": "d/baiyun/shatan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/nujiao",
+        "west": "d/baiyun/pailangya"
+      },
+      "file": "d/baiyun/shiliang.c",
+      "id": "d/baiyun/shiliang",
+      "line": 7,
+      "long": "这石梁上隔青天，下绝碧海，孤零零横亘在怒礁与拍浪崖之间，仿佛天地之间至\n此而断，人世间所有烦扰忧愁也随风而去，随海而逝。怒海惊涛，仿佛一个巨浪就可\n把这千年石梁拍为齑粉。",
+      "objects": [],
+      "short": "怒海石梁",
+      "source": "d/baiyun/shiliang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/didao1",
+        "up": "d/baiyun/hetang"
+      },
+      "file": "d/baiyun/shishi.c",
+      "id": "d/baiyun/shishi",
+      "line": 6,
+      "long": "拉开门，里面竟然是间宽阔百丈的石室，更加令人奇怪的便是，一个人背负着\n双手，站在各式各样的佛像、神像之中，圆圆的脸，头顶已经半秃，脸上带着种很\n和气的笑容，若不是脸上那和气但不屑一顾的笑容，真让人会以为是个木匠。他笑\n眯眯地看着你，似乎在欣赏一件艺术品般。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/baiyun/shishi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/baiyun/shuidao2",
+        "up": "d/baiyun/anliu1"
+      },
+      "file": "d/baiyun/shuidao1.c",
+      "id": "d/baiyun/shuidao1",
+      "line": 6,
+      "long": "进得洞中，但见是一条长长的地下水道，四面都是水，无论往哪里游，都会立\n刻就撞上石壁，连换气的地方都没有，你只感觉到气息不继，浑身似乎要炸开来般\n痛苦异常。",
+      "objects": [],
+      "short": "水道",
+      "source": "d/baiyun/shuidao1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/baiyun/didao1",
+        "up": "d/baiyun/shuidao1"
+      },
+      "file": "d/baiyun/shuidao2.c",
+      "id": "d/baiyun/shuidao2",
+      "line": 6,
+      "long": "进得洞中，但见是一条长长的地下水道，四面都是水，无论往哪里游，都会立\n刻就撞上石壁，连换气的地方都没有，你只感觉到气息不继，浑身似乎要炸开来般\n痛苦异常。勉力游到尽头，上方有个石门，就算这扇门是直达地狱的，也管不了，\n一下子蹿上去， 上面竟是条用石板砌成的地道，连一滴水也没有。",
+      "objects": [],
+      "short": "水道",
+      "source": "d/baiyun/shuidao2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/baiyun/9bridge",
+        "south": "d/baiyun/huajin1"
+      },
+      "file": "d/baiyun/shuige.c",
+      "id": "d/baiyun/shuige",
+      "line": 6,
+      "long": "水阁实际并不宽敞，但看上去却很空旷，虽然一阁里有十许人，或站或坐，或\n老或幼，有的穿着庄严华丽的上古衣冠，有的却只不过随随便便披着件宽袍，大家\n的态度都很轻松，神情分外愉快，红尘中的所有烦恼，似乎都被隔在水阁之外。",
+      "objects": [],
+      "short": "水阁",
+      "source": "d/baiyun/shuige.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/baiyun/falling"
+      },
+      "file": "d/baiyun/skyroom.c",
+      "id": "d/baiyun/skyroom",
+      "line": 6,
+      "long": "在这里，你已分不清天上人间。阳光灿烂，沙滩洁白柔细，海水湛蓝如碧，浪涛\n带着新鲜美丽的白沫轻拍着海岸。极目而望，海中有天，天中有海。仰视碧空，但见\n天做沧海，云做轻帆。沙滩上摆放着几张渔网，三两个渔家姑娘正在一边修补渔网，\n一边哼着渔家小调。海水荡漾下，软软的沙子踏上去格外舒服。",
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/baiyun/skyroom.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/ziqilou",
+        "north": "d/baiyun/baiyunwall",
+        "south": "d/baiyun/fightdoor",
+        "west": "d/baiyun/zhanmangtai"
+      },
+      "file": "d/baiyun/skystreet.c",
+      "id": "d/baiyun/skystreet",
+      "line": 7,
+      "long": "走进城门，一条长街笔直向前，隐没于亭殿之中。天街的兩旁由連檐通脊的廊廡 \n甚是整齐工直。你心中径自生出一股严肃庄穆的气氛来，禁不住的收敛了笑意。 ",
+      "objects": [],
+      "short": "天街",
+      "source": "d/baiyun/skystreet.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/foxdangpu",
+        "north": "d/baiyun/plainroad",
+        "south": "d/baiyun/southsearoad1",
+        "west": "d/baiyun/foxhotel"
+      },
+      "file": "d/baiyun/southsearoad.c",
+      "id": "d/baiyun/southsearoad",
+      "line": 7,
+      "long": "这是通往南海的一条必经之路，路面上的沙石越来越细，空气中弥漫着一股咸味， \n越往南走，咸味越明显。远处隐隐传来波涛拍岸的声音。这条干线上商旅不绝，大道\n的西边是“狐狸窝”，你随时可以看到三五成群的水手结伴而来，其目的地都是西边\n的“狐狸窝”，时不时也有人从狐狸窝里出来，直奔对面的狐记当铺，然后又一头扎\n进了狐狸窝里。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/sailor",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/sailor\""
+        }
+      ],
+      "short": "南海大道",
+      "source": "d/baiyun/southsearoad.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/rentingboat",
+        "north": "d/baiyun/southsearoad",
+        "south": "d/baiyun/beach"
+      },
+      "file": "d/baiyun/southsearoad1.c",
+      "id": "d/baiyun/southsearoad1",
+      "line": 7,
+      "long": "这是通往南海的一条必经之路，路面上的沙石越来越细，空气中弥漫着一股咸味， \n越往南走，咸味越明显。隐隐传来波涛拍岸的声音也越来越清晰，同时还夹杂者阵阵 \n海鸥的鸣叫声。大道的东边是一家出租船具的船行，想要出海的人们都会来这里查询 \n出海船只的价格。往西则是一条黑乎乎的深巷，不见尽头。",
+      "objects": [],
+      "short": "南海大道",
+      "source": "d/baiyun/southsearoad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/baiyun/huajin1",
+        "southeast": "d/baiyun/tengluoxi2"
+      },
+      "file": "d/baiyun/tengluoxi.c",
+      "id": "d/baiyun/tengluoxi",
+      "line": 6,
+      "long": "蜿蜒盘旋的藤萝伴着一条更清澈的泉水潺潺而流，沿着流泉往上走，忽然发现\n一样东西从泉水中流了下来，却只不过是一柬已枯萎了的兰花，仍可看出叶子上有\n经过人修剪的痕迹，―口气再往前走了半个时辰，山势竟真的豁然开朗，山谷里芬\n芳翠绿，就像是个好大好大的花园，其间还点缀着一片亭台楼阁。",
+      "objects": [],
+      "short": "藤萝溪",
+      "source": "d/baiyun/tengluoxi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/baiyun/tengluoxi",
+        "south": "d/baiyun/qingbi"
+      },
+      "file": "d/baiyun/tengluoxi2.c",
+      "id": "d/baiyun/tengluoxi2",
+      "line": 6,
+      "long": "拨开藤萝，里面竟有条裂隙，仅容一个人侧身而过。再往里走，就渐渐宽了。\n山隙后仿佛有光，本已几乎听不见的流水声，又变得很清晰。一条更清澈的泉水便\n在眼前，沿着流泉往上走，忽然发现―样东西从泉水中流了下来，却只不过是一柬\n已枯萎了的兰花，仍可看出叶子上有经过人修剪的痕迹。",
+      "objects": [],
+      "short": "藤萝溪",
+      "source": "d/baiyun/tengluoxi2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/baiyun/plainroad"
+      },
+      "file": "d/baiyun/woodsroad.c",
+      "id": "d/baiyun/woodsroad",
+      "line": 7,
+      "long": "从这里往南，地势略略向上倾斜。路两旁的茅草渐渐稀疏，灌木渐渐换成乔木， \n越走道路越开阔，再走下去显然要走到大道上去了。而莽林中令人毛骨耸然的叫声 \n似乎也渐渐听不到了。 ",
+      "objects": [],
+      "short": "林中小路",
+      "source": "d/baiyun/woodsroad.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/shangu",
+        "south": "d/baiyun/shatan"
+      },
+      "file": "d/baiyun/xiaowu.c",
+      "id": "d/baiyun/xiaowu",
+      "line": 6,
+      "long": "一条略略有些干涸的小溪边是间很简陋的小屋，用些蔓藤树枝作架，棕榈芭蕉\n的叶子作屋顶，不过还不算太难看，倒也别有风味。一些柔软的草铺在地上权做是\n床，一个笑眯眯的弥陀佛像舒舒服服的躺在上面。茅草边是些坚韧的岩石块和两片\n木块。穿过小屋，竟然是个青青的山谷。",
+      "objects": [],
+      "short": "芭蕉小屋",
+      "source": "d/baiyun/xiaowu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/baiyun/dragonplace",
+        "southeast": "d/baiyun/duixiuhill"
+      },
+      "file": "d/baiyun/yanchilou.c",
+      "id": "d/baiyun/yanchilou",
+      "line": 7,
+      "long": "雁翅楼的兩端，各設有一座重檐尖頂的闕亭。整座楼上的构形，三面环抱，五峰\n突出，高低錯落，主次相鋪，气势雄伟，有\"五凤楼\"之称。楼上古篆一幅：\n苍松迎客有凤栖梧      ",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/songshi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/songshi\""
+        }
+      ],
+      "short": "雁翅楼",
+      "source": "d/baiyun/yanchilou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/baiyun/fightdoor",
+        "south": "d/baiyun/jietiandian"
+      },
+      "file": "d/baiyun/yuequedian.c",
+      "id": "d/baiyun/yuequedian",
+      "line": 7,
+      "long": "再行不远，一座雄伟壮丽的大殿呈现在眼前。金瓦琉璃，在寬阔的庭院下和高大 \n的建筑物前，所谓天高地广，人自然更渺小。竟然生出一种“唯我独尊”的天子气氛 \n来。 ",
+      "objects": [],
+      "short": "月阙殿",
+      "source": "d/baiyun/yuequedian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/baiyun/flowerroad",
+        "southwest": "d/baiyun/feixianting"
+      },
+      "file": "d/baiyun/yuhuage.c",
+      "id": "d/baiyun/yuhuage",
+      "line": 7,
+      "long": "再行片刻，繁花覆地，白云在天。清泉怪石，罗列其间。眼前处处是花径。走出 \n花径又是条花径，穿过花丛还是花丛。前面半顷荷塘上的九曲桥头，有个朱栏绿瓦的 \n水阁。红尘中所有的烦恼忧伤，都早已被隔绝在四面青山外。水阁上题：\n花茵如锦   \n红尘似梦",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/huayin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huayin\""
+        }
+      ],
+      "short": "雨花阁",
+      "source": "d/baiyun/yuhuage.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baiyun/skystreet"
+      },
+      "file": "d/baiyun/zhanmangtai.c",
+      "id": "d/baiyun/zhanmangtai",
+      "line": 8,
+      "long": "昔年佛门高僧苦瓜大师应白云城主之邀，云游至此，行至此台不由大惊，言道此\n处实乃白云岛的风水命脉所在，一旦此处有所不测，则白云城危在旦夕，白云城主沉\n思数日，历时三年在此兴建了高达百丈的斩蟒台，巍峨入天。而苦瓜再游此台时，脸\n色阴郁变幻，缄口不言。",
+      "objects": [
+        {
+          "path": "d/baiyun/obj/shitai",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shitai\""
+        },
+        {
+          "path": "d/baiyun/npc/kugua",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kugua\""
+        }
+      ],
+      "short": "斩蟒台",
+      "source": "d/baiyun/zhanmangtai.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/baiyun/ziqilou2",
+        "west": "d/baiyun/skystreet"
+      },
+      "file": "d/baiyun/ziqilou.c",
+      "id": "d/baiyun/ziqilou",
+      "line": 7,
+      "long": "此间是白云城招待贵宾的楼宇，一栋红木雕刻的花轩，朱栏回廊，建筑得极华美\n精致。楼内雕梁画栋，金壁辉煌，但凡贵宾至此，无不心醉其间，远在千里外的紫禁\n城大概也不过如此。而楼内摆设的奇珍异宝，海外诸国的古玩佳肴更是琳琅满目。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/yexingshi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yexingshi\""
+        }
+      ],
+      "short": "紫气东来楼",
+      "source": "d/baiyun/ziqilou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/baiyun/ziqilou"
+      },
+      "file": "d/baiyun/ziqilou2.c",
+      "id": "d/baiyun/ziqilou2",
+      "line": 7,
+      "long": "相比于一楼的雍容华丽，金壁辉煌，二楼却格外的清淡素雅，四面都是敞亮的窗\n户，楼内整整齐齐放了四张檀木香几，东侧摆的是一个瑶琴，南首放了一盘玉雕棋秤，\n西面挂了一幅水墨淋漓的狂草，而北面搁着一卷画轴。",
+      "objects": [
+        {
+          "path": "d/baiyun/obj/desk",
+          "quantity": 1,
+          "raw": "\"/d/baiyun/obj/desk\""
+        }
+      ],
+      "short": "紫气东来二楼",
+      "source": "d/baiyun/ziqilou2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/baiyun/skystreet"
+      },
+      "file": "d/baiyun/ziqilou3.c",
+      "id": "d/baiyun/ziqilou3",
+      "line": 7,
+      "long": "此间是白云城招待贵宾的楼宇，一栋三明两暗的花轩，朱栏回廊，建筑得极华美\n精致。楼内雕梁画栋，金壁辉煌，但凡贵宾至此，无不心醉其间，远在千里外的紫禁\n城大概也不过如此。而楼内摆设的奇珍异宝，海外诸国的古玩佳肴更是琳琅满目。",
+      "objects": [
+        {
+          "path": "d/baiyun/npc/yexingshi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yexingshi\""
+        }
+      ],
+      "short": "紫气东来楼",
+      "source": "d/baiyun/ziqilou3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/baiyun/ziqilou"
+      },
+      "file": "d/baiyun/ziqilou4.c",
+      "id": "d/baiyun/ziqilou4",
+      "line": 7,
+      "long": "相比于一楼的雍容华丽，金壁辉煌，二楼却格外的清淡素雅，四面都是敞亮的窗\n户，楼内整整齐齐放了四张檀木香几，东侧摆的是一个瑶琴，南首放了一盘玉雕棋秤，\n西面挂了一幅水墨淋漓的狂草，而北面搁着一卷画轴。",
+      "objects": [
+        {
+          "path": "d/baiyun/obj/desk",
+          "quantity": 1,
+          "raw": "\"/d/baiyun/obj/desk\""
+        }
+      ],
+      "short": "紫气东来二楼",
+      "source": "d/baiyun/ziqilou4.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/baiyun/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 142,
+    "exits_dynamic": 0,
+    "exits_resolved": 142,
+    "exits_static": 142,
+    "exits_unresolved": 0,
+    "object_ref_entries": 46,
+    "rooms": 74,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 31,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 4
+  },
+  "strict_exits": false
+}

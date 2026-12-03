@@ -1,0 +1,2548 @@
+{
+ "name": "perform4",
+ "description": "第四批 perform 运行期采样：紫电四连脚(手/4段/自身busy3/目标50%busy3)、十万神魔(刀/5段/busy2/600内力门)、连环镖(暗器/4段/busy2/中毒tmzhuihun60/500内力门)、达摩三绝剑(剑/3段/apply attack+40×2/busy1-3/500级基础门)、如意六刀(刀/6段/busy1-6)、无常五化(杖/5段/busy1-5/目标50%busy1)；每条3发，含双方hp/内力/busy与中毒查询",
+ "default_timeout": 8.0,
+ "steps": [
+  {
+   "note": "第四批 perform 运行期采样：紫电四连脚/十万神魔/连环镖/达摩三绝剑/如意六刀/无常五化；每条 3 发，含双方 hp、内力、busy、中毒/目标 busy"
+  },
+  {
+   "send": "goto d/city/wuguan/liangong",
+   "idle": 0.2,
+   "expect_any": [
+    "练功房",
+    "乱蹦"
+   ],
+   "timeout": 10
+  },
+  {
+   "send": "update here",
+   "idle": 0.4,
+   "expect": "成功",
+   "timeout": 8
+  },
+  {
+   "send": "call /d/city/wuguan/liangong->delete(\"no_fight\")",
+   "idle": 0.2,
+   "expect": "delete"
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2,
+   "expect": "= 1"
+  },
+  {
+   "note": "清空旧背包，避免上一轮/前批遗留的损坏暗器被 wield 优先选中"
+  },
+  {
+   "send": "drop all",
+   "idle": 0.6
+  },
+  {
+   "send": "call me->set_skill(\"force\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"dodge\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"parry\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"sword\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"blade\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"staff\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"throwing\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"hand\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"enmeiryu\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"ittouryu\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"zhuihun-biao\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"biyun-xinfa\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"damo-jian\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"ruyi-dao\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set_skill(\"wuchang-zhang\",500)",
+   "idle": 0.2,
+   "expect": "set_skill"
+  },
+  {
+   "send": "call me->set(\"max_qi\",5000000)",
+   "idle": 0.2,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call me->set(\"qi\",5000000)",
+   "idle": 0.2,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call me->set(\"eff_qi\",5000000)",
+   "idle": 0.2,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call me->set(\"max_neili\",100000)",
+   "idle": 0.2,
+   "expect": "= 100000"
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2,
+   "expect": "= 100000"
+  },
+  {
+   "send": "call me->set(\"dex\",40)",
+   "idle": 0.2,
+   "expect": "= 40"
+  },
+  {
+   "send": "clone d/city/wuguan/npc/muren",
+   "idle": 0.5,
+   "expect": "muren",
+   "timeout": 8
+  },
+  {
+   "send": "call muren->set(\"max_qi\",5000000)",
+   "idle": 0.2,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call muren->set(\"qi\",5000000)",
+   "idle": 0.2,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call muren->set(\"eff_qi\",5000000)",
+   "idle": 0.2,
+   "expect": "= 5000000"
+  },
+  {
+   "note": "样本 enmeiryu/shiden"
+  },
+  {
+   "send": "enable hand enmeiryu",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "fight muren",
+   "idle": 0.5
+  },
+  {
+   "send": "call muren->set_skill(\"dodge\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"parry\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"sword\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"blade\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"staff\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"unarmed\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"hand\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "enmeiryu/shiden 第1发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "enmeiryu/shiden 第1发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform hand.shiden",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "enmeiryu/shiden 第2发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "enmeiryu/shiden 第2发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform hand.shiden",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "enmeiryu/shiden 第3发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "enmeiryu/shiden 第3发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform hand.shiden",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "样本 ittouryu/shiwanshenmo"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "unwield zhen",
+   "idle": 0.3
+  },
+  {
+   "send": "clone d/city/obj/gangdao",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield blade",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield blade",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "enable blade ittouryu",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "fight muren",
+   "idle": 0.5
+  },
+  {
+   "send": "call muren->set_skill(\"dodge\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"parry\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"sword\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"blade\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"staff\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"unarmed\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"hand\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "ittouryu/shiwanshenmo 第1发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "ittouryu/shiwanshenmo 第1发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform blade.shiwanshenmo",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "ittouryu/shiwanshenmo 第2发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "ittouryu/shiwanshenmo 第2发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform blade.shiwanshenmo",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "ittouryu/shiwanshenmo 第3发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "ittouryu/shiwanshenmo 第3发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform blade.shiwanshenmo",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "样本 zhuihun-biao/lianhuan"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "unwield blade",
+   "idle": 0.3
+  },
+  {
+   "send": "clone d/xingxiu/obj/bilinzhen",
+   "idle": 0.4
+  },
+  {
+   "note": "碧磷针 clone 的 consistence 为 0（THROWING::setup 对 clone 提前返回），先补耐久再 wield"
+  },
+  {
+   "send": "call zhen->set(\"consistence\",100)",
+   "idle": 0.2,
+   "expect": "= 100"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "enable throwing zhuihun-biao",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "fight muren",
+   "idle": 0.5
+  },
+  {
+   "send": "call muren->set_skill(\"dodge\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"parry\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"sword\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"blade\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"staff\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"unarmed\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"hand\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->apply_condition(\"tmzhuihun_poison\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "drop all",
+   "idle": 0.5
+  },
+  {
+   "send": "clone d/xingxiu/obj/bilinzhen 100",
+   "idle": 0.4
+  },
+  {
+   "note": "每发前重拿 100 枚碧磷针并补 consistence（暗器会消耗）"
+  },
+  {
+   "send": "call zhen->set(\"consistence\",100)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "zhuihun-biao/lianhuan 第1发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.2
+  },
+  {
+   "note": "zhuihun-biao/lianhuan 第1发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform throwing.lianhuan",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->apply_condition(\"tmzhuihun_poison\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "drop all",
+   "idle": 0.5
+  },
+  {
+   "send": "clone d/xingxiu/obj/bilinzhen 100",
+   "idle": 0.4
+  },
+  {
+   "note": "每发前重拿 100 枚碧磷针并补 consistence（暗器会消耗）"
+  },
+  {
+   "send": "call zhen->set(\"consistence\",100)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "zhuihun-biao/lianhuan 第2发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.2
+  },
+  {
+   "note": "zhuihun-biao/lianhuan 第2发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform throwing.lianhuan",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->apply_condition(\"tmzhuihun_poison\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "drop all",
+   "idle": 0.5
+  },
+  {
+   "send": "clone d/xingxiu/obj/bilinzhen 100",
+   "idle": 0.4
+  },
+  {
+   "note": "每发前重拿 100 枚碧磷针并补 consistence（暗器会消耗）"
+  },
+  {
+   "send": "call zhen->set(\"consistence\",100)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "zhuihun-biao/lianhuan 第3发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.2
+  },
+  {
+   "note": "zhuihun-biao/lianhuan 第3发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform throwing.lianhuan",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->apply_condition(\"tmzhuihun_poison\",0)",
+   "idle": 0.2
+  },
+  {
+   "note": "样本 damo-jian/sanjue"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "unwield zhen",
+   "idle": 0.3
+  },
+  {
+   "send": "clone d/city/obj/changjian",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield jian",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield jian",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "enable sword damo-jian",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "fight muren",
+   "idle": 0.5
+  },
+  {
+   "send": "call muren->set_skill(\"dodge\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"parry\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"sword\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"blade\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"staff\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"unarmed\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"hand\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "damo-jian/sanjue 第1发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "damo-jian/sanjue 第1发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform sword.sanjue",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "damo-jian/sanjue 第2发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "damo-jian/sanjue 第2发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform sword.sanjue",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "damo-jian/sanjue 第3发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "damo-jian/sanjue 第3发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform sword.sanjue",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "样本 ruyi-dao/ruyi"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "unwield jian",
+   "idle": 0.3
+  },
+  {
+   "send": "clone d/city/obj/gangdao",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield blade",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield blade",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "enable blade ruyi-dao",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "fight muren",
+   "idle": 0.5
+  },
+  {
+   "send": "call muren->set_skill(\"dodge\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"parry\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"sword\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"blade\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"staff\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"unarmed\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"hand\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "ruyi-dao/ruyi 第1发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "ruyi-dao/ruyi 第1发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform blade.ruyi",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "ruyi-dao/ruyi 第2发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "ruyi-dao/ruyi 第2发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform blade.ruyi",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "ruyi-dao/ruyi 第3发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "ruyi-dao/ruyi 第3发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform blade.ruyi",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "样本 wuchang-zhang/wuchang"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "unwield blade",
+   "idle": 0.3
+  },
+  {
+   "send": "clone d/xueshan/obj/mugun",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield gun",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield gun",
+   "idle": 0.35
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "enable staff wuchang-zhang",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "fight muren",
+   "idle": 0.5
+  },
+  {
+   "send": "call muren->set_skill(\"dodge\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"parry\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"sword\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"blade\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"staff\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"unarmed\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_skill(\"hand\",0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "wuchang-zhang/wuchang 第1发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "wuchang-zhang/wuchang 第1发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform staff.wuchang",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "wuchang-zhang/wuchang 第2发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "wuchang-zhang/wuchang 第2发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform staff.wuchang",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "wuchang-zhang/wuchang 第3发"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "note": "wuchang-zhang/wuchang 第3发 施放"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "perform staff.wuchang",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.05
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "第四批采样结束"
+  }
+ ]
+}

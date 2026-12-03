@@ -1,0 +1,660 @@
+{
+  "area": "d/tulong",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {},
+      "file": "d/tulong/tulong/boat.c",
+      "id": "d/tulong/tulong/boat",
+      "line": 4,
+      "long": "一只大江船，比寻常的船大了许多，舱外风声呼呼，船也颠来颠去。",
+      "objects": [],
+      "short": "船上",
+      "source": "d/tulong/tulong/boat.c:4",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tulong/tulong/daobian"
+      },
+      "file": "d/tulong/tulong/boat2.c",
+      "id": "d/tulong/tulong/boat2",
+      "line": 6,
+      "long": "这些大船，想是巨鲸帮、海沙派一干人的座船。",
+      "notes": [
+        "long 定义了 2 次"
+      ],
+      "objects": [
+        {
+          "path": "d/tulong/tulong/obj/stone",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/stone\""
+        }
+      ],
+      "short": "船上",
+      "source": "d/tulong/tulong/boat2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/tulong/tulong/boat3.c",
+      "id": "d/tulong/tulong/boat3",
+      "item_desc": [
+        {
+          "label": "deck",
+          "text": "大船的甲板，已经被海水侵蚀得腐烂不堪。\n\u001b009跳下:jump deck\n"
+        }
+      ],
+      "line": 4,
+      "long": "一只大江船，比寻常的船大了许多，此时大船已经靠暗，随时可以从甲\n板(deck)上跳下去。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "船上",
+      "source": "d/tulong/tulong/boat3.c:4",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/tulong/gukou",
+        "south": "d/tulong/tulong/boat2"
+      },
+      "file": "d/tulong/tulong/daobian.c",
+      "id": "d/tulong/tulong/daobian",
+      "line": 5,
+      "long": "王盘山在钱塘江口的东海之中，是个荒凉小岛，山石嶙峋，向无人居。岸\n边两人各举大旗，挥舞示意，只见两面大旗上均绣着一头大鹰，双翅伸展，甚\n是威武。两面大旗之间站着一个老者。王盘山是个小岛，山石树木无可观之处。\n东南角有个港湾，桅樯高耸，停泊着十来艘大船，想是巨鲸帮、海沙派一干人\n的座船。",
+      "objects": [
+        {
+          "path": "d/tulong/tulong/npc/jiaozhong1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/jiaozhong1\""
+        },
+        {
+          "path": "d/tulong/tulong/npc/jiaozhong2",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/jiaozhong2\""
+        },
+        {
+          "path": "d/tulong/tulong/npc/bai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bai\""
+        }
+      ],
+      "short": "王盘山岛边",
+      "source": "d/tulong/tulong/daobian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/tulong/huichang",
+        "west": "d/tulong/tulong/daobian"
+      },
+      "file": "d/tulong/tulong/gukou.c",
+      "id": "d/tulong/tulong/gukou",
+      "line": 4,
+      "long": "进得谷口，只见一片青草地上摆着七八张方桌，除了东首第一席外，每张\n桌旁都已坐了人。各门各派的掌门、帮主都在里面了。",
+      "objects": [],
+      "short": "山谷口",
+      "source": "d/tulong/tulong/gukou.c:4",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/tulong/shatan",
+        "south": "d/beijing/haigang"
+      },
+      "file": "d/tulong/tulong/haian.c",
+      "id": "d/tulong/tulong/haian",
+      "line": 7,
+      "long": "无边无际的大海就在眼前了。海风拂面，一洗过往旅客的一路劳顿。海风\n清凉，略有点咸味，海面微微泛着波浪。碧蓝的的海水上面涌动的洁白的浪花，\n海面飘着轻轻的薄雾。茫茫的大海上没有一点帆影，极目远眺，海天交界处蒙\n蒙一片，分不出哪里是海，哪里是天。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/huiyue",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/npc/huiyue\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/miaofeng",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/npc/miaofeng\""
+        }
+      ],
+      "short": "蔚蓝海边",
+      "source": "d/tulong/tulong/haian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/tulong/tulong/gukou"
+      },
+      "file": "d/tulong/tulong/huichang.c",
+      "id": "d/tulong/tulong/huichang",
+      "line": 4,
+      "long": "这里是扬刀立威会场，一片青草地上摆着七八张方桌，除了东首第一席外，每\n张桌旁都已坐了人，有海沙派、巨鲸帮、神拳门等等各派弟子。",
+      "objects": [
+        {
+          "path": "d/tulong/tulong/npc/mai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mai\""
+        },
+        {
+          "path": "d/tulong/tulong/npc/guo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guo\""
+        },
+        {
+          "path": "d/tulong/tulong/npc/yin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yin\""
+        },
+        {
+          "path": "d/tulong/tulong/npc/yuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yuan\""
+        },
+        {
+          "path": "d/tulong/tulong/obj/ding",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/ding\""
+        },
+        {
+          "path": "d/tulong/tulong/npc/zhang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhang\""
+        },
+        {
+          "path": "d/tulong/tulong/npc/chang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chang\""
+        }
+      ],
+      "short": "扬刀立威会场",
+      "source": "d/tulong/tulong/huichang.c:4",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/tulong/tulong/haian"
+      },
+      "file": "d/tulong/tulong/shatan.c",
+      "id": "d/tulong/tulong/shatan",
+      "line": 5,
+      "long": "一片金黄色的沙滩，无边无际的大海就在眼前了。碧蓝的的海水上面涌\n动的洁白的浪花，海面飘着轻轻的薄雾。茫茫的大海上没有一点帆影，极目\n远眺，海天交界处蒙蒙一片，分不出哪里是海，哪里是天。海风清凉，略有\n点咸味，海面微微泛着波浪。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/liuyun",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/npc/liuyun\""
+        }
+      ],
+      "short": "沙滩",
+      "source": "d/tulong/tulong/shatan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/tulong/yitian/move1.c",
+      "id": "d/tulong/yitian/move1",
+      "line": 5,
+      "long": "这里是元大都城的中心，也就是后来北京城的前身。灰色的城墙给人以庄\n严肃穆之感，远远望去，城楼的轮廓益发显得雄伟高大，一条护城河绕城而过。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/beijing/npc/maiyi1",
+          "quantity": 1,
+          "raw": "\"/d/beijing/npc/maiyi1\""
+        },
+        {
+          "path": "d/beijing/npc/old2",
+          "quantity": 1,
+          "raw": "\"/d/beijing/npc/old2\""
+        },
+        {
+          "path": "d/beijing/npc/kid1",
+          "quantity": 1,
+          "raw": "\"/d/beijing/npc/kid1\""
+        }
+      ],
+      "short": "元大都城中心",
+      "source": "d/tulong/yitian/move1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/tulong/yitian/move2.c",
+      "id": "d/tulong/yitian/move2",
+      "line": 7,
+      "long": "这是一条蜿蜒的小路，北面可以远远的望见万安寺的塔间。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "小路",
+      "source": "d/tulong/yitian/move2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/tulong/yitian/move3.c",
+      "id": "d/tulong/yitian/move3",
+      "line": 7,
+      "long": "这是一片茂密的树林，北面就是万安寺了，到处都是亲兵，守备很是深严。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/tulong/yitian/move3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/yitian/road2"
+      },
+      "file": "d/tulong/yitian/road1.c",
+      "id": "d/tulong/yitian/road1",
+      "line": 7,
+      "long": "你走在一条蜿蜒的小路上。南边翻个一个小高岗可以回到京城。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/tulong/yitian/road1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tulong/yitian/road3",
+        "west": "d/tulong/yitian/road1"
+      },
+      "file": "d/tulong/yitian/road2.c",
+      "id": "d/tulong/yitian/road2",
+      "line": 7,
+      "long": "你走在一条蜿蜒的小路上，北面就是万安寺了。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/tulong/yitian/road2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tulong/yitian/was_damen",
+        "south": "d/tulong/yitian/road2"
+      },
+      "file": "d/tulong/yitian/road3.c",
+      "id": "d/tulong/yitian/road3",
+      "line": 7,
+      "long": "你走在一条蜿蜒的小路上，北面就是万安寺了，戒备很是深严。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/bing1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing1\""
+        }
+      ],
+      "short": "黄土路",
+      "source": "d/tulong/yitian/road3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/tulong/yitian/was_dayuan"
+      },
+      "file": "d/tulong/yitian/was_change.c",
+      "id": "d/tulong/yitian/was_change",
+      "line": 7,
+      "long": "这里是万安寺的西院，打扫得非常干净。大院两旁是几间大屋，全以松\n木搭成，极大的木柱，木料均不去皮，天然质朴，却与大院正对的一座金碧\n辉煌的殿堂截然不同，这里到处都是蒙古兵，戒备很是深严。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/bing1",
+          "quantity": 5,
+          "raw": "__DIR__\"npc/bing1\""
+        }
+      ],
+      "short": "庭院",
+      "source": "d/tulong/yitian/was_change.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/yitian/was_dayuan"
+      },
+      "file": "d/tulong/yitian/was_changw.c",
+      "id": "d/tulong/yitian/was_changw",
+      "line": 7,
+      "long": "这里是万安寺的西院，打扫得非常干净。大院两旁是几间大屋，全以松\n木搭成，极大的木柱，木料均不去皮，天然质朴，却与大院正对的一座金碧\n辉煌的殿堂截然不同，这里到处都是蒙古兵，戒备很是深严。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/bing1",
+          "quantity": 5,
+          "raw": "__DIR__\"npc/bing1\""
+        }
+      ],
+      "short": "庭院",
+      "source": "d/tulong/yitian/was_changw.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/yitian/was_piandiane",
+        "north": "d/tulong/yitian/was_zoulang3",
+        "south": "d/tulong/yitian/was_zoulang2",
+        "west": "d/tulong/yitian/was_piandianw"
+      },
+      "file": "d/tulong/yitian/was_dadian.c",
+      "id": "d/tulong/yitian/was_dadian",
+      "line": 8,
+      "long": "这里是万安寺的大殿，非常的宽敞明亮，这里本是万安寺众僧早晚课之\n处，佛像前摆着一个供桌，桌上的香炉中插着几柱香。地上摆着一些蒲团。\n几个和尚盘膝做在上面。左右两旁是两个偏殿。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/18jingang-4bo",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/18jingang-4bo\""
+        }
+      ],
+      "short": "大殿",
+      "source": "d/tulong/yitian/was_dadian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/tulong/yitian/was_dayuan",
+        "south": "d/tulong/yitian/road3"
+      },
+      "file": "d/tulong/yitian/was_damen.c",
+      "id": "d/tulong/yitian/was_damen",
+      "line": 8,
+      "long": "这里便是万安寺的大门所在，那万安寺楼高四层，寺后的一座十三级宝\n塔更老远便可望见。大门内外不时有亲兵在来回巡视察看，戒备很是森严。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/bing1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing1\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/bing2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bing2\""
+        }
+      ],
+      "short": "万安寺寺门",
+      "source": "d/tulong/yitian/was_damen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/yitian/was_change",
+        "north": "d/tulong/yitian/was_zoulang1",
+        "out": "d/tulong/yitian/was_damen",
+        "west": "d/tulong/yitian/was_changw"
+      },
+      "file": "d/tulong/yitian/was_dayuan.c",
+      "id": "d/tulong/yitian/was_dayuan",
+      "line": 7,
+      "long": "这里是万安寺的大院，打扫得非常干净。大院两旁是几间大屋，全以松\n木搭成，极大的木柱，木料均不去皮，天然质朴，却与大院正对的一座金碧\n辉煌的殿堂截然不同。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/zhao1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhao1\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/qian2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/qian2\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/sun3",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/sun3\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/li4",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/li4\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/zhou5",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhou5\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/wu6",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wu6\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/zheng7",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zheng7\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/wang8",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wang8\""
+        }
+      ],
+      "short": "庭院",
+      "source": "d/tulong/yitian/was_dayuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tulong/yitian/was_zoulang3",
+        "up": "d/tulong/yitian/was_lou2"
+      },
+      "file": "d/tulong/yitian/was_houdian.c",
+      "id": "d/tulong/yitian/was_houdian",
+      "line": 7,
+      "long": "这里是万安寺的后殿，非常的宽敞明亮，佛像前摆着一个供桌，桌上的\n香炉中插着几柱香，地上摆着一些蒲团。右首处一个木制阶梯，可以通向万\n安寺的寺楼。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/18jingang-5dao",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/18jingang-5dao\""
+        }
+      ],
+      "short": "后殿",
+      "source": "d/tulong/yitian/was_houdian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tulong/yitian/was_houdian",
+        "up": "d/tulong/yitian/was_lou3"
+      },
+      "file": "d/tulong/yitian/was_lou2.c",
+      "id": "d/tulong/yitian/was_lou2",
+      "line": 7,
+      "long": "这里是万安寺的第二层，寺楼里站着几个身着火红袈裟的和尚。一见你上楼，\n立马向你扑来。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/18jingang-4zhang",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/18jingang-4zhang\""
+        }
+      ],
+      "short": "万安寺第二层",
+      "source": "d/tulong/yitian/was_lou2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tulong/yitian/was_lou2",
+        "up": "d/tulong/yitian/was_lou4"
+      },
+      "file": "d/tulong/yitian/was_lou3.c",
+      "id": "d/tulong/yitian/was_lou3",
+      "line": 7,
+      "long": "这里是万安寺的第三层，寺楼里站着几个身着火红袈裟的和尚。一见你上楼，\n立马向你扑来。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/18jingang-5jian",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/18jingang-5jian\""
+        }
+      ],
+      "short": "万安寺第三层",
+      "source": "d/tulong/yitian/was_lou3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tulong/yitian/was_lou3"
+      },
+      "file": "d/tulong/yitian/was_lou4.c",
+      "id": "d/tulong/yitian/was_lou4",
+      "line": 6,
+      "long": "这里是万安寺四楼的大厅，相当的宽敞。一个明艳少女正座中堂，少女前\n方有一块巨大的红木制武器架，左右站满了亲兵，排场很是气派。",
+      "objects": [
+        {
+          "path": "d/tulong/yitian/npc/ada",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/npc/ada\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/aer",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/npc/aer\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/asan",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/npc/asan\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/he",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/npc/he\""
+        },
+        {
+          "path": "d/tulong/yitian/npc/zhao",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/npc/zhao\""
+        },
+        {
+          "path": "d/tulong/yitian/obj/shelf",
+          "quantity": 1,
+          "raw": "\"/d/tulong/yitian/obj/shelf\""
+        }
+      ],
+      "short": "万安寺四楼大厅",
+      "source": "d/tulong/yitian/was_lou4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/tulong/yitian/was_dadian"
+      },
+      "file": "d/tulong/yitian/was_piandiane.c",
+      "id": "d/tulong/yitian/was_piandiane",
+      "line": 5,
+      "long": "这里是万安寺的偏殿，本是万安寺众僧参禅之处，地上只摆着几个蒲团。\n大台上供着十八罗汉中的九个罗汉，一个个是金光闪闪，栩栩如生。",
+      "objects": [],
+      "short": "偏殿",
+      "source": "d/tulong/yitian/was_piandiane.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/yitian/was_dadian"
+      },
+      "file": "d/tulong/yitian/was_piandianw.c",
+      "id": "d/tulong/yitian/was_piandianw",
+      "line": 5,
+      "long": "这里是万安寺的偏殿，本是万安寺众僧参禅之处，地上只摆着几个蒲团。\n大台上供着十八罗汉中的九个罗汉，一个个是金光闪闪，栩栩如生。",
+      "objects": [],
+      "short": "偏殿",
+      "source": "d/tulong/yitian/was_piandianw.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/tulong/yitian/was_zoulang1"
+      },
+      "file": "d/tulong/yitian/was_tinge.c",
+      "id": "d/tulong/yitian/was_tinge",
+      "line": 7,
+      "long": "这里是万安寺的侧厅，地上摆着几个蒲团。",
+      "objects": [],
+      "short": "侧厅",
+      "source": "d/tulong/yitian/was_tinge.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/yitian/was_zoulang1"
+      },
+      "file": "d/tulong/yitian/was_tingw.c",
+      "id": "d/tulong/yitian/was_tingw",
+      "line": 7,
+      "long": "这里是万安寺的侧厅，地上摆着几个蒲团。",
+      "objects": [],
+      "short": "侧厅",
+      "source": "d/tulong/yitian/was_tingw.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tulong/yitian/was_tinge",
+        "north": "d/tulong/yitian/was_zoulang2",
+        "south": "d/tulong/yitian/was_dayuan",
+        "west": "d/tulong/yitian/was_tingw"
+      },
+      "file": "d/tulong/yitian/was_zoulang1.c",
+      "id": "d/tulong/yitian/was_zoulang1",
+      "line": 5,
+      "long": "这是一条通往万安寺后厅的木制走廊，走廊里静悄悄的，没什么人走动。\n左右两旁是两个侧厅。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/tulong/yitian/was_zoulang1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tulong/yitian/was_dadian",
+        "south": "d/tulong/yitian/was_zoulang1"
+      },
+      "file": "d/tulong/yitian/was_zoulang2.c",
+      "id": "d/tulong/yitian/was_zoulang2",
+      "line": 5,
+      "long": "这是一条通往万安寺大殿的木制走廊，走廊里静悄悄的，没什么人走动。\n前面便是万安寺的大殿了。大厅上灯火通明，非常的宽敞明亮。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/tulong/yitian/was_zoulang2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tulong/yitian/was_houdian",
+        "south": "d/tulong/yitian/was_dadian"
+      },
+      "file": "d/tulong/yitian/was_zoulang3.c",
+      "id": "d/tulong/yitian/was_zoulang3",
+      "line": 5,
+      "long": "这是一条通往万安寺后殿的木制走廊，走廊里静悄悄的，没什么人走动。\n后方是万安寺的大殿了。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/tulong/yitian/was_zoulang3.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/tulong/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 45,
+    "exits_dynamic": 0,
+    "exits_resolved": 45,
+    "exits_static": 45,
+    "exits_unresolved": 0,
+    "object_ref_entries": 40,
+    "rooms": 30,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 16,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 5
+  },
+  "strict_exits": false
+}

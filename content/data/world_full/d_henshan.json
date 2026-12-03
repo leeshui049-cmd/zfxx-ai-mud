@@ -1,0 +1,1113 @@
+{
+  "area": "d/henshan",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "northup": "d/henshan/shanlu5",
+        "southdown": "d/henshan/shanlu4"
+      },
+      "file": "d/henshan/banshan.c",
+      "id": "d/henshan/banshan",
+      "line": 6,
+      "long": "终于到了半山亭。这里离到祝融峰无论高程还是行程，均恰好是一\n半之径，路边小亭显然已极古久，但仍为过往客旅遮风避雨。",
+      "objects": [],
+      "short": "半山亭",
+      "source": "d/henshan/banshan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/shanlu1",
+        "south": "d/henshan/houdian"
+      },
+      "file": "d/henshan/beimen.c",
+      "id": "d/henshan/beimen",
+      "line": 6,
+      "long": "南岳大庙正北门是大庙的后门，正在衡山山麓。回望大庙，红墙黄\n瓦，金碧辉煌。北面是上山的六小路。",
+      "objects": [],
+      "short": "正北门",
+      "source": "d/henshan/beimen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/shanlu14",
+        "south": "d/henshan/shuzhuangtai"
+      },
+      "file": "d/henshan/cangjingdian.c",
+      "id": "d/henshan/cangjingdian",
+      "line": 6,
+      "long": "藏经殿深掩祥光峰下，因藏明太祖所赠 \"大藏经\" 故名。这里古木\n参天，殿宇飘翼，奇花异草，林壑幽深，景色秀丽， \"藏经殿之秀\" 是\n衡山大四绝之一。",
+      "objects": [],
+      "short": "藏经殿",
+      "source": "d/henshan/cangjingdian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/hengyang"
+      },
+      "file": "d/henshan/chaguan.c",
+      "id": "d/henshan/chaguan",
+      "line": 6,
+      "long": "你一走进来，就闻到一股茶香沁入心脾，精神为之一爽。几张八仙桌一字\n排开，坐满了客人，或高声谈笑，或交头接耳。你要想打听江湖掌故和谣言，\n这里是个好所在。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/chaboshi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chaboshi\""
+        }
+      ],
+      "short": "衡阳茶馆",
+      "source": "d/henshan/chaguan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/henshan/hsroad6"
+      },
+      "file": "d/henshan/chating.c",
+      "id": "d/henshan/chating",
+      "line": 7,
+      "long": "这是一家路边的小茶亭，赶山路的人常在此处歇歇脚。亭子里\n有几张桌子和几支条凳。周围是一片树林。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/yuanziyi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yuanziyi\""
+        }
+      ],
+      "short": "茶亭",
+      "source": "d/henshan/chating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/henshan/shanlu11",
+        "northdown": "d/henshan/shanlu3",
+        "southdown": "d/henshan/shanlu2"
+      },
+      "file": "d/henshan/chidifeng.c",
+      "id": "d/henshan/chidifeng",
+      "line": 6,
+      "long": "相传祝融能 \"以火施化\" ，是黄帝的 \"火正官\" ，并主管南方的事\n务，死后葬于此，故名赤帝峰。",
+      "objects": [],
+      "short": "赤帝峰",
+      "source": "d/henshan/chidifeng.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/houdian",
+        "south": "d/henshan/yushulou"
+      },
+      "file": "d/henshan/dadian.c",
+      "id": "d/henshan/dadian",
+      "line": 6,
+      "long": "这里是南岳大殿，供祭祀炎帝之用。大殿结构为重檐歇山顶，顶覆\n七彩琉璃。殿高七十二尺，正面七间，有石柱七十二根，合南岳七十二\n峰之数。殿中南岳圣帝宝相庄严。南岳庙之雄为衡山小四绝之一。 ",
+      "objects": [],
+      "short": "大殿",
+      "source": "d/henshan/dadian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/henshan/nantian"
+      },
+      "file": "d/henshan/denggaotai.c",
+      "id": "d/henshan/denggaotai",
+      "line": 6,
+      "long": "这里是南天门登高望远的好去处。你站在这里，俯视诸峰，丘垤如\n泥丸。看湘江北去，九向九背，时隐时现。周围烟霞，碧罗，紫盖，天\n柱诸峰环抱，气象万千。",
+      "objects": [],
+      "short": "登高台",
+      "source": "d/henshan/denggaotai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/henshan/shanlu10",
+        "southdown": "d/henshan/shanjian"
+      },
+      "file": "d/henshan/fangguangsi.c",
+      "id": "d/henshan/fangguangsi",
+      "line": 6,
+      "long": "方广寺在莲花峰下。莲花峰有八个山头，犹如金莲瓣瓣，方广寺就\n建在这莲花中心的一片平地上。深邃幽雅，有 \"不游方广寺，不知南岳\n之深\" 之说，故 \"方广寺之深\" 为衡山大四绝之一。",
+      "objects": [],
+      "short": "方广寺",
+      "source": "d/henshan/fangguangsi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/henshan/shanlu8",
+        "southdown": "d/henshan/shanlu9",
+        "westup": "d/henshan/sansheng"
+      },
+      "file": "d/henshan/fuyansi.c",
+      "id": "d/henshan/fuyansi",
+      "item_desc": [
+        {
+          "label": "zi",
+          "text": "\n\n诸峰翠少中峰翠  五寺名高此寺名\n石路险盘岚霭滑  僧窗高倚济寥明\n凌空殿阁由天设  遍地松杉是自生\n更有上方难上处  紫苔红藓远峥嵘\n\n"
+        },
+        {
+          "label": "lian",
+          "text": "\n\n     福      般\n     严      若\n     为      是\n     南      老\n     山      祖\n     第      不\n     一      二\n     古      法\n     刹      门\n\n"
+        }
+      ],
+      "line": 6,
+      "long": "福严寺为禅宗七祖怀让的道场，怀让在此宏扬顿悟法门。山门上匾\n额 \"天下法院\" 正是当年写照，两边门联 \"六朝古刹\"  \"七祖道场\" 字\n迹剥落，颜色极古。山门墙山有古人留字(zi)，年代古远，犹历历可辩。 \n寺内石柱有一对联(lian)，字迹圆润回转，不露机锋。",
+      "objects": [],
+      "short": "福严寺",
+      "source": "d/henshan/fuyansi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/henshan/shanjian"
+      },
+      "file": "d/henshan/heishatan.c",
+      "id": "d/henshan/heishatan",
+      "line": 6,
+      "long": "黑沙潭又称黑龙潭，深不见底，水色苍黑，瀑布流急，水中黑泡共\n白沫徜徉，幽幽可怖。石壁上 \"海南龙湫\" 四字据载为大宋徽宗赵佶所\n留。瘦金字体，一如往昔。",
+      "objects": [],
+      "short": "黑沙潭",
+      "source": "d/henshan/heishatan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/hsroad3",
+        "north": "d/henshan/lingxingmen",
+        "south": "d/henshan/chaguan",
+        "west": "d/henshan/hengyang1"
+      },
+      "file": "d/henshan/hengyang.c",
+      "id": "d/henshan/hengyang",
+      "line": 8,
+      "long": "这里就是衡阳县城。衡阳地处偏远，显见远不如中原繁华了。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/lu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lu\""
+        }
+      ],
+      "short": "衡阳城",
+      "source": "d/henshan/hengyang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/hengyang",
+        "north": "d/henshan/liufugate",
+        "south": "d/henshan/shop",
+        "southwest": "d/henshan/majiu",
+        "west": "d/henshan/hsroad4"
+      },
+      "file": "d/henshan/hengyang1.c",
+      "id": "d/henshan/hengyang1",
+      "line": 8,
+      "long": "你走在碎石铺就的狭小街道上。街上时常有人持剑疾行，似乎这里\n出了啥事了。南边是一家小店，北面一座大宇巍峨，重檐叠瓦，门口彩\n灯高悬，管家家丁好象都是武林中人。",
+      "objects": [],
+      "short": "衡阳西街",
+      "source": "d/henshan/hengyang1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/beimen",
+        "south": "d/henshan/dadian"
+      },
+      "file": "d/henshan/houdian.c",
+      "id": "d/henshan/houdian",
+      "line": 6,
+      "long": "后殿是南岳大庙的第八进，也是南岳大帝的寝宫。",
+      "objects": [],
+      "short": "后殿",
+      "source": "d/henshan/houdian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/wdroad4",
+        "southeast": "d/henshan/hsroad2"
+      },
+      "file": "d/henshan/hsroad1.c",
+      "id": "d/henshan/hsroad1",
+      "line": 8,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。这里向北通往\n扬州，往南就进入湖南地界了。",
+      "objects": [],
+      "short": "土路",
+      "source": "d/henshan/hsroad1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/henshan/hsroad1",
+        "southeast": "d/fuzhou/fzroad7",
+        "southwest": "d/henshan/hsroad3"
+      },
+      "file": "d/henshan/hsroad2.c",
+      "id": "d/henshan/hsroad2",
+      "line": 8,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。",
+      "objects": [],
+      "short": "土路",
+      "source": "d/henshan/hsroad2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/henshan/hsroad2",
+        "west": "d/henshan/hengyang"
+      },
+      "file": "d/henshan/hsroad3.c",
+      "id": "d/henshan/hsroad3",
+      "line": 7,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。西面不远\n就是衡阳县城了。",
+      "objects": [],
+      "short": "土路",
+      "source": "d/henshan/hsroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/hengyang1",
+        "west": "d/henshan/hsroad5"
+      },
+      "file": "d/henshan/hsroad4.c",
+      "id": "d/henshan/hsroad4",
+      "line": 8,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。东面不远\n就是衡阳县城了。往西是另外一条大道。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/henshan/hsroad4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/hsroad4",
+        "north": "d/henshan/hsroad6",
+        "southup": "d/henshan/hsroad9",
+        "west": "d/motianya/mtroad1"
+      },
+      "file": "d/henshan/hsroad5.c",
+      "id": "d/henshan/hsroad5",
+      "line": 7,
+      "long": "这里是一条林间大道。这里是湖南境内。南边通向南岭的一个\n山口。路东隐隐可以看到一角城墙。西面是一座猛恶山林。",
+      "objects": [],
+      "short": "林间大道",
+      "source": "d/henshan/hsroad5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/chating",
+        "north": "d/henshan/hsroad7",
+        "south": "d/henshan/hsroad5"
+      },
+      "file": "d/henshan/hsroad6.c",
+      "id": "d/henshan/hsroad6",
+      "line": 7,
+      "long": "这里是一条林间大道，在树丛中蜿蜒。这里是湖南境内。北边是\n湖北。路边有可供路人休息的小茶亭。",
+      "objects": [],
+      "short": "林间大道",
+      "source": "d/henshan/hsroad6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/hsroad8",
+        "south": "d/henshan/hsroad6"
+      },
+      "file": "d/henshan/hsroad7.c",
+      "id": "d/henshan/hsroad7",
+      "line": 7,
+      "long": "这里是一条林间大道，在树丛中蜿蜒。这里是湖北境内。南边是\n湖南。",
+      "objects": [
+        {
+          "path": "d/village/npc/dog",
+          "quantity": 1,
+          "raw": "\"/d/village/npc/dog\""
+        }
+      ],
+      "short": "林间大道",
+      "source": "d/henshan/hsroad7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudang/wdroad9",
+        "south": "d/henshan/hsroad7"
+      },
+      "file": "d/henshan/hsroad8.c",
+      "id": "d/henshan/hsroad8",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。西北方连着一条黄土路，南\n面的道路要宽一些。",
+      "objects": [],
+      "short": "林间道",
+      "source": "d/henshan/hsroad8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/henshan/hsroad5",
+        "southdown": "d/foshan/nanling"
+      },
+      "file": "d/henshan/hsroad9.c",
+      "id": "d/henshan/hsroad9",
+      "line": 7,
+      "long": "这里是南岭的一个山口。南面是岭南的大镇佛山，北面是湖南的\n地界。岭南广东富庶繁盛，颇有豪侠之士。",
+      "objects": [],
+      "short": "南岭山口",
+      "source": "d/henshan/hsroad9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/henshan/shop"
+      },
+      "file": "d/henshan/huiyan.c",
+      "id": "d/henshan/huiyan",
+      "line": 7,
+      "long": "这里是衡阳回雁楼，是本地最大的酒楼。往日这时\n已经十分忙碌的酒楼今天却有点异样。一个年近四十的\n白衣汉子，正端坐自饮，桌面横放着一把快刀，旁边却\n坐着一个小尼姑，满脸忧急愁苦之色，容貌却十分秀丽。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/tian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tian\""
+        },
+        {
+          "path": "d/hengshan/npc/lin",
+          "quantity": 1,
+          "raw": "\"/d/hengshan/npc/lin\""
+        }
+      ],
+      "short": "回雁楼",
+      "source": "d/henshan/huiyan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/yushulou",
+        "south": "d/henshan/yubeiting"
+      },
+      "file": "d/henshan/jiayingmen.c",
+      "id": "d/henshan/jiayingmen",
+      "line": 6,
+      "long": "这里是地方官迎接京师御史官来祭南岳的地方，是南岳大庙第五进\n门了。门上雕塑也较精细些，悬彩灯笼时时换新。",
+      "objects": [],
+      "short": "嘉应门",
+      "source": "d/henshan/jiayingmen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/henshan/sansheng"
+      },
+      "file": "d/henshan/jigaoming.c",
+      "id": "d/henshan/jigaoming",
+      "line": 6,
+      "long": "这里是福严寺最高处。唐邺侯李泌手书 \"极高明\" 三个大字于此，\n意即佛相极高 (高无见顶相) ，佛光极明 (明不借他光) ，佛是至高无\n上的，故曰极高明台。",
+      "objects": [],
+      "short": "极高明台",
+      "source": "d/henshan/jigaoming.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/zhongting",
+        "north": "d/henshan/zhengchuan",
+        "south": "d/henshan/lingxingmen"
+      },
+      "file": "d/henshan/kuixingge.c",
+      "id": "d/henshan/kuixingge",
+      "line": 6,
+      "long": "奎星阁是南岳大庙的第二进。阁为一个大舞台，阁左为鼓亭，右是\n钟亭。乡俗年节唱戏，这里总是热闹非凡。",
+      "objects": [],
+      "short": "奎星阁",
+      "source": "d/henshan/kuixingge.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/kuixingge",
+        "south": "d/henshan/hengyang"
+      },
+      "file": "d/henshan/lingxingmen.c",
+      "id": "d/henshan/lingxingmen",
+      "line": 6,
+      "long": "这里是南岳大庙的第一道门，由汉白玉，花岗石打就的石牌坊。南\n岳衡山是祝融游息之地，道教奉为第三小洞天。在此远望衡山，山势如\n飞，如云雾中凌空的大鸟。",
+      "objects": [],
+      "short": "棂星门",
+      "source": "d/henshan/lingxingmen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/liufueast",
+        "south": "d/henshan/liufudayuan",
+        "west": "d/henshan/liufuwest"
+      },
+      "file": "d/henshan/liufudating.c",
+      "id": "d/henshan/liufudating",
+      "line": 9,
+      "long": "刘府大厅里就安静多了。主人坐在太师椅上，神色抑郁。旁边坐着\n一个黑衣老人，神情显得极为关切。老人膝上靠着一个小女孩。大厅正\n中放着一张茶几，上面铺了锦缎。一只金光灿烂、径长尺半的黄金盆子，\n放在茶几之上，盆中已盛满了清水。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/liu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liu\""
+        },
+        {
+          "path": "d/henshan/npc/qu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/qu\""
+        },
+        {
+          "path": "d/henshan/npc/xiaoqu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoqu\""
+        }
+      ],
+      "short": "刘府大厅",
+      "source": "d/henshan/liufudating.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/liufudating",
+        "south": "d/henshan/liufugate"
+      },
+      "file": "d/henshan/liufudayuan.c",
+      "id": "d/henshan/liufudayuan",
+      "line": 8,
+      "long": "刘府大院里现在挤着很多江湖豪客，原来今天是刘正风金盆洗手的\n好日子。刘老爷子在衡阳人缘很好，来捧场的自然不少，大院里已摆了\n很多张桌子，杯筷往来，很是热闹。",
+      "objects": [
+        {
+          "path": "d/taishan/npc/dao-ke",
+          "quantity": 1,
+          "raw": "\"/d/taishan/npc/dao-ke\""
+        },
+        {
+          "path": "d/taishan/npc/jian-ke",
+          "quantity": 1,
+          "raw": "\"/d/taishan/npc/jian-ke\""
+        },
+        {
+          "path": "d/huashan/npc/haoke",
+          "quantity": 1,
+          "raw": "\"/d/huashan/npc/haoke\""
+        }
+      ],
+      "short": "刘府大院",
+      "source": "d/henshan/liufudayuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/henshan/liufudating"
+      },
+      "file": "d/henshan/liufueast.c",
+      "id": "d/henshan/liufueast",
+      "line": 9,
+      "long": "这儿是东厢房，这儿整理得干干净净，窗外露出点绿绿的枝叶，家\n具上一尘不染，地上铺着很大块的青砖，一点灰尘也不沾。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/liufuren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liufuren\""
+        }
+      ],
+      "short": "刘府东厢房",
+      "source": "d/henshan/liufueast.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/henshan/hengyang1"
+      },
+      "file": "d/henshan/liufugate.c",
+      "id": "d/henshan/liufugate",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": "朱红的大门紧闭着，敲敲(knock)看吧。\n\u001b009$2,2,8,30#敲门:knock$zj#推门:push gate\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是刘府大门。刘府的主人，就是衡山派中的仅次于掌门人莫大\n先生的第二号人物刘正风刘老爷子。今天兴许刘府有事吧，大门(gate)\n紧闭，管家家丁也异样紧张。只有檐下的写着 \"刘府\" 二字的大红灯笼\n中的烛火忽闪晃动才显出点活人气。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/xiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiang\""
+        },
+        {
+          "path": "d/henshan/npc/mi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mi\""
+        }
+      ],
+      "short": "刘府大门",
+      "source": "d/henshan/liufugate.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/liufudating"
+      },
+      "file": "d/henshan/liufuwest.c",
+      "id": "d/henshan/liufuwest",
+      "line": 9,
+      "long": "这儿是西厢房，这儿整理得干干净净，窗外露出点绿绿的枝叶，家\n具上一尘不染，地上铺着很大块的青砖，一点灰尘也不沾。刘府的小孩\n们不知在这里悄悄说着什么。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/liujing",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liujing\""
+        },
+        {
+          "path": "d/henshan/npc/liuqin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liuqin\""
+        }
+      ],
+      "short": "刘府西厢房",
+      "source": "d/henshan/liufuwest.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/henshan/nantian"
+      },
+      "file": "d/henshan/liuyunping.c",
+      "id": "d/henshan/liuyunping",
+      "line": 6,
+      "long": "每逢雨霁，在后山深壑中升腾起来的云山雾海，涌过南天门山脊，\n向前山倾泻，直如银河飞泻，蔚为壮观，这就是南天门的流云奇景。",
+      "objects": [],
+      "short": "流云坪",
+      "source": "d/henshan/liuyunping.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/henshan/hengyang1"
+      },
+      "file": "d/henshan/majiu.c",
+      "id": "d/henshan/majiu",
+      "line": 8,
+      "long": "这是衡阳城的马厩，常年供应新鲜草料。衡阳地狭人稀，来往行人很\n少。马厩雨檐下的烂木柱上钉着一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/henshan/majiu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/shanlu6",
+        "southdown": "d/henshan/shanlu8",
+        "westup": "d/henshan/shanlu7"
+      },
+      "file": "d/henshan/mojingtai.c",
+      "id": "d/henshan/mojingtai",
+      "line": 6,
+      "long": "磨镜台位于燕子岩下，与半山亭一沟相邻。台前峰回路转，台旁古\n松苍翠，环境清幽。相传南宗禅宗怀让在此宣扬 \"顿悟法门\" ，坐台高\n僧斗法，怀让磨镜，智服北宗道一，此台因而传名。 \"磨镜台之幽\" 是\n衡山大四绝之一。",
+      "objects": [],
+      "short": "磨镜台",
+      "source": "d/henshan/mojingtai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/henshan/shanlu9"
+      },
+      "file": "d/henshan/nantaisi.c",
+      "id": "d/henshan/nantaisi",
+      "line": 6,
+      "long": "南台寺为禅宗七祖怀让的弟子石头希迁的道场，寺下紫云峰上是石\n头和尚墓。寺周林荫夹道，曲径通幽，泉流叮咚，蜂蝶纷飞，山风吹过\n时万叶悉索，真好去处。",
+      "objects": [],
+      "short": "南台寺",
+      "source": "d/henshan/nantaisi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/henshan/liuyunping",
+        "northeast": "d/henshan/shiziyan",
+        "northwest": "d/henshan/shanlu14",
+        "southup": "d/henshan/denggaotai",
+        "southwest": "d/henshan/shanlu13"
+      },
+      "file": "d/henshan/nantian.c",
+      "id": "d/henshan/nantian",
+      "item_desc": [
+        {
+          "label": "lian",
+          "text": "\n\n\t门\t      路\n\t可\t      承\n\t通\t      绝\n\t天\t      顶\n\n\t仰\t      俯\n\t观\t      瞰\n\t碧\t      翠\n\t落\t      微\n\t星\t      峦\n\t辰\t      屿\n\t近\t      低\n\n"
+        }
+      ],
+      "line": 7,
+      "long": "到了南天门，才能望到衡山第一的祝融峰。南天门是花岗岩的石碑\n坊，中门镌有 \"南天门\" 三字横额，左右二门的门楣上，分别刻有 \"行\n云\" ， \"施雨\" 。楹联(lian)破陋，显见岁月已久。",
+      "objects": [],
+      "short": "南天门",
+      "source": "d/henshan/nantian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/henshan/fuyansi",
+        "southup": "d/henshan/jigaoming"
+      },
+      "file": "d/henshan/sansheng.c",
+      "id": "d/henshan/sansheng",
+      "line": 6,
+      "long": "三生塔是福严寺开山禅师慧思埋骨处，据说慧思禅师的三生均埋骨\n这里，故称三生塔。不远处有棵银杏，据说曾受戒于慧思禅师，树龄千\n年，仍亭亭华盖，岁岁青苍。",
+      "objects": [],
+      "short": "三生塔",
+      "source": "d/henshan/sansheng.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/henshan/heishatan",
+        "northup": "d/henshan/fangguangsi"
+      },
+      "file": "d/henshan/shanjian.c",
+      "id": "d/henshan/shanjian",
+      "line": 6,
+      "long": "顺山涧漂流而下，沿溪遍布珍稀树木，泉石，林木，花草及峰峦均\n极宜人。涧流至崖折叠飞泄而下，声震山谷。",
+      "objects": [],
+      "short": "山涧",
+      "source": "d/henshan/shanjian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/henshan/shanlu2",
+        "southdown": "d/henshan/beimen"
+      },
+      "file": "d/henshan/shanlu1.c",
+      "id": "d/henshan/shanlu1",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/henshan/tianzhu",
+        "westdown": "d/henshan/fangguangsi"
+      },
+      "file": "d/henshan/shanlu10.c",
+      "id": "d/henshan/shanlu10",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。山路向西通向方广寺。东面是天柱峰。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu10.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/shanlu12",
+        "westup": "d/henshan/chidifeng"
+      },
+      "file": "d/henshan/shanlu11.c",
+      "id": "d/henshan/shanlu11",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。西边上山是赤帝峰。东边远远可以看到衡山五峰之\n一的紫盖峰了。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu11.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/henshan/shuiliandong",
+        "west": "d/henshan/shanlu11"
+      },
+      "file": "d/henshan/shanlu12.c",
+      "id": "d/henshan/shanlu12",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。西边上山的路。东边隐隐听到水响。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu12.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/henshan/nantian",
+        "southeast": "d/henshan/shanlu5"
+      },
+      "file": "d/henshan/shanlu13.c",
+      "id": "d/henshan/shanlu13",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。东北方就是南天门了，高高矗立在西北方的就是衡\n山五峰之一的芙蓉峰。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu13.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/henshan/nantian",
+        "west": "d/henshan/cangjingdian"
+      },
+      "file": "d/henshan/shanlu14.c",
+      "id": "d/henshan/shanlu14",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。山路转过芙蓉峰，西面远远看到藏经阁，东南方向\n通往南天门。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu14.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/chidifeng",
+        "southeast": "d/henshan/shanlu1"
+      },
+      "file": "d/henshan/shanlu2.c",
+      "id": "d/henshan/shanlu2",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/henshan/shanlu4",
+        "southup": "d/henshan/chidifeng"
+      },
+      "file": "d/henshan/shanlu3.c",
+      "id": "d/henshan/shanlu3",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/banshan",
+        "southeast": "d/henshan/shanlu3"
+      },
+      "file": "d/henshan/shanlu4.c",
+      "id": "d/henshan/shanlu4",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/henshan/shanlu13",
+        "southdown": "d/henshan/banshan",
+        "west": "d/henshan/shanlu6"
+      },
+      "file": "d/henshan/shanlu5.c",
+      "id": "d/henshan/shanlu5",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。西边有岔路通往磨镜台和天柱峰。西北方就是芙蓉\n峰了，祝融峰也是往这个方向。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/shanlu5",
+        "southdown": "d/henshan/mojingtai"
+      },
+      "file": "d/henshan/shanlu6.c",
+      "id": "d/henshan/shanlu6",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。南边山路就是磨镜台和天柱峰。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/henshan/mojingtai",
+        "westup": "d/henshan/tianzhu"
+      },
+      "file": "d/henshan/shanlu7.c",
+      "id": "d/henshan/shanlu7",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。山路东西通向磨镜台和天柱峰。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/mojingtai",
+        "southup": "d/henshan/fuyansi"
+      },
+      "file": "d/henshan/shanlu8.c",
+      "id": "d/henshan/shanlu8",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。南边就是福严寺。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu8.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/fuyansi",
+        "southup": "d/henshan/nantaisi"
+      },
+      "file": "d/henshan/shanlu9.c",
+      "id": "d/henshan/shanlu9",
+      "line": 6,
+      "long": "你走在衡山山路上，四望山峰错落，林壑幽深，溪泉飞瀑，云雾缭\n绕，不觉心胸大快。南边是南台寺，北边通往福严寺。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/henshan/shanlu9.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/wangritai",
+        "southwest": "d/henshan/nantian"
+      },
+      "file": "d/henshan/shiziyan.c",
+      "id": "d/henshan/shiziyan",
+      "line": 6,
+      "long": "狮子岩布满奇形怪状的岩石，细究则绝类狮子，腾跃伏吼，各肖其\n类。到狮子岩，祝融峰已经在望了。",
+      "objects": [],
+      "short": "狮子岩",
+      "source": "d/henshan/shiziyan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/hengyang1",
+        "up": "d/henshan/huiyan"
+      },
+      "file": "d/henshan/shop.c",
+      "id": "d/henshan/shop",
+      "line": 7,
+      "long": "这里是衡阳县城的一间小店，卖些简单的饮食，专门赚那些游客\n的钱。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "小店",
+      "source": "d/henshan/shop.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/henshan/shanlu12"
+      },
+      "file": "d/henshan/shuiliandong.c",
+      "id": "d/henshan/shuiliandong",
+      "line": 6,
+      "long": "水帘洞在紫盖峰下，在吐雾和香炉两峰之间。紫盖峰之水经山涧汇\n入紫盖仙洞中，深不可测，水满则溢，飞瀑高二十余丈，数叠垂帘，飘\n泄而下，蔚为壮观。明张居正诗曰:  \"误疑瀛海翻琼波，莫拟银河倒碧\n流，自是湘妃深隐处，水晶帘挂五云头。\" 以赞叹这衡山大四绝之一的\n \"水帘洞之奇\" 。",
+      "objects": [],
+      "short": "水帘洞",
+      "source": "d/henshan/shuiliandong.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/cangjingdian"
+      },
+      "file": "d/henshan/shuzhuangtai.c",
+      "id": "d/henshan/shuzhuangtai",
+      "line": 6,
+      "long": "藏经殿有一泓碧泉如镜，向称美容泉。相传为南陈后主妃在此避乱\n时，对碧水照容颜梳妆打扮的地方。殿前胜迹有灵日，昔时夜间常见飞\n光，或如繁星点点，或若万萤乱飞，煞是壮观。",
+      "objects": [],
+      "short": "梳妆台",
+      "source": "d/henshan/shuzhuangtai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/henshan/shanlu7",
+        "westdown": "d/henshan/shanlu10"
+      },
+      "file": "d/henshan/tianzhu.c",
+      "id": "d/henshan/tianzhu",
+      "line": 6,
+      "long": "你爬上衡山五峰之一的天柱峰，四望群山缥缈云雾中，每每天阴地\n湿时候，这里就是天柱云气的所在了。 ",
+      "objects": [],
+      "short": "天柱峰",
+      "source": "d/henshan/tianzhu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/zhurongdian",
+        "southdown": "d/henshan/shiziyan"
+      },
+      "file": "d/henshan/wangritai.c",
+      "id": "d/henshan/wangritai",
+      "line": 6,
+      "long": "望日台紧邻祝融殿。鸡鸣夜起，登台东望，遥见海门，云水皆赤，\n倏忽异彩，日轮荡漾，若沉若浮，稍之奋涌而起，光耀夺目。",
+      "objects": [],
+      "short": "望日台",
+      "source": "d/henshan/wangritai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/henshan/zhurongdian"
+      },
+      "file": "d/henshan/wangyuetai.c",
+      "id": "d/henshan/wangyuetai",
+      "line": 6,
+      "long": "望月台是祝融殿后一高耸巨石。每当夜籁，皓月当空，犹如玉盘冰\n轮，漫洒万里清辉，清冷月色，辉映低昂的群峰。此时 \"浩然万里，举\n七十二峰，峰峰贮冰壶中，始信下方无此月也。\" 前人因此有诗: 人间\n朗魄已皆尽，此地清光犹未低。",
+      "objects": [],
+      "short": "望月台",
+      "source": "d/henshan/wangyuetai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/jiayingmen",
+        "south": "d/henshan/zhengchuan"
+      },
+      "file": "d/henshan/yubeiting.c",
+      "id": "d/henshan/yubeiting",
+      "line": 6,
+      "long": "御碑为重修南岳庙大石碑，高数丈，石碑竖立在重三万八千斤的大\n石龟上，龟身雕刻细腻，极为生动。",
+      "objects": [],
+      "short": "御碑亭",
+      "source": "d/henshan/yubeiting.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/dadian",
+        "south": "d/henshan/jiayingmen"
+      },
+      "file": "d/henshan/yushulou.c",
+      "id": "d/henshan/yushulou",
+      "line": 6,
+      "long": "御书楼为南岳庙历代藏书之处，天子御赐，贤达乐捐，这里早已洋\n洋大观。",
+      "objects": [],
+      "short": "御书楼",
+      "source": "d/henshan/yushulou.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/henshan/yubeiting",
+        "south": "d/henshan/kuixingge"
+      },
+      "file": "d/henshan/zhengchuan.c",
+      "id": "d/henshan/zhengchuan",
+      "line": 6,
+      "long": "正川门是南岳大庙的第三进。院内是玄德宗殿，关圣殿，观音阁等\n楼宇。",
+      "objects": [],
+      "short": "正川门",
+      "source": "d/henshan/zhengchuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/henshan/kuixingge"
+      },
+      "file": "d/henshan/zhongting.c",
+      "id": "d/henshan/zhongting",
+      "line": 6,
+      "long": "钟亭内设铁钟一口，重九千斤。每逢山洪暴发，鸣钟镇洪，亦以示\n警，声闻二十里外。 ",
+      "objects": [],
+      "short": "钟亭",
+      "source": "d/henshan/zhongting.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/henshan/wangyuetai",
+        "southdown": "d/henshan/wangritai",
+        "westup": "d/henshan/zhurongfeng"
+      },
+      "file": "d/henshan/zhurongdian.c",
+      "id": "d/henshan/zhurongdian",
+      "line": 6,
+      "long": "祝融殿，又名老圣殿，祠火神祝融。花岗石砌墙，铁瓦覆顶，殿宇\n凌空傲雪，巍然屹立在衡山绝顶。殿门石楹上刻有:  \"寅宾日出，峻极\n于天\" ，殿上有\"圣德重华\"的楣额。现在这里是衡山派掌门行在。",
+      "objects": [
+        {
+          "path": "d/henshan/npc/moda",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/moda\""
+        }
+      ],
+      "short": "祝融殿",
+      "source": "d/henshan/zhurongdian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/henshan/zhurongdian"
+      },
+      "file": "d/henshan/zhurongfeng.c",
+      "id": "d/henshan/zhurongfeng",
+      "line": 6,
+      "long": " \"祝融峰之高\" 为衡山大四绝之首。在此俯瞰群峰，尽收眼底。东\n望湘江，南及五岭，北瞰洞庭，西视雪山。杜甫望岳诗中有 \"祝融五峰\n尊，峰峰次低昂。\" 韩愈亦以 \"祝融万丈拔地起，欲见不见轻烟里\" 极\n言其高。",
+      "objects": [],
+      "short": "祝融峰",
+      "source": "d/henshan/zhurongfeng.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/henshan/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 136,
+    "exits_dynamic": 0,
+    "exits_resolved": 136,
+    "exits_static": 136,
+    "exits_unresolved": 0,
+    "object_ref_entries": 23,
+    "rooms": 67,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 13,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

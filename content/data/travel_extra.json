@@ -1,0 +1,267 @@
+{
+  "schema": "zfxx-travel-extra/1",
+  "source_root": "mudlib",
+  "generator": "kernel/evidence/travel_impl（手工最小数据；逐条带源码行号）",
+  "note": "旅行首批 3 项的运行期数据：马车三角、汉水渡船、可骑对象。只收录源码可核对、且目标房间已在 955 世界内的条目；未接项不在此伪造。",
+  "carriages": {
+    "common": {
+      "command": "goto",
+      "no_args_message": "你要去哪里？\n",
+      "unknown_args_message": "看清楚牌子(paizi)，上面哪里有这个地方？\n",
+      "busy_message": "什么都等你忙完了再说吧。\n",
+      "free_conditions": [
+        "wizard",
+        "family:段氏皇族",
+        "age<=14"
+      ],
+      "free_messages": [
+        "马夫笑道：“原来是巫师啊，你不会飞么？既然非要走路，那就不收钱了。”\n",
+        "马夫道：“呦，是您啊，您就走吧，我怎好意思收您的钱。”\n",
+        "马夫讶道：“小小年纪就出来了？算了，我就不收你的钱了。”\n"
+      ],
+      "discount_skill": "higgling",
+      "discount_min": 30,
+      "discount_messages": [
+        "你道：看在我常年照顾你生意份上，还不给点折扣？\n",
+        "你道：你们老板可是我的熟人啊。\n",
+        "你道：这位兄弟好，最近生意好吧，给点折扣如何？\n",
+        "你道：太贵了，便宜点，便宜点我就走了。\n",
+        "你道：我这是急事，您就行个好，便宜点吧。\n"
+      ],
+      "discount_suffix": "马夫无奈道：“好吧，好吧，那就{price}算了。”\n",
+      "payment_message": "$N付了帐，对马夫说了两句什么。\n",
+      "cart_message": "马夫一声招呼，开过来一辆大车，$N上了车就出发了。\n",
+      "arrival_message": "你到了{where}，下了车。\n",
+      "pay_fail_message": "什么？\n",
+      "unmodelled_conditions": [
+        "2秒马车过场（clone/misc/trans_cart）未建模：换房与「你到了」同批返回"
+      ],
+      "source": "inherit/room/trans.c:88-184；adm/daemons/mapd.c:117-179"
+    },
+    "rooms": {
+      "d/city/majiu": {
+        "source": "d/city/majiu.c:3,23-28（inherit TRANS_ROOM）；mapd.c:119,157-158",
+        "routes": [
+          {
+            "args": "changan",
+            "label": "长安",
+            "target": "d/changan/majiu",
+            "price": 200,
+            "source": "adm/daemons/mapd.c:145,157（beijing-changan / yangzhou-changan 200）"
+          },
+          {
+            "args": "nanyang",
+            "label": "南阳",
+            "target": "d/shaolin/majiu1",
+            "price": 100,
+            "source": "adm/daemons/mapd.c:158（yangzhou-nanyang 100）"
+          }
+        ]
+      },
+      "d/changan/majiu": {
+        "source": "d/changan/majiu.c:3,23-28；mapd.c:136,155,157",
+        "routes": [
+          {
+            "args": "yangzhou",
+            "label": "扬州",
+            "target": "d/city/majiu",
+            "price": 200,
+            "source": "adm/daemons/mapd.c:157（yangzhou-changan 200 的无向边）"
+          },
+          {
+            "args": "nanyang",
+            "label": "南阳",
+            "target": "d/shaolin/majiu1",
+            "price": 200,
+            "source": "adm/daemons/mapd.c:155（changan-nanyang 200）"
+          }
+        ]
+      },
+      "d/shaolin/majiu1": {
+        "source": "d/shaolin/majiu1.c:3,21-24；mapd.c:135,155,158",
+        "routes": [
+          {
+            "args": "yangzhou",
+            "label": "扬州",
+            "target": "d/city/majiu",
+            "price": 100,
+            "source": "adm/daemons/mapd.c:158（yangzhou-nanyang 100 的无向边）"
+          },
+          {
+            "args": "changan",
+            "label": "长安",
+            "target": "d/changan/majiu",
+            "price": 200,
+            "source": "adm/daemons/mapd.c:155（changan-nanyang 200 的无向边）"
+          }
+        ]
+      }
+    },
+    "not_connected": {
+      "d/huanghe/majiu": "永登马厩在 955 世界内（d/huanghe/majiu.c），但 mapd.c:142-179 的 connect_info 没有以 yongdeng 为端点的边；本批不连接，也不伪造 goto 目的地。"
+    }
+  },
+  "ferry": {
+    "boat_room": "d/shaolin/duchuan",
+    "banks": {
+      "d/shaolin/hanshui1": {
+        "name": "汉水南岸",
+        "other_bank": "d/shaolin/hanshui2",
+        "yell_neili": 500,
+        "source": "d/shaolin/hanshui1.c:14,46-50,52-165,167-202"
+      },
+      "d/shaolin/hanshui2": {
+        "name": "汉水北岸",
+        "other_bank": "d/shaolin/hanshui1",
+        "yell_neili": 600,
+        "source": "d/shaolin/hanshui2.c:15,48-52,54-157,159-194"
+      }
+    },
+    "board_delay": 15,
+    "sail_delay": 20,
+    "close_delay": 20,
+    "messages": {
+      "boat_arrive": "一叶扁舟缓缓地驶了过来，艄公将一块踏脚板搭上堤岸，以便乘客上下。\n",
+      "boat_arrive_room": "艄公将一块踏脚板搭上堤岸，形成一个向上的阶梯。\n",
+      "busy": "只听得江面上隐隐传来：“别急嘛，这儿正忙着呐……”\n",
+      "waiting": "岸边一只渡船上的老艄公说道：正等着你呢，上来吧。\n",
+      "depart_bank": "艄公把踏脚板收了起来，竹篙一点，扁舟向江心驶去。\n",
+      "depart_boat": "艄公把踏脚板收起来，说了一声“坐稳喽”，竹篙一点，扁舟向江心驶去。\n",
+      "dock_boat": "艄公说“到啦，上岸吧”，随即把一块踏脚板搭上堤岸。\n",
+      "close_boat": "艄公把踏脚板收起来，把扁舟驶向江心。\n",
+      "no_exit": "这个方向没有出路。\n",
+      "yell_age": "$N使出吃奶的力气喊了一声：“{arg}”\n",
+      "yell_neili": "$N吸了口气，一声“{arg}”，声音中正平和地远远传了出去。\n",
+      "yell_default": "$N鼓足中气，长啸一声：“{arg}！”\n",
+      "echo": "江面上远远传来一阵回声：“{arg}～～～”\n"
+    },
+    "cross": {
+      "skill": "shaolin-shenfa",
+      "min_skill": 150,
+      "min_neili": 120,
+      "cost_neili": 90,
+      "no_skill_message": "你大眼一瞪？干什么，跳河自杀么？\n",
+      "low_skill_message": "你掂量了一下，觉得自己一苇渡江的绝技还没有炼到家。\n",
+      "low_neili_message": "你的内力不够，还是休息一下再说吧。\n",
+      "success_message": "$N身形一晃，轻飘飘的落入汉水，只见$P轻踩水面，甚是逍遥，竟然是达摩祖师传下的少林绝技“一苇渡江”！众人不及惊叹，$N已经踏波远去。\n",
+      "arrive_message": "你顺利的到达了彼岸！\n",
+      "room_arrival_message": "忽见水面上雾气散开，一人踏波逐浪，竟然大踏步掠过江来！\n",
+      "source": "d/shaolin/hanshui1.c:167-202；hanshui2.c:159-194 同构镜像"
+    },
+    "note": "源码的 15/20/20 秒由房间 call_out 驱动；本内核改为一个共享 FerryInstance + scheduler，动态 enter/out 只由实例状态判定，不写回 Room.exits，避免影响其他玩家。"
+  },
+  "mounts": {
+    "note": "只收录源码 set(\"ridable\") 且放置房间已在 955 世界内的对象。马厩三马在 city_objects.json 已有条目；武当牛只在本文件登记（不动物件目录的 126/117/144 计数断言），房间视图由 travel 层补条目。",
+    "objects": {
+      "clone/horse/zaohongma": {
+        "name": "血色马",
+        "ids": [
+          "zaohong ma"
+        ],
+        "ridable": true,
+        "rooms": [
+          "d/city/majiu",
+          "d/changan/majiu",
+          "d/shaolin/majiu1",
+          "d/huanghe/majiu"
+        ],
+        "source": "clone/horse/zaohongma.c:12,16 set_name(RED\"血色马\",({\"zaohong ma\"}))/set(\"ridable\",1)；放置见 d/city/majiu.c:17、d/changan/majiu.c:17、d/shaolin/majiu1.c:14"
+      },
+      "clone/horse/huangbiaoma": {
+        "name": "白龙马",
+        "ids": [
+          "huangbiao ma"
+        ],
+        "ridable": true,
+        "rooms": [
+          "d/city/majiu",
+          "d/changan/majiu",
+          "d/shaolin/majiu1",
+          "d/huanghe/majiu"
+        ],
+        "source": "clone/horse/huangbiaoma.c:8,13 set_name(HIY\"白龙马\",({\"huangbiao ma\"}))/set(\"ridable\",1)；放置同上"
+      },
+      "clone/horse/ziliuma": {
+        "name": "青云马",
+        "ids": [
+          "ziliu ma"
+        ],
+        "ridable": true,
+        "rooms": [
+          "d/city/majiu",
+          "d/changan/majiu",
+          "d/shaolin/majiu1",
+          "d/huanghe/majiu"
+        ],
+        "source": "clone/horse/ziliuma.c:8,13 set_name(MAG\"青云马\",({\"ziliu ma\"}))/set(\"ridable\",1)；放置同上"
+      },
+      "d/wudang/npc/cow": {
+        "name": "大黄牛",
+        "ids": [
+          "cow"
+        ],
+        "ridable": true,
+        "rooms": [
+          "d/wudang/sanbuguan",
+          "d/huanghe/tiandi2"
+        ],
+        "source": "d/wudang/npc/cow.c:12,17 set_name(HIW\"大黄牛\",({\"cow\"}))/set(\"ridable\",\"1\")；放置见 d/wudang/sanbuguan.c:20、d/huanghe/tiandi2.c:19"
+      }
+    }
+  },
+  "gates": {
+    "note": "门派山门 valid_leave 的最小数据面；判定与逐字文案在 zfxx_kernel/travel.py。只收录可静态核对的房间/守门人/方向；出生门派、背人、令牌等未建模项见 evidence/travel_mechanisms/REPORT.md。",
+    "d/wudang/sanqingdian": {
+      "kind": "permit_pass",
+      "family": "武当派",
+      "directions": [
+        "south",
+        "east",
+        "west"
+      ],
+      "guarders": [
+        {
+          "id": "song yuanqiao",
+          "name": "宋远桥",
+          "path": "kungfu/class/wudang/song"
+        }
+      ],
+      "source": "d/wudang/sanqingdian.c:26-35（north 直接放行，其余方向交宋远桥 permit_pass）；kungfu/class/wudang/song.c:6 inherit F_GUARDER、:77 create_family(\"武当派\",2,\"弟子\")"
+    },
+    "d/shaolin/shanmen": {
+      "kind": "shaolin_shanmen",
+      "directions": [
+        "eastup"
+      ],
+      "guarders": [
+        {
+          "id": "xu tong",
+          "name": "虚通",
+          "path": "kungfu/class/shaolin/xu-tong"
+        },
+        {
+          "id": "xu ming",
+          "name": "虚明",
+          "path": "kungfu/class/shaolin/xu-ming"
+        }
+      ],
+      "source": "d/shaolin/shanmen.c:26-60：女性 eastup 与「非少林且持械」eastup 分别由虚通/虚明 notify_fail"
+    },
+    "d/huashan/square": {
+      "kind": "huashan_square",
+      "directions": [
+        "northeast",
+        "east",
+        "north"
+      ],
+      "guarders": [
+        {
+          "id": "gao genming",
+          "name": "高根明",
+          "path": "d/huashan/npc/gao-genming"
+        }
+      ],
+      "source": "d/huashan/square.c:24-43（northeast/east/north 交高根明 permit_pass）；d/huashan/npc/gao-genming.c:66-113"
+    }
+  }
+}

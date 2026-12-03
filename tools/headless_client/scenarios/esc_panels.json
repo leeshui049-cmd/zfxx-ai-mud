@@ -1,0 +1,81 @@
+{
+  "name": "esc_panels",
+  "description": "ESC 面板通道扩面：look（002/004/003 真实顺序）→ help ditu（007 说明 + 009 分类菜单）→ mycmds help（006 按钮条）；每步都要求 2s 内可见回包并断言关键可见文本与通道顺序。",
+  "version_line": "客户端任意一行",
+  "account": {
+    "id": "hcli_panels",
+    "password": "pass123",
+    "version_key": "byz0rmpISExtQ",
+    "email": "hcli_panels@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "糖果"
+  },
+  "handshake": {
+    "greeting": {
+      "timeout": 1.5,
+      "raw_prefix_hex": "fffd18fffd1ffffd27fffb56fffb46fffb2a",
+      "contains": ["ver1.0:"],
+      "not_contains": ["版本验证成功"]
+    },
+    "version_gate": {
+      "timeout": 1.5,
+      "contains": ["版本验证成功"]
+    },
+    "login": {
+      "timeout": 1.5,
+      "channels": [0],
+      "contains": ["0008"],
+      "not_contains": ["0007"]
+    },
+    "create_immediate": {
+      "timeout": 1.5,
+      "channels": [0],
+      "contains": ["0007"],
+      "not_contains": ["0008"]
+    },
+    "create_world": {
+      "timeout": 4.0,
+      "channels": [2, 3, 4, 6, 21, 100],
+      "sequence": [6, 21, 2, 4, 3, 100],
+      "contains": ["中央广场"],
+      "not_contains": ["0008"]
+    }
+  },
+  "steps": [
+    {
+      "name": "look",
+      "send": "look",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [2, 3, 4],
+        "sequence": [2, 4, 3],
+        "contains": ["中央广场"]
+      }
+    },
+    {
+      "name": "help ditu",
+      "send": "help ditu",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [7, 9],
+        "sequence": [7, 9],
+        "contains": ["请选择你要前往的地点分类", "城市:help city"]
+      }
+    },
+    {
+      "name": "mycmds help",
+      "send": "mycmds help",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [6],
+        "contains": ["更新", "指南", "help anews"]
+      }
+    }
+  ]
+}

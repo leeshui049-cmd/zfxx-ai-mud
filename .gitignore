@@ -1,0 +1,28 @@
+# 运行期与本地产物（不入库）
+trial_run/
+tmp/
+build/
+log/
+dump/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# 本机状态与凭据
+accounts.json
+pids.json
+.env
+.env.*
+*.jks
+*.keystore
+client/original/
+tools/client_patch/_work/
+tools/client_patch/keystore/
+
+# 系统
+Thumbs.db
+.DS_Store

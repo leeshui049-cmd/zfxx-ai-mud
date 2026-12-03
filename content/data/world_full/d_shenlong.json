@@ -1,0 +1,653 @@
+{
+  "area": "d/shenlong",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/shenlong/xiaowu",
+        "south": "d/shenlong/kongdi"
+      },
+      "file": "d/shenlong/caodi.c",
+      "id": "d/shenlong/caodi",
+      "line": 7,
+      "long": "这里是一片青青的草地，有几个少年在玩耍。四周开满了各色的\n鲜花，一阵凉风吹过，清新的空气中传来几缕淡淡的花香。",
+      "objects": [],
+      "short": "草地",
+      "source": "d/shenlong/caodi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/kongdi"
+      },
+      "file": "d/shenlong/caoping.c",
+      "id": "d/shenlong/caoping",
+      "line": 18,
+      "long": "这里是一片青青的草坪，四周开满了各色的鲜花，一阵凉风吹\n过，清新的空气中传来几缕淡淡的花香。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "flower()",
+          "unresolved_reason": "宏/变量：flower"
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "flower()",
+          "unresolved_reason": "宏/变量：flower"
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "flower()",
+          "unresolved_reason": "宏/变量：flower"
+        }
+      ],
+      "short": "草坪",
+      "source": "d/shenlong/caoping.c:18",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/shenlong/zoulang"
+      },
+      "file": "d/shenlong/chufang.c",
+      "id": "d/shenlong/chufang",
+      "line": 7,
+      "long": "这是神龙岛的厨房，中央摆着大圆桌，周围则放着几张竹椅。神\n龙岛的弟子都在这里用餐。",
+      "objects": [
+        {
+          "path": "clone/food/jitui",
+          "quantity": 3,
+          "raw": "\"/clone/food/jitui\""
+        },
+        {
+          "path": "clone/food/jiudai",
+          "quantity": 1,
+          "raw": "\"/clone/food/jiudai\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/shenlong/chufang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/shenlong/dahai.c",
+      "id": "d/shenlong/dahai",
+      "line": 9,
+      "long": "你正处在茫茫大海之中。你极目远望，只见海天一线，周围连个\n黑点都没有，耳边只有海浪的拍打声。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "大海",
+      "source": "d/shenlong/dahai.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shenlong/dating",
+        "south": "d/shenlong/road2"
+      },
+      "file": "d/shenlong/damen.c",
+      "id": "d/shenlong/damen",
+      "line": 23,
+      "long": "这是间很大的竹屋。门外站着几个年轻弟子.再住北就是神龙教大\n厅，隔得虽远，却也可以听得到厅上众人齐声念颂之声。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "大门",
+      "source": "d/shenlong/damen.c:23",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/zoulang",
+        "north": "d/shenlong/houting",
+        "south": "d/shenlong/damen",
+        "west": "d/shenlong/zhulin"
+      },
+      "file": "d/shenlong/dating.c",
+      "id": "d/shenlong/dating",
+      "line": 17,
+      "long": "过了一条长廊，眼前突然现出一座大厅。此厅硕大无朋，足可容\n千人之众。只见一群群少年男女衣分五色，分站五个方位。青、白、\n黑、黄四色的都是少年，穿红的却是少女，背上各负短剑。每一队约\n有百人，煞是壮观。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": "d/shenlong/npc/yunsumei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yunsumei\""
+        },
+        {
+          "path": "kungfu/class/shenlong/hong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shenlong\")+\"/hong\""
+        },
+        {
+          "path": "kungfu/class/shenlong/wugen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shenlong\")+\"/wugen\""
+        }
+      ],
+      "short": "神龙教大厅",
+      "source": "d/shenlong/dating.c:17",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shenlong/lin1"
+      },
+      "file": "d/shenlong/haitan.c",
+      "id": "d/shenlong/haitan",
+      "item_desc": [
+        {
+          "label": "【大船】",
+          "text": "这是神龙岛对外联系的大船。岛上的客人或弟子只要上船(enter)就可以回中原。\n\u001b009上船:enter chuan\n"
+        }
+      ],
+      "line": 11,
+      "long": "这里就是神龙岛了。南边是一望无际的大海；往北则是一片灌木\n林。岛上的空气似乎又热又闷, 咸湿的海风中带着一股腥臭，又夹杂\n了一缕奇特的花香，闻起来十分怪异。海边泊着一艘大船(chuan)。",
+      "objects": [],
+      "short": "海滩",
+      "source": "d/shenlong/haitan.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shenlong/dating"
+      },
+      "file": "d/shenlong/houting.c",
+      "id": "d/shenlong/houting",
+      "line": 5,
+      "long": "这是神龙教的议事场所--潜龙厅。此厅较小，前面有两张大竹椅，\n两边摆着五个小凳，看来是神龙教五龙使平时所坐的位置。",
+      "objects": [
+        {
+          "path": "kungfu/class/shenlong/yin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shenlong\")+\"/yin\""
+        }
+      ],
+      "short": "神龙教后厅",
+      "source": "d/shenlong/houting.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/jingji/east",
+        "north": "d/shenlong/jingji/north",
+        "south": "d/shenlong/jingji/south",
+        "west": "d/shenlong/jingji/west"
+      },
+      "file": "d/shenlong/jingji/center.c",
+      "id": "d/shenlong/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/shenlong/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/shenlong/jingji/north",
+        "southwest": "d/shenlong/jingji/south",
+        "west": "d/shenlong/jingji/center"
+      },
+      "file": "d/shenlong/jingji/east.c",
+      "id": "d/shenlong/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/shenlong/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/kongdi"
+      },
+      "file": "d/shenlong/jingji/enter.c",
+      "id": "d/shenlong/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 east 经静态展开解析为 d/shenlong/kongdi（原文 '\"east\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/shenlong/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shenlong/jingji/center",
+        "southeast": "d/shenlong/jingji/east",
+        "southwest": "d/shenlong/jingji/west"
+      },
+      "file": "d/shenlong/jingji/north.c",
+      "id": "d/shenlong/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/shenlong/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shenlong/jingji/center",
+        "northeast": "d/shenlong/jingji/east",
+        "northwest": "d/shenlong/jingji/west"
+      },
+      "file": "d/shenlong/jingji/south.c",
+      "id": "d/shenlong/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/shenlong/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/jingji/center",
+        "northeast": "d/shenlong/jingji/north",
+        "southeast": "d/shenlong/jingji/south"
+      },
+      "file": "d/shenlong/jingji/west.c",
+      "id": "d/shenlong/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/shenlong/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/zhulin"
+      },
+      "file": "d/shenlong/jushi.c",
+      "id": "d/shenlong/jushi",
+      "line": 7,
+      "long": "这里是神龙教主的居室----仙福居，中间一张大桌，墙上挂着一\n副水墨画，没有什么特别出奇之处。",
+      "objects": [
+        {
+          "path": "kungfu/class/shenlong/su",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shenlong\")+\"/su\""
+        },
+        {
+          "path": "d/shenlong/npc/mujianping",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mujianping\""
+        },
+        {
+          "path": "d/shenlong/npc/fangyi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fangyi\""
+        }
+      ],
+      "short": "竹屋",
+      "source": "d/shenlong/jushi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/road",
+        "north": "d/shenlong/caodi",
+        "south": "d/shenlong/lin2",
+        "west": "d/shenlong/jingji/enter"
+      },
+      "file": "d/shenlong/kongdi.c",
+      "id": "d/shenlong/kongdi",
+      "line": 5,
+      "long": "这是一片空地，四周都是乱石，杂草丛生。北边是一间小屋。南\n面是深深的灌木林。东面有一条工整的大道，西面是一片草坪。",
+      "objects": [
+        {
+          "path": "kungfu/class/shenlong/xu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shenlong\")+\"/xu\""
+        },
+        {
+          "path": "d/shenlong/npc/dizi",
+          "quantity": null,
+          "quantity_raw": "random(3)",
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "空地",
+      "source": "d/shenlong/kongdi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shenlong/haitan"
+      },
+      "file": "d/shenlong/lin1.c",
+      "id": "d/shenlong/lin1",
+      "item_desc": [
+        {
+          "label": "bush",
+          "text": "这片灌木林太深了，要想过去恐怕只有砍出一条路了(kan)。\n"
+        }
+      ],
+      "line": 15,
+      "long": "这是一片灌木林。你没有想到这样一个孤岛上竟有这样大一片灌\n木林(bush)，不由感到非常吃惊。前面根本没有路，四周的密林中长\n满了杂草。",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "quantity": null,
+          "quantity_raw": "1 + random(2)",
+          "raw": "\"/clone/beast/dushe\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "灌木林",
+      "source": "d/shenlong/lin1.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shenlong/kongdi",
+        "south": "d/shenlong/lin1"
+      },
+      "file": "d/shenlong/lin2.c",
+      "id": "d/shenlong/lin2",
+      "line": 15,
+      "long": "这是一片灌木林。走了不远，你就可以看得见前面的空地了。",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "quantity": null,
+          "quantity_raw": "1+random(2)",
+          "raw": "\"/clone/beast/dushe\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "灌木林",
+      "source": "d/shenlong/lin2.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shenlong/road2",
+        "west": "d/shenlong/kongdi"
+      },
+      "file": "d/shenlong/road.c",
+      "id": "d/shenlong/road",
+      "line": 7,
+      "long": "这是一条宽敞的大道。全由乱石堆成，显然曾花了不少人力。西\n边是一片开阔地。",
+      "objects": [
+        {
+          "path": "d/shenlong/npc/old",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/old\""
+        }
+      ],
+      "short": "大道",
+      "source": "d/shenlong/road.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shenlong/damen",
+        "south": "d/shenlong/road"
+      },
+      "file": "d/shenlong/road2.c",
+      "id": "d/shenlong/road2",
+      "line": 6,
+      "long": "这是一条狭窄的山道，向着北方一座山峰行去。转过了几个山坡，抬\n头遥见峰顶建着几座大竹屋。",
+      "objects": [
+        {
+          "path": "d/shenlong/npc/dizi",
+          "quantity": null,
+          "quantity_raw": "random(4)",
+          "raw": "__DIR__\"npc/dizi\""
+        },
+        {
+          "path": "d/shenlong/npc/old",
+          "quantity": null,
+          "quantity_raw": "random(3)",
+          "raw": "__DIR__\"npc/old\""
+        }
+      ],
+      "short": "山道",
+      "source": "d/shenlong/road2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/wuchang3",
+        "north": "d/shenlong/zoulang",
+        "south": "d/shenlong/wuchang2"
+      },
+      "file": "d/shenlong/wuchang.c",
+      "id": "d/shenlong/wuchang",
+      "line": 7,
+      "long": "这是一个宽大的练武场，有几个手执短剑的少年少女在这里练功。\n旁边站着几人，有男有女，年纪轻的只有二三十岁，老的已有六七十\n岁，身上却不带兵刃。东边、南边是一片更大的练武场，北边则通向\n一条走廊。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/shenlong/wuchang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shenlong/wuchang"
+      },
+      "file": "d/shenlong/wuchang2.c",
+      "id": "d/shenlong/wuchang2",
+      "line": 7,
+      "long": "这是一个比北面更为宽大的练武场，许多手执短剑的少年少女在\n这里练功。不同于北面的是这里的老者很少，几乎都是一些年轻人在\n练习武功。有一些则在窃窃私语，不知道在干些什么。一直向北走穿\n越整个练功场就到走廊了。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/shenlong/wuchang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/shenlong/wuchang"
+      },
+      "file": "d/shenlong/wuchang3.c",
+      "id": "d/shenlong/wuchang3",
+      "line": 7,
+      "long": "这是一个比西面更为宽大的练武场，许多手执短剑的少年少女在这里\n练功。有的也在一旁观看，似乎在揣摩什么。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/shenlong/wuchang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shenlong/caodi"
+      },
+      "file": "d/shenlong/xiaowu.c",
+      "id": "d/shenlong/xiaowu",
+      "line": 14,
+      "long": "一进小屋，只见墙上挂满了无数名贵的字画，书架上也堆满了平\n时难得一见的各种各样的书籍。一个相貌英武的中年文士正对着一幅\n字画唉声叹气。",
+      "objects": [
+        {
+          "path": "kungfu/class/shenlong/lu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shenlong\")+\"/lu\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "小屋",
+      "source": "d/shenlong/xiaowu.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shenlong/zoulang"
+      },
+      "file": "d/shenlong/xiuxishi.c",
+      "id": "d/shenlong/xiuxishi",
+      "line": 9,
+      "long": "这是间整洁的小房，房里别无他物，只有中间放着一张收拾得干\n干净净的床，这是神龙岛弟子的休息场所。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/shenlong/xiuxishi.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/dating",
+        "west": "d/shenlong/jushi"
+      },
+      "file": "d/shenlong/zhulin.c",
+      "id": "d/shenlong/zhulin",
+      "line": 7,
+      "long": "这里是一片青竹林，一阵凉风吹过，竹叶沙沙作响。东边是神龙\n教的大厅，西边则是教主的居室。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shenlong/zhulin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shenlong/chufang",
+        "north": "d/shenlong/xiuxishi",
+        "south": "d/shenlong/wuchang",
+        "west": "d/shenlong/dating"
+      },
+      "file": "d/shenlong/zoulang.c",
+      "id": "d/shenlong/zoulang",
+      "line": 7,
+      "long": "这是一条走廊，两边都是石头柱子。西边是大厅，东边是厨房，\n南面是一片广阔的练武场，北面则是休息室。",
+      "objects": [
+        {
+          "path": "kungfu/class/shenlong/zhang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shenlong\")+\"/zhang\""
+        }
+      ],
+      "short": "走廊",
+      "source": "d/shenlong/zoulang.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/shenlong/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 54,
+    "exits_dynamic": 0,
+    "exits_resolved": 54,
+    "exits_static": 54,
+    "exits_unresolved": 0,
+    "object_ref_entries": 39,
+    "rooms": 27,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 16,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

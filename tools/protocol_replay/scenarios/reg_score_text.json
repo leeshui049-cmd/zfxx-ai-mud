@@ -1,0 +1,31 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_score_text",
+  "description": "score：原服首行含建角称号「普通百姓」，已按短名规则补齐。",
+  "gap_id": "text/score-format",
+  "gap_kind": "text",
+  "oracle_steps": [
+    45,
+    54
+  ],
+  "oracle_categories": [
+    "文案差异"
+  ],
+  "account": {
+    "id_prefix": "reg_score",
+    "password": "pass123",
+    "email": "reg_score@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "score",
+      "send": "score",
+      "timeout": 2.5
+    }
+  ]
+}

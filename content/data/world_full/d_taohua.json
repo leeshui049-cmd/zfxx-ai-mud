@@ -1,0 +1,716 @@
+{
+  "area": "d/taohua",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "west": "d/taohua/qianyuan"
+      },
+      "file": "d/taohua/bingqi.c",
+      "id": "d/taohua/bingqi",
+      "line": 5,
+      "long": "这是一间存放兵器的屋子。刀、枪、剑、戟等各种兵器都按类放在\n各自的兵器架上。整个屋子落满灰尘，显然已经好久没人来过。",
+      "objects": [
+        {
+          "path": "d/taohua/obj/taojian",
+          "quantity": 5,
+          "raw": "__DIR__\"obj/taojian\""
+        }
+      ],
+      "short": "兵器室",
+      "source": "d/taohua/bingqi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/qianyuan"
+      },
+      "file": "d/taohua/chufang.c",
+      "id": "d/taohua/chufang",
+      "line": 6,
+      "long": "这是桃花岛的厨房，中央摆着大圆桌，周围则放着几张竹椅。窗口\n还摆着几盆水仙花。你吸了一下鼻子，啊．．．好香！也不知到底是花\n香还是饭香。平时桃花岛的弟子和仆人都在这里用餐。",
+      "objects": [
+        {
+          "path": "d/taohua/npc/yan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yan\""
+        },
+        {
+          "path": "d/taohua/npc/yapu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yapu\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/taohua/chufang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/taohua/dahai.c",
+      "id": "d/taohua/dahai",
+      "line": 6,
+      "long": "你正处在茫茫大海之中。你极目远望，只见海天一线，周围连个黑点都没有。\n耳边只有海浪的拍打声。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "大海",
+      "source": "d/taohua/dahai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/road1",
+        "north": "d/taohua/tingzi",
+        "south": "d/taohua/qianyuan"
+      },
+      "file": "d/taohua/damen.c",
+      "id": "d/taohua/damen",
+      "item_desc": [
+        {
+          "label": "雕",
+          "text": "一对白雕正展翅欲飞。如果是桃花岛的弟子，\n骑上(ride)就可以飞到中原。\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是桃花山庄的正门。门前疏落有致地种了几株桃花树，更显\n得此地主人对桃花的偏爱。门口站着两个小童看守大门。看来由于地\n处边远，人烟罕至，人们对山庄的防卫不是特别谨慎。门前有一对白\n雕(diao)。",
+      "objects": [
+        {
+          "path": "d/taohua/npc/shitong",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/shitong\""
+        }
+      ],
+      "short": "桃花山庄正门",
+      "source": "d/taohua/damen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/taohua/shufang",
+        "west": "d/taohua/dating"
+      },
+      "file": "d/taohua/daojufang.c",
+      "id": "d/taohua/daojufang",
+      "line": 5,
+      "long": "这是一间道具房。摆着一些桃花弟子们常用的东西。房里好象黑\n乎乎的，靠窗处有一张斑驳长桌和一把靠背椅，虽是白天还点着小油\n灯。哑仆看到你进来，就使劲瞪着你，虽然口不能言，可你还是心中\n惴惴。",
+      "objects": [
+        {
+          "path": "d/taohua/npc/yapu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/yapu\""
+        },
+        {
+          "path": "d/taohua/obj/xiang",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/xiang\""
+        },
+        {
+          "path": "d/taohua/obj/zhuxiao",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/zhuxiao\""
+        }
+      ],
+      "short": "道具房",
+      "source": "d/taohua/daojufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/daojufang",
+        "north": "d/taohua/qianyuan",
+        "south": "d/taohua/houyuan",
+        "west": "d/taohua/wofang"
+      },
+      "file": "d/taohua/dating.c",
+      "id": "d/taohua/dating",
+      "line": 9,
+      "long": "这里是桃花山庄的正厅。整个大厅十分宽阔。厅中挂满了各种\n名家的书法真迹。但最显眼的则是正中挂的一幅对联：\n\n\t    桃花影落飞神剑\n\t    碧海潮生按玉箫\n\n字体遒劲挺拔，气势宏伟。\n",
+      "notes": [
+        "long 原文含宏 ['BLU', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "kungfu/class/taohua/huang",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/taohua/huang\""
+        }
+      ],
+      "short": "桃花山庄正厅",
+      "source": "d/taohua/dating.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/taohua/road5"
+      },
+      "file": "d/taohua/dong.c",
+      "id": "d/taohua/dong",
+      "item_desc": [
+        {
+          "label": "xia",
+          "text": "你仔细看了一下石匣，发现里面似乎放着一本书，似乎可以试着拿出来(pick book)。"
+        }
+      ],
+      "line": 8,
+      "long": "你正处在一个小山洞中。这里光线很暗，只能隐隐约约看出地上有\n一堆干草。你突然闻到一股难闻的气味，显然是有人长期住在这里却不\n打扫的缘故，可是现在没有一个人在这里。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/taohua/dong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/taohua/tao_in"
+      },
+      "file": "d/taohua/haitan.c",
+      "id": "d/taohua/haitan",
+      "item_desc": [
+        {
+          "label": "chuan",
+          "text": "这是桃花岛对外联系的大船。岛上的客人或弟子只要\n上船(enter)就可以回中原。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这是桃花岛前的海滩。往北是一望无际的大海；往南则是一片桃花林。\n蓝蓝的海蓝蓝的天，金黄色的沙滩，粉红的桃花，这一切都是那么美。海边\n泊着一艘大船(chuan)。",
+      "objects": [],
+      "short": "海滩",
+      "source": "d/taohua/haitan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/siguoshi",
+        "north": "d/taohua/dating",
+        "south": "d/taohua/wuchang3",
+        "southeast": "d/taohua/wuchang1",
+        "southwest": "d/taohua/wuchang2",
+        "west": "d/taohua/xiaowu"
+      },
+      "file": "d/taohua/houyuan.c",
+      "id": "d/taohua/houyuan",
+      "line": 9,
+      "long": "这是山庄的后院。院后是桃花岛的唯一一座山峰：弹指峰。整个桃花山庄\n倚山而立，险势天成。南边有两个露天小场，桃花岛的弟子来来往往，非常忙\n碌，不少人衣衫尽湿，还有一些弟子鼻青脸肿、带伤而行。",
+      "objects": [
+        {
+          "path": "d/taohua/obj/shizi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shizi\""
+        }
+      ],
+      "short": "后院",
+      "source": "d/taohua/houyuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/jingji/east",
+        "north": "d/taohua/jingji/north",
+        "south": "d/taohua/jingji/south",
+        "west": "d/taohua/jingji/west"
+      },
+      "file": "d/taohua/jingji/center.c",
+      "id": "d/taohua/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/taohua/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/taohua/jingji/north",
+        "southwest": "d/taohua/jingji/south",
+        "west": "d/taohua/jingji/center"
+      },
+      "file": "d/taohua/jingji/east.c",
+      "id": "d/taohua/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/taohua/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/taohua/tingzi"
+      },
+      "file": "d/taohua/jingji/enter.c",
+      "id": "d/taohua/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/taohua/tingzi（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/taohua/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/taohua/jingji/center",
+        "southeast": "d/taohua/jingji/east",
+        "southwest": "d/taohua/jingji/west"
+      },
+      "file": "d/taohua/jingji/north.c",
+      "id": "d/taohua/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/taohua/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/taohua/jingji/center",
+        "northeast": "d/taohua/jingji/east",
+        "northwest": "d/taohua/jingji/west"
+      },
+      "file": "d/taohua/jingji/south.c",
+      "id": "d/taohua/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/taohua/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/jingji/center",
+        "northeast": "d/taohua/jingji/north",
+        "southeast": "d/taohua/jingji/south"
+      },
+      "file": "d/taohua/jingji/west.c",
+      "id": "d/taohua/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/taohua/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/taohua/lantian.c",
+      "id": "d/taohua/lantian",
+      "line": 6,
+      "long": "四周是蓝蓝的天，洁白的云在飘；地上的行人看起来象蚂蚁。哇......\n好爽啊。你心中有一种感觉：君临天下一览人间小！",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "蓝天",
+      "source": "d/taohua/lantian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/taohua/mushi",
+        "up": "d/taohua/mudi"
+      },
+      "file": "d/taohua/mudao.c",
+      "id": "d/taohua/mudao",
+      "line": 6,
+      "long": "这是通往墓室的通道。通道十分宽敞，顶部悬挂着一颗大大的夜明珠，照得\n整个墓道如同白昼。墓道尽头便是墓室。",
+      "objects": [],
+      "short": "墓道",
+      "source": "d/taohua/mudao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/taohua/road3"
+      },
+      "file": "d/taohua/mudi.c",
+      "id": "d/taohua/mudi",
+      "item_desc": [
+        {
+          "label": "bei",
+          "text": "上面刻着：桃花岛女主冯氏埋香之墓。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是桃花岛岛主夫人的墓地。墓地周围种了一些矮矮的花树。树上\n的白花星星点点。白花中间是一高大的石碑 (bei)，碑后是两扇坚固的石\n门。整个墓地干干净净，显然天天有人打扫。",
+      "objects": [],
+      "short": "墓地",
+      "source": "d/taohua/mudi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/taohua/mudao"
+      },
+      "file": "d/taohua/mushi.c",
+      "id": "d/taohua/mushi",
+      "item_desc": [
+        {
+          "label": "panzi",
+          "text": "    你仔细看了一下盘子，这是一个玉盘，里面放着数颗晶莹的\n    明珠。这些明珠似乎可以拿出来(pick zhu)。"
+        }
+      ],
+      "line": 6,
+      "long": "这是一间墓室。墓室顶上有一颗特别大的明珠闪闪发光。中央放着一副玉\n棺，周围则堆放了无数的奇珍异玩。一张供桌摆在玉棺前，桌上放着一个香炉\n及一个盘子 (panzi)。墓室对面挂这一幅青年少妇的画像。画像上的少妇巧笑\n嫣然，和惨白的玉棺及碧油油的珠光形成了一幅奇诡的画面。忽然一阵阴风吹\n过，你不禁打了一个寒颤。",
+      "objects": [],
+      "short": "墓室",
+      "source": "d/taohua/mushi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/bingqi",
+        "north": "d/taohua/damen",
+        "south": "d/taohua/dating",
+        "west": "d/taohua/chufang"
+      },
+      "file": "d/taohua/qianyuan.c",
+      "id": "d/taohua/qianyuan",
+      "line": 7,
+      "long": "你现在正站在一个宽敞的院子中。院子原来是作为练武场用\n的。但自从桃花岛弟子被黄药师逐出岛外，就已经没人在此练武。\n东面是兵器室，西面是厨房，往南就是桃花山庄正厅了。",
+      "objects": [],
+      "short": "前院",
+      "source": "d/taohua/qianyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/road2",
+        "west": "d/taohua/damen"
+      },
+      "file": "d/taohua/road1.c",
+      "id": "d/taohua/road1",
+      "line": 5,
+      "long": "这是一条小径，弯弯曲曲向远方延伸。小径两边种植了一些桃花树。\n你只一瞥就发现：这些桃花全是白色的。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/taohua/road1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/taohua/road3",
+        "south": "d/taohua/road4",
+        "west": "d/taohua/road1"
+      },
+      "file": "d/taohua/road2.c",
+      "id": "d/taohua/road2",
+      "line": 5,
+      "long": "这是一条小径，弯弯曲曲向远方延伸。小径两边种植了一些桃花树。\n你只一瞥就发现：这些桃花全是白色的。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/taohua/road2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/taohua/mudi",
+        "south": "d/taohua/road2"
+      },
+      "file": "d/taohua/road3.c",
+      "id": "d/taohua/road3",
+      "line": 5,
+      "long": "这是一条小径，弯弯曲曲向远方延伸。小径两边种植了一些桃花树。\n你只一瞥就发现：这些桃花全是白色的。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/taohua/road3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/road5",
+        "north": "d/taohua/road2"
+      },
+      "file": "d/taohua/road4.c",
+      "id": "d/taohua/road4",
+      "line": 5,
+      "long": "这是一条通往后山的小径。小路两旁长满了杂草。由于人们很少走这条路，\n甚至连路中央也稀稀疏疏冒出了草芽。东边有一个小山洞。",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "quantity": 4,
+          "raw": "\"/clone/beast/dushe\""
+        }
+      ],
+      "short": "小路",
+      "source": "d/taohua/road4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/taohua/dong",
+        "west": "d/taohua/road4"
+      },
+      "file": "d/taohua/road5.c",
+      "id": "d/taohua/road5",
+      "line": 5,
+      "long": "这是一条后山上的一个小山洞。洞口很小，但能容一个人钻进去。里面\n黑黝黝的什么也看不见。",
+      "objects": [],
+      "short": "洞口",
+      "source": "d/taohua/road5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/taohua/daojufang"
+      },
+      "file": "d/taohua/shufang.c",
+      "id": "d/taohua/shufang",
+      "line": 5,
+      "long": "这是一间干干净净的书房。当中一个大檀木桌，桌上放着不少书籍。\n靠墙的地方还有一个书架，架上满满的全是各种封装的书。其中不少书\n看上去古意盎然，显然年代已久。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "\"/clone/book/yijing\" + random(4)",
+          "unresolved_reason": "宏/变量：4"
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "\"/clone/book/yijing\" + random(4)",
+          "unresolved_reason": "宏/变量：4"
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "\"/clone/book/bagua\" + random(2)",
+          "unresolved_reason": "宏/变量：2"
+        },
+        {
+          "path": "clone/book/jiuzhang",
+          "quantity": 1,
+          "raw": "\"/clone/book/jiuzhang\""
+        },
+        {
+          "path": "kungfu/class/taohua/qu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"taohua\") + \"/qu\""
+        }
+      ],
+      "short": "书房",
+      "source": "d/taohua/shufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/taohua/houyuan"
+      },
+      "file": "d/taohua/siguoshi.c",
+      "id": "d/taohua/siguoshi",
+      "line": 5,
+      "long": "这是桃花岛上供本门弟子闭门思过的地方。屋里仅仅放着一张\n床，显得空荡荡的。四面则是光秃秃的墙壁，看上去黑黝黝的，原\n来却是铁筑的。靠门的地方有一小洞，洞边放着一只碗。往东是一\n间不起眼的小屋，门上挂了个牌子「桃花轩」。",
+      "objects": [],
+      "short": "思过室",
+      "source": "d/taohua/siguoshi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/tao0",
+        "north": "d/taohua/tao0",
+        "south": "d/taohua/tao0",
+        "west": "d/taohua/tao0"
+      },
+      "file": "d/taohua/tao0.c",
+      "id": "d/taohua/tao0",
+      "line": 8,
+      "long": "这是一片桃花的海洋。四周一望无际，全是盛开的桃花。微风拂过，\n落英缤纷。周围静悄悄的。远处偶尔传来一声鸟叫。你心中不禁慌乱\n起来：还是早点出去的好。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/taohua/tao0（原文 '\"east\" :  __FILE__'）",
+        "出口 west 经静态展开解析为 d/taohua/tao0（原文 '\"west\" :  __FILE__'）",
+        "出口 south 经静态展开解析为 d/taohua/tao0（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/taohua/tao0（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "桃花迷阵",
+      "source": "d/taohua/tao0.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/taohua/haitan",
+        "south": "d/taohua/tao0"
+      },
+      "file": "d/taohua/tao_in.c",
+      "id": "d/taohua/tao_in",
+      "line": 8,
+      "long": "这是一片桃花的海洋。四周一望无际，全是盛开的桃花。微风拂过，\n落英缤纷。周围静悄悄的。远处偶尔传来一声鸟叫。往北是一片桃\n花林，往南则是一个小亭子。",
+      "objects": [
+        {
+          "path": "kungfu/class/taohua/feng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"taohua\")+\"/feng\""
+        }
+      ],
+      "short": "迷阵入口",
+      "source": "d/taohua/tao_in.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/taohua/tao0",
+        "south": "d/taohua/tingzi"
+      },
+      "file": "d/taohua/tao_out.c",
+      "id": "d/taohua/tao_out",
+      "line": 8,
+      "long": "这是一片桃花的海洋。四周一望无际，全是盛开的桃花。微风拂过，\n落英缤纷。周围静悄悄的。远处偶尔传来一声鸟叫。往北是一片桃\n花林，往南则是一个小亭子。",
+      "objects": [],
+      "short": "桃林边",
+      "source": "d/taohua/tao_out.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/jingji/enter",
+        "north": "d/taohua/tao_out",
+        "south": "d/taohua/damen"
+      },
+      "file": "d/taohua/tingzi.c",
+      "id": "d/taohua/tingzi",
+      "line": 5,
+      "long": "这里是一个用白玉石砌成的亭子，亭子砌得小巧玲珑，十分精巧。\n亭子的北面是一片桃花林，南面则是桃花山庄的正门。",
+      "objects": [],
+      "short": "试剑亭",
+      "source": "d/taohua/tingzi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/dating"
+      },
+      "file": "d/taohua/wofang.c",
+      "id": "d/taohua/wofang",
+      "line": 7,
+      "long": "你走进了一间卧房。一股若有若无的甜香扑鼻而来。琴剑书画，\n挂在墙上。锦笼纱罩，金彩珠光。小几上汝窑美人瓶内的桃花正自盛\n开。右首一张床，床头放着五彩鸾纹被。",
+      "objects": [
+        {
+          "path": "kungfu/class/taohua/rong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"taohua\")+\"/rong\""
+        },
+        {
+          "path": "d/taohua/npc/binu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/binu\""
+        }
+      ],
+      "short": "卧房",
+      "source": "d/taohua/wofang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/taohua/houyuan"
+      },
+      "file": "d/taohua/wuchang1.c",
+      "id": "d/taohua/wuchang1",
+      "line": 7,
+      "long": "这里是桃花岛弹指山庄修行的场所，大部分的桃花岛弟子武功有了\n一定的根基以后就在这里苦修，领悟上乘武学。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "修行场",
+      "source": "d/taohua/wuchang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/taohua/houyuan"
+      },
+      "file": "d/taohua/wuchang2.c",
+      "id": "d/taohua/wuchang2",
+      "line": 7,
+      "long": "这里是桃花岛弹指山庄修行的场所，大部分的桃花岛弟子武功有了\n一定的根基以后就在这里苦修，领悟上乘武学。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "修行场",
+      "source": "d/taohua/wuchang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/taohua/houyuan"
+      },
+      "file": "d/taohua/wuchang3.c",
+      "id": "d/taohua/wuchang3",
+      "line": 7,
+      "long": "这里是桃花岛弹指山庄修行的场所，大部分的桃花岛弟子武功有了\n一定的根基以后就在这里苦修，领悟上乘武学。与其他两处不同的\n是，这里立着几个制作精巧的铁人，看上去非常剽悍。",
+      "objects": [
+        {
+          "path": "clone/npc/tie-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/tie-ren\""
+        }
+      ],
+      "short": "修行场",
+      "source": "d/taohua/wuchang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/taohua/houyuan"
+      },
+      "file": "d/taohua/xiaowu.c",
+      "id": "d/taohua/xiaowu",
+      "line": 5,
+      "long": "这是专供仆人休息的小屋。屋里放着五六张床，挤挤地占掉了屋子的一\n大半地方。屋角很散乱地放了一些日常生活用具。中央放着一张桌子，上面\n摆一茶壶和几个杯子。",
+      "objects": [
+        {
+          "path": "d/taohua/npc/puren",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/puren\""
+        }
+      ],
+      "short": "小屋",
+      "source": "d/taohua/xiaowu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/taohua/xiuxishi.c",
+      "id": "d/taohua/xiuxishi",
+      "line": 13,
+      "long": "这是间整洁的厢房，因门窗常闭着，光线很昏暗。房里别无他物，\n只有中间放着一张收拾得舒舒服服的大床，看着就让人想睡觉。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "桃花轩",
+      "source": "d/taohua/xiuxishi.c:13",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/taohua/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 73,
+    "exits_dynamic": 0,
+    "exits_resolved": 73,
+    "exits_static": 73,
+    "exits_unresolved": 0,
+    "object_ref_entries": 22,
+    "rooms": 37,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 14,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 3
+  },
+  "strict_exits": false
+}

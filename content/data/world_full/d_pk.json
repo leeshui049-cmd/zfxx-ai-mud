@@ -1,0 +1,276 @@
+{
+  "area": "d/pk",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/pk/ready",
+        "west": "d/changan/yongtai-dadao2"
+      },
+      "file": "d/pk/entry.c",
+      "id": "d/pk/entry",
+      "line": 9,
+      "long": "这里是一间不算大的小屋，当中摆了一个桌子，后面做着一个人，\n正笑吟吟的看着你。他身后有一扇门，虚掩着，里面黑乎乎的，也不知\n道通往哪里。西面望出去是宽阔敞亮的大街，让人无限向往。",
+      "objects": [
+        {
+          "path": "d/pk/npc/wu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wu\""
+        }
+      ],
+      "short": "友谊场入口",
+      "source": "d/pk/entry.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/pk/entry"
+      },
+      "file": "d/pk/ready.c",
+      "id": "d/pk/ready",
+      "line": 9,
+      "long": "这里黑乎乎的，地上还有一些粘满了血迹的布条，偶然也看得到断\n了的长剑、钢刀什么的。北面的门紧紧的锁着，里面散发出一阵阵血腥\n的气味。",
+      "objects": [],
+      "short": "友谊场休息室",
+      "source": "d/pk/ready.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/pk/turen2",
+        "south": "d/pk/turen4",
+        "southwest": "d/pk/turen3"
+      },
+      "file": "d/pk/turen1.c",
+      "id": "d/pk/turen1",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "友谊场",
+      "source": "d/pk/turen1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/pk/turen6",
+        "southwest": "d/pk/turen12",
+        "west": "d/pk/turen9"
+      },
+      "file": "d/pk/turen10.c",
+      "id": "d/pk/turen10",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "别友场",
+      "source": "d/pk/turen10.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/pk/turen12",
+        "north": "d/pk/turen8",
+        "northwest": "d/pk/turen7"
+      },
+      "file": "d/pk/turen11.c",
+      "id": "d/pk/turen11",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "诛友场",
+      "source": "d/pk/turen11.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/pk/turen9",
+        "northeast": "d/pk/turen10",
+        "west": "d/pk/turen11"
+      },
+      "file": "d/pk/turen12.c",
+      "id": "d/pk/turen12",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "戮友场",
+      "source": "d/pk/turen12.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/pk/turen5",
+        "southeast": "d/pk/turen6",
+        "west": "d/pk/turen1"
+      },
+      "file": "d/pk/turen2.c",
+      "id": "d/pk/turen2",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "好友场",
+      "source": "d/pk/turen2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/pk/turen4",
+        "northeast": "d/pk/turen1",
+        "south": "d/pk/turen7"
+      },
+      "file": "d/pk/turen3.c",
+      "id": "d/pk/turen3",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "善人场",
+      "source": "d/pk/turen3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/pk/turen5",
+        "north": "d/pk/turen1",
+        "south": "d/pk/turen8",
+        "west": "d/pk/turen3"
+      },
+      "file": "d/pk/turen4.c",
+      "id": "d/pk/turen4",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "恶人场",
+      "source": "d/pk/turen4.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/pk/turen6",
+        "north": "d/pk/turen2",
+        "south": "d/pk/turen9",
+        "west": "d/pk/turen4"
+      },
+      "file": "d/pk/turen5.c",
+      "id": "d/pk/turen5",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "喋人场",
+      "source": "d/pk/turen5.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/pk/turen2",
+        "south": "d/pk/turen10",
+        "west": "d/pk/turen5"
+      },
+      "file": "d/pk/turen6.c",
+      "id": "d/pk/turen6",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "毒人场",
+      "source": "d/pk/turen6.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/pk/turen8",
+        "north": "d/pk/turen3",
+        "southeast": "d/pk/turen11"
+      },
+      "file": "d/pk/turen7.c",
+      "id": "d/pk/turen7",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "亲朋场",
+      "source": "d/pk/turen7.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/pk/turen9",
+        "north": "d/pk/turen4",
+        "south": "d/pk/turen11",
+        "west": "d/pk/turen7"
+      },
+      "file": "d/pk/turen8.c",
+      "id": "d/pk/turen8",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "殒友场",
+      "source": "d/pk/turen8.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/pk/turen10",
+        "north": "d/pk/turen5",
+        "south": "d/pk/turen12",
+        "west": "d/pk/turen8"
+      },
+      "file": "d/pk/turen9.c",
+      "id": "d/pk/turen9",
+      "line": 9,
+      "long": "这里阴森恐怖，地上到处是不可名状之物，无处不是暗红色的血滴。你心中\n忐忑不安，万分警惕，不知道从哪里就会窜出一个黑影。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "送友场",
+      "source": "d/pk/turen9.c:9",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/pk/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 43,
+    "exits_dynamic": 0,
+    "exits_resolved": 43,
+    "exits_static": 43,
+    "exits_unresolved": 0,
+    "object_ref_entries": 1,
+    "rooms": 14,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 1,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

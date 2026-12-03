@@ -1,0 +1,38 @@
+{
+  "area": "d/ajin",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {},
+      "file": "d/ajin/main.c",
+      "id": "d/ajin/main",
+      "line": 5,
+      "long": "                             仙宗◎金",
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIY', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "仙宗◎金",
+      "source": "d/ajin/main.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/ajin/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 0,
+    "exits_dynamic": 0,
+    "exits_resolved": 0,
+    "exits_static": 0,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 1,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

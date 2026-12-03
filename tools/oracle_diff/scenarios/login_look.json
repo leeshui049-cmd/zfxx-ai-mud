@@ -1,0 +1,14 @@
+{
+  "name": "login_look",
+  "description": "登录看房：两侧登录并 recall 复位到宝昌客栈后，发 look，比较房间视图的标题(002)、长描述(004)、出口(003)、物件/人物(005)。出口与人物按 $zj# 拆段排序（两侧 mapping 迭代顺序不同、语义等价）；实例号 #N 去掉；随机游荡 NPC（/clone/npc/，如拾荒者）出现位置不确定，按场景配置过滤。状态栏 012 属于角色数值，不参与本场景。",
+  "expect_equivalent": true,
+  "compare": {
+    "channels": [2, 4, 3, 5],
+    "sort_segments": [3, 5],
+    "drop_segments": ["/clone/npc/"],
+    "include_text": false
+  },
+  "steps": [
+    {"send": "look"}
+  ]
+}

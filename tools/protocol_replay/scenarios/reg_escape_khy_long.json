@@ -1,0 +1,50 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_escape_khy_long",
+  "description": "快活温泉 long：原服 LPC 转义编译后为「!特大消息」，已做渲染层归一。",
+  "gap_id": "escape/backslash-khy-long",
+  "gap_kind": "escape",
+  "oracle_steps": [
+    30
+  ],
+  "oracle_categories": [
+    "文案差异"
+  ],
+  "account": {
+    "id_prefix": "reg_escape",
+    "password": "pass123",
+    "email": "reg_escape@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "move_north",
+      "send": "north",
+      "timeout": 2.0
+    },
+    {
+      "name": "move_east",
+      "send": "east",
+      "timeout": 2.0
+    },
+    {
+      "name": "move_southeast",
+      "send": "southeast",
+      "timeout": 2.0
+    },
+    {
+      "name": "move_south",
+      "send": "south",
+      "timeout": 2.0
+    },
+    {
+      "name": "look_khy",
+      "send": "look",
+      "timeout": 2.5
+    }
+  ]
+}

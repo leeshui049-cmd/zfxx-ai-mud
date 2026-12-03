@@ -1,0 +1,127 @@
+{
+  "schema": "zfxx-next-fuben-extra-research/1",
+  "status": "not-runtime-integrated",
+  "fubens": {
+    "caoren": {
+      "name": "试炼草人",
+      "entry_room": "d/fuben_caoren/shilianchang",
+      "max_combat_exp": 5000000,
+      "limit_per_day": 3,
+      "time_seconds": 900,
+      "token_required": false,
+      "source": {
+        "entry": "cmds/usr/fuben_d.c:94-108",
+        "daily_limit": "d/fuben_caoren/shilianchang.c:46-55",
+        "time": "d/fuben_caoren/shilianchang.c:68-72",
+        "npc": "d/fuben_caoren/shilianchang.c:57-66"
+      }
+    },
+    "gaoshou": {
+      "name": "高手武比",
+      "entry_room": "d/fuben_gaoshou/gswb",
+      "min_combat_exp": 50000,
+      "limit_per_day": 3,
+      "time_seconds": 900,
+      "token_required": false,
+      "source": {
+        "entry": "cmds/usr/fuben_d.c:52-66",
+        "daily_limit": "d/fuben_gaoshou/gswb.c:46-55",
+        "time": "d/fuben_gaoshou/gswb.c:68-72",
+        "npc": "d/fuben_gaoshou/gswb.c:57-66"
+      }
+    }
+  },
+  "rooms": [
+    {
+      "id": "d/fuben_caoren/shilianchang",
+      "file": "d/fuben_caoren/shilianchang.c",
+      "fuben": "caoren",
+      "short": "试炼场",
+      "short_kind": "literal",
+      "long": "这是稻草人试炼场。",
+      "long_kind": "heredoc",
+      "exits": {},
+      "exit_count": 0,
+      "objects": [],
+      "source": {
+        "file": "d/fuben_caoren/shilianchang.c",
+        "short_line": 8,
+        "long_line": 9,
+        "exits_line": 0,
+        "objects_line": 0,
+        "lines": [
+          8,
+          9
+        ]
+      },
+      "notes": [
+        "额外静态属性 action_list 未迁移（d/fuben_caoren/shilianchang.c:13）",
+        "额外静态属性 no_magic 未迁移（d/fuben_caoren/shilianchang.c:17）",
+        "额外静态属性 no_clean_up_fb 未迁移（d/fuben_caoren/shilianchang.c:18）",
+        "额外静态属性 fuben_caoren/last_time 未迁移（d/fuben_caoren/shilianchang.c:68）",
+        "额外静态属性 fuben_caoren 未迁移（d/fuben_caoren/shilianchang.c:70）"
+      ]
+    },
+    {
+      "id": "d/fuben_gaoshou/gswb",
+      "file": "d/fuben_gaoshou/gswb.c",
+      "fuben": "gaoshou",
+      "short": "高手武斗场",
+      "short_kind": "literal",
+      "long": "这是高手比武场。",
+      "long_kind": "heredoc",
+      "exits": {},
+      "exit_count": 0,
+      "objects": [],
+      "source": {
+        "file": "d/fuben_gaoshou/gswb.c",
+        "short_line": 8,
+        "long_line": 9,
+        "exits_line": 0,
+        "objects_line": 0,
+        "lines": [
+          8,
+          9
+        ]
+      },
+      "notes": [
+        "额外静态属性 action_list 未迁移（d/fuben_gaoshou/gswb.c:13）",
+        "额外静态属性 no_magic 未迁移（d/fuben_gaoshou/gswb.c:17）",
+        "额外静态属性 no_clean_up_fb 未迁移（d/fuben_gaoshou/gswb.c:18）",
+        "额外静态属性 fuben_gaoshou/last_time 未迁移（d/fuben_gaoshou/gswb.c:68）",
+        "额外静态属性 fuben_gaoshou 未迁移（d/fuben_gaoshou/gswb.c:70）"
+      ]
+    }
+  ],
+  "dynamic_npcs": [
+    {
+      "fuben": "caoren",
+      "path": "d/fuben_caoren/caoren",
+      "quantity": 10,
+      "source": "d/fuben_caoren/shilianchang.c:57-66"
+    },
+    {
+      "fuben": "gaoshou",
+      "path": "d/fuben_gaoshou/gaoshou",
+      "quantity": 10,
+      "source": "d/fuben_gaoshou/gswb.c:57-66"
+    }
+  ],
+  "unresolved": [
+    {
+      "field": "npc_attributes",
+      "source": "d/fuben_caoren/shilianchang.c:60-64; d/fuben_gaoshou/gswb.c:60-64",
+      "reason": "依角色最高武功等级动态缩放"
+    },
+    {
+      "field": "npc_drops",
+      "source": "d/fuben_caoren/caoren.c:45-79; d/fuben_gaoshou/gaoshou.c:45",
+      "reason": "随机掉落与奖励未接入"
+    },
+    {
+      "field": "runtime",
+      "source": "cmds/usr/fuben_d.c:4-17",
+      "reason": "独立命令与持久日次数等尚未接入"
+    }
+  ]
+}

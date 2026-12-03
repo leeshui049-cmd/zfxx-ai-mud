@@ -1,0 +1,904 @@
+{
+  "area": "d/xueshan",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/beijing/road5"
+      },
+      "file": "d/xueshan/bieyuan.c",
+      "id": "d/xueshan/bieyuan",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "从这里可以通过密道前往雪山寺。\n\u001b009法轮常转:say 法轮常转\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是雪山寺的分部，当年贡唐仓大喇嘛不远万里进\n京面圣，被封为国师，就在此处宣扬佛法。",
+      "objects": [
+        {
+          "path": "d/xueshan/npc/seng-bing1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/seng-bing1\""
+        },
+        {
+          "path": "kungfu/class/xueshan/guoshi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\") + \"/guoshi\""
+        }
+      ],
+      "short": "雪山别院",
+      "source": "d/xueshan/bieyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xueshan/dating"
+      },
+      "file": "d/xueshan/cangjing.c",
+      "id": "d/xueshan/cangjing",
+      "line": 6,
+      "long": "这里是雪山寺的藏经之处。书架上林林总总都是梵文\n典籍。你一个字也看不懂。",
+      "objects": [
+        {
+          "path": "kungfu/class/xueshan/lingzhi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\")+\"/lingzhi\""
+        }
+      ],
+      "short": "藏经阁",
+      "source": "d/xueshan/cangjing.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/xueshan/dating"
+      },
+      "file": "d/xueshan/cangjingge.c",
+      "id": "d/xueshan/cangjingge",
+      "line": 16,
+      "long": "这里是雪山寺的藏经室，靠墙是一排书架，摆满了各\n种拳谱、书籍。大多是当年掌门人鸠摩智翻译的佛经和从\n少林寺取来的武学典籍。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": "kungfu/class/xueshan/daerba",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\")+\"/daerba\""
+        }
+      ],
+      "short": "雪山藏经室",
+      "source": "d/xueshan/cangjingge.c:16",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/xingxiu/silk4",
+        "west": "d/xueshan/tulu1"
+      },
+      "file": "d/xueshan/caoyuan.c",
+      "id": "d/xueshan/caoyuan",
+      "line": 6,
+      "long": "这里是雪山脚下的一片草原。北面是起伏的群山，山\n顶上积着终年不化的雪。西边有一条土路。",
+      "objects": [
+        {
+          "path": "d/xueshan/npc/yetu",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/yetu\""
+        }
+      ],
+      "short": "草原",
+      "source": "d/xueshan/caoyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xueshan/zoulang1",
+        "west": "d/xueshan/dadian"
+      },
+      "file": "d/xueshan/cedian1.c",
+      "id": "d/xueshan/cedian1",
+      "line": 7,
+      "long": "这里是雪山寺的东侧殿。殿内有神态各异的十八罗汉\n塑像，金旒玉镶，很是庄严。",
+      "objects": [
+        {
+          "path": "kungfu/class/xueshan/jiamu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\")+\"/jiamu\""
+        },
+        {
+          "path": "d/xueshan/npc/xiang-ke",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/xiang-ke\""
+        }
+      ],
+      "short": "侧殿",
+      "source": "d/xueshan/cedian1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/dadian",
+        "north": "d/xueshan/zoulang2"
+      },
+      "file": "d/xueshan/cedian2.c",
+      "id": "d/xueshan/cedian2",
+      "line": 6,
+      "long": "这里是雪山寺的西侧殿。墙壁上描绘着佛祖传道的故\n事，佛祖手拈金花宝相庄严。",
+      "objects": [
+        {
+          "path": "kungfu/class/xueshan/samu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\")+\"/samu\""
+        },
+        {
+          "path": "d/xueshan/npc/xiang-ke",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/xiang-ke\""
+        }
+      ],
+      "short": "侧殿",
+      "source": "d/xueshan/cedian2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/chang2",
+        "north": "d/xueshan/chang3",
+        "south": "d/xueshan/jitan",
+        "west": "d/xueshan/kufang"
+      },
+      "file": "d/xueshan/chang.c",
+      "id": "d/xueshan/chang",
+      "line": 6,
+      "long": "这里是雪山寺的大练武场，树着好多木桩和沙袋，僧\n人们日常均在此刻苦习武。往东走穿过整个大练武场就是\n广场，西边有个小库房，南边一大片开阔地，就是雪山闻\n名海内的祭坛了。",
+      "objects": [
+        {
+          "path": "d/xueshan/npc/x_lama",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/x_lama\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "大练武场",
+      "source": "d/xueshan/chang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/guangchang",
+        "west": "d/xueshan/chang"
+      },
+      "file": "d/xueshan/chang2.c",
+      "id": "d/xueshan/chang2",
+      "line": 9,
+      "long": "这里是雪山寺的大练武场，树着好多木桩和沙袋，僧\n人们日常均在此刻苦习武。往东就是广场，西边一直穿过\n大连武场有个小库房。",
+      "objects": [
+        {
+          "path": "d/xueshan/npc/x_lama",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/x_lama\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "大练武场",
+      "source": "d/xueshan/chang2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xueshan/houyuan",
+        "south": "d/xueshan/chang"
+      },
+      "file": "d/xueshan/chang3.c",
+      "id": "d/xueshan/chang3",
+      "line": 7,
+      "long": "这里是雪山寺的小练武场，树着好多木桩和沙袋，僧\n人们日常均在此刻苦习武。往南走就是大练武场，许多雪\n山弟子在那里练功。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "小练武场",
+      "source": "d/xueshan/chang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/xueshan/dating"
+      },
+      "file": "d/xueshan/chanshi.c",
+      "id": "d/xueshan/chanshi",
+      "line": 6,
+      "long": "这里是僧人门参禅打坐的地方。侧壁一列禅床让人看\n了就想到该想的事。",
+      "objects": [],
+      "short": "禅室",
+      "source": "d/xueshan/chanshi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xueshan/xiaoyuan"
+      },
+      "file": "d/xueshan/chufang.c",
+      "id": "d/xueshan/chufang",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "本厨房招收杂工。工作(work)一次付银十两。\n\u001b009打工:work\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是雪山寺的厨房，新来的僧人可以在此打杂。房\n中醒目的位置有一块牌子。",
+      "objects": [
+        {
+          "path": "d/xueshan/obj/cha",
+          "quantity": null,
+          "quantity_raw": "2 + random(2)",
+          "raw": "__DIR__\"obj/cha\""
+        },
+        {
+          "path": "d/xueshan/obj/nailao",
+          "quantity": null,
+          "quantity_raw": "2 + random(2)",
+          "raw": "__DIR__\"obj/nailao\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/xueshan/chufang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/cedian1",
+        "south": "d/xueshan/guangchang",
+        "west": "d/xueshan/cedian2"
+      },
+      "file": "d/xueshan/dadian.c",
+      "id": "d/xueshan/dadian",
+      "line": 5,
+      "long": "这里是雪山寺的大殿，中央供奉着佛祖塑像。僧人们\n在念着经文。远来的香客们在这里虔诚地膜拜。大殿两侧\n都是侧殿。",
+      "objects": [
+        {
+          "path": "kungfu/class/xueshan/lazhang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\")+\"/lazhang\""
+        },
+        {
+          "path": "d/xueshan/npc/xiang-ke",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiang-ke\""
+        }
+      ],
+      "short": "大殿",
+      "source": "d/xueshan/dadian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/zoulang1",
+        "north": "d/xueshan/cangjingge",
+        "northeast": "d/xueshan/chanshi",
+        "southeast": "d/xueshan/cangjing",
+        "west": "d/xueshan/zoulang2"
+      },
+      "file": "d/xueshan/dating.c",
+      "id": "d/xueshan/dating",
+      "line": 6,
+      "long": "这里是寺内的大厅，几位有道的高僧在高声辩论。看\n来正在引经据典，争斗机锋。",
+      "objects": [
+        {
+          "path": "kungfu/class/xueshan/fawang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\")+\"/fawang\""
+        }
+      ],
+      "short": "大厅",
+      "source": "d/xueshan/dating.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westup": "d/xueshan/houyuan"
+      },
+      "file": "d/xueshan/dilao.c",
+      "id": "d/xueshan/dilao",
+      "line": 6,
+      "long": "这是一个阴暗、潮湿的牢房。你感到奇怪的是怎麽会不\n时听到一点怪声却怎么也找不到人呢? ",
+      "objects": [],
+      "short": "地牢",
+      "source": "d/xueshan/dilao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/xiaoyuan",
+        "north": "d/xueshan/dadian",
+        "south": "d/xueshan/shanmen",
+        "west": "d/xueshan/chang"
+      },
+      "file": "d/xueshan/guangcha.c",
+      "id": "d/xueshan/guangcha",
+      "line": 6,
+      "long": "这里是雪山寺内的广场。广场石埕铺就, 黄土垫砌, 平整而坚实。",
+      "objects": [],
+      "short": "广场",
+      "source": "d/xueshan/guangcha.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/xiaoyuan",
+        "north": "d/xueshan/dadian",
+        "south": "d/xueshan/shanmen",
+        "west": "d/xueshan/chang2"
+      },
+      "file": "d/xueshan/guangchang.c",
+      "id": "d/xueshan/guangchang",
+      "line": 6,
+      "long": "这里是雪山寺内的广场。广场石埕铺就，黄土垫砌，\n平整而坚实。广场的北面就是依山而建的雪山寺大殿。往\n西是块练武场，南面是山门。寺内有一些手持僧棍的僧兵\n在巡逻。",
+      "objects": [
+        {
+          "path": "d/xueshan/npc/seng-bing1",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/seng-bing1\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/xueshan/guangchang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xueshan/neidian"
+      },
+      "file": "d/xueshan/houdian.c",
+      "id": "d/xueshan/houdian",
+      "line": 7,
+      "long": "这里是雪山寺的后殿，也是雪山弟子闭门练功的地方。\n殿内是一些练功的蒲团和木人，还有一些吊挂着的沙袋和\n直竖的木桩。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "后殿",
+      "source": "d/xueshan/houdian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xueshan/houyuan"
+      },
+      "file": "d/xueshan/houmen.c",
+      "id": "d/xueshan/houmen",
+      "line": 6,
+      "long": "这是雪山寺的后门。一片破落而萧索模样。喇嘛们香\n火也足，花用也大。这是后门，虽然未免寒酸，可也总可\n以掖着。",
+      "objects": [],
+      "short": "后门",
+      "source": "d/xueshan/houmen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xueshan/dilao",
+        "north": "d/xueshan/houmen",
+        "south": "d/xueshan/chang3"
+      },
+      "file": "d/xueshan/houyuan.c",
+      "id": "d/xueshan/houyuan",
+      "line": 6,
+      "long": "这里是雪山寺的后院，后院不大，栽了几株参天雪松，\n在白晃晃的雪山背景下，竟是飘然出世的心动。南边是练\n武场，北边是后门。",
+      "objects": [],
+      "short": "后院",
+      "source": "d/xueshan/houyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/hubian2",
+        "west": "d/xueshan/shenghu"
+      },
+      "file": "d/xueshan/hubian1.c",
+      "id": "d/xueshan/hubian1",
+      "line": 6,
+      "long": "这是圣湖边的小路。路侧的湖水极为清澈。阳光下映\n着白顶雪山显出一片蓝幽幽的宁静。",
+      "objects": [],
+      "short": "湖边小路",
+      "source": "d/xueshan/hubian1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/xueshan/hubian3",
+        "west": "d/xueshan/hubian1"
+      },
+      "file": "d/xueshan/hubian2.c",
+      "id": "d/xueshan/hubian2",
+      "line": 6,
+      "long": "这是圣湖边的小路。长草越径，虫鸣阵阵，偶尔有白\n色水禽掠湖点水，激起圈圈涟漪。",
+      "objects": [],
+      "short": "湖边小路",
+      "source": "d/xueshan/hubian2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xueshan/hubian4",
+        "southwest": "d/xueshan/hubian2"
+      },
+      "file": "d/xueshan/hubian3.c",
+      "id": "d/xueshan/hubian3",
+      "line": 6,
+      "long": "这是圣湖边的小路。天兰兰的，白白的云朵在湖里漂\n移，波光潋滟。湖边生长着一些绿绿青青的不知名的矮树。",
+      "objects": [],
+      "short": "湖边小路",
+      "source": "d/xueshan/hubian3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xueshan/shanjiao",
+        "south": "d/xueshan/hubian3"
+      },
+      "file": "d/xueshan/hubian4.c",
+      "id": "d/xueshan/hubian4",
+      "line": 6,
+      "long": "这是圣湖边的小路。路侧长草没足, 青绿可喜。",
+      "objects": [],
+      "short": "湖边小路",
+      "source": "d/xueshan/hubian4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/jingji/east",
+        "north": "d/xueshan/jingji/north",
+        "south": "d/xueshan/jingji/south",
+        "west": "d/xueshan/jingji/west"
+      },
+      "file": "d/xueshan/jingji/center.c",
+      "id": "d/xueshan/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/xueshan/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xueshan/jingji/north",
+        "southwest": "d/xueshan/jingji/south",
+        "west": "d/xueshan/jingji/center"
+      },
+      "file": "d/xueshan/jingji/east.c",
+      "id": "d/xueshan/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/xueshan/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xuedao/nroad4"
+      },
+      "file": "d/xueshan/jingji/enter.c",
+      "id": "d/xueshan/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/xuedao/nroad4（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/xueshan/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xueshan/jingji/center",
+        "southeast": "d/xueshan/jingji/east",
+        "southwest": "d/xueshan/jingji/west"
+      },
+      "file": "d/xueshan/jingji/north.c",
+      "id": "d/xueshan/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/xueshan/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xueshan/jingji/center",
+        "northeast": "d/xueshan/jingji/east",
+        "northwest": "d/xueshan/jingji/west"
+      },
+      "file": "d/xueshan/jingji/south.c",
+      "id": "d/xueshan/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/xueshan/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/jingji/center",
+        "northeast": "d/xueshan/jingji/north",
+        "southeast": "d/xueshan/jingji/south"
+      },
+      "file": "d/xueshan/jingji/west.c",
+      "id": "d/xueshan/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/xueshan/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xueshan/chang"
+      },
+      "file": "d/xueshan/jitan.c",
+      "id": "d/xueshan/jitan",
+      "line": 7,
+      "long": "这里是雪山寺雪山祭坛，中间一个高台，青石砌就。\n周围摆满了木柴和酥油，旁边一个盛水的颅钵搁着摆着一\n只法铃。一些痛苦和可怜的亡灵可以在这里获得超度。",
+      "objects": [
+        {
+          "path": "d/xueshan/npc/x_lama",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/x_lama\""
+        }
+      ],
+      "short": "雪山祭坛",
+      "source": "d/xueshan/jitan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/tulu2"
+      },
+      "file": "d/xueshan/kedian.c",
+      "id": "d/xueshan/kedian",
+      "line": 6,
+      "long": "这里是一个路边的小客店。来往的行人都在这里稍事\n休息。往东的路可以到达中原。",
+      "objects": [
+        {
+          "path": "d/xueshan/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "客店",
+      "source": "d/xueshan/kedian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/chang"
+      },
+      "file": "d/xueshan/kufang.c",
+      "id": "d/xueshan/kufang",
+      "line": 5,
+      "long": "这里是练武场旁边的小库房，房里密不通风，只有一\n丝光线从屋檐小缝中投射进来。房中有些备用的武器，都\n是雪山弟子日常练功需要用到的兵器。",
+      "objects": [
+        {
+          "path": "clone/weapon/zhujian",
+          "quantity": null,
+          "quantity_raw": "random(4)",
+          "raw": "\"/clone/weapon/zhujian\""
+        },
+        {
+          "path": "clone/weapon/gangdao",
+          "quantity": null,
+          "quantity_raw": "random(4)",
+          "raw": "\"/clone/weapon/gangdao\""
+        },
+        {
+          "path": "d/xueshan/obj/mugun",
+          "quantity": null,
+          "quantity_raw": "random(4)",
+          "raw": "__DIR__\"obj/mugun\""
+        },
+        {
+          "path": "d/xueshan/obj/falun",
+          "quantity": null,
+          "quantity_raw": "random(4)",
+          "raw": "__DIR__\"obj/falun\""
+        }
+      ],
+      "short": "库房",
+      "source": "d/xueshan/kufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/neidian",
+        "north": "d/xueshan/mishi"
+      },
+      "file": "d/xueshan/midao.c",
+      "id": "d/xueshan/midao",
+      "line": 6,
+      "long": "这是一条狭窄的暗道。阴森可怕，到处积满了灰尘，\n结满了蛛网，也不知道通往何处。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/xueshan/midao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/city/xsmidao5",
+        "south": "d/xueshan/midao"
+      },
+      "file": "d/xueshan/mishi.c",
+      "id": "d/xueshan/mishi",
+      "line": 6,
+      "long": "这是一条小房间。什么东西都没有，只是一个黑乎乎的小洞口，\n不知道下面都隐藏了些什么。",
+      "objects": [],
+      "short": "密室",
+      "source": "d/xueshan/mishi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/tiantai",
+        "north": "d/xueshan/houdian",
+        "south": "d/xueshan/zoulang3",
+        "west": "d/xueshan/midao"
+      },
+      "file": "d/xueshan/neidian.c",
+      "id": "d/xueshan/neidian",
+      "line": 6,
+      "long": "这里是雪山寺的内殿，也是掌门人见客的地方。雪山\n寺的掌门人、大轮明王、吐蕃国师鸠摩智是西域一代高僧，\n也是西域不世出的武林宗师。他驻锡本寺后，雪山寺方声\n名远播。",
+      "objects": [
+        {
+          "path": "kungfu/class/xueshan/jiumozhi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\")+\"/jiumozhi\""
+        }
+      ],
+      "short": "内殿",
+      "source": "d/xueshan/neidian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xueshan/hubian4",
+        "westup": "d/xuedao/nroad7"
+      },
+      "file": "d/xueshan/shanjiao.c",
+      "id": "d/xueshan/shanjiao",
+      "line": 6,
+      "long": "这里是山脚下的一片平地，山上不远处，皑皑白雪映\n照下的一大片红墙金瓦处，就是远近闻名的雪山寺。",
+      "objects": [],
+      "short": "山脚",
+      "source": "d/xueshan/shanjiao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuedao/nroad4",
+        "north": "d/xueshan/guangchang"
+      },
+      "file": "d/xueshan/shanmen.c",
+      "id": "d/xueshan/shanmen",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": "两扇厚厚的铜色大门，非合数人之力，是难以推动的。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是大轮寺的山门，门前是络绎不绝的进香朝圣的\n信徒，有的甚至来自乌丝藏西南的波丝。山门(gate)前站\n了个手持法器的葛伦布在维持秩序，东方是一条青石板铺\n成的山路。",
+      "objects": [
+        {
+          "path": "kungfu/class/xueshan/gelunbu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xueshan\")+\"/gelunbu\""
+        },
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 2,
+          "raw": "\"/d/wudang/npc/guest\""
+        }
+      ],
+      "short": "雪山寺山门",
+      "source": "d/xueshan/shanmen.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/hubian1",
+        "south": "d/xueshan/tulu3"
+      },
+      "file": "d/xueshan/shenghu.c",
+      "id": "d/xueshan/shenghu",
+      "line": 6,
+      "long": "眼前就是著名的圣湖，碧蓝的湖面倒影着蓝天和白云，\n浩淼的水面让人心旷神怡。远处金碧辉煌的雪山寺清晰可\n见，再远处是几座延绵的大雪山，其中最高大的是神山，\n相传山中有神仙居住。雪山中融化的雪水都汇入湖中。",
+      "objects": [],
+      "short": "圣湖",
+      "source": "d/xueshan/shenghu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xueshan/neidian"
+      },
+      "file": "d/xueshan/tiantai.c",
+      "id": "d/xueshan/tiantai",
+      "line": 6,
+      "long": "这里是雪山寺的高处。北边可见雄伟的大雪山，南边\n可以俯瞰美丽如镜的圣湖。",
+      "objects": [],
+      "short": "天台",
+      "source": "d/xueshan/tiantai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/caoyuan",
+        "west": "d/xueshan/tulu2"
+      },
+      "file": "d/xueshan/tulu1.c",
+      "id": "d/xueshan/tulu1",
+      "line": 6,
+      "long": "这是一条不起眼的土路，不宽却也不窄，松散的浮尘\n显露出来往行商的频繁。它是连接雪山寺与中原的必经之\n路。",
+      "objects": [],
+      "short": "土路",
+      "source": "d/xueshan/tulu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/tulu1",
+        "north": "d/xueshan/tulu3",
+        "west": "d/xueshan/kedian"
+      },
+      "file": "d/xueshan/tulu2.c",
+      "id": "d/xueshan/tulu2",
+      "line": 6,
+      "long": "这是一条不起眼的土路，却是连接雪山寺与中原的必\n经之路。西边点点的炊烟依稀可见。往北可以通往声震西\n域的雪山寺。",
+      "objects": [],
+      "short": "土路",
+      "source": "d/xueshan/tulu2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xueshan/shenghu",
+        "south": "d/xueshan/tulu2"
+      },
+      "file": "d/xueshan/tulu3.c",
+      "id": "d/xueshan/tulu3",
+      "line": 6,
+      "long": "这是一条不起眼的土路。尘埃泛起的远方，北边波光\n潋滟的一大片幽蓝水光处，就是著名的圣湖。",
+      "objects": [],
+      "short": "土路",
+      "source": "d/xueshan/tulu3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xueshan/chufang",
+        "west": "d/xueshan/guangchang"
+      },
+      "file": "d/xueshan/xiaoyuan.c",
+      "id": "d/xueshan/xiaoyuan",
+      "line": 6,
+      "long": "这里是寺内的小院，收拾的相当干净利索。来来往往\n的香客和喇嘛，一边在暗示着雪山寺香火之盛，一边也好\n象在表示喇嘛的口福也真不坏。因为北边就是个厨房。",
+      "objects": [],
+      "short": "小院",
+      "source": "d/xueshan/xiaoyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xueshan/zoulang3",
+        "south": "d/xueshan/cedian1",
+        "west": "d/xueshan/dating"
+      },
+      "file": "d/xueshan/zoulang1.c",
+      "id": "d/xueshan/zoulang1",
+      "item_desc": [
+        {
+          "label": "【雕刻】",
+          "text": "一些不知道含义的雕刻，认真观察(kan)仿佛又有哪些不同。\n\u001b009观察:kan\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是雪山寺内的走廊。这里有点幽暗，天花板上有\n一些不知道确切含义的雕刻，墙壁上则是很通俗的佛经故\n事壁画了。壁上点着几碗大海灯照明。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/xueshan/zoulang1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/dating",
+        "northeast": "d/xueshan/zoulang3",
+        "south": "d/xueshan/cedian2"
+      },
+      "file": "d/xueshan/zoulang2.c",
+      "id": "d/xueshan/zoulang2",
+      "item_desc": [
+        {
+          "label": "【雕刻】",
+          "text": "一些不知道含义的雕刻，认真观察(kan)仿佛又有哪些不同。\n\u001b009观察:kan\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是雪山寺内的走廊。这里有点幽暗，天花板上有\n一些不知道确切含义的雕刻，墙壁上则是很通俗的佛经故\n事壁画了。壁上点着几碗大海灯照明。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/xueshan/zoulang2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xueshan/zoulang1",
+        "north": "d/xueshan/neidian",
+        "westdown": "d/xueshan/zoulang2"
+      },
+      "file": "d/xueshan/zoulang3.c",
+      "id": "d/xueshan/zoulang3",
+      "line": 6,
+      "long": "这里是雪山寺内的走廊。这里有点幽暗，天花板上有\n一些不知道确切含义的雕刻，墙壁上则是很通俗的佛经故\n事壁画了。壁上点着几碗大海灯照明。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/xueshan/zoulang3.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/xueshan/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 102,
+    "exits_dynamic": 0,
+    "exits_resolved": 102,
+    "exits_static": 102,
+    "exits_unresolved": 0,
+    "object_ref_entries": 33,
+    "rooms": 46,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 19,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

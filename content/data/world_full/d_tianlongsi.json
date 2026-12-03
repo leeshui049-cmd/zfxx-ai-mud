@@ -1,0 +1,542 @@
+{
+  "area": "d/tianlongsi",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/tianlongsi/doushuai",
+        "south": "d/tianlongsi/munitang"
+      },
+      "file": "d/tianlongsi/banruotai.c",
+      "id": "d/tianlongsi/banruotai",
+      "line": 5,
+      "long": "这是个普通的石台，相传当年佛祖曾降临此台传法。再往南去就是本\n寺重地——牟尼堂。江湖中传言天龙寺的镇寺之宝——六脉神剑谱就藏于\n此中。",
+      "objects": [],
+      "short": "般若台",
+      "source": "d/tianlongsi/banruotai.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/ta1"
+      },
+      "file": "d/tianlongsi/baodian.c",
+      "id": "d/tianlongsi/baodian",
+      "line": 5,
+      "long": "这是一座宽广的大殿，正面有一座高约二十余尺的佛祖宝像，通体金\n光耀眼。座下香烟缭绕。大殿两旁树立两根檀木大柱，题有一联，云曰：\n　　　　　　守口摄意身莫犯　　莫恼一切诸有情　",
+      "objects": [],
+      "short": "崇圣宝殿",
+      "source": "d/tianlongsi/baodian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/wuwujing",
+        "south": "d/tianlongsi/sanwugong"
+      },
+      "file": "d/tianlongsi/cibeiyuan.c",
+      "id": "d/tianlongsi/cibeiyuan",
+      "line": 5,
+      "long": "这是僧人们点化顽徒的地方。不少江湖豪客由于厌倦了打打杀杀\n的日子，来到此处落发为僧，叛依佛门。墙上一幅佛祖神像，两边各\n有一条幅，上书：放下屠刀，立地成佛。",
+      "objects": [],
+      "short": "慈悲院",
+      "source": "d/tianlongsi/cibeiyuan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/qsjie2",
+        "south": "d/tianlongsi/dadao2"
+      },
+      "file": "d/tianlongsi/dadao1.c",
+      "id": "d/tianlongsi/dadao1",
+      "line": 5,
+      "long": "你走在一条青石大道上，人来人往非常繁忙，不时地有人骑着马匆匆而过。\n大道两旁有一些小货摊，似乎是一处集市。这条大道通向边域名城——大理。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/tianlongsi/dadao1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/dadao1",
+        "west": "d/tianlongsi/dadao3"
+      },
+      "file": "d/tianlongsi/dadao2.c",
+      "id": "d/tianlongsi/dadao2",
+      "line": 5,
+      "long": "你走在一条青石大道上，人来人往非常繁忙，不时地有人骑着马匆匆而过。\n大道两旁有一些小货摊，似乎是一处集市。这条大道通向边域名城——大理。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/tianlongsi/dadao2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/dadao2",
+        "west": "d/tianlongsi/dadao4"
+      },
+      "file": "d/tianlongsi/dadao3.c",
+      "id": "d/tianlongsi/dadao3",
+      "line": 5,
+      "long": "你走在一条青石大道上，人来人往非常繁忙，不时地有人骑着马匆匆而过。\n大道两旁有一些小货摊，似乎是一处集市。这条大道通向边域名城——大理。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/tianlongsi/dadao3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/dadao3",
+        "south": "d/tianlongsi/damen"
+      },
+      "file": "d/tianlongsi/dadao4.c",
+      "id": "d/tianlongsi/dadao4",
+      "line": 5,
+      "long": "你走在一条青石大道上，人来人往非常繁忙，不时地有人骑着马匆匆而过。\n大道两旁有一些小货摊，似乎是一处集市。往南就是名刹——天龙寺了。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/tianlongsi/dadao4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/hongsheng",
+        "south": "d/tianlongsi/talin"
+      },
+      "file": "d/tianlongsi/damen.c",
+      "id": "d/tianlongsi/damen",
+      "item_desc": [
+        {
+          "label": "duilian",
+          "text": "\n    心性无染本自圆成　但离妄缘即如如佛\n\n"
+        }
+      ],
+      "line": 5,
+      "long": "你来到了天龙寺大门前，只见气势恢弘的两个大门柱上刻有一付对联\n( duilian )，红漆覆字，颇有点拨众生之意。抬头上望，门楣上一块黑\n木大匾，上题“崇圣寺”三个大字，笔意苍松。此乃正式寺名，但大理百\n性叫惯了，都称之为“天龙寺”。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/guest\""
+        }
+      ],
+      "short": "大门",
+      "source": "d/tianlongsi/damen.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/yuhuayuan",
+        "southwest": "d/tianlongsi/doushuai"
+      },
+      "file": "d/tianlongsi/doumugong.c",
+      "id": "d/tianlongsi/doumugong",
+      "line": 5,
+      "long": "这是给进香客们休息的地方。四周围放着一溜檀木红漆椅。几个进香\n客坐在上面休息。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/guest\""
+        }
+      ],
+      "short": "斗母宫",
+      "source": "d/tianlongsi/doumugong.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/qingxinge",
+        "northeast": "d/tianlongsi/doumugong",
+        "northwest": "d/tianlongsi/sanwugong",
+        "south": "d/tianlongsi/banruotai"
+      },
+      "file": "d/tianlongsi/doushuai.c",
+      "id": "d/tianlongsi/doushuai",
+      "line": 5,
+      "long": "这是一般参拜者所能到的最远的地方，再往南就是天龙寺历代高僧静\n修之处——牟尼堂。那是常人不可轻易打搅的地方，你最好不要擅自闯入\n。除非你确信能给高僧们带去好消息。",
+      "objects": [
+        {
+          "path": "d/tianlongsi/obj/xianglu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/xianglu\""
+        }
+      ],
+      "short": "兜率大士院",
+      "source": "d/tianlongsi/doushuai.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/wuchangge",
+        "south": "d/tianlongsi/yaotai",
+        "west": "d/tianlongsi/wulege"
+      },
+      "file": "d/tianlongsi/huangtianmen.c",
+      "id": "d/tianlongsi/huangtianmen",
+      "line": 5,
+      "long": "这是出入前后寺的必经之路。往南望去，可见后寺中亭台楼阁规模宏\n大，构筑精丽，宅地连云，其气势之盛更胜于五台，普陀等诸处佛门胜地\n的名山大寺。",
+      "objects": [],
+      "short": "晃天门",
+      "source": "d/tianlongsi/huangtianmen.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/banruotai"
+      },
+      "file": "d/tianlongsi/munitang.c",
+      "id": "d/tianlongsi/munitang",
+      "line": 5,
+      "long": "这是高僧们的静修之处。整堂全以松木制成，板门木柱，木料均不去\n皮，天然质朴，和一路行来金碧辉煌的殿堂截然不同。",
+      "objects": [
+        {
+          "path": "kungfu/class/tianlongsi/kurong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"tianlongsi\") + \"/kurong\""
+        },
+        {
+          "path": "kungfu/class/tianlongsi/benguan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"tianlongsi\") + \"/benguan\""
+        },
+        {
+          "path": "kungfu/class/tianlongsi/benxiang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"tianlongsi\") + \"/benxiang\""
+        },
+        {
+          "path": "kungfu/class/tianlongsi/bencan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"tianlongsi\") + \"/bencan\""
+        },
+        {
+          "path": "kungfu/class/tianlongsi/benyin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"tianlongsi\") + \"/benyin\""
+        }
+      ],
+      "short": "牟尼堂",
+      "source": "d/tianlongsi/munitang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/wuwujing",
+        "south": "d/tianlongsi/doushuai"
+      },
+      "file": "d/tianlongsi/qingxinge.c",
+      "id": "d/tianlongsi/qingxinge",
+      "line": 5,
+      "long": "这是寺中诸僧前去后院参修之前清心净欲的地方。阁中只有地面放有\n几个蒲团，除此之外别无它物，确然是个清静之处。",
+      "objects": [
+        {
+          "path": "d/tianlongsi/npc/xiaoshami",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiaoshami\""
+        }
+      ],
+      "short": "清心阁",
+      "source": "d/tianlongsi/qingxinge.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/wuwoge",
+        "south": "d/tianlongsi/wuchangge"
+      },
+      "file": "d/tianlongsi/ruihemen.c",
+      "id": "d/tianlongsi/ruihemen",
+      "line": 5,
+      "long": "这是通往天龙寺后寺的门户。你低头看看地上，只见铜门槛早已被踩\n踏得锃亮，足见此寺香火之盛了。抬头向南可以望见点苍山耸立云天。",
+      "objects": [],
+      "short": "瑞鹤门",
+      "source": "d/tianlongsi/ruihemen.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/cibeiyuan",
+        "southeast": "d/tianlongsi/doushuai"
+      },
+      "file": "d/tianlongsi/sanwugong.c",
+      "id": "d/tianlongsi/sanwugong",
+      "line": 5,
+      "long": "这里可以买香到后面参拜西方大士。几个进香客正围着一个老年僧\n人讨价还价。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 4,
+          "raw": "\"/d/wudang/npc/guest\""
+        },
+        {
+          "path": "d/tianlongsi/npc/laoniansengren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laoniansengren\""
+        }
+      ],
+      "short": "三无宫",
+      "source": "d/tianlongsi/sanwugong.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/wuwoge",
+        "north": "d/tianlongsi/talin",
+        "south": "d/tianlongsi/baodian",
+        "west": "d/tianlongsi/wujingge"
+      },
+      "file": "d/tianlongsi/ta1.c",
+      "id": "d/tianlongsi/ta1",
+      "line": 5,
+      "long": "这是天龙三塔中最高的一座，高约三百余尺，共有十六级。相传塔顶\n原本供奉着一颗前代高僧的舍利子，但在当年奸臣杨义贞弑上德帝篡位以\n至天下大乱时，舍利子不知何因而失踪了，这也成为天龙寺历代主持的心\n腹大事。这个传言也不知是真是假。",
+      "objects": [
+        {
+          "path": "d/tianlongsi/npc/hutaseng1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hutaseng1\""
+        }
+      ],
+      "short": "舍利塔",
+      "source": "d/tianlongsi/ta1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/tianlongsi/talin"
+      },
+      "file": "d/tianlongsi/ta2.c",
+      "id": "d/tianlongsi/ta2",
+      "line": 5,
+      "long": "这是天龙三塔之一，建于唐初，年代久远。传说月圆之夜，在此塔之\n下默许心愿，塔顶会出现圣光指点迷津，助你达成心愿。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 2,
+          "raw": "\"/d/wudang/npc/guest\""
+        }
+      ],
+      "short": "舍利塔",
+      "source": "d/tianlongsi/ta2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/talin"
+      },
+      "file": "d/tianlongsi/ta3.c",
+      "id": "d/tianlongsi/ta3",
+      "line": 5,
+      "long": "这是天龙三塔之一，建于唐初，年代久远。虽然塔身已经石迹斑驳，\n但是仍然耸立挺拔，俨然是天龙寺百年威名的象征。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 2,
+          "raw": "\"/d/wudang/npc/guest\""
+        }
+      ],
+      "short": "舍利塔",
+      "source": "d/tianlongsi/ta3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tianlongsi/ta1"
+      },
+      "file": "d/tianlongsi/tading.c",
+      "id": "d/tianlongsi/tading",
+      "item_desc": [
+        {
+          "label": "zhuozi",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:look():)"
+        }
+      ],
+      "line": 6,
+      "long": "这是舍利塔塔顶，室中孤零零地放着一张供桌(zhuozi)。",
+      "objects": [],
+      "short": "塔顶",
+      "source": "d/tianlongsi/tading.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/ta2",
+        "north": "d/tianlongsi/damen",
+        "south": "d/tianlongsi/ta1",
+        "west": "d/tianlongsi/ta3"
+      },
+      "file": "d/tianlongsi/talin.c",
+      "id": "d/tianlongsi/talin",
+      "line": 5,
+      "long": "这是一片塔林。放眼望去，林林总总有不下百座高矮不一的石塔，这\n些都是达官显贵们捐资修筑的，或是为了祈求菩萨保佑，或是为了还愿平\n心。东西北三面各有一座高塔。",
+      "objects": [
+        {
+          "path": "d/tianlongsi/npc/saodiseng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/saodiseng\""
+        }
+      ],
+      "short": "塔林",
+      "source": "d/tianlongsi/talin.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/ruihemen",
+        "west": "d/tianlongsi/huangtianmen"
+      },
+      "file": "d/tianlongsi/wuchangge.c",
+      "id": "d/tianlongsi/wuchangge",
+      "line": 5,
+      "long": "这是历代大理王侯前来进香还愿时休息的地方。阁内檀象宝炉，软榻\n矮几，一应俱全，清静之中隐然透出一丝富贵之象。",
+      "objects": [
+        {
+          "path": "d/tianlongsi/npc/xiaoshami",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiaoshami\""
+        }
+      ],
+      "short": "无常阁",
+      "source": "d/tianlongsi/wuchangge.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/ta1",
+        "south": "d/tianlongsi/xianghemen"
+      },
+      "file": "d/tianlongsi/wujingge.c",
+      "id": "d/tianlongsi/wujingge",
+      "line": 5,
+      "long": "这是历代大理王侯前来进香还愿时休息的地方。阁内檀象宝炉，软榻\n矮几，一应俱全，清静之中隐然透出一丝富贵之象。",
+      "objects": [
+        {
+          "path": "d/tianlongsi/npc/xiaoshami",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiaoshami\""
+        }
+      ],
+      "short": "无净阁",
+      "source": "d/tianlongsi/wujingge.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/huangtianmen",
+        "north": "d/tianlongsi/xianghemen"
+      },
+      "file": "d/tianlongsi/wulege.c",
+      "id": "d/tianlongsi/wulege",
+      "line": 5,
+      "long": "这是历代大理王侯前来进香还愿时休息的地方。阁内檀象宝炉，软榻\n矮几，一应俱全，清静之中隐然透出一丝富贵之象。",
+      "objects": [
+        {
+          "path": "d/tianlongsi/npc/xiaoshami",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiaoshami\""
+        }
+      ],
+      "short": "无乐阁",
+      "source": "d/tianlongsi/wulege.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tianlongsi/ruihemen",
+        "west": "d/tianlongsi/ta1"
+      },
+      "file": "d/tianlongsi/wuwoge.c",
+      "id": "d/tianlongsi/wuwoge",
+      "line": 5,
+      "long": "这是历代大理王侯前来进香还愿时休息的地方。阁内檀象宝炉，软榻\n矮几，一应俱全，清静之中隐然透出一丝富贵之象。",
+      "objects": [
+        {
+          "path": "d/tianlongsi/npc/xiaoshami",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiaoshami\""
+        }
+      ],
+      "short": "无我阁",
+      "source": "d/tianlongsi/wuwoge.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tianlongsi/yuhuayuan",
+        "north": "d/tianlongsi/yaotai",
+        "south": "d/tianlongsi/qingxinge",
+        "west": "d/tianlongsi/cibeiyuan"
+      },
+      "file": "d/tianlongsi/wuwujing.c",
+      "id": "d/tianlongsi/wuwujing",
+      "line": 5,
+      "long": "一片水池静卧眼前，一座精雕木桥横跨其上，与其倒影恰成一圆，映\n着空灵的水面，使你心中似有所动。仿佛体会到了众生之源，万物之本的\n真谛。",
+      "objects": [],
+      "short": "无无境",
+      "source": "d/tianlongsi/wuwujing.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/wujingge",
+        "south": "d/tianlongsi/wulege"
+      },
+      "file": "d/tianlongsi/xianghemen.c",
+      "id": "d/tianlongsi/xianghemen",
+      "line": 5,
+      "long": "这是通往天龙寺后寺的门户。你低头看看地上，只见铜门槛早已被踩\n踏得锃亮，足见此寺香火之盛了。抬头向南可以望见点苍山耸立云天。",
+      "objects": [],
+      "short": "翔鹤门",
+      "source": "d/tianlongsi/xianghemen.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tianlongsi/huangtianmen",
+        "south": "d/tianlongsi/wuwujing"
+      },
+      "file": "d/tianlongsi/yaotai.c",
+      "id": "d/tianlongsi/yaotai",
+      "line": 5,
+      "long": "这是出入前后寺的必经之路。往南望去，可见后寺中亭台楼阁规模宏\n大，构筑精丽，宅地连云，其气势之盛更胜于五台，普陀等诸处佛门胜地\n的名山大寺。",
+      "objects": [],
+      "short": "清都瑶台",
+      "source": "d/tianlongsi/yaotai.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tianlongsi/doumugong",
+        "west": "d/tianlongsi/wuwujing"
+      },
+      "file": "d/tianlongsi/yuhuayuan.c",
+      "id": "d/tianlongsi/yuhuayuan",
+      "line": 5,
+      "long": "相传当年佛祖降临天龙寺传法时，漫天遍洒雨花石。后人以石建\n院，即成此间玉花院。院中常年檀香四溢，令人心旷神怡。",
+      "objects": [],
+      "short": "雨花院",
+      "source": "d/tianlongsi/yuhuayuan.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/tianlongsi/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 60,
+    "exits_dynamic": 0,
+    "exits_resolved": 60,
+    "exits_static": 60,
+    "exits_unresolved": 0,
+    "object_ref_entries": 19,
+    "rooms": 28,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 14,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

@@ -1,0 +1,664 @@
+{
+  "area": "d/jfjwm",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "southeast": "d/city/kedian"
+      },
+      "file": "d/jfjwm/jinwumen.c",
+      "id": "d/jfjwm/jinwumen",
+      "item_desc": [
+        {
+          "label": "【说明】",
+          "text": "欢迎光临\n中华武术博大精深，本武馆的宗旨是为了发扬中华武术，特给各路英雄提供一个修炼武学的场所。\n\n1、精武试炼可单人试炼，也可以组队试炼，组好队后，全体队员都到精武门，由队长对话陈真开始。\n\n2、单人时会有30个弟子，组队时，每增加一个队员，增加5个弟子，可选择主动攻击与被动攻击模式。\n\n3、组队试炼时，必须所有队员当日都没有进行精武试炼才能全体传送进入。\n\n4、组队试炼时，每人获得的经验数均会按照人数加成，但是必须队员对弟子的伤害要尽量均衡。\n\n5、每次击败一个弟子，会计算最高伤队员与最低伤害队员的伤害比，组队倍数再除以伤害比。比如3人组队时：组队倍数 = 3/(最高伤害/最低伤害) 组队倍数最低不会低于1。\n\n6、弟子强弱系数直接决定经验的高低，100的系数就等于能获得经验的100%，50系数就只能得经验的50%，200系数就能得到经验的200%。\n\n7、比如ABC3人组队，击败一个120系数弟子，共造成90000的伤害，如果每人给弟子的伤害分别是A=40000、B=30000、C=20000，\n\n每人经验计算：\nA = 90000 * 0.01 * (120/100) * 3 / (40000/20000)\nB = A *（30000/40000）\nC = A *（20000/40000）\n\n如果给弟子的伤害是一个造成的，那么单人经验：\n单人 = 90000 * 0.01 * (120/100)\n\n8、给弟子造成的伤害不能超过弟子血量的2倍，超过了也只能按2倍血量来计算经验。\n\n9、注意，弟子会使用保命丹、和田玉(补满内力)，战斗脚本来与你比试，务必选择适合自己的系数进行试炼。"
+        }
+      ],
+      "line": 6,
+      "long": "这是这是大侠霍元甲开设的精武门，现在由他的徒弟陈真在打理，凡是有励志报国之心的英雄侠士都会到这里来学习研究中华武术，武馆的目的是为了让中华武术发扬光大，永世传承。",
+      "objects": [
+        {
+          "path": "d/jfjwm/d/jfjwm/npc/chenzhen",
+          "quantity": 1,
+          "raw": "\"d/jfjwm/npc/chenzhen\""
+        }
+      ],
+      "short": "精武门",
+      "source": "d/jfjwm/jinwumen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room2",
+        "north": "d/jfjwm/room/room7"
+      },
+      "file": "d/jfjwm/room/room1.c",
+      "id": "d/jfjwm/room/room1",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 north 使用纯相对名 'room7'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room2'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room2；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "入口",
+      "source": "d/jfjwm/room/room1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room11",
+        "north": "d/jfjwm/room/room16",
+        "south": "d/jfjwm/room/room4",
+        "west": "d/jfjwm/room/room9"
+      },
+      "file": "d/jfjwm/room/room10.c",
+      "id": "d/jfjwm/room/room10",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room9'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room9；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room4'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room4；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room16'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room16；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room11'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room11；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room10.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room12",
+        "north": "d/jfjwm/room/room17",
+        "south": "d/jfjwm/room/room5",
+        "west": "d/jfjwm/room/room10"
+      },
+      "file": "d/jfjwm/room/room11.c",
+      "id": "d/jfjwm/room/room11",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room10'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room10；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room5'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room5；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room17'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room17；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room12'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room12；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room11.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jfjwm/room/room18",
+        "south": "d/jfjwm/room/room6",
+        "west": "d/jfjwm/room/room11"
+      },
+      "file": "d/jfjwm/room/room12.c",
+      "id": "d/jfjwm/room/room12",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room11'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room11；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room6'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room18'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room18；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room12.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room14",
+        "north": "d/jfjwm/room/room19",
+        "south": "d/jfjwm/room/room7"
+      },
+      "file": "d/jfjwm/room/room13.c",
+      "id": "d/jfjwm/room/room13",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 south 使用纯相对名 'room7'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room19'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room19；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room14'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room14；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room13.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room15",
+        "north": "d/jfjwm/room/room20",
+        "south": "d/jfjwm/room/room8",
+        "west": "d/jfjwm/room/room13"
+      },
+      "file": "d/jfjwm/room/room14.c",
+      "id": "d/jfjwm/room/room14",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room13'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room13；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room8'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room8；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room20'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room20；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room15'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room15；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room14.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room16",
+        "north": "d/jfjwm/room/room21",
+        "south": "d/jfjwm/room/room9",
+        "west": "d/jfjwm/room/room14"
+      },
+      "file": "d/jfjwm/room/room15.c",
+      "id": "d/jfjwm/room/room15",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room14'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room14；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room9'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room9；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room21'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room21；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room16'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room16；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room15.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room17",
+        "north": "d/jfjwm/room/room22",
+        "south": "d/jfjwm/room/room10",
+        "west": "d/jfjwm/room/room15"
+      },
+      "file": "d/jfjwm/room/room16.c",
+      "id": "d/jfjwm/room/room16",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room15'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room15；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room10'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room10；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room22'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room22；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room17'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room17；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room16.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room18",
+        "north": "d/jfjwm/room/room23",
+        "south": "d/jfjwm/room/room11",
+        "west": "d/jfjwm/room/room16"
+      },
+      "file": "d/jfjwm/room/room17.c",
+      "id": "d/jfjwm/room/room17",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room16'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room16；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room11'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room11；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room23'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room23；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room18'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room18；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room17.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jfjwm/room/room24",
+        "south": "d/jfjwm/room/room12",
+        "west": "d/jfjwm/room/room17"
+      },
+      "file": "d/jfjwm/room/room18.c",
+      "id": "d/jfjwm/room/room18",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room17'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room17；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room12'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room12；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room24'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room24；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room18.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room20",
+        "north": "d/jfjwm/room/room25",
+        "south": "d/jfjwm/room/room13"
+      },
+      "file": "d/jfjwm/room/room19.c",
+      "id": "d/jfjwm/room/room19",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 south 使用纯相对名 'room13'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room13；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room25'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room25；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room20'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room20；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room19.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room3",
+        "north": "d/jfjwm/room/room8",
+        "west": "d/jfjwm/room/room1"
+      },
+      "file": "d/jfjwm/room/room2.c",
+      "id": "d/jfjwm/room/room2",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room1'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room1；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room8'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room8；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room3'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room3；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room21",
+        "north": "d/jfjwm/room/room26",
+        "south": "d/jfjwm/room/room14",
+        "west": "d/jfjwm/room/room19"
+      },
+      "file": "d/jfjwm/room/room20.c",
+      "id": "d/jfjwm/room/room20",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room19'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room19；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room14'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room14；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room26'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room26；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room21'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room21；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room20.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room22",
+        "north": "d/jfjwm/room/room27",
+        "south": "d/jfjwm/room/room15",
+        "west": "d/jfjwm/room/room20"
+      },
+      "file": "d/jfjwm/room/room21.c",
+      "id": "d/jfjwm/room/room21",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room20'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room20；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room15'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room15；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room27'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room27；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room22'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room22；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room21.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room23",
+        "north": "d/jfjwm/room/room28",
+        "south": "d/jfjwm/room/room16",
+        "west": "d/jfjwm/room/room21"
+      },
+      "file": "d/jfjwm/room/room22.c",
+      "id": "d/jfjwm/room/room22",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room21'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room21；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room16'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room16；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room28'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room28；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room23'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room23；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room22.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room24",
+        "north": "d/jfjwm/room/room29",
+        "south": "d/jfjwm/room/room17",
+        "west": "d/jfjwm/room/room22"
+      },
+      "file": "d/jfjwm/room/room23.c",
+      "id": "d/jfjwm/room/room23",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room22'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room22；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room17'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room17；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room29'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room29；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room24'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room24；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room23.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jfjwm/room/room30",
+        "south": "d/jfjwm/room/room18",
+        "west": "d/jfjwm/room/room23"
+      },
+      "file": "d/jfjwm/room/room24.c",
+      "id": "d/jfjwm/room/room24",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room23'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room23；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room18'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room18；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room30'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room30；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room24.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room26",
+        "south": "d/jfjwm/room/room19"
+      },
+      "file": "d/jfjwm/room/room25.c",
+      "id": "d/jfjwm/room/room25",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 south 使用纯相对名 'room19'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room19；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room26'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room26；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room25.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room27",
+        "south": "d/jfjwm/room/room20",
+        "west": "d/jfjwm/room/room25"
+      },
+      "file": "d/jfjwm/room/room26.c",
+      "id": "d/jfjwm/room/room26",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room25'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room25；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room20'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room20；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room27'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room27；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room26.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room28",
+        "south": "d/jfjwm/room/room21",
+        "west": "d/jfjwm/room/room26"
+      },
+      "file": "d/jfjwm/room/room27.c",
+      "id": "d/jfjwm/room/room27",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room26'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room26；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room21'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room21；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room28'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room28；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room27.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room29",
+        "south": "d/jfjwm/room/room22",
+        "west": "d/jfjwm/room/room27"
+      },
+      "file": "d/jfjwm/room/room28.c",
+      "id": "d/jfjwm/room/room28",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room27'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room27；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room22'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room22；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room29'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room29；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room28.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room30",
+        "south": "d/jfjwm/room/room23",
+        "west": "d/jfjwm/room/room28"
+      },
+      "file": "d/jfjwm/room/room29.c",
+      "id": "d/jfjwm/room/room29",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room28'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room28；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room23'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room23；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room30'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room30；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room29.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room4",
+        "north": "d/jfjwm/room/room9",
+        "west": "d/jfjwm/room/room2"
+      },
+      "file": "d/jfjwm/room/room3.c",
+      "id": "d/jfjwm/room/room3",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room2'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room9'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room9；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room4'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room4；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/jfjwm/room/room24",
+        "west": "d/jfjwm/room/room29"
+      },
+      "file": "d/jfjwm/room/room30.c",
+      "id": "d/jfjwm/room/room30",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room29'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room29；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room24'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room24；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room30.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room5",
+        "north": "d/jfjwm/room/room10",
+        "west": "d/jfjwm/room/room3"
+      },
+      "file": "d/jfjwm/room/room4.c",
+      "id": "d/jfjwm/room/room4",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room3'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room3；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room10'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room10；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room5'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room5；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room6",
+        "north": "d/jfjwm/room/room11",
+        "west": "d/jfjwm/room/room4"
+      },
+      "file": "d/jfjwm/room/room5.c",
+      "id": "d/jfjwm/room/room5",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room4'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room4；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room11'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room11；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room6'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room6；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jfjwm/room/room12",
+        "west": "d/jfjwm/room/room5"
+      },
+      "file": "d/jfjwm/room/room6.c",
+      "id": "d/jfjwm/room/room6",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room5'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room5；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room12'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room12；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room8",
+        "north": "d/jfjwm/room/room13",
+        "south": "d/jfjwm/room/room1"
+      },
+      "file": "d/jfjwm/room/room7.c",
+      "id": "d/jfjwm/room/room7",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 south 使用纯相对名 'room1'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room1；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room13'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room13；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room8'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room8；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room7.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room9",
+        "north": "d/jfjwm/room/room14",
+        "south": "d/jfjwm/room/room2",
+        "west": "d/jfjwm/room/room7"
+      },
+      "file": "d/jfjwm/room/room8.c",
+      "id": "d/jfjwm/room/room8",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room7'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room2'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room14'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room14；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room9'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room9；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room8.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jfjwm/room/room10",
+        "north": "d/jfjwm/room/room15",
+        "south": "d/jfjwm/room/room3",
+        "west": "d/jfjwm/room/room8"
+      },
+      "file": "d/jfjwm/room/room9.c",
+      "id": "d/jfjwm/room/room9",
+      "line": 5,
+      "long": "一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的火把，\n而且画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "notes": [
+        "出口 west 使用纯相对名 'room8'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room8；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'room3'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room3；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'room15'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room15；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'room10'，按 LPC 规则相对房间目录解析为 d/jfjwm/room/room10；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "练武场",
+      "source": "d/jfjwm/room/room9.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/jfjwm/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 99,
+    "exits_dynamic": 0,
+    "exits_resolved": 99,
+    "exits_static": 99,
+    "exits_unresolved": 0,
+    "object_ref_entries": 1,
+    "rooms": 31,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 1,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

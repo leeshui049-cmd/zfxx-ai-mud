@@ -1,0 +1,690 @@
+{
+  "area": "d/migong",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/toby2",
+        "northup": "d/migong/12gong/by2jn1"
+      },
+      "file": "d/migong/12gong/baiyang.c",
+      "id": "d/migong/12gong/baiyang",
+      "line": 7,
+      "long": "    :iW$$$$Wi:          :uWW$$$WWx\n  :W$$$####$$$$W:    :i$$$$*###*$$$x\n  $$$?      ~#$$$X  :$$$#~      ~$$$\n  $$$          $$$X:$$$~         8$$!\n  #$$i  ~      ~$$$$$$!   :   ~ x$$$\n   #$$$WWi$$    ?$$$$$    8$WiW$$$#\n     ~\"\"\"\"      ~$$$$!      \"\"\"\"\"\n                 $$$$~  菲利塞斯(Phrixus)乃奈波勒(Nepele)之子，\n                 $$$$~蒙上奸污碧雅蒂□ (Biadice)的不白之冤，而被判处死刑，\n                 $$$$:临刑之前一只金色的公羊及时将他和妹妹海□(Helle) 一\n                 $$$$~起背走不幸的是，妹妹因不胜颠簸，一时眼花落下羊背，\n                ~$$$$ 菲利塞斯则安然获救，他将公羊献给宙斯当祭礼，宙斯将\n                 ?$$? 它的形象化为天上的星座。后来杰生为了夺取这金羊的羊\n                      毛，还展开了一段精彩的冒险故事。",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/baiyang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baiyang\""
+        }
+      ],
+      "short": "第一宫：白羊宫",
+      "source": "d/migong/12gong/baiyang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/migong/12gong/bp2sy1",
+        "westdown": "d/migong/12gong/mj2bp2"
+      },
+      "file": "d/migong/12gong/baoping.c",
+      "id": "d/migong/12gong/baoping",
+      "line": 7,
+      "long": " :i$$$$Wx     xoW$$$$$Wu:      xi$$$$$Wx:     :ui:\n \"#*$$$$$$WW$$$*#\"#$$$$$$$$WW$$$**$$$$$$$$WeW$$*#\n  : ~ #$$$$$*\"~     ~#$$$$$$#\"~    \"#$$$$$$*#\"\n                       ~                        ~\n :xW$$Wi      :xiW$$$Wi::       iW$$$Wu:       :u:\n !$$$$$$$Wooo$$$*#$$$$$$$$Wooo$$$$$$$$$$$iuooW$$#\n     \"*$$$$$$#~     \"*$$$$$$$#\"   ~\"*$$$$$$$*\"~\n        ~\"~            ~~\"~           ~~~\n            特洛伊的王子干尼梅德是个黄金般的美少年，有一天他在牧羊时，\n        突然被宙斯变成的老鹰捉到奥林帕斯，负责嫁给海克力斯的西碧公主    \n        原所担任的斟酒工作。在古代的罗马，当太阳的位置在这个星座的第\n        一个月为雨季，所以定名为水瓶。",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/baoping",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baoping\""
+        }
+      ],
+      "short": "第十一宫宝瓶座",
+      "source": "d/migong/12gong/baoping.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/baoping",
+        "westup": "d/migong/12gong/bp2sy2"
+      },
+      "file": "d/migong/12gong/bp2sy1.c",
+      "id": "d/migong/12gong/bp2sy1",
+      "line": 7,
+      "long": "这是走向双鱼宫的路上，只见前面可以看到美丽的双鱼宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的宝瓶宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/bp2sy1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/bp2sy1",
+        "northup": "d/migong/12gong/shuangyu"
+      },
+      "file": "d/migong/12gong/bp2sy2.c",
+      "id": "d/migong/12gong/bp2sy2",
+      "line": 7,
+      "long": "这是走向双鱼宫的路上，只见前面可以看到美丽的双鱼宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的宝瓶宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/bp2sy2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/migong/12gong/by2jn2",
+        "southdown": "d/migong/12gong/baiyang"
+      },
+      "file": "d/migong/12gong/by2jn1.c",
+      "id": "d/migong/12gong/by2jn1",
+      "line": 7,
+      "long": "这是走向金牛宫的路上，只见前面可以看到美丽的金牛宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的白羊宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/by2jn1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/migong/12gong/jinniu",
+        "westdown": "d/migong/12gong/by2jn1"
+      },
+      "file": "d/migong/12gong/by2jn2.c",
+      "id": "d/migong/12gong/by2jn2",
+      "line": 7,
+      "long": "这是走向金牛宫的路上，只见前面可以看到美丽的金牛宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的白羊宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/by2jn2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/by2jn2",
+        "westup": "d/migong/12gong/jn2sz1"
+      },
+      "file": "d/migong/12gong/jinniu.c",
+      "id": "d/migong/12gong/jinniu",
+      "line": 7,
+      "long": "   uiWW!             !WWu:\n     :W$$#~             ~\"*$$X\n   :W$$#                   ~$$$!\n   $$$!                      #$$!\n  !$$#                       ~$$$\n  $$$!                        $$$\n  !$$W                       :$$$\n   $$$W                     :W$$T  □  □经希腊哈莫尼亚地方的贝纳斯河，国王贝\n   ~#$$$W: ::WWWWWWWWWX  :uW$$$#~ 纳斯有位美丽的公主赫洛蓓，有一天，，公主和\n     ?$$$$$$$$*#*#*#*$$$$$$$$#~ 侍女们到野外摘花，玩耍，突然出现一只如雪花般\n       ~\"*$$$$~      #$$$*#\"~ 洁白的牛，以级温柔的眼光望著赫洛蓓，其实这只牛\n          W$$~        #$$~: 是仰慕公主美色的宙斯变的。一开始公主的确大吃一惊，\n         !$$R         ~$$! 但仍走向温驯的牛只身旁，轻轻抚摸它。由于公牛显得\n          #$$!        W$$  非常乖巧而温驯，于是公主就放心的爬到牛背上试骑，忽\n           #$$W :   :$$$~ 然间牛奔跑了起来，最后跳进爱琴海。公主紧抱著牛，海\n            ~$$W   :$$# 里生物皆出来向宙斯行礼，公主终于知道牛是宙斯的化身，\n             ~#$$WW$$# 到了克里特岛后，就和宙斯举行婚礼，化身为牛的宙斯和赫\n               \"###?~ 洛蓓公主过著幸福的日子。",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/jinniu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jinniu\""
+        }
+      ],
+      "short": "第二宫金牛座",
+      "source": "d/migong/12gong/jinniu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/jinniu",
+        "northup": "d/migong/12gong/jn2sz2"
+      },
+      "file": "d/migong/12gong/jn2sz1.c",
+      "id": "d/migong/12gong/jn2sz1",
+      "line": 7,
+      "long": "这是走向双子宫的路上，只见前面可以看到美丽的双子宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的金牛宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/jn2sz1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/migong/12gong/shuangzi",
+        "southdown": "d/migong/12gong/jn2sz1"
+      },
+      "file": "d/migong/12gong/jn2sz2.c",
+      "id": "d/migong/12gong/jn2sz2",
+      "line": 7,
+      "long": "这是走向双子宫的路上，只见前面可以看到美丽的双子宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的金牛宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/jn2sz2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/migong/12gong/jx2sz1",
+        "southdown": "d/migong/12gong/sz2jx2"
+      },
+      "file": "d/migong/12gong/juxie.c",
+      "id": "d/migong/12gong/juxie",
+      "line": 7,
+      "long": "               :XxuxuX:::\n        :uWW$$$$$$$$$$$$$$$Wix:\n     :U$$$$$#\"\"~~      ~~\"\"##$$$ix      宇宙之神爱上了狩猎女神後\n   !W$$$$$$$$$Wi:             ~~#*$W::  终日和她追逐於森林之中\n  !$$*\"~    ~\"T$$$:                ~#8: 当狩猎女神生下一女儿\n  $$?          ~$$$          :          神之后相当愤怒\n !$$            X$$    XWW$$$$$$$Wu:    派九头巨蟹去杀害母女两人\n !$$:       :  ~8$$  !$$$?~     ~?*$W:  狩猎女神为了保护自己的女儿\n  ?$$X        !W$$! !$$!           #$8  勇敢的和巨蟹抟斗因而受伤\n   ~T*$$WWW$$$$*!~  !$$            !$$  神之后被她的母爱所感动\n       ~~\"~!~       !$$X  :        W$$  让小女孩升空成了巨蟹星座 ......\n !W::                ?$$Wx:     :!W$$!\n  ~#$WU::             ~#*$$$WWW$$$$#~\n     \"#$$$Wxx::          ::W$$$$$#~\n        ~\"#$$$$$$$$$$$$$$$$$$#\"~",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/juxie",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/juxie\""
+        }
+      ],
+      "short": "第四宫巨蟹座",
+      "source": "d/migong/12gong/juxie.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/migong/12gong/jx2sz2",
+        "westdown": "d/migong/12gong/juxie"
+      },
+      "file": "d/migong/12gong/jx2sz1.c",
+      "id": "d/migong/12gong/jx2sz1",
+      "line": 7,
+      "long": "这是走向狮子宫的路上，只见前面可以看到美丽的狮子宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的巨蟹宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/jx2sz1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/jx2sz1",
+        "westup": "d/migong/12gong/shizi"
+      },
+      "file": "d/migong/12gong/jx2sz2.c",
+      "id": "d/migong/12gong/jx2sz2",
+      "line": 7,
+      "long": "这是走向狮子宫的路上，只见前面可以看到美丽的狮子宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的巨蟹宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/jx2sz2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/mojie",
+        "northup": "d/migong/12gong/mj2bp2"
+      },
+      "file": "d/migong/12gong/mj2bp1.c",
+      "id": "d/migong/12gong/mj2bp1",
+      "line": 7,
+      "long": "这是走向宝瓶宫的路上，只见前面可以看到美丽的宝瓶宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的魔羯宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/mj2bp1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/migong/12gong/baoping",
+        "southdown": "d/migong/12gong/mj2bp1"
+      },
+      "file": "d/migong/12gong/mj2bp2.c",
+      "id": "d/migong/12gong/mj2bp2",
+      "line": 7,
+      "long": "这是走向宝瓶宫的路上，只见前面可以看到美丽的宝瓶宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的魔羯宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/mj2bp2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/rm2mj2",
+        "westup": "d/migong/12gong/mj2bp1"
+      },
+      "file": "d/migong/12gong/mojie.c",
+      "id": "d/migong/12gong/mojie",
+      "line": 7,
+      "long": "        :W$$!\n        $$$$X        :i$W\n      i$$$$$$i:   xo$$$#~\n   WW$$*\"#$$$$$$$$$$#~          汉密斯的儿子潘恩是半神之一，半神虽不如天神 \n  ~*#\"    ~\"#*$$$*\"             ,但却仍远比人类卓越。牧神潘恩的丑，是连亲 \n            x$$$~               娘也嫌的，人头上长有山羊的耳朵和犄角，上半 \n           X$$#     : ::        身是长毛的人形，下半身却是山羊的姿态，他最 \n          !$$$ :xWW$$$$$$WX:    喜欢音乐，经常吹奏自己所制的苇笛。 \n         !$$$!X$$$$#\"##$$$$$X\n         H$$$$$$#~      !$$$$!  有一次，诸神在尼罗河岸设酒宴时，突然出现了   \n         M$$$$#~         !$$$M  一个怪物，诸天神都大惊失色，变成各种形态逃\n         ?$$$$!          !$$$M  进河中，潘恩也急忙跳进水中避难，但由於过度 \n          R$$$$          $$$$~  惊慌失措，而无法完全变成一条鱼 ....这就是「摩 \n           $$$$$Wx::::uW$$$*!   羯星座」的由来。 \n          :M$$*$$$$$$$$$$#!\n           ?$$! ~~\"\"\"~~\n            ~~                           ",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/mojie",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mojie\""
+        }
+      ],
+      "short": "第十宫摩羯座",
+      "source": "d/migong/12gong/mojie.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/migong/12gong/topalace3"
+      },
+      "file": "d/migong/12gong/palace.c",
+      "id": "d/migong/12gong/palace",
+      "line": 7,
+      "long": "     p                  p         p\n    /\\     p      p    /\\        /\\\n   /__\\   /\\_____/\\   /__\\      /__\\\n   |. |_=_|. . . .|_=_=_=_=_=_=_|. |\n   |. |. .|  ___  |. . . . . . .|. |    雅典娜与此执法。\n   |. |   | |   | |             |. |\n __|__|___|_|___|_|_____________|__|__\n/          /   /                      \\",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/ydn",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ydn\""
+        }
+      ],
+      "short": "黄金圣殿",
+      "source": "d/migong/12gong/palace.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/tx2rm2",
+        "northup": "d/migong/12gong/rm2mj1"
+      },
+      "file": "d/migong/12gong/renma.c",
+      "id": "d/migong/12gong/renma",
+      "line": 7,
+      "long": "                         :$?\n                          :X$$?\n                       :uW$$$M\n                    :!M$#$$$$~ 射手座呈现的是半人半马的型态，具有动物和人类\n                       :W$M$? 双重面目，是个着名的先知、  医生和学者。他是希\n                     :X$# ~R~ 腊着名大英雄杰生 (Jason)、亚齐里斯 (Achilles)和\n                    :W$\"   ~ 亚尼斯   (Aeneas)的抚养者。传说他是卡罗拉斯(Cron\n                   x$M  us)和斐莱拉 (Philyra)之子 ,也是宙斯的父亲。他是在受惊\n                 :H$\"  吓後，把自己变为马身，其母斐莱拉受不了儿子半人半马的\n                x$$~   怪模样，便变成了一棵菩提树。\n    :::: :: : :W$?:: : :\n    $$$$$$$$$$$$$$$$$$$$?\n    M$$$$$$$$$$$$$$$$$$$?~\n    ~ ~ ~ :$$~ ~  ~    ~\n         X$?~\n         ~~~                                 ",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/renma",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/renma\""
+        }
+      ],
+      "short": "第九宫人马座",
+      "source": "d/migong/12gong/renma.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/migong/12gong/rm2mj2",
+        "southdown": "d/migong/12gong/renma"
+      },
+      "file": "d/migong/12gong/rm2mj1.c",
+      "id": "d/migong/12gong/rm2mj1",
+      "line": 7,
+      "long": "这是走向魔羯宫的路上，只见前面可以看到美丽的魔羯宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的人马宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/rm2mj1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/migong/12gong/mojie",
+        "westdown": "d/migong/12gong/rm2mj1"
+      },
+      "file": "d/migong/12gong/rm2mj2.c",
+      "id": "d/migong/12gong/rm2mj2",
+      "line": 7,
+      "long": "这是走向人马宫的路上，只见前面可以看到美丽的人马宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天蝎宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/rm2mj2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/sz2sn2",
+        "westup": "d/migong/12gong/sn2tc1"
+      },
+      "file": "d/migong/12gong/shinu.c",
+      "id": "d/migong/12gong/shinu",
+      "line": 7,
+      "long": "   !$$$$$!:i$$$$$W: :W$$$$Wu:  uWW$WWu\n    ~$$$$W$*\" ~$$$$W$#~ !$$$$W$$#*$$$$:\n     $$$$$~    $$$$$~    $$$$$?~  !$$$\n     $$$$!     $$$$$     $$$$!    W$#\n    ~$$$$!     $$$$!     $$$$~  u$*~      根据罗马神话，处女座又名艾思翠诗\n     $$$$!     $$$$!     $$$$ :W$\"   (Astraes)，为天神丘比特和希蜜丝女神的\n     $$$$~     $$$$H     $$$$W$#~  女儿，是正义女神。黄金时代末期，人类触犯\n     $$$$      $$$$!     $$$$#~ 了她，於是大怒之下回到天庭。\n    ~$$$$!     $$$$H    :$$$$\n    !$$$$!     $$$$!  :W$$$$$\n    !$$$$!    !$$$$R i$$~$$$$\n   ~**###*~  ~#**#*#W$#  $$$!\n                    $$  X$$!\n                    $W:W$$~\n                    *$$*#",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/shinu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shinu\""
+        }
+      ],
+      "short": "第六宫室女座",
+      "source": "d/migong/12gong/shinu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/jx2sz2",
+        "northup": "d/migong/12gong/sz2sn1"
+      },
+      "file": "d/migong/12gong/shizi.c",
+      "id": "d/migong/12gong/shizi",
+      "line": 7,
+      "long": "                ::::\n           :uW$$$$$$$$Wx:\n         :W$##\"\"\"\"#R$$$$$X\n        X$?          \"$$$$X\n       X$?             #$$$:\n       $$!              M$$\n       R$8:             !$$     传说中和这星座有关的表徵是位於希腊之尼米安\n       ~$$$W:           !$?  (Nimean)谷地的一头狮子，在一次搏斗中被海克\n      :X$$$$$W:         MM   利思打没。\n    :H$$###R$$$X:      :$!\n   :$$\"      ?$$W      HM\n   $$!        ?$$:     $$\n  !$$         !$$      $$X\n   R$W:      :8$!      M$$WxX!\n    #$$WuxxxW$$?        R$$$\"\n      \"#R$$$#\"           \"#R",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/shizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shizi\""
+        }
+      ],
+      "short": "第五宫狮子座",
+      "source": "d/migong/12gong/shizi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/migong/12gong/topalace1",
+        "southdown": "d/migong/12gong/bp2sy2"
+      },
+      "file": "d/migong/12gong/shuangyu.c",
+      "id": "d/migong/12gong/shuangyu",
+      "line": 7,
+      "long": "   ~?$$$$W:                x$$$$#\n      ?$$$$u :           :$$$$#\n        \"$$$W           :$$$#~\n          #$$$:        W$$$~\n           #$$$       !$$$!                                             \n            $$$X      $$$!   维纳斯和丘比特有一次被巨人泰峰（ Typhon）所\n            M$$$:: ::H$$$  追逐，双双跳入幼发拉底河中，化身为鱼逃走。蜜妮\n            !$$$$$$$$$$$$  华（ Mineave，雅典娜的别名）将鱼化为星辰置於天\n            !$$$\"#\"\"\"$$$8  上，以纪念这件事。\n            H$$$     ?$$$\n            $$$?     ~$$$!\n           W$$$       M$$$:\n          W$$$~        #$$$:\n        :$$$#           ?$$$x:\n      xW$$$?             \"$$$$u\n    !R$$$#                 \"*$$$!",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/shuangyu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shuangyu\""
+        }
+      ],
+      "short": "第十二宫双鱼座",
+      "source": "d/migong/12gong/shuangyu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/migong/12gong/sz2jx1",
+        "westdown": "d/migong/12gong/jn2sz2"
+      },
+      "file": "d/migong/12gong/shuangzi.c",
+      "id": "d/migong/12gong/shuangzi",
+      "line": 7,
+      "long": "  W$$Wu                :uW$$W\n  $$ \"*$i             W$#~ $$\n   #$x ~$W:          $$~ x$#\n    ~*$W$$$:       !$$$i$*~\n       !$$$$WWiWiWW$$$$~\n        $$$$$~~~~~$$$$W~\n        $$$$$!   !$$$$8     神话故事中几乎找不到和双子星座有关的传说。在埃及\n        $$$$$W   8$$$$8  它的名称为「孪子星」，是以这星座中最明亮的两颗星卡\n        $$$$$$  ~$$$$$$  斯达 (Castor)和波利克斯 (Pollux)命名，这两颗星另外还\n        $$$$$$   $$$$$8  有两组名称，分别为海克利斯 (Hecules)、阿波罗 (Apollo)\n        $$$$$$   $$$$$8  ，崔特勒玛 (Tritolemus)、艾逊 (Iasion)。埃及人观念中\n        $$$$$M   $$$$$8  的孪子座为幼童，而非一般常见的成人形象。\n        $$$$$!   !$$$$8\n        $$$$$xuuu:$$$$8\n      :u$$$$*######$$$$u:\n    x$$#$$$~       ~$$$#$W::\n  :$$~ x$#           *$: ~$W\n !$$ uW$\"             \"$iu $$\n ~#**#~~               ~~#**#",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/shuangzi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shuangzi\""
+        }
+      ],
+      "short": "第三宫双子座",
+      "source": "d/migong/12gong/shuangzi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/shinu",
+        "northup": "d/migong/12gong/sn2tc2"
+      },
+      "file": "d/migong/12gong/sn2tc1.c",
+      "id": "d/migong/12gong/sn2tc1",
+      "line": 7,
+      "long": "这是走向天称宫的路上，只见前面可以看到美丽的天称宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的室女宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/sn2tc1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/migong/12gong/tianchen",
+        "southdown": "d/migong/12gong/sn2tc1"
+      },
+      "file": "d/migong/12gong/sn2tc2.c",
+      "id": "d/migong/12gong/sn2tc2",
+      "line": 7,
+      "long": "这是走向天称宫的路上，只见前面可以看到美丽的天称宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的室女宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/sn2tc2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/shuangzi",
+        "westup": "d/migong/12gong/sz2jx2"
+      },
+      "file": "d/migong/12gong/sz2jx1.c",
+      "id": "d/migong/12gong/sz2jx1",
+      "line": 7,
+      "long": "这是走向巨蟹宫的路上，只见前面可以看到美丽的巨蟹宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的双子宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/sz2jx1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/sz2jx1",
+        "northup": "d/migong/12gong/juxie"
+      },
+      "file": "d/migong/12gong/sz2jx2.c",
+      "id": "d/migong/12gong/sz2jx2",
+      "line": 7,
+      "long": "这是走向巨蟹宫的路上，只见前面可以看到美丽的巨蟹宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的双子宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/sz2jx2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/migong/12gong/sz2sn2",
+        "southdown": "d/migong/12gong/shizi"
+      },
+      "file": "d/migong/12gong/sz2sn1.c",
+      "id": "d/migong/12gong/sz2sn1",
+      "line": 7,
+      "long": "这是走向室女宫的路上，只见前面可以看到美丽的室女宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的狮子宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/sz2sn1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/migong/12gong/shinu",
+        "westdown": "d/migong/12gong/sz2sn1"
+      },
+      "file": "d/migong/12gong/sz2sn2.c",
+      "id": "d/migong/12gong/sz2sn2",
+      "line": 7,
+      "long": "这是走向室女宫的路上，只见前面可以看到美丽的室女宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的狮子宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/sz2sn2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/tianchen",
+        "westup": "d/migong/12gong/tc2tx2"
+      },
+      "file": "d/migong/12gong/tc2tx1.c",
+      "id": "d/migong/12gong/tc2tx1",
+      "line": 7,
+      "long": "这是走向天蝎宫的路上，只见前面可以看到美丽的天蝎宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天称宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/tc2tx1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/migong/12gong/tc2tx1",
+        "northup": "d/migong/12gong/tianxie"
+      },
+      "file": "d/migong/12gong/tc2tx2.c",
+      "id": "d/migong/12gong/tc2tx2",
+      "line": 7,
+      "long": "这是走向天蝎宫的路上，只见前面可以看到美丽的天蝎宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天称宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/tc2tx2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/migong/12gong/tc2tx1",
+        "westdown": "d/migong/12gong/sn2tc2"
+      },
+      "file": "d/migong/12gong/tianchen.c",
+      "id": "d/migong/12gong/tianchen",
+      "line": 7,
+      "long": "              :X88$8W!:\n                  X8$$$R$$$H:\n                 X$$R~~ ~#$$M:\n  ~MWx!::::::::::M$$!     M$$X:::::::::::i8!\n   H$$$$$$$$$$$$$$$$      !$$$$$$$$$$$$$$$$\n  :H$##############M      ~##########M###R$!\n\n   MHxx:x::x::X::x::x::x::x::x::x::x:::x:i8!\n   !$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$\n   H$#M##################################R$!\n\n                是希腊神话里女祭司手中那个掌管善恶的天平飞\n                到天上而变成的。大约西元前二０００年此星座\n                和巴比伦宗教主宰生死的审判有关，天平是用来\n                衡量灵魂的善恶之用。",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/tianchen",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tianchen\""
+        }
+      ],
+      "short": "第七宫天秤座",
+      "source": "d/migong/12gong/tianchen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/migong/12gong/tx2rm1",
+        "southdown": "d/migong/12gong/tc2tx2"
+      },
+      "file": "d/migong/12gong/tianxie.c",
+      "id": "d/migong/12gong/tianxie",
+      "line": 7,
+      "long": "      iWWW:  :W$WW   :xW$Wx\n     W$$$$ :$$$$$$X u$$$$$$\n    W$$$$$W$#~$$$$$$$?~$$$$!       天后朱娜命天蝎从阴暗的地底爬出来，攻击欧立\n   X$?$$$$$?  M$$$$#   $$$$~ 安（ Orion,戴安娜所锺情的猎人，後化为猎户星\n  H$! $$$$!   8$$$$    $$$$! 座）。另外一次，天蝎施放毒气攻击正驾着太阳\n  ~~  $$$$    8$$$8    $$$$~ 神马车经过的菲顿，而使丘比特有机会发射雷电\n      $$$$~   8$$$8    $$$$! ，将奔跑中的太阳车击毁。\n      $$$$    M$$$8    $$$$!\n      $$$$    8$$$8    $$$$~\n      $$$$    M$$$8    $$$$!       Xi\n      $$$$    8$$$8    $$$$!      X$R\n      $$$$    R$$$8    $$$$~    xW$$!\n      $$$$    #$$$M    $$$$   W$$$$$\n                       $$$$     $$$8\n                       $$$$!  :$$  $\n                       ~#$$$oW$#",
+      "objects": [
+        {
+          "path": "d/migong/12gong/npc/tianxie",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tianxie\""
+        }
+      ],
+      "short": "第八宫天蝎座",
+      "source": "d/migong/12gong/tianxie.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/migong/12gong/toby2",
+        "west": "d/xiangyang/caodi3"
+      },
+      "file": "d/migong/12gong/toby1.c",
+      "id": "d/migong/12gong/toby1",
+      "line": 7,
+      "long": "这是一条通向，迷宫出口的山路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/toby1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/toby1",
+        "westup": "d/migong/12gong/baiyang"
+      },
+      "file": "d/migong/12gong/toby2.c",
+      "id": "d/migong/12gong/toby2",
+      "line": 7,
+      "long": "这是走向白羊宫的路上，只见前面可以看到美丽的白羊宫耸立在奥林\n匹亚峰上！",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/toby2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/migong/12gong/topalace2",
+        "south": "d/migong/12gong/shuangyu"
+      },
+      "file": "d/migong/12gong/topalace1.c",
+      "id": "d/migong/12gong/topalace1",
+      "line": 7,
+      "long": "你抬头看见雅典娜神庙在阳光发出金色的光芒，禁不住虔诚地向雅典\n娜女神祷告！再回头时发现十二宫已经隐没在云海之中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/topalace1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/migong/12gong/topalace1",
+        "up": "d/migong/12gong/topalace3"
+      },
+      "file": "d/migong/12gong/topalace2.c",
+      "id": "d/migong/12gong/topalace2",
+      "line": 7,
+      "long": "你抬头看见雅典娜神庙在阳光发出金色的光芒，禁不住虔诚地向雅典\n娜女神祷告！再回头时发现十二宫已经隐没在云海之中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/topalace2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/migong/12gong/topalace2",
+        "up": "d/migong/12gong/palace"
+      },
+      "file": "d/migong/12gong/topalace3.c",
+      "id": "d/migong/12gong/topalace3",
+      "line": 7,
+      "long": "你抬头看见雅典娜神庙在阳光发出金色的光芒，禁不住虔诚地向雅典\n娜女神祷告！再回头时发现十二宫已经隐没在云海之中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/topalace3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/migong/12gong/tx2rm2",
+        "westdown": "d/migong/12gong/tianxie"
+      },
+      "file": "d/migong/12gong/tx2rm1.c",
+      "id": "d/migong/12gong/tx2rm1",
+      "line": 7,
+      "long": "这是走向人马宫的路上，只见前面可以看到美丽的人马宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天蝎宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/tx2rm1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/migong/12gong/tx2rm1",
+        "westup": "d/migong/12gong/renma"
+      },
+      "file": "d/migong/12gong/tx2rm2.c",
+      "id": "d/migong/12gong/tx2rm2",
+      "line": 7,
+      "long": "这是走向人马宫的路上，只见前面可以看到美丽的人马宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天蝎宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/12gong/tx2rm2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/migong/d/xiangyang/caodi3",
+        "west": "d/migong/migong2"
+      },
+      "file": "d/migong/migong1.c",
+      "id": "d/migong/migong1",
+      "line": 7,
+      "long": "   这是一条崎岖的山路，四周都是茂密的灌木丛，时不时传来\n一声野兽的吼叫声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xiangyang/caodi3'，按 LPC 规则相对房间目录解析为 d/migong/d/xiangyang/caodi3；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "山路",
+      "source": "d/migong/migong1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/migong/migong1"
+      },
+      "file": "d/migong/migong2.c",
+      "id": "d/migong/migong2",
+      "line": 7,
+      "long": " 这是一个人迹罕至的山谷，远方隐约能看见陡峭的山崖，一眼\n望去四周都是茫茫的树海，右边有一条蜿蜒小径直入林海之中。",
+      "objects": [],
+      "short": "眠龙谷",
+      "source": "d/migong/migong2.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/migong/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 82,
+    "exits_dynamic": 0,
+    "exits_resolved": 82,
+    "exits_static": 82,
+    "exits_unresolved": 0,
+    "object_ref_entries": 13,
+    "rooms": 42,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 13,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

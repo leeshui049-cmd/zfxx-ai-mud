@@ -1,0 +1,1285 @@
+{
+  "base": "repository-root",
+  "entries": [
+    {
+      "category": "growth",
+      "costs": [
+        "cost = max_neili/3，且 ≤ qi/2、≥10（training.py:554-564）"
+      ],
+      "id": "growth.exercise",
+      "name": "打坐/练功（exercise/dazuo）",
+      "possible_failures": [
+        "你还是先学些呼吸吐呐的技巧！（training.py:581-585）",
+        "你现在的气太少了，无法产生内息运行全身经脉（training.py:620-623）",
+        "你现在精不够，无法控制内息的流动！（training.py:624-628）"
+      ],
+      "requirements": [
+        "基本 force ≥10、mapped 内功存在且 ≥10（training.py:581-597）",
+        "气 ≥ cost；精*100/max_jing ≥ 60（training.py:620-628）",
+        "场所无 no_dazuo、非 busy/战斗/拱猪（training.py:599-612）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/training.py:571",
+      "summary": "需基本内功 ≥10 且 enable 的内功 ≥10；默认消耗 max_neili/3（受气量一半与最低 10 限制）；气不足或精 <60% 不能练；内力上限受 force 等级约束。",
+      "syntax": "exercise|dazuo [气量]（中文别名：打坐/练功）",
+      "verification": "implemented"
+    },
+    {
+      "category": "growth",
+      "costs": [],
+      "id": "growth.exp-cap",
+      "name": "技能提升的经验门槛（can_improve_skill）",
+      "possible_failures": [
+        "也许是缺乏实战经验，你对…总是无法领会（learn.py:591-601）"
+      ],
+      "requirements": [
+        "martial/poison：lvl*lvl*lvl/10 <= combat_exp（skill_core.py:102-116）",
+        "knowledge/technic：恒可通过（skill_core.py:102-116）"
+      ],
+      "source": "zfxx_next/growth/growth_ref/skill_core.py:102",
+      "summary": "武术/毒术类技能要求 lvl³/10 ≤ combat_exp，否则学习、练习、研读都会“无法领会”；知识/技术类无此限制。",
+      "syntax": "（被动数值）",
+      "verification": "implemented"
+    },
+    {
+      "category": "growth",
+      "costs": [
+        "按次数校验并消耗潜能（learn.py:572-580）",
+        "精神消耗恒 0（learn.py:568-569）"
+      ],
+      "id": "growth.learn",
+      "name": "请教学习（learn/xue）",
+      "possible_failures": [
+        "你正忙着呢 / 你刚刚才学习过 / 临阵磨枪？来不及啦（learn.py:456-482）",
+        "你要向谁求教？ / 这项技能你恐怕必须找别人学了（learn.py:485-505）",
+        "你的潜能不够学习这么多次了（learn.py:572-580）"
+      ],
+      "requirements": [
+        "师父必须在当前房间且活着（learn.py:485-491）",
+        "该技能须在师父的教学习表中（learn.py:500-505）",
+        "学习次数 1–10000（learn.py:478-479）",
+        "潜能 − 已用学习点 ≥ 次数（learn.py:572-580）",
+        "技能等级须低于师父该技能等级；叛师次数每 1 次降低可学上限 2 级（learn.py:536-548）",
+        "正式弟子（master_name 与师父名一致）且技能 ≥200 级时师父不再教（learn.py:526-535）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/learn.py:870",
+      "summary": "向在场且活着的师父请教技能。内核已实现通用门槛（次数、潜能、师父技能、经验上限、正式弟子 200 级上限）；逐技能 valid_learn 与拜师/门派/辈分判定尚未迁移。",
+      "syntax": "learn|xue <师父> <技能> <次数>（中文别名：学/学习）",
+      "verification": "implemented"
+    },
+    {
+      "category": "growth",
+      "costs": [],
+      "id": "growth.potential-cap",
+      "name": "潜能上限（potential_limit）",
+      "possible_failures": [
+        "潜能已满时 improve_potential 返回 applied=0、capped=True（potential.py:50-65）"
+      ],
+      "requirements": [
+        "potential < learned_points + 1,000,000（potential.py:37-42）",
+        "宗师：potential < learned_points + 2,000,000（potential.py:37-42）"
+      ],
+      "source": "zfxx_next/growth/growth_ref/potential.py:37",
+      "summary": "潜能上限 = 已用学习点 learned_points + 1,000,000；宗师（ultra）为 +2,000,000。达到上限时增量被截断。",
+      "syntax": "（被动数值）",
+      "verification": "implemented"
+    },
+    {
+      "category": "growth",
+      "costs": [
+        "白家拳每趟耗精神 30，需精神 ≥30（training.py:142-148,193-195）"
+      ],
+      "id": "growth.practice",
+      "name": "练习（practice/lian）",
+      "possible_failures": [
+        "你只能练习用 enable 指定的特殊技能（training.py:334-340）",
+        "你的…火候不够，难以继续提升…（training.py:356-362）",
+        "你已经在战斗中了，学一点实战经验吧（training.py:305-310）"
+      ],
+      "requirements": [
+        "次数 1–9999（training.py:328-332）",
+        "特殊技能已学（≥1）且基础技能 > 特殊技能（training.py:343-362）",
+        "白家拳须空手；当前仅 bai-quan 可实现（training.py:151-173,373-377）",
+        "经验门槛：lvl³/10 <= combat_exp（training.py:380-384）",
+        "非 busy、非战斗、场所无 no_learn（training.py:292-314）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/training.py:281",
+      "summary": "只能练 enable 指定的特殊技能；基本技能须高于特殊技能；内核仅实现白家拳（bai-quan）的练习结算，其它技能返回结构化未实现。",
+      "syntax": "practice|lian <基础技能> <次数>（中文别名：练/练习）",
+      "verification": "implemented"
+    },
+    {
+      "category": "growth",
+      "costs": [
+        "每行精神 = max(1, jing_cost + difficulty - int)；需 jing > cost（consume.py:262-266,311-317）"
+      ],
+      "id": "growth.study",
+      "name": "研读/读书（study/du）",
+      "possible_failures": [
+        "你的实战经验不足，再怎么读也没用（consume.py:257-260）",
+        "上面所说的对你而言都太浅了 / 毫无收获（consume.py:281-294）",
+        "你现在太累了，结果一行也没有看下去（consume.py:332-334）"
+      ],
+      "requirements": [
+        "书有 skill 定义（consume.py:247-254）",
+        "combat_exp ≥ exp_required（consume.py:257-260）",
+        "needs 前置技能等级达标（consume.py:268-279）",
+        "level ≤ max_skill 且 level ≥ min_skill（consume.py:281-294）",
+        "can_improve_skill 经验门槛（consume.py:296-301）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/consume.py:240",
+      "summary": "从书物品学习：需实战经验 ≥ exp_required、前置技能、等级区间、经验门槛；每行扣精神，文盲不可读；龟灵阁等场所可翻倍。",
+      "syntax": "study|du <书> [次数]（中文别名：读/阅读/读书）",
+      "verification": "implemented"
+    },
+    {
+      "category": "growth",
+      "costs": [],
+      "id": "growth.teacher",
+      "name": "拜师、门派与辈分条件（原服）",
+      "possible_failures": [
+        "说道：您太客气了，这怎么敢当？（recognize_apprentice 拒绝，learn.c:129-130）",
+        "这项技能你恐怕必须找别人学了（learn.c:129-130）",
+        "这项技能你的程度已经不输你师父了（learn.c:145-152）"
+      ],
+      "requirements": [
+        "须为师父的正式弟子（is_apprentice_of），或同门派且辈分低于师父、辈分≥1、师父 can_learn_from（learn.c:112-127）",
+        "非正式弟子需师父 recognize_apprentice(me, skill) 返回真（learn.c:129-130）",
+        "师父对该技能设置 no_teach 会拒绝（learn.c:132-143）",
+        "师父该技能等级为 0 → 必须找别人学（learn.c:129-130）",
+        "师父须在当前房间（present）且不是睡眠/昏迷状态（learn.c:109-111）"
+      ],
+      "source": "ZFXX/zfxx/cmds/skill/learn.c:112",
+      "summary": "原服 learn 的师承判定：同门、辈分、正式弟子、recognize_apprentice、no_teach、师父技能等级。本内核只落“在场 + 活着 + 教学习表”，门派/辈分/拜师仪式未实现。",
+      "syntax": "learn|xue <师父> <技能> <次数>",
+      "verification": "static-source"
+    },
+    {
+      "category": "growth",
+      "costs": [
+        "消耗气"
+      ],
+      "id": "p0.exercise.amount",
+      "name": "打坐耗气参数",
+      "possible_failures": [
+        "代码在第50行拒绝小于10的值"
+      ],
+      "requirements": [
+        "帮助称耗气量多于10"
+      ],
+      "source": "ZFXX/zfxx/cmds/skill/exercise.c:213",
+      "summary": "帮助要求指定的耗气量多于10；代码检查小于10才拒绝，边界待运行核实。",
+      "syntax": "exercise [耗气量]",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "growth",
+      "costs": [],
+      "id": "p0.exercise.purpose",
+      "name": "打坐用途",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/skill/exercise.c:214",
+      "summary": "打坐运气并以普通内力形式储备能量。",
+      "syntax": "exercise [耗气量]",
+      "verification": "static-source"
+    },
+    {
+      "category": "growth",
+      "costs": [
+        "消耗精力；帮助称与双方悟性有关"
+      ],
+      "id": "p0.learn.syntax",
+      "name": "向他人请教技能",
+      "possible_failures": [],
+      "requirements": [
+        "被请教者的技能造诣比自己高"
+      ],
+      "source": "ZFXX/zfxx/cmds/skill/learn.c:293",
+      "summary": "通过向技能造诣更高者请教学习技能。",
+      "syntax": "learn|xue <某人> [about] <技能> <次数>",
+      "verification": "static-source"
+    },
+    {
+      "category": "growth",
+      "costs": [],
+      "id": "p0.learn.teacher-cap",
+      "name": "请教的技能上限",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/skill/learn.c:296",
+      "summary": "帮助称通过请教所得技能不会超过被请教者的技能。",
+      "syntax": "learn|xue <某人> [about] <技能> <次数>",
+      "verification": "static-source"
+    },
+    {
+      "category": "growth",
+      "costs": [],
+      "id": "p0.study.location",
+      "name": "读书场地限制",
+      "possible_failures": [
+        "代码位置 cmds/skill/study.c:77-81"
+      ],
+      "requirements": [
+        "帮助称不能在不能战斗的地方"
+      ],
+      "source": "ZFXX/zfxx/cmds/skill/study.c:212",
+      "summary": "帮助称不能在不能战斗的地方读书；原服代码检查 no_learn 或 no_study，二者关系需核实。",
+      "syntax": "study|du <物品名称> <次数>",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "growth",
+      "costs": [],
+      "id": "p0.study.syntax",
+      "name": "研读物品",
+      "possible_failures": [
+        "代码在缺少次数时返回输入次数的提示（cmds/skill/study.c:86-90）"
+      ],
+      "requirements": [
+        "帮助称不能是文盲"
+      ],
+      "source": "ZFXX/zfxx/cmds/skill/study.c:208",
+      "summary": "阅读秘笈或其他物品自学技巧。",
+      "syntax": "study|du <物品名称> [次数]；或 study|du <物品名称> with [次数]",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "skill",
+      "costs": [],
+      "id": "p0.practice.basic",
+      "name": "练习与基本技能",
+      "possible_failures": [
+        "原服代码还调用技能有效性及经验检查（cmds/skill/practice.c:100-108）"
+      ],
+      "requirements": [
+        "基本技能需要足够高"
+      ],
+      "source": "ZFXX/zfxx/cmds/skill/practice.c:155",
+      "summary": "帮助称练习上限与基本技能等级有关；代码还检查其他条件。",
+      "syntax": "practice|lian <技能种类> <次数>",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "skill",
+      "costs": [],
+      "id": "p0.practice.mapping",
+      "name": "练习已启用技能",
+      "possible_failures": [],
+      "requirements": [
+        "对应专业技能已 enable"
+      ],
+      "source": "ZFXX/zfxx/cmds/skill/practice.c:151",
+      "summary": "练习技能种类，帮助称须先 enable 对应专业技能。",
+      "syntax": "practice|lian <技能种类> <次数>",
+      "verification": "static-source"
+    },
+    {
+      "category": "skill",
+      "costs": [
+        "每趟精神 30（bai-quan.c:45-51）"
+      ],
+      "id": "skill.bai-quan",
+      "name": "白家拳（bai-quan）练习门槛",
+      "possible_failures": [
+        "练白家拳法必须空手（bai-quan.c:30-31）",
+        "你的基本拳脚火候不够…（practice.c:94-98）"
+      ],
+      "requirements": [
+        "无 weapon / secondary_weapon（bai-quan.c:28-33）",
+        "valid_enable = unarmed（bai-quan.c:35-38）",
+        "练习需 bai-quan ≥1 且 unarmed > bai-quan（practice.c:89-98）",
+        "师承/场所：须在教习所在房间当面请教；武馆教头可无条件传授（learn.c:112-127）",
+        "通用：潜能 ≥ 次数；lvl³/10 ≤ 实战经验；200 级上限（learn.c:53-152）"
+      ],
+      "source": "ZFXX/zfxx/kungfu/skill/bai-quan.c:28",
+      "summary": "白家拳须空手（无主手/副手武器）才能学习；练习时每趟扣精神 30，精神 <30 无法继续。内核已实现空手校验与练习消耗。",
+      "syntax": "practice|lian unarmed <次数>",
+      "verification": "implemented"
+    },
+    {
+      "category": "skill",
+      "costs": [],
+      "id": "skill.linji-zhuang",
+      "name": "临济十二庄（linji-zhuang）学习门槛",
+      "possible_failures": [
+        "你非女子，不能练习临济十二庄（linji-zhuang.c:34-35）",
+        "你的大乘涅磐功修为不够，无法领会更高深的临济十二庄（linji-zhuang.c:37-38）",
+        "你的基本内功火候还不够，无法领会临济十二庄（linji-zhuang.c:40-41）"
+      ],
+      "requirements": [
+        "gender 必须为女性（linji-zhuang.c:27-35）",
+        "mahayana > linji-zhuang 或 mahayana ≥200（linji-zhuang.c:37-38）",
+        "基本内功 force ≥40（linji-zhuang.c:40-41）",
+        "不能用 practice，只能 learn（linji-zhuang.c:46-49）",
+        "师承/场所：须在师父所在房间当面请教；门派、辈分、正式弟子判定见 learn.c:112-127（内核未实现）",
+        "通用：潜能 ≥ 次数；lvl³/10 ≤ 实战经验；200 级上限（learn.c:53-152）"
+      ],
+      "source": "ZFXX/zfxx/kungfu/skill/linji-zhuang.c:27",
+      "summary": "女性专属；大乘涅磐功须高于临济或 ≥200；基本内功 ≥40；且只能用 learn 提升，practice_skill 直接拒绝。",
+      "syntax": "learn|xue <师父> linji-zhuang <次数>",
+      "verification": "static-source"
+    },
+    {
+      "category": "skill",
+      "costs": [],
+      "id": "skill.qiankun-danuoyi",
+      "name": "乾坤大挪移（qiankun-danuoyi）修炼门槛",
+      "possible_failures": [
+        "第 N 层乾坤大挪移实在是深奥无比，全然无法理解（qiankun-danuoyi.c:64-71）",
+        "你的内力太差 / 内功火候不够 / 招架/轻功/内功火候有限（qiankun-danuoyi.c:73-89）"
+      ],
+      "requirements": [
+        "性别“无性”且已有 ≥50 级 → 拒绝（qiankun-danuoyi.c:54-58）",
+        "带 qiankun-except 状态 → 拒绝（qiankun-danuoyi.c:60-62）",
+        "后天 int ≥ 22 + layer，layer = min(level/50, 13)（qiankun-danuoyi.c:64-71）",
+        "最大内力 max_neili ≥ 2000（qiankun-danuoyi.c:73-75）",
+        "基本内功 force ≥ 300（qiankun-danuoyi.c:77-79）",
+        "parry、dodge、force 三项均 ≥ 当前 qiankun-danuoyi 等级（qiankun-danuoyi.c:81-89）",
+        "师承/场所：须在师父所在房间当面请教；门派、辈分、正式弟子判定见 learn.c:112-127（内核未实现）",
+        "通用：师父在场且可教；潜能 ≥ 次数；lvl³/10 ≤ 实战经验；200 级上限（learn.c:53-152）"
+      ],
+      "source": "ZFXX/zfxx/kungfu/skill/qiankun-danuoyi.c:54",
+      "summary": "原服逐层智力门槛 + 最大内力/基本内功/招架/轻功要求；另有“无性”与 qiankun-except 异常状态限制。本内核未实现该技能。",
+      "syntax": "learn|xue <师父> qiankun-danuoyi <次数>",
+      "verification": "static-source"
+    },
+    {
+      "category": "skill",
+      "costs": [
+        "按学习次数消耗潜能（learn.c:145-152）"
+      ],
+      "id": "skill.taiji-jian",
+      "name": "武当剑（taiji-jian）学习门槛",
+      "possible_failures": [
+        "你的内力不够 / 你的内功火候太浅 / 你的太极拳火候太浅（taiji-jian.c:310-324）",
+        "学习太极剑需以太极拳为基础 / 以太极神功为基础（taiji-jian.c:318-321）",
+        "你的基本剑法水平有限，无法领会更高深的太级剑法（taiji-jian.c:325-326）"
+      ],
+      "requirements": [
+        "最大内力 max_neili ≥ 1500（taiji-jian.c:308-312）",
+        "基本内功 force ≥ 200（taiji-jian.c:313-315）",
+        "太极拳 taiji-quan ≥ 100（taiji-jian.c:316-317）",
+        "taiji-jian ≤ taiji-quan + 30（taiji-jian.c:318-319）",
+        "taiji-jian ≤ taiji-shengong + 30（taiji-jian.c:320-321）",
+        "基本剑法 sword ≥ 100（taiji-jian.c:323-324）",
+        "sword ≥ taiji-jian（taiji-jian.c:325-326）",
+        "师承/场所：须在师父所在房间当面请教；门派、辈分、正式弟子判定见 learn.c:112-127（内核未实现）",
+        "通用：师父在场且可教；潜能 ≥ 次数；lvl³/10 ≤ 实战经验；正式弟子 200 级上限（learn.c:53-152、inherit/skill/skill.c:71-74）"
+      ],
+      "source": "ZFXX/zfxx/kungfu/skill/taiji-jian.c:308",
+      "summary": "原服 valid_learn 的 7 条门槛：最大内力、基本内功、太极拳、基本剑法、以及“剑法不得超出太极拳/太极神功 +30、基本剑法不得低于本技能”。本内核尚未逐技能实现 valid_learn，学习时按通用门槛放行。",
+      "syntax": "learn|xue <师父> taiji-jian <次数>",
+      "verification": "static-source"
+    },
+    {
+      "category": "skill",
+      "costs": [
+        "neili -300 / -200 / -50；自身 busy 4/3/2（xixueqingfu.c:49-69）"
+      ],
+      "id": "skill.xixueqingfu",
+      "name": "吸血青蝠（xixueqingfu）perform 门槛",
+      "possible_failures": [
+        "「吸血青蝠」只能对战斗中的对手使用（xixueqingfu.c:25-27）",
+        "等级不够 / 轻功基础未打好 / 没有激发寒冰绵掌（xixueqingfu.c:31-37）"
+      ],
+      "requirements": [
+        "必须处于战斗（xixueqingfu.c:20-27）",
+        "寒冰绵掌等级达标（xixueqingfu.c:28-33）",
+        "基本轻功达标且已激发寒冰绵掌（xixueqingfu.c:34-37）",
+        "内力足够支付 300/200/50（xixueqingfu.c:49,58,68）"
+      ],
+      "source": "ZFXX/zfxx/kungfu/skill/hanbing-mianzhang/xixueqingfu.c:11",
+      "summary": "寒冰绵掌的 perform：需战斗中、寒冰绵掌等级、基本轻功、已激发；按命中档造成伤害并使自己 busy 4/3/2，消耗内力 300/200/50。源码未发现回血结算，“吸血”不等于吸血机制。",
+      "syntax": "perform hanbing-mianzhang.xixue",
+      "verification": "static-source"
+    },
+    {
+      "category": "quest",
+      "costs": [],
+      "id": "p0.quest.current",
+      "name": "查看当前任务",
+      "possible_failures": [
+        "未领取任务时显示提示（cmds/usr/quest.c:75-76）"
+      ],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/usr/quest.c:118",
+      "summary": "不加参数的 quest 显示当前任务；没有任务时提示未领取。",
+      "syntax": "quest",
+      "verification": "static-source"
+    },
+    {
+      "category": "quest",
+      "costs": [],
+      "id": "p0.quest.source",
+      "name": "师门任务领取对象",
+      "possible_failures": [
+        "不满足状态时领取会失败（cmds/usr/quest.c:52-68）"
+      ],
+      "requirements": [
+        "目标在同一场景并可互动（cmds/usr/quest.c:52-68）"
+      ],
+      "source": "ZFXX/zfxx/cmds/usr/quest.c:117",
+      "summary": "帮助称可向门派掌门或世家长辈领取任务；具体调用及条件以原服代码为辅助核对。",
+      "syntax": "quest <人物>",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "quest",
+      "costs": [],
+      "id": "quest.cancel-timeout",
+      "name": "放弃与超时",
+      "possible_failures": [
+        "有人向你下任务了吗？（quests.py:1029-1030）",
+        "给你下任务的那个人现在不在这里吧？（quests.py:1033-1034）"
+      ],
+      "requirements": [
+        "有在途任务（quests.py:1028-1030）",
+        "取消时任务 NPC 必须在场（quests.py:1031-1034）",
+        "超时条件：now ≥ limit（quests.py:1115-1129）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/quests.py:5724",
+      "summary": "quest cancel 要求任务 NPC 在场；超时（limit 到点）自动清任务，宝镜物品一并收回。本内核不做原服的威望/经验惩罚。",
+      "syntax": "quest cancel",
+      "verification": "implemented"
+    },
+    {
+      "category": "quest",
+      "costs": [],
+      "id": "quest.mirror.accept",
+      "name": "宝镜任务接取（quest <owner>）",
+      "possible_failures": [
+        "…望着你呵呵的傻笑（quests.py:861-862）",
+        "你手上还有…没办完（quests.py:868-869）"
+      ],
+      "requirements": [
+        "NPC 是某件宝镜物品的 owner 且房间匹配（quests.py:853-862）",
+        "当前无其它任务（quests.py:863-869）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/quests.py:5551",
+      "summary": "本内核按父任务补状态机：向宝镜 owner 接取后直接把对应物品放进背包；task_time 按 1200 秒轮次稳定，任务存活 1200 秒；放弃/超时会收回物品。",
+      "syntax": "quest <owner>",
+      "verification": "implemented"
+    },
+    {
+      "category": "quest",
+      "costs": [],
+      "id": "quest.mirror.return",
+      "name": "宝镜交还与奖励",
+      "possible_failures": [
+        "…不肯要你的…（quests.py:974-983）"
+      ],
+      "requirements": [
+        "任务类型 mirror 且 npc_path/mirror_id 匹配（quests.py:976-983）",
+        "物品 path/name 与预期一致（quests.py:982-983）",
+        "task_time 与任务一致（quests.py:985-987）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/quests.py:5666",
+      "summary": "把物品 give 给 owner：核 owner/物品 id/path/name/task_time 后计数；经验 1000-1999、潜能按档、4 元宝票 + 30 白银；累计里程碑（100/200/…/500）发丹药。",
+      "syntax": "give <宝镜物品> to <owner>",
+      "verification": "implemented"
+    },
+    {
+      "category": "quest",
+      "costs": [
+        "世界任务奖励也触发 shimen_today+1（quests.py:468-473）"
+      ],
+      "id": "quest.reward",
+      "name": "任务奖励换算（percent ×15/6）",
+      "possible_failures": [],
+      "requirements": [
+        "percent 缺省/越界按 100（quests.py:370-381）",
+        "转世加成：percent*(140+10*zhuanshi)/100（quests.py:382-383）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/quests.py:1642",
+      "summary": "所有任务奖励先 percent*15/6（默认 100→250），再按 /25、/15、/50、/200 折算；另加贡献 +5、师门次数 +1（世界任务也消耗师门周次数）。",
+      "syntax": "（被动结算）",
+      "verification": "implemented"
+    },
+    {
+      "category": "quest",
+      "costs": [],
+      "id": "quest.supply.accept",
+      "name": "世界·供应任务接取（quest <接收NPC>）",
+      "possible_failures": [
+        "这里没有这个人，你怎么领任务？（quests.py:792-793）",
+        "你还是有空了再和…谈这些问题吧（quests.py:796-799）",
+        "你手上还有…托付的事没办完（quests.py:814-815）"
+      ],
+      "requirements": [
+        "NPC 在当前房间（quests.py:788-793）",
+        "自己非 fighting、busy=0（quests.py:794-799）",
+        "当前没有其它任务（quests.py:808-815）",
+        "该房间存在 supply 接收点（quests.py:817-819）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/quests.py:2883",
+      "summary": "接取 supply 任务：每房间一个接收点；物品从 6 种可玩池抽，数量 3+random(6)，实例存活 900 秒；需 NPC 在场、非战斗/忙碌、无其它在途任务。",
+      "syntax": "quest <NPC> / quest cancel（中文别名：任务）",
+      "verification": "implemented"
+    },
+    {
+      "category": "quest",
+      "costs": [
+        "每交付一件，任务计数 -1（quests.py:1079-1081）"
+      ],
+      "id": "quest.supply.give",
+      "name": "供应任务交付与奖励",
+      "possible_failures": [
+        "…不肯要你的…（quests.py:1051-1052）",
+        "必须脱下来才能给别人 / 必须解除装备才能给别人（quests.py:1056-1058）"
+      ],
+      "requirements": [
+        "物品未穿戴/未持械（quests.py:1054-1058）",
+        "NPC 是该任务接收点（quests.py:1064-1066）",
+        "任务在途且 NPC 匹配（quests.py:1068-1074）",
+        "物品中文名 == 任务需求名（quests.py:1075-1077）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/quests.py:5755",
+      "summary": "把同名物品逐件 give 给接收 NPC；已穿戴/持械先拒绝；每件按物品价值付钱；全部交齐后发奖励（exp/pot/score 基数经 percent 换算）。",
+      "syntax": "give <物品> to <NPC>",
+      "verification": "implemented"
+    },
+    {
+      "category": "combat",
+      "costs": [
+        "每拍消耗 1 点 busy（combat.py:1614-1624）"
+      ],
+      "id": "combat.busy",
+      "name": "忙碌（busy）与眩晕",
+      "possible_failures": [
+        "你正忙着呢（wield/wear/learn/practice 等命令）",
+        "忙乱中，剩余(N)秒（defeat.py:120-122）"
+      ],
+      "requirements": [
+        "busy>0 时动作被拒或只推进 busy（combat.py:1701-1710）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/combat.py:4085",
+      "summary": "busy 是行动延迟计数：上限 20、只增不减；每拍 -1 并提示“剩余(N)秒”；被打中会缩短 busy；死亡惩罚 start_busy(15)。",
+      "syntax": "（被动状态）",
+      "verification": "implemented"
+    },
+    {
+      "category": "combat",
+      "costs": [
+        "新手死亡惩罚：start_busy(15)（combat.py:1614 起）"
+      ],
+      "id": "combat.death",
+      "name": "死亡与新手保护",
+      "possible_failures": [],
+      "requirements": [
+        "qi<0 且 !living → die（combat.py:1614 起）",
+        "新手保护线 1,000,000（defeat.py:169-170）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/combat.py:3507",
+      "summary": "死亡两段式（昏迷→die）；combat_exp<1,000,000 免死亡惩罚但 start_busy(15)；死亡送鬼门关并记录 die_protect。",
+      "syntax": "（被动状态）",
+      "verification": "implemented"
+    },
+    {
+      "category": "combat",
+      "costs": [],
+      "id": "combat.die-protect",
+      "name": "死亡保护窗口（实际恒为 0 秒）",
+      "possible_failures": [],
+      "requirements": [
+        "until=last_dead+duration；active 需 until > now+7200（defeat.py:138-166）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/defeat.py:139",
+      "summary": "源码写 duration=7200 秒，但判定又加 time()+7200，导致保护窗口实际恒为 0；内核按原文实现并注明。",
+      "syntax": "（被动数值）",
+      "verification": "implemented"
+    },
+    {
+      "category": "combat",
+      "costs": [],
+      "id": "combat.round",
+      "name": "回合节拍与出手顺序",
+      "possible_failures": [
+        "心跳实际秒数需真服实测（COMBAT_SPEC.md:149-151）"
+      ],
+      "requirements": [
+        "1 拍 = 1.0 秒（combat.py:799-802，假设）",
+        "每拍玩家 1 次 + NPC 1 次出手（combat.py:1583-1640）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/combat.py:1584",
+      "summary": "内核按 1.0 秒/拍推进（源码心跳墙钟间隔不可见，属假设）；每拍玩家先手，玩家出手后 NPC 再出手；busy 时只减 busy 不出手。",
+      "syntax": "（被动节拍）",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "combat",
+      "costs": [],
+      "id": "combat.start",
+      "name": "发起战斗（kill）",
+      "possible_failures": [
+        "这里没有这个人 / 那并不是活物 / 这里不准战斗 / 没有多余力气战斗（kill.c:18-55）"
+      ],
+      "requirements": [
+        "目标在当前房间（combat.py:1062 起）",
+        "目标为活物且非自己/宠物/队友（kill.c:18-36）",
+        "房间 no_fight 拒绝（kill.c:47-48）",
+        "自身 qi ≥ max_qi*3/10（kill.c:53-55）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/combat.py:2251",
+      "summary": "kill 前置：目标在场且为活物、非自己/宠物/队友、房间非 no_fight、自身气 ≥30%；内核实现对应子集，PK 年龄/经验与师门归属等分支未建模。",
+      "syntax": "kill <目标>（中文别名：杀）",
+      "verification": "implemented"
+    },
+    {
+      "category": "combat",
+      "costs": [],
+      "id": "combat.unconcious",
+      "name": "昏迷与复活",
+      "possible_failures": [
+        "昏迷期间命令被静默丢弃（engine.py:287-296）"
+      ],
+      "requirements": [
+        "qi<0 且仍 living → unconscious（combat.py:1508 起）",
+        "复活延迟 random(100-con)+30 秒（defeat.py:107-115）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/combat.py:3398",
+      "summary": "qi<0 进入昏迷：living=False、qi=jing=0、挂 revive；复活延迟 random(100-con)+30 秒，昏迷期间输入被丢弃。",
+      "syntax": "（被动状态）",
+      "verification": "implemented"
+    },
+    {
+      "category": "combat",
+      "costs": [],
+      "id": "p0.combat.kill",
+      "name": "主动发起战斗",
+      "possible_failures": [
+        "可能受其他战斗限制影响"
+      ],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/kill.c:94",
+      "summary": "帮助区分 kill 与 fight，并称 kill 可单方面发起；实际前置限制需结合代码核实。",
+      "syntax": "kill <人物>",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "item.currency",
+      "name": "货币：银两与虚拟货币",
+      "possible_failures": [
+        "你的钱没那么多了 / 你的元宝不足 / 你的贡献不足（merchant.py:658-663、shop.py:594-609）"
+      ],
+      "requirements": [
+        "银两支付按面额从大到小（merchant.py:93-100,374-424）",
+        "虚拟货币字段：yuanbao/yuanbaos/daibi/gongxian/canzhang/datijifen（shop.py:131-240）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/merchant.py:94",
+      "summary": "银两是 4 种货币物品（银票 10 万 / 黄金 1 万 / 白银 100 / 铜钱 1，按面额找零支付）；元宝/元宝票/代币/贡献/残章/积分是角色数值字段，不占背包。",
+      "syntax": "（交易结算）",
+      "verification": "implemented"
+    },
+    {
+      "category": "item",
+      "costs": [
+        "消耗食物/饮料的剩余口数（consume.py:105-128,182-193）"
+      ],
+      "id": "item.eat-drink",
+      "name": "吃喝（eat/drink）",
+      "possible_failures": [
+        "你上一个动作还没有完成 / 你边打架边吃东西也不怕弄坏了胃 / 你已经吃太饱了（consume.py:73-98）"
+      ],
+      "requirements": [
+        "busy=0 且非战斗（consume.py:63-86）",
+        "未超过 food/water 上限（consume.py:97-98,174-175）",
+        "食物有 food_remaining（consume.py:81-82）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/consume.py:63",
+      "summary": "吃喝受 busy/战斗/饱食上限限制；食物按 food_supply 逐口恢复，植物类直接吃掉不加食物；酒类叠加 drunk。",
+      "syntax": "eat <食物>；drink <饮料>（中文别名：吃）",
+      "verification": "implemented"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "item.remove",
+      "name": "卸下装备（remove/unwield）",
+      "possible_failures": [
+        "你身上没有这样东西 / 你并没有装备这样东西（engine.py:2290-2305）"
+      ],
+      "requirements": [
+        "物品在背包（engine.py:2290-2298）",
+        "equipped 状态匹配（engine.py:2286-2300）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/handlers/items.py:422",
+      "summary": "remove 只能卸已穿戴护具；unwield 只能卸已持武器；未携带或未装备拒绝。",
+      "syntax": "remove <护具>；unwield <武器>（中文别名：脱/脱下）",
+      "verification": "implemented"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "item.use",
+      "name": "使用道具（use）",
+      "possible_failures": [
+        "你要使用什么东西？ / 你身上没有这样东西，附近也没有 / 你身上没有这样容具（engine.py:2243-2262）"
+      ],
+      "requirements": [
+        "道具在背包或房间（engine.py:2257-2262）",
+        "容器存在（engine.py:2247-2256）",
+        "only_do_effect 才触发效果（use.c:115-120）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/handlers/items.py:506",
+      "summary": "use 从身上或房间找物；可带 in <容器>；只有 only_do_effect 道具会触发效果；副本令牌由 FubenService 处理（地点/假图校验）。",
+      "syntax": "use <道具> [in <容器>]（中文别名：使用）",
+      "verification": "implemented"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "item.wear",
+      "name": "穿戴护具（wear）",
+      "possible_failures": [
+        "你要穿戴什么？ / 你身上没有这样东西 / 这是女人的衣衫，你一个大男人也想穿，羞也不羞？（engine.py:2051-2092）"
+      ],
+      "requirements": [
+        "busy=0（engine.py:2055-2058）",
+        "armor_type 与 armor_prop（engine.py:2085-2088）",
+        "female_only 男性拒绝（engine.py:2089-2092）",
+        "同类型已穿先 remove（engine.py:2094-2097）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/handlers/items.py:361",
+      "summary": "wear 需 armor_type + armor_prop；同槽位自动替换；女性专属衣物拒男性；busy、未携带、已穿、非护具均拒绝。",
+      "syntax": "wear <护具> / wear all（中文别名：穿/穿上）",
+      "verification": "implemented"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "item.wield",
+      "name": "装备武器（wield）",
+      "possible_failures": [
+        "你要装备什么武器？ / 你身上没有这样东西 / 你已经装备着了 / 你只能装备可当作武器的东西（engine.py:1949-1987）"
+      ],
+      "requirements": [
+        "busy=0（engine.py:1953-1956）",
+        "物品有 skill_type 与 weapon_prop（engine.py:1984-1987）",
+        "wield all 只装第一把（engine.py:1957-1967）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/handlers/items.py:275",
+      "summary": "wield 需物品可作武器（skill_type/weapon_prop）；已有主手会先卸下；busy、未携带、已装备、非武器均拒绝。",
+      "syntax": "wield <武器> / wield all（中文别名：装备）",
+      "verification": "implemented"
+    },
+    {
+      "category": "item",
+      "costs": [
+        "搜索消耗时间"
+      ],
+      "id": "p0.drink.all",
+      "name": "遍历包裹找容器",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/drink.c:197",
+      "summary": "all 会搜索身上所有指定包裹，帮助称需要一段时间。",
+      "syntax": "drink <容器> in all <包裹>",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.drink.bag",
+      "name": "从包裹取容器饮用",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/drink.c:193",
+      "summary": "指定 in 后从所指定包裹取容器饮用。",
+      "syntax": "drink <容器> in <包裹>",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.drink.careful",
+      "name": "饮用时周边搜索",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/drink.c:190",
+      "summary": "帮助称未设置 careful 且身上没有容器时，会在周围找指定容器。",
+      "syntax": "drink <容器>",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.drink.container",
+      "name": "从容器饮用",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/drink.c:188",
+      "summary": "饮用指定容器内液体，可指定包裹。",
+      "syntax": "drink <容器> [in [all] <包裹>]",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [
+        "搜索消耗时间"
+      ],
+      "id": "p0.eat.all",
+      "name": "遍历包裹找食物",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/eat.c:181",
+      "summary": "all 会搜索身上所有指定包裹，帮助称需要一些时间。",
+      "syntax": "eat <食物> in all <包裹>",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.eat.bag",
+      "name": "从包裹食用",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/eat.c:177",
+      "summary": "指定 in 后从指定包裹取食物食用。",
+      "syntax": "eat <食物> in <包裹>",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.eat.careful",
+      "name": "食用时周边搜索",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/eat.c:174",
+      "summary": "帮助称未设置 careful 且身上没有食物时，会在周围找指定食物。",
+      "syntax": "eat <食物>",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.eat.food",
+      "name": "食用物品",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/eat.c:172",
+      "summary": "食用食物或丹药，可指定包裹。",
+      "syntax": "eat <食物或丹药> [in [all] <包裹>]",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [
+        "搜索消耗时间"
+      ],
+      "id": "p0.use.all",
+      "name": "遍历包裹找道具",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/use.c:144",
+      "summary": "使用 all 搜索身上所有指定包裹；帮助称需要时间。",
+      "syntax": "use <道具> in all <包裹>",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.use.bag",
+      "name": "从包裹使用道具",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/use.c:140",
+      "summary": "使用 in 指定包裹；未带包裹且未设 careful 时帮助称会在附近寻找。",
+      "syntax": "use <道具> in <包裹>",
+      "verification": "static-source"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.use.careful",
+      "name": "道具周边搜索与 careful",
+      "possible_failures": [
+        "帮助用词与代码对象不一致（cmds/std/use.c:80-93）"
+      ],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/use.c:137",
+      "summary": "帮助的此处将道具误写成食物；代码按目标道具搜索并检查 careful，措辞待运行核实。",
+      "syntax": "use <道具>",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "item",
+      "costs": [],
+      "id": "p0.use.item",
+      "name": "使用道具",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/std/use.c:135",
+      "summary": "使用道具，可指定包裹。",
+      "syntax": "use <道具> [in [all] <包裹>]",
+      "verification": "static-source"
+    },
+    {
+      "category": "fuben",
+      "costs": [
+        "1800 秒超时或入口 out 全量销毁（fuben.py:464-486,724-742）"
+      ],
+      "id": "fuben.create",
+      "name": "副本实例创建与进入校验",
+      "possible_failures": [
+        "你好像受伤了，不适合副本（fuben.py:405-407）",
+        "创建失败，无此副本（fuben.py:399-400）"
+      ],
+      "requirements": [
+        "eff_qi=max_qi 且 eff_jing=max_jing（fuben.py:401-407）",
+        "该副本有房间模板（fuben.py:409-412）",
+        "进入者=归属人、人数≤team、队员在场（fuben.py:633-704）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/fuben.py:395",
+      "summary": "创建前校验气血/精神全满；实例房以 <sn>/<原房间> 注册；进入校验归属人、队伍人数、队员在场、经验差。",
+      "syntax": "fuben（进入已创建实例）",
+      "verification": "implemented"
+    },
+    {
+      "category": "fuben",
+      "costs": [],
+      "id": "fuben.defs",
+      "name": "副本与令牌静态配置",
+      "possible_failures": [],
+      "requirements": [
+        "副本 key/入口/超时在 data/fuben.json（fuben.py:56-60）",
+        "房间模板来自 content/data/fuben_rooms.json（38 房）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/fuben.py:56",
+      "summary": "3 个副本：黑风寨、卧龙堡、十三黄陵，各 1800 秒，team 3/3/1；静态登记 5 个令牌定义（多数 available_to_players=false，获取途径未全部迁移）。",
+      "syntax": "fuben",
+      "verification": "implemented"
+    },
+    {
+      "category": "fuben",
+      "costs": [],
+      "id": "fuben.exit",
+      "name": "副本退出与销毁",
+      "possible_failures": [
+        "超时提示“呆得太久了，不得不退了出来”（fuben.py:743-753）"
+      ],
+      "requirements": [
+        "入口房 out（fuben.py:724-742）",
+        "超时由 30 秒心跳检查（fuben.py:363-393）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/fuben.py:724",
+      "summary": "入口房 out 立即销毁整套实例并把场内玩家送回创建点；心跳 30 秒，1800 秒超时同样销毁。",
+      "syntax": "out（在副本入口房）",
+      "verification": "implemented"
+    },
+    {
+      "category": "fuben",
+      "costs": [
+        "每次进入 mun+1（SSH_ENTRY.md:95-109）"
+      ],
+      "id": "fuben.huangling",
+      "name": "十三黄陵主入口（ask_job，原服规则）",
+      "possible_failures": [
+        "今日次数已无（SSH_ENTRY.md:67）",
+        "不支持组队（SSH_ENTRY.md:65）",
+        "气血/精神未满（SSH_ENTRY.md:63-64）"
+      ],
+      "requirements": [
+        "参数必须是 1/2/3（SSH_ENTRY.md:47-52）",
+        "非 killer、eff_qi=max_qi、eff_jing=max_jing（SSH_ENTRY.md:62-64）",
+        "同房间不能有其他玩家（SSH_ENTRY.md:65）",
+        "每日次数 mun<=cs(2)，实际允许 3 次/日，午夜重置（SSH_ENTRY.md:105-117）",
+        "无任何令牌校验（SSH_ENTRY.md:69）"
+      ],
+      "source": "zfxx_next/kernel/evidence/fuben_tokens/SSH_ENTRY.md:109",
+      "summary": "原服房间动作 ask_job 1/2/3 直接进 fuben_huangling，不需要令牌；校验参数/杀人标记/气血精神/单人/每日次数。本内核尚未实现该入口，当前只有令牌开启的独立 sshl 实例。",
+      "syntax": "ask_job 1|2|3（在 d/beijing/huangling）",
+      "verification": "static-source"
+    },
+    {
+      "category": "fuben",
+      "costs": [
+        "创建成功后扣 1 个或整件销毁（fuben.py:576-595）"
+      ],
+      "id": "fuben.token-use",
+      "name": "副本令牌使用（use <令牌>）",
+      "possible_failures": [
+        "你拿着…发现原来是假的 / 你在这里仔细搜索了一阵，结果却毫无收获（fuben.py:542-551）",
+        "受伤/无此副本时不扣令牌（fuben.py:395-407,553-557）"
+      ],
+      "requirements": [
+        "物品 path 已登记为令牌（fuben.py:507-515）",
+        "令牌 where 与当前房间一致（fuben.py:541-551）",
+        "实例创建成功（fuben.py:553-560）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/fuben.py:531",
+      "summary": "令牌 where 为空视为假图；地点不符提示“毫无收获”；只有实例创建成功后才扣令牌（非叠加整件销毁，叠加扣 1）。",
+      "syntax": "use <令牌>",
+      "verification": "implemented"
+    },
+    {
+      "category": "fuben",
+      "costs": [],
+      "id": "p0.fuben.local",
+      "name": "查询本地副本",
+      "possible_failures": [
+        "无本地副本数据时命令直接返回（cmds/usr/fuben.c:30-31）"
+      ],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/usr/fuben.c:146",
+      "summary": "查看当前场景的玩家副本；代码在无场景或无本地副本数据时返回0。",
+      "syntax": "fuben",
+      "verification": "static-source"
+    },
+    {
+      "category": "shop",
+      "costs": [
+        "元宝道具扣 yuanbao；其余 player_pay 银两（merchant.py:641-665）"
+      ],
+      "id": "merchant.buy",
+      "name": "商人购买（list/buy）",
+      "possible_failures": [
+        "你身上的东西太多了 / 一次最多买一百件 / 穷光蛋，一边呆着去（merchant.py:579-663）"
+      ],
+      "requirements": [
+        "背包件数 <50（merchant.py:578-584）",
+        "数量 1-100（merchant.py:595-606）",
+        "不可叠加物品一次≤10（merchant.py:634-639）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/merchant.py:567",
+      "summary": "向房间商人 list/buy；一次最多 100 件，不可叠加一次≤10；元宝道具走元宝，其余走银两；背包非装备件 ≥50 先拒。",
+      "syntax": "list；buy <数量> <物品>",
+      "verification": "implemented"
+    },
+    {
+      "category": "shop",
+      "costs": [
+        "成交扣物品，按 value*50/100 付钱（merchant.py:774-800）"
+      ],
+      "id": "merchant.sell",
+      "name": "随身卖物（sell/sellob）",
+      "possible_failures": [
+        "你身上没有这种东西 / 这东西不能卖 / 一文不值（merchant.py:734-786）"
+      ],
+      "requirements": [
+        "物品在背包且拆分数量匹配（merchant.py:734-750）",
+        "非 money_id/no_sell/shaolin/mingjiao/food（merchant.py:752-772）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/merchant.py:721",
+      "summary": "收购价为价值的 50%；钱、no_sell、食物、少林/明教物品拒收；价值 <2 视为一文不值。",
+      "syntax": "sell <物品> [数量]（中文别名：卖/出售）",
+      "verification": "implemented"
+    },
+    {
+      "category": "shop",
+      "costs": [],
+      "id": "merchant.stock",
+      "name": "商人库存静态表",
+      "possible_failures": [
+        "库存缺物品定义时该商品不出现（merchant.py:224-263）"
+      ],
+      "requirements": [
+        "DEFAULT_STOCK 指向 content/data/merchant_stock.json（merchant.py:88-91）",
+        "加载时解析 goods→ItemDef（merchant.py:266-341）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/merchant.py:89",
+      "summary": "20 个商人、154 条商品（154 条物品定义已解析），由 merchant_stock.json 驱动。",
+      "syntax": "list",
+      "verification": "implemented"
+    },
+    {
+      "category": "shop",
+      "costs": [],
+      "id": "p0.shop.portable",
+      "name": "随身商城入口",
+      "possible_failures": [],
+      "requirements": [],
+      "source": "ZFXX/zfxx/cmds/usr/myshop.c:203",
+      "summary": "原服命令帮助将该命令描述为随身商城；帮助本身未列购买语法与价格。",
+      "syntax": "myshop",
+      "verification": "static-source"
+    },
+    {
+      "category": "shop",
+      "costs": [
+        "虚拟货币：字段*fix/100，最低 1；银两：base_value/value*数量（shop.py:582-613）"
+      ],
+      "id": "shop.buy",
+      "name": "商店购买/兑换",
+      "possible_failures": [
+        "没有这个道具 / 已下架商品 / 特殊节日商品，非开放时间无法购买 / 你的元宝不足 / 你的钱没那么多了（shop.py:540-613）"
+      ],
+      "requirements": [
+        "物品在本店目录（shop.py:537-550）",
+        "未 no_shop/jieri（shop.py:558-564）",
+        "数量 1-999；不可叠加≤10（shop.py:565-572）",
+        "max_buy 限量（shop.py:573-580）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/shop.py:539",
+      "summary": "按目录/ id /中文名找货；虚拟货币优先，未定价则用银两；限量、绑定、下架、节日关闭、数量 1-999、不可叠加一次≤10。",
+      "syntax": "myshop <数量> <物品>",
+      "verification": "implemented"
+    },
+    {
+      "category": "shop",
+      "costs": [],
+      "id": "shop.overview",
+      "name": "随身商店与六分店",
+      "possible_failures": [],
+      "requirements": [
+        "命令白名单 shangchang/myshop*（shop.py:100-101）",
+        "分店目录 clone/vip .. clone/vip5（shop.py:131-240）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/shop.py:80",
+      "summary": "shangchang 任意地点打开；六个分店：元宝/元宝票/师门贡献/武塔残章/答题积分/代币，商品 202 项（按目录计）。",
+      "syntax": "shangchang；myshop / myshop1..myshop5",
+      "verification": "implemented"
+    },
+    {
+      "category": "shop",
+      "costs": [],
+      "id": "shop.price",
+      "name": "商店价格与元旦折扣",
+      "possible_failures": [],
+      "requirements": [
+        "fix：1 月 1-3 日 80，其余 100（shop.py:382-387）",
+        "currency_price：raw*fix/100，max(1,value)（shop.py:389-395）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/shop.py:391",
+      "summary": "元旦 1/1-1/3 全场八折（fix=80）；虚拟货币价 = 字段值*fix/100，最低 1；未定价物品按银两价值。",
+      "syntax": "（价格结算）",
+      "verification": "implemented"
+    },
+    {
+      "category": "status",
+      "costs": [
+        "每拍消耗 1 点 busy（combat.py:1614-1624）"
+      ],
+      "id": "status.busy",
+      "name": "眩晕/忙碌（busy 状态）",
+      "possible_failures": [
+        "busy>0 时动作被拒或只推进 busy（combat.py:1163-1170）"
+      ],
+      "requirements": [
+        "busy = max(busy, n)，n 截断到 20（action.c:43-72；combat.py:1701-1710）",
+        "每拍 busy-- 并提示剩余秒数（action.c:77-99；defeat.py:120-122）",
+        "被打中 interrupt_me 缩短 busy（combatd.c:863,1024）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/combat.py:4085",
+      "summary": "busy 是行动延迟计数：上限 20、每拍 -1；被打中会缩短而非延长；中毒在 level≥force 时会追加 start_busy(1+random(2))。内核已实现 busy，未实现中毒追加的眩晕。",
+      "syntax": "（被动状态）",
+      "verification": "implemented"
+    },
+    {
+      "category": "status",
+      "costs": [],
+      "id": "status.drunk",
+      "name": "醉酒（drunk 条件）",
+      "possible_failures": [],
+      "requirements": [
+        "liquid.type=alcohol（consume.py:195-201）",
+        "drunk 累加 drunk_apply（consume.py:198-201）"
+      ],
+      "source": "zfxx_next/kernel/zfxx_kernel/consume.py:195",
+      "summary": "酒类饮料按 liquid.drunk_apply 叠加 drunk；内核只把数值记入 conditions，尚未参与命中/行动判定。",
+      "syntax": "（被动状态）",
+      "verification": "implemented"
+    },
+    {
+      "category": "status",
+      "costs": [
+        "触发不额外扣内力（qiankun-danuoyi.c:104-112）"
+      ],
+      "id": "status.life-drain",
+      "name": "吸血/回血（乾坤大挪移第七层；吸血青蝠无回血）",
+      "possible_failures": [
+        "未触发时不回血（qiankun-danuoyi.c:104-112）"
+      ],
+      "requirements": [
+        "qiankun-danuoyi_zj 标记存在且 random(10)<5（qiankun-danuoyi.c:104-112）",
+        "回血 = neili/2 到 qi 与 jing（qiankun-danuoyi.c:110-112）"
+      ],
+      "source": "ZFXX/zfxx/kungfu/skill/qiankun-danuoyi.c:109",
+      "summary": "乾坤大挪移第七层在受击时 50% 概率把当前内力的一半转为气血与精神；吸血青蝠只有伤害与自身 busy，源码未发现回血。内核两者均未实现。",
+      "syntax": "（被动触发）",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "status",
+      "costs": [
+        "每回合：qi -= level/2 + sqrt(remain)/2（poison.c:302-318）",
+        "每回合：jing 按分段公式计算；伤口各扣一半（poison.c:288-320,352-368）",
+        "约 remain/force 回合后清除；remain≤force 时立即消退（poison.c:397-417）"
+      ],
+      "id": "status.poison",
+      "name": "中毒（poison 条件）",
+      "possible_failures": [
+        "remain≤force 时毒素消退（poison.c:397-417）",
+        "毒发可能致死（poison.c:341-350）"
+      ],
+      "requirements": [
+        "命中时 daub/poison 存在且 remain>0（combatd.c:2328-2350）",
+        "受害者的 poison 技能/force 可免疫或减伤（combatd.c:2380-2425）",
+        "中毒条件 level/remain/id 合法（poison.c:322-335）"
+      ],
+      "source": "ZFXX/zfxx/inherit/condition/poison.c:322",
+      "summary": "淬毒命中后 apply_condition；毒有 level/id/name/remain。每回合扣 qi 与 jing（伤口为半额）；抗毒与内功逐回合削减 remain，remain≤force 时清除。内核尚未实现中毒。",
+      "syntax": "（被动状态）",
+      "verification": "needs-runtime"
+    },
+    {
+      "category": "status",
+      "costs": [
+        "自身 receive_damage qi 120（douzhuan-xingyi.c:57）"
+      ],
+      "id": "status.reflect",
+      "name": "反伤/挪移（斗转星移）",
+      "possible_failures": [
+        "判定失败则正常受伤（douzhuan-xingyi.c:62-115）"
+      ],
+      "requirements": [
+        "学习等级与激发条件（douzhuan-xingyi.c:62-90）",
+        "招架判定成功（douzhuan-xingyi.c:62-115）",
+        "反弹量 fan/4 或 do_respond 50% 伤害（douzhuan-xingyi.c:77,101-112）"
+      ],
+      "source": "ZFXX/zfxx/kungfu/skill/douzhuan-xingyi.c:62",
+      "summary": "斗转星移 valid_damage 在招架成功时把伤害反弹/转移：部分分支直接 receive_damage 给攻击者，部分用 do_respond 让攻击者自击；内核未实现。",
+      "syntax": "（被动触发）",
+      "verification": "needs-runtime"
+    }
+  ],
+  "generated_by": "zfxx_next/content/tools/extract_guide.py",
+  "inputs": [
+    "zfxx_next/kernel/zfxx_kernel/{growth,learn,training,consume,quests,combat,items,shop,merchant,fuben,defeat,engine}.py",
+    "zfxx_next/growth/growth_ref/{potential,skill_core}.py",
+    "zfxx_next/kernel/zfxx_kernel/data/{quest_supply,quest_mirror,fuben}.json",
+    "zfxx_next/content/data/{shop_items,merchant_stock,cn_aliases}.json",
+    "zfxx_next/kernel/evidence/fuben_tokens/SSH_ENTRY.md",
+    "ZFXX/zfxx/kungfu/skill/{taiji-jian,qiankun-danuoyi,linji-zhuang,bai-quan}.c",
+    "ZFXX/zfxx/kungfu/skill/hanbing-mianzhang/xixueqingfu.c",
+    "ZFXX/zfxx/inherit/condition/poison.c",
+    "ZFXX/zfxx/kungfu/skill/douzhuan-xingyi.c",
+    "ZFXX/zfxx/cmds/skill/learn.c",
+    "ZFXX/zfxx/cmds/skill/{exercise,practice,study}.c",
+    "ZFXX/zfxx/cmds/std/{drink,eat,use,kill}.c",
+    "ZFXX/zfxx/cmds/usr/{fuben,quest,myshop}.c"
+  ],
+  "schema": "zfxx.guide/1",
+  "stats": {
+    "by_category": {
+      "combat": 7,
+      "fuben": 6,
+      "growth": 13,
+      "item": 18,
+      "quest": 8,
+      "shop": 7,
+      "skill": 7,
+      "status": 5
+    },
+    "total": 71,
+    "unresolved": 0,
+    "verification": {
+      "implemented": 36,
+      "needs-runtime": 11,
+      "static-source": 24
+    }
+  },
+  "unresolved": []
+}

@@ -1,0 +1,25 @@
+{
+  "name": "ferry",
+  "description": "渡船：汉水南岸 yell boat → enter 出现（0s）→ 上船 → 15s 离岸（enter/out 消失）→ 35s 到北岸（out 出现）→ 55s 收板复位",
+  "default_timeout": 8.0,
+  "steps": [
+    {"note": "迁到汉水南岸（goto 为 admin 命令；未授权账号会回『什么？』）"},
+    {"send": "goto d/shaolin/hanshui1", "expect": "汉水南岸", "timeout": 10},
+    {"send": "look", "expect": "south:大驿道", "timeout": 6, "note": "基线：静态出口只有 south"},
+    {"reject": "enter:渡船", "timeout": 3, "note": "yell 之前不应有 enter 出口"},
+    {"send": "yell boat", "expect": "一叶扁舟缓缓地驶了过来", "timeout": 6, "note": "check_trigger 触发（hanshui1.c:52-82）"},
+    {"send": "look", "expect": "enter:渡船", "timeout": 6, "note": "enter 出口同步出现（check_trigger 内 set exits/enter）"},
+    {"send": "go enter", "expect": "渡船", "timeout": 6, "note": "上船"},
+    {"sleep": 1.0},
+    {"send": "look", "expect": "渡船", "timeout": 6, "note": "船内视图"},
+    {"sleep": 15.0, "note": "等待 on_board（yell+15s）"},
+    {"send": "look", "expect": "渡船", "timeout": 6, "reject": "out:", "note": "on_board 后踏脚板收起：out 不应存在"},
+    {"sleep": 21.0, "note": "等待 arrive（yell+35s）"},
+    {"expect": "到啦", "timeout": 8, "note": "arrive 的靠岸消息"},
+    {"send": "look", "expect": "out:汉水北岸", "timeout": 6, "note": "北岸出口出现"},
+    {"send": "go out", "expect": "汉水北岸", "timeout": 8, "note": "登北岸"},
+    {"send": "look", "expect": "north:南阳", "timeout": 6, "note": "北岸静态出口 north"},
+    {"sleep": 20.0, "note": "等待 close_passage（arrive+20s）复位渡船状态，保证下一次运行干净"},
+    {"note": "本场景约 60s/次；中途失败可能残留 yell_trigger，需要等 55s 或重启副本"}
+  ]
+}

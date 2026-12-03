@@ -1,0 +1,1660 @@
+{
+  "area": "d/fuben",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/fuben/canglong/room1"
+      },
+      "file": "d/fuben/canglong/enter.c",
+      "id": "d/fuben/canglong/enter",
+      "line": 7,
+      "long": "这是一处古城堡，四处冷冷清清，空气中充满血腥的味道，你越走越害怕……。",
+      "objects": [],
+      "short": "卧龙堡入口",
+      "source": "d/fuben/canglong/enter.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/canglong/room11",
+        "north": "d/fuben/canglong/room2",
+        "south": "d/fuben/canglong/enter",
+        "west": "d/fuben/canglong/room14"
+      },
+      "file": "d/fuben/canglong/room1.c",
+      "id": "d/fuben/canglong/room1",
+      "line": 7,
+      "long": "这里是堡内大院子，场中充满萧杀之气。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/hanfei",
+          "quantity": 2,
+          "raw": "\"/d/fuben/npc/hanfei\""
+        }
+      ],
+      "short": "院中",
+      "source": "d/fuben/canglong/room1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "down": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"down\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "east": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "north": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "south": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "up": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"up\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "west": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"room\"+(random(10)+1)"
+        }
+      },
+      "exits": {},
+      "file": "d/fuben/canglong/room10.c",
+      "id": "d/fuben/canglong/room10",
+      "line": 7,
+      "long": "这是一处古城堡，四处冷冷清清，空气中充满血腥的味道，你越走越害怕……。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 up 无法静态解析（函数调用/数组）：'\"up\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 down 无法静态解析（函数调用/数组）：'\"down\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"room\"+(random(10)+1)'"
+      ],
+      "objects": [],
+      "short": "卧龙堡",
+      "source": "d/fuben/canglong/room10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/canglong/room13",
+        "south": "d/fuben/canglong/room12",
+        "west": "d/fuben/canglong/room1"
+      },
+      "file": "d/fuben/canglong/room11.c",
+      "id": "d/fuben/canglong/room11",
+      "line": 7,
+      "long": "这里是山寨里的一处东厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 1,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "东厢房",
+      "source": "d/fuben/canglong/room11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/canglong/room11"
+      },
+      "file": "d/fuben/canglong/room12.c",
+      "id": "d/fuben/canglong/room12",
+      "line": 7,
+      "long": "这里是山寨里的一处东厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 1,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "东厢房",
+      "source": "d/fuben/canglong/room12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/canglong/room11"
+      },
+      "file": "d/fuben/canglong/room13.c",
+      "id": "d/fuben/canglong/room13",
+      "line": 7,
+      "long": "这里是山寨里的一处东厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 1,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "东厢房",
+      "source": "d/fuben/canglong/room13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/canglong/room1",
+        "north": "d/fuben/canglong/room16",
+        "south": "d/fuben/canglong/room15"
+      },
+      "file": "d/fuben/canglong/room14.c",
+      "id": "d/fuben/canglong/room14",
+      "line": 7,
+      "long": "这里是山寨里的一处西厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 1,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "西厢房",
+      "source": "d/fuben/canglong/room14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/canglong/room14"
+      },
+      "file": "d/fuben/canglong/room15.c",
+      "id": "d/fuben/canglong/room15",
+      "line": 7,
+      "long": "这里是山寨里的一处西厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 1,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "西厢房",
+      "source": "d/fuben/canglong/room15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/canglong/room14"
+      },
+      "file": "d/fuben/canglong/room16.c",
+      "id": "d/fuben/canglong/room16",
+      "line": 7,
+      "long": "这里是山寨里的一处西厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 1,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "西厢房",
+      "source": "d/fuben/canglong/room16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/canglong/room3",
+        "south": "d/fuben/canglong/room1"
+      },
+      "file": "d/fuben/canglong/room2.c",
+      "id": "d/fuben/canglong/room2",
+      "line": 7,
+      "long": "这里是一处大厅，厅中央牌匾上写着几个金光闪闪的大字“英雄厅”。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/hanfei",
+          "quantity": 2,
+          "raw": "\"/d/fuben/npc/hanfei\""
+        }
+      ],
+      "short": "英雄厅",
+      "source": "d/fuben/canglong/room2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/canglong/room2"
+      },
+      "file": "d/fuben/canglong/room3.c",
+      "id": "d/fuben/canglong/room3",
+      "item_desc": [
+        {
+          "label": "机关",
+          "text": "一个按钮机关，不知道有什么作用。\n\u001b009按钮:anniu jiguan\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是一处豪华的卧室，堡内头领居于此处。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/hanfei",
+          "quantity": 2,
+          "raw": "\"/d/fuben/npc/hanfei\""
+        },
+        {
+          "path": "d/fuben/npc/hanfeitou",
+          "quantity": 1,
+          "raw": "\"/d/fuben/npc/hanfeitou\""
+        }
+      ],
+      "short": "卧室",
+      "source": "d/fuben/canglong/room3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/fuben/canglong/room4.c",
+      "id": "d/fuben/canglong/room4",
+      "line": 7,
+      "long": "这里是黑风寨密室，外人很难发现。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/hanfei",
+          "quantity": 2,
+          "raw": "\"/d/fuben/npc/hanfei\""
+        },
+        {
+          "path": "d/fuben/npc/hanfeitou",
+          "quantity": 2,
+          "raw": "\"/d/fuben/npc/hanfeitou\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang1",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang1\""
+        }
+      ],
+      "short": "密室",
+      "source": "d/fuben/canglong/room4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "down": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"down\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "east": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "north": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "south": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "up": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"up\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "west": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"room\"+(random(10)+1)"
+        }
+      },
+      "exits": {},
+      "file": "d/fuben/canglong/room5.c",
+      "id": "d/fuben/canglong/room5",
+      "line": 7,
+      "long": "这是一处古城堡，四处冷冷清清，空气中充满血腥的味道，你越走越害怕……。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 up 无法静态解析（函数调用/数组）：'\"up\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 down 无法静态解析（函数调用/数组）：'\"down\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"room\"+(random(10)+1)'"
+      ],
+      "objects": [],
+      "short": "卧龙堡",
+      "source": "d/fuben/canglong/room5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "down": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"down\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "east": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "north": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "south": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "up": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"up\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "west": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"room\"+(random(10)+1)"
+        }
+      },
+      "exits": {},
+      "file": "d/fuben/canglong/room6.c",
+      "id": "d/fuben/canglong/room6",
+      "line": 7,
+      "long": "这是一处古城堡，四处冷冷清清，空气中充满血腥的味道，你越走越害怕……。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 up 无法静态解析（函数调用/数组）：'\"up\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 down 无法静态解析（函数调用/数组）：'\"down\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"room\"+(random(10)+1)'"
+      ],
+      "objects": [],
+      "short": "卧龙堡",
+      "source": "d/fuben/canglong/room6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "down": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"down\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "east": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "north": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "south": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "up": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"up\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "west": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"room\"+(random(10)+1)"
+        }
+      },
+      "exits": {},
+      "file": "d/fuben/canglong/room7.c",
+      "id": "d/fuben/canglong/room7",
+      "line": 7,
+      "long": "这是一处古城堡，四处冷冷清清，空气中充满血腥的味道，你越走越害怕……。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 up 无法静态解析（函数调用/数组）：'\"up\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 down 无法静态解析（函数调用/数组）：'\"down\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"room\"+(random(10)+1)'"
+      ],
+      "objects": [],
+      "short": "卧龙堡",
+      "source": "d/fuben/canglong/room7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "down": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"down\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "east": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "north": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "south": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "up": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"up\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "west": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"room\"+(random(10)+1)"
+        }
+      },
+      "exits": {},
+      "file": "d/fuben/canglong/room8.c",
+      "id": "d/fuben/canglong/room8",
+      "line": 7,
+      "long": "这是一处古城堡，四处冷冷清清，空气中充满血腥的味道，你越走越害怕……。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 up 无法静态解析（函数调用/数组）：'\"up\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 down 无法静态解析（函数调用/数组）：'\"down\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"room\"+(random(10)+1)'"
+      ],
+      "objects": [],
+      "short": "卧龙堡",
+      "source": "d/fuben/canglong/room8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "down": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"down\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "east": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "north": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "south": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "up": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"up\" : __DIR__\"room\"+(random(10)+1)"
+        },
+        "west": {
+          "base": "d/fuben/canglong/room",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"room\"+(random(10)+1)"
+        }
+      },
+      "exits": {},
+      "file": "d/fuben/canglong/room9.c",
+      "id": "d/fuben/canglong/room9",
+      "line": 7,
+      "long": "这是一处古城堡，四处冷冷清清，空气中充满血腥的味道，你越走越害怕……。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 up 无法静态解析（函数调用/数组）：'\"up\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 down 无法静态解析（函数调用/数组）：'\"down\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"room\"+(random(10)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"room\"+(random(10)+1)'"
+      ],
+      "objects": [],
+      "short": "卧龙堡",
+      "source": "d/fuben/canglong/room9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/heifeng/room1"
+      },
+      "file": "d/fuben/heifeng/enter.c",
+      "id": "d/fuben/heifeng/enter",
+      "line": 7,
+      "long": "这里是一处隐藏得极好山寨，你无意之间闯了进来。",
+      "objects": [],
+      "short": "黑风寨",
+      "source": "d/fuben/heifeng/enter.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/heifeng/room11",
+        "north": "d/fuben/heifeng/room2",
+        "south": "d/fuben/heifeng/enter",
+        "west": "d/fuben/heifeng/room14"
+      },
+      "file": "d/fuben/heifeng/room1.c",
+      "id": "d/fuben/heifeng/room1",
+      "line": 7,
+      "long": "这里是山寨大院。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        }
+      ],
+      "short": "大院",
+      "source": "d/fuben/heifeng/room1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/heifeng/room13",
+        "south": "d/fuben/heifeng/room12",
+        "west": "d/fuben/heifeng/room1"
+      },
+      "file": "d/fuben/heifeng/room11.c",
+      "id": "d/fuben/heifeng/room11",
+      "line": 7,
+      "long": "这里是山寨里的一处东厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "东厢房",
+      "source": "d/fuben/heifeng/room11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/heifeng/room11"
+      },
+      "file": "d/fuben/heifeng/room12.c",
+      "id": "d/fuben/heifeng/room12",
+      "line": 7,
+      "long": "这里是山寨里的一处东厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "东厢房",
+      "source": "d/fuben/heifeng/room12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/heifeng/room11"
+      },
+      "file": "d/fuben/heifeng/room13.c",
+      "id": "d/fuben/heifeng/room13",
+      "line": 7,
+      "long": "这里是山寨里的一处东厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "东厢房",
+      "source": "d/fuben/heifeng/room13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/heifeng/room1",
+        "north": "d/fuben/heifeng/room16",
+        "south": "d/fuben/heifeng/room15"
+      },
+      "file": "d/fuben/heifeng/room14.c",
+      "id": "d/fuben/heifeng/room14",
+      "line": 7,
+      "long": "这里是山寨里的一处西厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "西厢房",
+      "source": "d/fuben/heifeng/room14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/heifeng/room14"
+      },
+      "file": "d/fuben/heifeng/room15.c",
+      "id": "d/fuben/heifeng/room15",
+      "line": 7,
+      "long": "这里是山寨里的一处西厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "西厢房",
+      "source": "d/fuben/heifeng/room15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/heifeng/room14"
+      },
+      "file": "d/fuben/heifeng/room16.c",
+      "id": "d/fuben/heifeng/room16",
+      "line": 7,
+      "long": "这里是山寨里的一处西厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "西厢房",
+      "source": "d/fuben/heifeng/room16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/heifeng/room3",
+        "south": "d/fuben/heifeng/room1"
+      },
+      "file": "d/fuben/heifeng/room2.c",
+      "id": "d/fuben/heifeng/room2",
+      "line": 7,
+      "long": "这里是黑风寨客厅。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        }
+      ],
+      "short": "客厅",
+      "source": "d/fuben/heifeng/room2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/fuben/heifeng/room4",
+        "south": "d/fuben/heifeng/room2"
+      },
+      "file": "d/fuben/heifeng/room3.c",
+      "id": "d/fuben/heifeng/room3",
+      "item_desc": [
+        {
+          "label": "字画",
+          "text": "这是一幅土匪们收藏的字画，你好像看到画像背后有一个按钮。\n\u001b009按钮:anniu picture\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是黑风寨卧室，土匪头领便居于此处。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/npc/tufeitou",
+          "quantity": 3,
+          "raw": "\"/d/fuben/npc/tufeitou\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang\""
+        }
+      ],
+      "short": "卧室",
+      "source": "d/fuben/heifeng/room3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/fuben/heifeng/room3"
+      },
+      "file": "d/fuben/heifeng/room4.c",
+      "id": "d/fuben/heifeng/room4",
+      "line": 7,
+      "long": "这里是黑风寨密室，外人很难发现。",
+      "objects": [
+        {
+          "path": "d/fuben/npc/tufei",
+          "quantity": 5,
+          "raw": "\"/d/fuben/npc/tufei\""
+        },
+        {
+          "path": "d/fuben/npc/hanfei",
+          "quantity": 4,
+          "raw": "\"/d/fuben/npc/hanfei\""
+        },
+        {
+          "path": "d/fuben/obj/baoxiang1",
+          "quantity": 1,
+          "raw": "\"/d/fuben/obj/baoxiang1\""
+        }
+      ],
+      "short": "密室",
+      "source": "d/fuben/heifeng/room4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lunjians/enter",
+        "north": "d/lunjian/enter",
+        "south": "d/huashan/qianchi"
+      },
+      "file": "d/fuben/qianchipu/qianchipu.c",
+      "id": "d/fuben/qianchipu/qianchipu",
+      "line": 7,
+      "long": "千尺瀑内蕴含奇异之力，使人修炼速度加快，每上升一尺修炼速度便快一分，只是越往上面难度越大。",
+      "objects": [],
+      "short": "千尺瀑",
+      "source": "d/fuben/qianchipu/qianchipu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/qianchipu/qianchipu"
+      },
+      "file": "d/fuben/qianchipu/qianchipu2.c",
+      "id": "d/fuben/qianchipu/qianchipu2",
+      "line": 7,
+      "long": "千尺瀑内蕴含奇异之力，使人修炼速度加快，每上升一尺修炼速度便快一分，只是越往上面难度越大。",
+      "objects": [],
+      "short": "逆流而上",
+      "source": "d/fuben/qianchipu/qianchipu2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/city/shilianzhidi"
+      },
+      "file": "d/fuben/shenshou/ruko.c",
+      "id": "d/fuben/shenshou/ruko",
+      "line": 11,
+      "long": "这里是去往五神兽的巢穴！。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIY', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "神兽试炼",
+      "source": "d/fuben/shenshou/ruko.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/shenshou/ruko"
+      },
+      "file": "d/fuben/shenshou/shilian.c",
+      "id": "d/fuben/shenshou/shilian",
+      "line": 7,
+      "long": "\t这里是神兽试炼之地。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "试炼之地",
+      "source": "d/fuben/shenshou/shilian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/sshl/h2"
+      },
+      "file": "d/fuben/sshl/enter.c",
+      "id": "d/fuben/sshl/enter",
+      "line": 7,
+      "long": "这里就是十三黄陵副本了。",
+      "objects": [],
+      "short": "副本入口",
+      "source": "d/fuben/sshl/enter.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/sshl/h9",
+        "south": "d/fuben/sshl/h11"
+      },
+      "file": "d/fuben/sshl/h10.c",
+      "id": "d/fuben/sshl/h10",
+      "line": 8,
+      "long": "这里就是本副本大boss击杀可以获得丰富奖励！",
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/h",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/h\""
+        }
+      ],
+      "short": "魂帝主殿",
+      "source": "d/fuben/sshl/h10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/sshl/h12",
+        "north": "d/fuben/sshl/h10",
+        "west": "d/fuben/sshl/h5"
+      },
+      "file": "d/fuben/sshl/h11.c",
+      "id": "d/fuben/sshl/h11",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h11.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/sshl/h14",
+        "south": "d/fuben/sshl/h13",
+        "west": "d/fuben/sshl/h11"
+      },
+      "file": "d/fuben/sshl/h12.c",
+      "id": "d/fuben/sshl/h12",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h12.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/sshl/h12"
+      },
+      "file": "d/fuben/sshl/h13.c",
+      "id": "d/fuben/sshl/h13",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/l",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/l\""
+        }
+      ],
+      "short": "石室",
+      "source": "d/fuben/sshl/h13.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/sshl/h12"
+      },
+      "file": "d/fuben/sshl/h14.c",
+      "id": "d/fuben/sshl/h14",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/l",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/l\""
+        }
+      ],
+      "short": "石室",
+      "source": "d/fuben/sshl/h14.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/fuben/sshl/h9"
+      },
+      "file": "d/fuben/sshl/h15.c",
+      "id": "d/fuben/sshl/h15",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h15.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/sshl/h5",
+        "north": "d/fuben/sshl/h3",
+        "west": "d/fuben/sshl/enter"
+      },
+      "file": "d/fuben/sshl/h2.c",
+      "id": "d/fuben/sshl/h2",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/sshl/h2",
+        "west": "d/fuben/sshl/h4"
+      },
+      "file": "d/fuben/sshl/h3.c",
+      "id": "d/fuben/sshl/h3",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/sshl/h3"
+      },
+      "file": "d/fuben/sshl/h4.c",
+      "id": "d/fuben/sshl/h4",
+      "line": 8,
+      "long": "这里阴森森，冰凉凉的！",
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/l",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/l\""
+        }
+      ],
+      "short": "石室",
+      "source": "d/fuben/sshl/h4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/sshl/h11",
+        "north": "d/fuben/sshl/h7",
+        "south": "d/fuben/sshl/h6",
+        "west": "d/fuben/sshl/h2"
+      },
+      "file": "d/fuben/sshl/h5.c",
+      "id": "d/fuben/sshl/h5",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/sshl/h5"
+      },
+      "file": "d/fuben/sshl/h6.c",
+      "id": "d/fuben/sshl/h6",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/l",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/l\""
+        }
+      ],
+      "short": "石室",
+      "source": "d/fuben/sshl/h6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/sshl/h8",
+        "south": "d/fuben/sshl/h5"
+      },
+      "file": "d/fuben/sshl/h7.c",
+      "id": "d/fuben/sshl/h7",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/sshl/h9",
+        "south": "d/fuben/sshl/h7"
+      },
+      "file": "d/fuben/sshl/h8.c",
+      "id": "d/fuben/sshl/h8",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/sshl/h15",
+        "south": "d/fuben/sshl/h10",
+        "west": "d/fuben/sshl/h8"
+      },
+      "file": "d/fuben/sshl/h9.c",
+      "id": "d/fuben/sshl/h9",
+      "line": 8,
+      "long": "这里阴森森的！",
+      "objects": [
+        {
+          "path": "d/fuben/sshl/npc/e",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/e\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/fuben/sshl/h9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/fuben/tiaozhan/enter.c",
+      "id": "d/fuben/tiaozhan/enter",
+      "line": 8,
+      "long": "这是独臂雪人的领地雪山之巅，四周弥漫着邪恶的气息，一股股恶臭传来。",
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "fuben/npc/xueren",
+          "quantity": 1,
+          "raw": "\"/fuben/npc/xueren\""
+        }
+      ],
+      "short": "雪山之巅",
+      "source": "d/fuben/tiaozhan/enter.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/fuben/tiaozhan/enter1.c",
+      "id": "d/fuben/tiaozhan/enter1",
+      "line": 8,
+      "long": "这是九头妖蛇的领地九头魔河，四周弥漫着邪恶的气息，一股股恶臭传来。",
+      "notes": [
+        "short 原文含宏 ['HIB', 'NOR']，已保留宏后的字面量",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "fuben/npc/jiutoushe",
+          "quantity": 1,
+          "raw": "\"/fuben/npc/jiutoushe\""
+        }
+      ],
+      "short": "九头魔河",
+      "source": "d/fuben/tiaozhan/enter1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/fuben/tiaozhan/enter2.c",
+      "id": "d/fuben/tiaozhan/enter2",
+      "line": 8,
+      "long": "一种巨形怪物。据说自宇宙初造，浑沌初开之时，此物便已生活在江洋大海之中，极有灵性。九爪孽龙长逾两丈，顶背有长列巨刺，坚逾钢铁，犀得无比；全身生有黑色鳞甲，大如蒲扇；刀枪不入；腹下呈灰白状；蹄爪之间常排泄奇腥粘液，山野小虫，触之即死；口吐白烟，腥咸热辣，毒烈无比。但它亦有三处致命的弱点，即左右眼和舌根。若同时击伤此三处，可致之于死地。九爪孽龙盘踞长江口外花鸟山，时常悠游于东海之中，商旅闻之丧胆。或有人上花鸟山欲除之，往反为所害。四海神龙付出了惨重代价，方得到双剑乾坤燕公来之助而除之。",
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "fuben/npc/jiuzhualong",
+          "quantity": 1,
+          "raw": "\"/fuben/npc/jiuzhualong\""
+        }
+      ],
+      "short": "汪洋大海",
+      "source": "d/fuben/tiaozhan/enter2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/fuben/tiaozhan/enter3.c",
+      "id": "d/fuben/tiaozhan/enter3",
+      "line": 8,
+      "long": "一只尺许大小的神龟。它通体火红，因万年长寿而具灵性，脖颈伸出时可达两尺之长，齿能咬金嚼铁，飞身扑人时难以提防，又可喷出红色毒雾，吸入者不治。火龟腹内有火丹一枚，人服用后可以医治百病、起死回生，亦可令人返老还童或平息走火入魔等。万年火龟极为难得，每年仅从隐藏的洞穴中连续出走七次，而且都在夜间。铁剑书生史天浩与师兄守在峨眉山中十五年之久，才掌握了火龟的活动规律，用熏醋将之制服并捕获。华山派、雪山派、天龙帮等均闻讯赶到，争夺这人间宝物，不料被突如其来的赵海萍以高绝武功抢走，将火丹给赵小蝶服下，使这位武功本已冠绝天下的少女的大般若玄功更加精进。",
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "fuben/npc/wanniangui",
+          "quantity": 1,
+          "raw": "\"/fuben/npc/wanniangui\""
+        }
+      ],
+      "short": "大海之中",
+      "source": "d/fuben/tiaozhan/enter3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/fuben/tiaozhan/enter4.c",
+      "id": "d/fuben/tiaozhan/enter4",
+      "line": 8,
+      "long": "栖息于黄山沼泽之中的种怪兽。它形如巨晰，口中能喷出毒泥毒沙，被射中的人会即刻晕倒，它又可利用口中强大吸力，把人吸入沼泽之内。",
+      "notes": [
+        "short 原文含宏 ['HIM', 'NOR']，已保留宏后的字面量",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "fuben/npc/sheyinglong",
+          "quantity": 1,
+          "raw": "\"/fuben/npc/sheyinglong\""
+        }
+      ],
+      "short": "沼泽之地",
+      "source": "d/fuben/tiaozhan/enter4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/fuben/tiaozhan/enter5.c",
+      "id": "d/fuben/tiaozhan/enter5",
+      "line": 8,
+      "long": "这里一片虚无。",
+      "notes": [
+        "short 原文含宏 ['HIM', 'NOR']，已保留宏后的字面量",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "fuben/npc/xinmo",
+          "quantity": 1,
+          "raw": "\"/fuben/npc/xinmo\""
+        }
+      ],
+      "short": "虚空幻境",
+      "source": "d/fuben/tiaozhan/enter5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/wolong/room0"
+      },
+      "file": "d/fuben/wolong/enter.c",
+      "id": "d/fuben/wolong/enter",
+      "line": 7,
+      "long": "这是一条大道，前方就是卧龙堡了。",
+      "objects": [],
+      "short": "卧龙道",
+      "source": "d/fuben/wolong/enter.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/wolong/room1",
+        "south": "d/fuben/wolong/enter"
+      },
+      "file": "d/fuben/wolong/room0.c",
+      "id": "d/fuben/wolong/room0",
+      "line": 7,
+      "long": "这里就是卧龙堡的大门，据说里面聚集着许多高手，堡主周啸天当年闯荡江湖，结了许多的恩仇，最后归隐在此处。大门边上守卫着几个精神抖擞的庄丁。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/zhuangding",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/zhuangding\""
+        }
+      ],
+      "short": "大门",
+      "source": "d/fuben/wolong/room0.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/wolong/room11",
+        "north": "d/fuben/wolong/room2",
+        "south": "d/fuben/wolong/room0",
+        "west": "d/fuben/wolong/room12"
+      },
+      "file": "d/fuben/wolong/room1.c",
+      "id": "d/fuben/wolong/room1",
+      "line": 7,
+      "long": "这里是卧龙堡大院，守卫着几个护院。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/huyuan",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/huyuan\""
+        }
+      ],
+      "short": "大院",
+      "source": "d/fuben/wolong/room1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/fuben/wolong/room1"
+      },
+      "file": "d/fuben/wolong/room11.c",
+      "id": "d/fuben/wolong/room11",
+      "line": 7,
+      "long": "这里是卧龙堡里的一处厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/jiaotou",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotou\""
+        }
+      ],
+      "short": "东厢房",
+      "source": "d/fuben/wolong/room11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/wolong/room1"
+      },
+      "file": "d/fuben/wolong/room12.c",
+      "id": "d/fuben/wolong/room12",
+      "line": 7,
+      "long": "这里是卧龙堡的一处厢房。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/jiaotou",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotou\""
+        }
+      ],
+      "short": "西厢房",
+      "source": "d/fuben/wolong/room12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/fuben/wolong/room2"
+      },
+      "file": "d/fuben/wolong/room13.c",
+      "id": "d/fuben/wolong/room13",
+      "line": 7,
+      "long": "这里是卧龙堡的东练武场。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/jiaotou",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotou\""
+        }
+      ],
+      "short": "东练武场",
+      "source": "d/fuben/wolong/room13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/wolong/room2"
+      },
+      "file": "d/fuben/wolong/room14.c",
+      "id": "d/fuben/wolong/room14",
+      "line": 7,
+      "long": "这里是卧龙堡的西练武场。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/jiaotou",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotou\""
+        }
+      ],
+      "short": "西练武场",
+      "source": "d/fuben/wolong/room14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/fuben/wolong/room3"
+      },
+      "file": "d/fuben/wolong/room15.c",
+      "id": "d/fuben/wolong/room15",
+      "line": 7,
+      "long": "这里是卧龙堡的一处偏房。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/jiaotou",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotou\""
+        }
+      ],
+      "short": "偏房",
+      "source": "d/fuben/wolong/room15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/wolong/room3"
+      },
+      "file": "d/fuben/wolong/room16.c",
+      "id": "d/fuben/wolong/room16",
+      "line": 7,
+      "long": "这里是卧龙堡的一处偏房。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/jiaotou",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotou\""
+        }
+      ],
+      "short": "偏房",
+      "source": "d/fuben/wolong/room16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben/wolong/room13",
+        "north": "d/fuben/wolong/room3",
+        "south": "d/fuben/wolong/room1",
+        "west": "d/fuben/wolong/room14"
+      },
+      "file": "d/fuben/wolong/room2.c",
+      "id": "d/fuben/wolong/room2",
+      "line": 7,
+      "long": "这里是卧龙堡的练武场，中央站立着几个威风凛凛的大汉。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/zjiaotou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zjiaotou\""
+        },
+        {
+          "path": "d/fuben/wolong/npc/huyuan",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/huyuan\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/fuben/wolong/room2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/wolong/room4",
+        "south": "d/fuben/wolong/room2"
+      },
+      "file": "d/fuben/wolong/room3.c",
+      "id": "d/fuben/wolong/room3",
+      "line": 7,
+      "long": "这里是卧龙堡的大厅。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/zongguan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zongguan\""
+        },
+        {
+          "path": "d/fuben/wolong/npc/huyuan",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/huyuan\""
+        }
+      ],
+      "short": "大厅",
+      "source": "d/fuben/wolong/room3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/wolong/room3"
+      },
+      "file": "d/fuben/wolong/room4.c",
+      "id": "d/fuben/wolong/room4",
+      "line": 7,
+      "long": "这里是卧龙堡的后院，是堡主周啸天所在的地方。",
+      "objects": [
+        {
+          "path": "d/fuben/wolong/npc/baozhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baozhu\""
+        },
+        {
+          "path": "d/fuben/wolong/npc/jiaotou",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotou\""
+        }
+      ],
+      "short": "后院",
+      "source": "d/fuben/wolong/room4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/beidajie"
+      },
+      "file": "d/fuben/xixia/jiaochang.c",
+      "id": "d/fuben/xixia/jiaochang",
+      "line": 11,
+      "long": "这里是西夏皇宫外的大校场，是西夏武士的训练之地。",
+      "objects": [],
+      "short": "西夏校场",
+      "source": "d/fuben/xixia/jiaochang.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben/xixia/jiaochang"
+      },
+      "file": "d/fuben/xixia/jiaochang2.c",
+      "id": "d/fuben/xixia/jiaochang2",
+      "line": 7,
+      "long": "这里是西夏校场中的一个大大的平台。",
+      "objects": [],
+      "short": "校场擂台",
+      "source": "d/fuben/xixia/jiaochang2.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/fuben/**/*.c",
+  "stats": {
+    "dynamic_exits": 36,
+    "exit_entries": 132,
+    "exits_dynamic": 36,
+    "exits_resolved": 132,
+    "exits_static": 96,
+    "exits_unresolved": 0,
+    "object_ref_entries": 73,
+    "rooms": 67,
+    "rooms_with_dynamic_exits": 6,
+    "rooms_with_objects": 51,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 7
+  },
+  "strict_exits": false
+}

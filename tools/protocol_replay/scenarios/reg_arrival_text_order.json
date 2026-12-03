@@ -1,0 +1,38 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_arrival_text_order",
+  "description": "文案顺序：原服到达文案排在房间视图之后——move.c:164-167 先 look_room（002/004/003），go.c:283-298 的「你来到了 X 。」在 move_object 之后。",
+  "gap_id": "order/arrival-text-before-room",
+  "gap_kind": "text_order",
+  "oracle_steps": [
+    12,
+    14,
+    31
+  ],
+  "oracle_categories": [
+    "乱序",
+    "文案差异"
+  ],
+  "account": {
+    "id_prefix": "reg_order",
+    "password": "pass123",
+    "email": "reg_order@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "move_north",
+      "send": "north",
+      "timeout": 2.0
+    },
+    {
+      "name": "move_south",
+      "send": "south",
+      "timeout": 2.0
+    }
+  ]
+}

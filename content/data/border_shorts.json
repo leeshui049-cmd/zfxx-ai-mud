@@ -1,0 +1,117 @@
+{
+  "schema": "zfxx-border-shorts/1",
+  "area": "d/city",
+  "source_root": "mudlib",
+  "generator": "content/tools/extract_city.py",
+  "note": "look 出口行需要目标房间短名；本文件只静态解析，不读运行时，不猜。",
+  "stats": {
+    "outside_targets": 20,
+    "resolved": 15,
+    "missing": 5,
+    "missing_with_root_candidate": 0,
+    "missing_confirmed": 5,
+    "unresolved_short": 0,
+    "covered": 20
+  },
+  "shorts": {
+    "cmds/bz/zhong": "帮派之巅",
+    "d/changan/road1": "关洛道",
+    "d/fuben/shenshou/ruko": "神兽试炼",
+    "d/gaibang/sheyuan": "蛇园",
+    "d/gaibang/shoushe": "兽舍",
+    "d/gaibang/undertre": "树洞下",
+    "d/guiyun/shulin1": "树林",
+    "d/huanghe/caodi1": "草地",
+    "d/shaolin/yidao": "大驿道",
+    "d/taishan/yidao": "大驿道",
+    "d/wizard/guest_room": "巫师会客室",
+    "d/wudang/wdroad1": "青石大道",
+    "d/xuantian/work": "谷物加工厂",
+    "d/xueshan/mishi": "密室",
+    "fuben/jlj/ljc": "垃圾场"
+  },
+  "missing": [
+    {
+      "target": "d/city/road1",
+      "raw": "\"east\" : __DIR__\"road1\"",
+      "referenced_by": [
+        {
+          "room": "d/city/damo",
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"road1\"",
+          "path_kind": "dir",
+          "literal": ""
+        }
+      ],
+      "file": "d/city/road1.c",
+      "root_path_candidate": "",
+      "status": "confirmed-missing"
+    },
+    {
+      "target": "d/city/road10",
+      "raw": "\"west\" : __DIR__\"road10\"",
+      "referenced_by": [
+        {
+          "room": "d/city/quanzhou",
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"road10\"",
+          "path_kind": "dir",
+          "literal": ""
+        }
+      ],
+      "file": "d/city/road10.c",
+      "root_path_candidate": "",
+      "status": "confirmed-missing"
+    },
+    {
+      "target": "d/city/road2",
+      "raw": "\"east\" : __DIR__\"road2\"",
+      "referenced_by": [
+        {
+          "room": "d/city/tianshan",
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"road2\"",
+          "path_kind": "dir",
+          "literal": ""
+        }
+      ],
+      "file": "d/city/road2.c",
+      "root_path_candidate": "",
+      "status": "confirmed-missing"
+    },
+    {
+      "target": "d/city/road7",
+      "raw": "\"west\" : __DIR__\"road7\"",
+      "referenced_by": [
+        {
+          "room": "d/city/shenlong",
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"road7\"",
+          "path_kind": "dir",
+          "literal": ""
+        }
+      ],
+      "file": "d/city/road7.c",
+      "root_path_candidate": "",
+      "status": "confirmed-missing"
+    },
+    {
+      "target": "d/city/wuguan/damen",
+      "raw": "\"north\"     : __DIR__\"wuguan/damen\"",
+      "referenced_by": [
+        {
+          "room": "d/city/wuguan",
+          "direction": "north",
+          "raw": "\"north\"     : __DIR__\"wuguan/damen\"",
+          "path_kind": "dir",
+          "literal": ""
+        }
+      ],
+      "file": "d/city/wuguan/damen.c",
+      "root_path_candidate": "",
+      "status": "confirmed-missing"
+    }
+  ],
+  "unresolved_short": [],
+  "unresolved": []
+}

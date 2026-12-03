@@ -1,0 +1,616 @@
+{
+  "area": "d/quanzhou",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/fuzhou/puxian",
+        "south": "d/quanzhou/zhongxin"
+      },
+      "file": "d/quanzhou/beimen.c",
+      "id": "d/quanzhou/beimen",
+      "line": 6,
+      "long": "这里是南方第一港泉州的北门。出此门向北可抵中原。",
+      "objects": [],
+      "short": "泉州北门",
+      "source": "d/quanzhou/beimen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/quanzhou/qzroad4"
+      },
+      "file": "d/quanzhou/chating.c",
+      "id": "d/quanzhou/chating",
+      "line": 8,
+      "long": "这是一家路边的小茶亭，赶山路的人常在此处歇歇脚。亭子里\n有几张桌子和几支条凳。周围是一片树林。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/xiang",
+          "quantity": 1,
+          "raw": "\"/d/heimuya/npc/xiang\""
+        }
+      ],
+      "short": "茶亭",
+      "source": "d/quanzhou/chating.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/quanzhou/riyuetang",
+        "north": "d/quanzhou/jilong",
+        "south": "d/quanzhou/dagou"
+      },
+      "file": "d/quanzhou/chiqian.c",
+      "id": "d/quanzhou/chiqian",
+      "item_desc": [
+        {
+          "label": "zhou",
+          "text": "一条兵舟，往返澎湖的交通兵船。\n"
+        }
+      ],
+      "line": 9,
+      "long": "此地为台湾府驻所。台湾开化未久，国姓爷东征，收\n复此城，围困红毛鬼达两年之久，终致金瓯无缺。\n    城外海港，有舟(zhou)船来往澎湖。",
+      "objects": [
+        {
+          "path": "d/quanzhou/npc/hongmao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hongmao\""
+        }
+      ],
+      "short": "赤嵌城",
+      "source": "d/quanzhou/chiqian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhou/chiqian"
+      },
+      "file": "d/quanzhou/dagou.c",
+      "id": "d/quanzhou/dagou",
+      "line": 8,
+      "long": "打狗港位于台湾南部，港域口小腹大，外有岛链环抱，\n内具曲折峡湾，诚全台第一良港。",
+      "objects": [
+        {
+          "path": "d/quanzhou/npc/wokou",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/wokou\""
+        }
+      ],
+      "short": "打狗港",
+      "source": "d/quanzhou/dagou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/quanzhou/dahai.c",
+      "id": "d/quanzhou/dahai",
+      "line": 6,
+      "long": "你正处在茫茫大海之中。你极目远望，只见海天一线，周围连个黑点都没有。\n耳边只有海浪的拍打声。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "大海",
+      "source": "d/quanzhou/dahai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/quanzhou/zhongxin"
+      },
+      "file": "d/quanzhou/haigang.c",
+      "id": "d/quanzhou/haigang",
+      "item_desc": [
+        {
+          "label": "船",
+          "text": "一条大海船。出远海没这样的船可不行。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是出海的必经之地，泉州号称东方第一大港，是\n海上丝绸之路的起点，舟船(chuan) 十分方便。",
+      "objects": [
+        {
+          "path": "d/quanzhou/npc/boy",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/boy\""
+        },
+        {
+          "path": "d/quanzhou/npc/girl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girl\""
+        },
+        {
+          "path": "d/quanzhou/npc/chuanfu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chuanfu\""
+        }
+      ],
+      "short": "海港",
+      "source": "d/quanzhou/haigang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/nanhu",
+        "south": "d/quanzhou/jxnanmen",
+        "west": "d/quanzhou/qzroad2"
+      },
+      "file": "d/quanzhou/jiaxing.c",
+      "id": "d/quanzhou/jiaxing",
+      "line": 6,
+      "long": "这里是江南名城嘉兴。城东是风景如画的南湖。城北早先有座醉仙楼，\n当年全真七子之一的丘处机和江南七怪就在那里盟约寻找忠良之后。不知\n道什么原因店主把它迁到扬州了。",
+      "objects": [],
+      "short": "嘉兴城",
+      "source": "d/quanzhou/jiaxing.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/quanzhou/nanhu"
+      },
+      "file": "d/quanzhou/jiaxinggang.c",
+      "id": "d/quanzhou/jiaxinggang",
+      "line": 8,
+      "long": "这里是嘉兴海港，港内白帆点点，码头上停着好多渔船，可是\n一提起桃花岛却个个摇头。",
+      "objects": [
+        {
+          "path": "d/taohua/npc/chuanfu",
+          "quantity": 1,
+          "raw": "\"/d/taohua/npc/chuanfu\""
+        }
+      ],
+      "short": "嘉兴海港",
+      "source": "d/quanzhou/jiaxinggang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhou/chiqian"
+      },
+      "file": "d/quanzhou/jilong.c",
+      "id": "d/quanzhou/jilong",
+      "line": 8,
+      "long": "鸡笼为台湾北部良港。群山环抱的港口腹地广大，人\n烟稠密，有“台湾诸葛亮”之称的陈永华先生在此垦田养\n桑，修养生息，遗爱甚长。",
+      "objects": [
+        {
+          "path": "d/quanzhou/npc/wokou",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/wokou\""
+        }
+      ],
+      "short": "鸡笼港",
+      "source": "d/quanzhou/jilong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/tieqiang",
+        "north": "d/quanzhou/jiaxing",
+        "south": "d/quanzhou/qzroad4",
+        "southeast": "d/hangzhou/road1",
+        "southwest": "d/quanzhou/majiu2"
+      },
+      "file": "d/quanzhou/jxnanmen.c",
+      "id": "d/quanzhou/jxnanmen",
+      "line": 6,
+      "long": "这里是嘉兴的南门。周围长着茂密的竹林。东面是座庙宇。\n向南可入福建。向东南就是号称天堂的杭州城了。",
+      "objects": [],
+      "short": "嘉兴南门",
+      "source": "d/quanzhou/jxnanmen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/quanzhou/zhongxin"
+      },
+      "file": "d/quanzhou/majiu1.c",
+      "id": "d/quanzhou/majiu1",
+      "line": 6,
+      "long": "这是泉州城的马厩，常年供应新鲜草料。泉州商业发达，因此这里生\n意兴隆，马夫们好生照看马匹，将它们喂饱饮足，再洗刷得干乾净净，一\n直伺候到客人上路。马厩雨檐下的烂木柱上钉着一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/quanzhou/majiu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/quanzhou/jxnanmen"
+      },
+      "file": "d/quanzhou/majiu2.c",
+      "id": "d/quanzhou/majiu2",
+      "line": 6,
+      "long": "这是嘉兴城的马厩，常年供应新鲜草料。马厩雨檐下的烂木柱上钉着\n一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/quanzhou/majiu2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/jiaxinggang",
+        "south": "d/quanzhou/tieqiang",
+        "southeast": "d/quanzhou/nanhu1",
+        "west": "d/quanzhou/jiaxing"
+      },
+      "file": "d/quanzhou/nanhu.c",
+      "id": "d/quanzhou/nanhu",
+      "line": 8,
+      "long": "这里是嘉兴南湖。节近中秋，荷叶渐残，莲肉饱实。一阵轻柔婉\n转的歌声，飘在烟水蒙蒙的湖面上。湖边一个道姑在一排柳树下悄立\n已久。",
+      "objects": [
+        {
+          "path": "kungfu/class/gumu/limochou",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gumu\") + \"/limochou\""
+        }
+      ],
+      "short": "嘉兴南湖",
+      "source": "d/quanzhou/nanhu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/quanzhou/nanhu",
+        "south": "d/quanzhou/yanyu"
+      },
+      "file": "d/quanzhou/nanhu1.c",
+      "id": "d/quanzhou/nanhu1",
+      "line": 10,
+      "long": "这里是烟波浩淼的南湖。湖上几只画舫在游荡，船上的游客和青\n楼女子在嘻笑。湖水很深，没有船是渡不过去的。但不知是谁在湖底\n钉了一些木桩。桩顶潜在水面之下一两寸的地方。即使是不懂轻功的\n人走上去也像是水上漂的样子。",
+      "objects": [],
+      "short": "嘉兴南湖",
+      "source": "d/quanzhou/nanhu1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhou/zhongxin"
+      },
+      "file": "d/quanzhou/nanmen.c",
+      "id": "d/quanzhou/nanmen",
+      "line": 6,
+      "long": "这里是南方第一港泉州的南门。南门外是一片荒野。",
+      "objects": [],
+      "short": "泉州南门",
+      "source": "d/quanzhou/nanmen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/quanzhou/penghu.c",
+      "id": "d/quanzhou/penghu",
+      "item_desc": [
+        {
+          "label": "chuan",
+          "text": "一条大海船。出远海没这样的船可不行。\n"
+        },
+        {
+          "label": "zhou",
+          "text": "一条水军战舟，前往台湾，还得靠它。\n"
+        }
+      ],
+      "line": 9,
+      "long": "澎湖为台湾属岛，海峡中砥，台岛屏障。马公港内多\n为本地渔民，早晚劳作，与世无争。\n    港内有舟(zhou)船(chuan) 往返大陆台岛，冲波激浪\n中，自有渔家滋味。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/quanzhou/npc/liu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liu\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 4,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "澎湖岛",
+      "source": "d/quanzhou/penghu.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "gb": "d/city/gbxiaowu",
+        "kd": "d/city/kedian",
+        "qz": "d/quanzhou/zhongxin",
+        "sl": "d/shaolin/guangchang1",
+        "wn": "d/wudang/sanqingdian",
+        "xx": "d/xingxiu/xxh2"
+      },
+      "file": "d/quanzhou/pig/gong.c",
+      "id": "d/quanzhou/pig/gong",
+      "line": 8,
+      "long": "这是一座豪华的王宫，殿内金壁辉煌，金砖漫地，到处是金子做的\n猪食盆，里面放满了猪王爱吃的猪食——小白菜、木瓜、豆子、小青草、\n胡萝卜、ｅｔｃ．。",
+      "objects": [
+        {
+          "path": "d/quanzhou/pig/obj/cleansword",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/cleansword\""
+        },
+        {
+          "path": "d/quanzhou/pig/obj/marz",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/marz\""
+        },
+        {
+          "path": "d/quanzhou/pig/obj/rover",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/rover\""
+        },
+        {
+          "path": "d/quanzhou/pig/obj/xiang",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/xiang\""
+        }
+      ],
+      "short": "拱猪王宫",
+      "source": "d/quanzhou/pig/gong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/taishan/yidao1",
+        "south": "d/quanzhou/qzroad2"
+      },
+      "file": "d/quanzhou/qzroad1.c",
+      "id": "d/quanzhou/qzroad1",
+      "line": 8,
+      "long": "你走在一条山路上。时值春日，路旁的山坡上开满了金黄色的油菜花。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/quanzhou/qzroad1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/jiaxing",
+        "north": "d/quanzhou/qzroad1",
+        "south": "d/quanzhou/qzroad3",
+        "west": "d/suzhou/dongmen"
+      },
+      "file": "d/quanzhou/qzroad2.c",
+      "id": "d/quanzhou/qzroad2",
+      "line": 8,
+      "long": "你走在一条山路上。时值春日，路旁的山坡上开满了金黄色的油菜花。\n东面是江南名城嘉兴。西边就是天下名城苏州府了。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/quanzhou/qzroad2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/qzroad4",
+        "north": "d/quanzhou/qzroad2"
+      },
+      "file": "d/quanzhou/qzroad3.c",
+      "id": "d/quanzhou/qzroad3",
+      "line": 8,
+      "long": "你走在一条山路上。时值春日，路旁的山坡上开满了金黄色的油菜花。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/quanzhou/qzroad3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/chating",
+        "north": "d/quanzhou/jxnanmen",
+        "southup": "d/fuzhou/fzroad1",
+        "west": "d/quanzhou/qzroad3"
+      },
+      "file": "d/quanzhou/qzroad4.c",
+      "id": "d/quanzhou/qzroad4",
+      "line": 6,
+      "long": "你走在一条山路上。时值春日，路旁的山坡上开满了金黄色的油菜花。\n北面是江南名城嘉兴。向南则进入福建武夷山区。东面有一个供路人休息的\n小茶亭。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/quanzhou/qzroad4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/quanzhou/chiqian"
+      },
+      "file": "d/quanzhou/riyuetang.c",
+      "id": "d/quanzhou/riyuetang",
+      "line": 8,
+      "long": "翠峰环抱，湖水澄碧的日月潭，潭北形如日轮，潭南\n弯曲如月，为台湾避暑胜地。",
+      "objects": [],
+      "short": "日月潭",
+      "source": "d/quanzhou/riyuetang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhou/nanhu",
+        "west": "d/quanzhou/jxnanmen"
+      },
+      "file": "d/quanzhou/tieqiang.c",
+      "id": "d/quanzhou/tieqiang",
+      "item_desc": [
+        {
+          "label": "【案桌】",
+          "text": "一个破旧的案桌，下边好像有个隐藏的土洞。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "这铁枪庙祀奉的是五代时名将铁枪王彦章。庙旁有座高塔，塔顶\n群鸦世代为巢，当地乡民传说铁枪庙的乌鸦是神兵神将，向来不敢侵\n犯，以致生养繁殖，越来越多。庙内案桌下有个小洞。",
+      "objects": [
+        {
+          "path": "d/quanzhou/npc/wuya",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/wuya\""
+        }
+      ],
+      "short": "铁枪庙",
+      "source": "d/quanzhou/tieqiang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/ximen",
+        "west": "d/foshan/road14"
+      },
+      "file": "d/quanzhou/westbridge.c",
+      "id": "d/quanzhou/westbridge",
+      "line": 7,
+      "long": "这是泉州西面的一座吊桥，从傍着晋江而建的城楼大门上以两\n个滑轮维系。日出放下吊，日落绞起。过了桥向西南走可达岭南广\n东。",
+      "objects": [],
+      "short": "西门吊桥",
+      "source": "d/quanzhou/westbridge.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/zhongxin",
+        "north": "d/quanzhou/laozhai",
+        "west": "d/quanzhou/zahuopu"
+      },
+      "file": "d/quanzhou/xijie.c",
+      "id": "d/quanzhou/xijie",
+      "line": 8,
+      "long": "这里是泉州的西大街，北面有一所破败的宅子。西面有一家杂货铺，\n专卖女人家用的东西，男人不可以进去。",
+      "objects": [],
+      "short": "西街",
+      "source": "d/quanzhou/xijie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/zhongxin",
+        "west": "d/quanzhou/westbridge"
+      },
+      "file": "d/quanzhou/ximen.c",
+      "id": "d/quanzhou/ximen",
+      "line": 8,
+      "long": "这里是南方第一港泉州的西门。西门外是一座吊桥。",
+      "objects": [],
+      "short": "泉州西门",
+      "source": "d/quanzhou/ximen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhou/nanhu1",
+        "up": "d/quanzhou/yanyu2"
+      },
+      "file": "d/quanzhou/yanyu.c",
+      "id": "d/quanzhou/yanyu",
+      "line": 8,
+      "long": "烟雨楼建在南湖中心的一个小岛上。南湖终年不断的水气把它\n笼罩得迷迷蒙蒙的。楼内是家饭店。\n店内正在装修楼梯。请勿上楼。",
+      "objects": [
+        {
+          "path": "d/quanzhou/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "烟雨楼",
+      "source": "d/quanzhou/yanyu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/quanzhou/yanyu"
+      },
+      "file": "d/quanzhou/yanyu2.c",
+      "id": "d/quanzhou/yanyu2",
+      "item_desc": [
+        {
+          "label": "ziji",
+          "text": "江南七怪叫板邱处机处。\n"
+        },
+        {
+          "label": "bian",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_bian :)"
+        }
+      ],
+      "line": 10,
+      "long": "烟雨楼在南湖畔，四望临风，醺醺醉人。柳岸翻曳，禽噪起伏。\n湖面轻烟薄雾，几尾小舟荡漾其间。半湖水里都浮着碧油油的菱叶，\n越女轻歌，娇痴无那。\n    你放眼观赏，直欲跳入她的怀中。\n\n    楼中立了一幅长匾(bian)，绞丝镶边，楠木为里，年代虽久，\n桐油粉漆，犹自清新如昨。柱子上隐隐有些字迹（ziji）。",
+      "objects": [],
+      "short": "烟雨楼二楼",
+      "source": "d/quanzhou/yanyu2.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/haigang",
+        "north": "d/quanzhou/beimen",
+        "south": "d/quanzhou/nanmen",
+        "southeast": "d/quanzhou/majiu1",
+        "west": "d/quanzhou/ximen"
+      },
+      "file": "d/quanzhou/zhongxin.c",
+      "id": "d/quanzhou/zhongxin",
+      "line": 8,
+      "long": "泉州是一个安静的港城。虽然这里是城中心，人们也只是脚步轻轻地\n过往，并不喧哗。东面是一个港口，从那里可以出海。西面有一条小巷。",
+      "objects": [],
+      "short": "城中心",
+      "source": "d/quanzhou/zhongxin.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/quanzhou/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 63,
+    "exits_dynamic": 0,
+    "exits_resolved": 63,
+    "exits_static": 63,
+    "exits_unresolved": 0,
+    "object_ref_entries": 25,
+    "rooms": 29,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 13,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 2
+  },
+  "strict_exits": false
+}

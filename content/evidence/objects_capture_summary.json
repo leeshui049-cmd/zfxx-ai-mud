@@ -1,0 +1,35 @@
+{
+  "telnet_port": 16001,
+  "ws_port": 16004,
+  "account_placeholder": "probeuser01║probe123║127.0.0.1║probe@invalid",
+  "path_to_objects_room": [
+    "east",
+    "east",
+    "east",
+    "south",
+    "south"
+  ],
+  "objects_room_id": "d/city/jiaowai2",
+  "objects_room_short": "树林",
+  "note": "telnet CRLF / ws LF 是通道差异；换行归一后两个通道逐字节一致。",
+  "checks": {
+    "telnet_16001_listening": true,
+    "ws_16004_listening": true,
+    "startup_log_objects_loaded": true,
+    "telnet_plaza_has_zjobin": true,
+    "ws_plaza_has_zjobin": true,
+    "telnet_plaza_has_item_desc": true,
+    "ws_plaza_has_item_desc": true,
+    "telnet_room_has_npc": true,
+    "telnet_room_has_items": true,
+    "ws_room_has_npc": true,
+    "ws_room_has_items": true,
+    "telnet_tree_has_zjoblong": true,
+    "ws_tree_has_zjoblong": true,
+    "ws_frames_are_binary": true,
+    "telnet_ws_same_plaza_after_crlf": true,
+    "telnet_ws_same_room_after_crlf": true,
+    "telnet_ws_same_tree_after_crlf": true
+  },
+  "failures": []
+}

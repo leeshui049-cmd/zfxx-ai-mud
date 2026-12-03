@@ -1,0 +1,22 @@
+{
+  "name": "pages",
+  "description": "ESC013 分页：semote 触发单帧 ESC013（无页脚），随后 b/n/q 是否被当作分页键；help faq 走 ESC007 长文作对照",
+  "default_timeout": 10.0,
+  "steps": [
+    {"note": "回到宝昌客栈，保证房间视图稳定"},
+    {"send": "goto d/city/kedian", "timeout": 8},
+    {"send": "look", "expect": "宝昌客栈", "timeout": 6},
+    {"note": "semote 无条件 start_more（cmds/std/semote.c:41）；LINES_PER_PAGE=3500000，真实文本必然单帧"},
+    {"send": "semote", "expect": "\u001b013", "timeout": 10, "note": "ESC013 首帧"},
+    {"reject": "未完继续", "timeout": 3, "note": "more.c:74 页脚分支在真实文本下不可达"},
+    {"send": "b", "expect": "什么？", "timeout": 6, "note": "b 不是分页键：普通未知命令"},
+    {"send": "n", "expect": "客店茶房", "timeout": 6, "note": "关键：n 是 north 别名，角色真的往北走了"},
+    {"send": "q", "expect": "什么？", "timeout": 6, "note": "q 不是分页键：普通未知命令"},
+    {"send": "look", "expect": "客店茶房", "timeout": 6, "note": "确认 n 造成的位移"},
+    {"note": "help faq（23KB）走 zj_more → ZJOBLONG(ESC007)，不是 ESC013"},
+    {"send": "help faq", "expect": "\u001b007", "timeout": 10, "note": "ESC007 长文"},
+    {"reject": "\u001b013", "timeout": 3, "note": "help 长文不产生 ESC013"},
+    {"send": "look", "expect": "客店茶房", "timeout": 6},
+    {"note": "分页场景完成：原服无服务端分页输入态"}
+  ]
+}

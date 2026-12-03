@@ -1,0 +1,164 @@
+{
+  "schema": "zfxx.dynamic-exits-overlay/1",
+  "source_root": "mudlib",
+  "generator": "人工逐条核对源码（2026-11-28），与 virtual_rooms.json / room_actions.json 同一证据链；规则见 rule",
+  "rule": "统一登记「运行期 provider 生成、静态世界数据里没有」的动态出口。字段：host=边来源房间；coords=坐标选择器（仅 coordinate 类，基房按 create() 无参默认 0,0,0）；direction=出口方向或房间动词；target=目标房间；when=源码条件（人类可读，供 report/测试核对）；source=源码行；kind∈{fuben,maze,coordinate}；entry∈{move,rule,exit}：move=动作/命令换房边（不写 Room.exits，由 world.dynamic_move_edges 暴露、resolve_exit 兜底），rule=坐标族规则镜像（provider 已实现，overlay 只登记不重复投影），exit=确需补进 Room.exits 的方向出口（当前无条目）。只登记目标可静态确定且在 4774 房数据集内、或属于已注册坐标族可在运行期实例化的边；运行期克隆实例（file_name 与模板相同、id 依赖 uid/sllv）不投影，进 unresolved。",
+  "classes": {
+    "fuben": "副本房间动作/全局命令换房：qianchipu2 / shenshou shilian / xixia jiaochang2 均为数据集内模板房，源码 new() 克隆后 move；此处投影到模板房。",
+    "maze": "迷宫：d/fuben_huanjing 的 6×6 网格在 start_fuben 时克隆 36 个 room 实例，实例 id 不在 4774 数据集，只登记入口边与 unresolved 规则；龙门迷宫 d/migong/12gong 40 房为纯静态且全部可达，不需要 overlay。",
+    "coordinate": "坐标族：langhuan7 / wuxita 的出口由 world.py 的 VirtualRoomRegistry 按 x/y/z 运行期求值（resolve_exit），overlay 只镜像基房 (0,0,0) 的规则并作为数据侧单一来源；不写入 Room.exits，避免与 provider 双写。"
+  },
+  "stats": {
+    "entries": 9,
+    "by_kind": {
+      "coordinate": 5,
+      "fuben": 3,
+      "maze": 1
+    },
+    "by_entry": {
+      "rule": 5,
+      "move": 4
+    },
+    "assumed_available": 1,
+    "unresolved": 3
+  },
+  "entries": [
+    {
+      "id": "coord-wuxita-up",
+      "kind": "coordinate",
+      "entry": "rule",
+      "host": "d/fuben_wutad/wuxita",
+      "coords": [0, 0, 0],
+      "direction": "up",
+      "target": "d/fuben_wutad/wuxita/0,0,1",
+      "when": "z < 10000",
+      "source": "d/fuben_wutad/wuxita.c:14-18,24-32,34-38",
+      "reason": "create(x,y,z) 默认 0,0,0：up→(x,y,z+1) 保留；z==0 时 delete(\"exits/down\")，故基房只有 up。provider 对任意坐标生成同一规则，此处只镜像基房。",
+      "covered_by": "virtual_rooms.json#d/fuben_wutad/wuxita"
+    },
+    {
+      "id": "coord-langhuan-north",
+      "kind": "coordinate",
+      "entry": "rule",
+      "host": "d/fuben_langhuan/langhuan7",
+      "coords": [0, 0, 0],
+      "direction": "north",
+      "target": "d/fuben_langhuan/langhuan7/0,1,0",
+      "when": "always",
+      "source": "d/fuben_langhuan/langhuan7.c:51-55,62-75",
+      "reason": "north=(x,y+1,z)；基房 (0,0,0) 无 boundary_delete。",
+      "covered_by": "virtual_rooms.json#d/fuben_langhuan/langhuan7"
+    },
+    {
+      "id": "coord-langhuan-south",
+      "kind": "coordinate",
+      "entry": "rule",
+      "host": "d/fuben_langhuan/langhuan7",
+      "coords": [0, 0, 0],
+      "direction": "south",
+      "target": "d/fuben_langhuan/langhuan7/0,-1,0",
+      "when": "always",
+      "source": "d/fuben_langhuan/langhuan7.c:51-55,62-75",
+      "reason": "south=(x,y-1,z)；基房 (0,0,0) 无 boundary_delete。",
+      "covered_by": "virtual_rooms.json#d/fuben_langhuan/langhuan7"
+    },
+    {
+      "id": "coord-langhuan-west",
+      "kind": "coordinate",
+      "entry": "rule",
+      "host": "d/fuben_langhuan/langhuan7",
+      "coords": [0, 0, 0],
+      "direction": "west",
+      "target": "d/fuben_langhuan/langhuan7/-1,0,0",
+      "when": "x > -100",
+      "source": "d/fuben_langhuan/langhuan7.c:51-55,62-68",
+      "reason": "west=(x-1,y,z)；x<=-100 时 create 期 delete(\"exits/west\")。",
+      "covered_by": "virtual_rooms.json#d/fuben_langhuan/langhuan7"
+    },
+    {
+      "id": "coord-langhuan-east",
+      "kind": "coordinate",
+      "entry": "rule",
+      "host": "d/fuben_langhuan/langhuan7",
+      "coords": [0, 0, 0],
+      "direction": "east",
+      "target": "d/fuben_langhuan/langhuan7/1,0,0",
+      "when": "x < 100",
+      "source": "d/fuben_langhuan/langhuan7.c:51-55,70-75",
+      "reason": "east=(x+1,y,z)；x>=100 时 create 期 delete(\"exits/east\")。",
+      "covered_by": "virtual_rooms.json#d/fuben_langhuan/langhuan7"
+    },
+    {
+      "id": "fuben-qianchipu-niliu",
+      "kind": "fuben",
+      "entry": "move",
+      "host": "d/fuben/qianchipu/qianchipu",
+      "coords": null,
+      "direction": "niliu",
+      "target": "d/fuben/qianchipu/qianchipu2",
+      "when": "combat_exp>=800000 && !killer && daily_available",
+      "source": "d/fuben/qianchipu/qianchipu.c:38-73",
+      "reason": "房间动作 niliu 已按源码接入（handlers/world.py `_do_niliu`）：经验 80 万/通缉/每日标记校验后 move 到 qianchipu2。qianchipu2 是 4774 房数据集内的静态模板，边已验证；owner/sllv/克隆 NPC/实例心跳仍未建模，qianchi/last_qianchi 为玩家运行期属性（非持久 dbase 键）。",
+      "assumed_available": false
+    },
+    {
+      "id": "fuben-shenshou-tiaozhan",
+      "kind": "fuben",
+      "entry": "move",
+      "host": "d/fuben/shenshou/ruko",
+      "coords": null,
+      "direction": "tiaozhan",
+      "target": "d/fuben/shenshou/shilian",
+      "when": "has(神兽令牌) && level in 1..5",
+      "source": "d/fuben/shenshou/ruko.c:30-68",
+      "reason": "房间动作 tiaozhan 已按源码接入（handlers/world.py `_do_shenshou_tiaozhan`）：令牌校验 → 5 级菜单 → 扣令牌 → move 到 shilian。shilian 是数据集内静态模板（south→ruko），边已验证；克隆 NPC/心跳未建模。",
+      "assumed_available": false
+    },
+    {
+      "id": "fuben-xixia-tiaozhan",
+      "kind": "fuben",
+      "entry": "move",
+      "host": "d/fuben/xixia/jiaochang",
+      "coords": null,
+      "direction": "tiaozhan",
+      "target": "d/fuben/xixia/jiaochang2",
+      "when": "has(挑战令牌) && level in 1..8",
+      "source": "d/fuben/xixia/jiaochang.c:30-68",
+      "reason": "房间动作 tiaozhan 已按源码接入（handlers/world.py `_do_xixia_tiaozhan`）：挑战令牌校验 → 8 级菜单 → 扣 1 枚 → move 到 jiaochang2。jiaochang2 是数据集内静态模板（south→jiaochang），边已验证；武士 NPC/心跳未建模。令牌来源 getreward -daysign 仍未接，运行时物品目录无该定义。",
+      "assumed_available": false
+    },
+    {
+      "id": "maze-huanjing-enter",
+      "kind": "maze",
+      "entry": "move",
+      "host": "d/fuben_huanjing/huanjing",
+      "coords": null,
+      "direction": "enter",
+      "target": "d/fuben_huanjing/room",
+      "when": "has(水玉) && fuben_d huanjing",
+      "source": "d/fuben_huanjing/huanjing.c:9-53",
+      "reason": "cmds/usr/fuben_d huanjing → start_fuben(me)：校验水玉后克隆 36 个 room 并 move 到随机落点。落点实例 id 不在数据集，此处只登记入口边到模板房 d/fuben_huanjing/room（已是 entry_points 的 fuben-huanjing-room 目标）。",
+      "assumed_available": true
+    }
+  ],
+  "unresolved": [
+    {
+      "kind": "coordinate",
+      "host": "d/fuben_wutad/wuxita",
+      "expression": "up=wuxita/x,y,z+1; down=wuxita/x,y,z-1",
+      "reason": "任意坐标的实例出口由 world.py 的 VirtualRoomRegistry 运行期生成；overlay 只镜像基房 (0,0,0)。z>=10000 删 up、z==0 删 down 的边界在 virtual_rooms.json boundary_deletes/coord_limits 内。"
+    },
+    {
+      "kind": "coordinate",
+      "host": "d/fuben_langhuan/langhuan7",
+      "expression": "north=(x,y+1,z); south=(x,y-1,z); west=(x-1,y,z); east=(x+1,y,z)",
+      "reason": "同上：任意坐标由 provider 生成；x<=-100 删 west、x>=100 删 east。overlay 只镜像基房。"
+    },
+    {
+      "kind": "maze",
+      "host": "d/fuben_huanjing/room",
+      "expression": "link_room(): west/east/south/north → test[x±1][y]/test[x][y±1] 克隆实例",
+      "reason": "6×6 网格每次 start_fuben 克隆 36 个 room，实例 file_name 与模板相同、id 依赖克隆对象，不在 4774 房数据集，无法静态投影；只登记入口边。"
+    }
+  ]
+}

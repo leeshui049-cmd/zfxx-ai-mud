@@ -1,0 +1,32 @@
+圣一念 w1320847070 $&买狼牙箭 盘龙弓的丹药在铁匠处购买 buy 100 arrow$&
+渡圣 w1320847070 $&挂机炒菜 用于在厨娘那里挂机工作的机器人 ask chu niang about 工作$&
+渡圣 w1320847070 $&挖宝机器人 用于机器人自动吃丹挖宝 use ch dan;search$&
+渡圣 w1320847070 $&自动师门 用于射箭自动师门的机器人 use ch dan;zdsm;shot;get putao;open qiandai zi$&
+渡圣 w1320847070 $&打谷 用于打谷厂挂机的机器人 work$&
+醉挽清风 wzxxzz $&苍海皇陵 新手沧海丹刷十三皇陵 use ch dan;yun recover;kill e hun;kill li hun;kill di hun$&
+醉挽清风 wzxxzz $&沧海破骑 新手沧海单刷单骑破元 use ch dan;yun recover;kill bing;kill tongling;kill duizhang$&
+醉挽清风 wzxxzz $&沧海伏金 新手沧海丹刷伏击金兵 use ch dan;kill tan zi;kill gaoshou;kill shouling$&
+醉挽清风 wzxxzz $&武馆草人 新手沧海丹刷武馆草人 use ch dan;yun recover;kill wuguan dizi;kill wuguan jiaotou;kill cao ren$&
+段剑狱 g137928465 $&沧海射箭伏金 新手沧海丹射箭伏击金兵 use ch dan;shot;kill tan zi;kill gao shou;killshouling$&
+牛三斤 thanking $&牛三斤金兵 牛三斤专用快捷打金兵 use wn dan;kill tan zi;kill gaoshou;kill shouling$&
+牛三斤 thanking $&牛三斤元兵 牛三斤专用快捷打元兵 use wn dan;kill tongling;kill bing;kill duizhang$&
+牛三斤 thanking $&牛三斤皇陵 牛三斤专用快捷打皇陵 use wn dan;kill e hun;kill li hun;kill di hun$&
+牛三斤 thanking $&牛三斤师门 牛三斤专用快捷师门任务 use wn dan;zdsm;yqq;get putao;open qiandai zi$&
+牛三斤 thanking $&牛三斤瀑布 牛三斤专用快捷打瀑布 use wn dan;kill shilian dizi;get chongmai dan;get jin sha$&
+望鹤道士 biib $&师门二类 不能用弓箭但能搜刮的师门 eat ch dan;get putao;open qiandai zi;get silver from corpse;zdsm$&
+渡无 q2416551323 $&中品带脉 中品丹打带脉滴滴滴滴 beat 带脉 with chongmai dan2$&
+渡无 q2416551323 $&上品带脉 上品丹打带脉滴滴滴滴 beat 带脉 with chongmai dan3$&
+渡无 q2416551323 $&中品冲脉 中品丹打带脉滴滴滴滴 beat 冲脉 with chongmai dan2$&
+渡无 q2416551323 $&上品冲脉 上品丹打冲脉滴滴滴滴 beat 冲脉 with chongmai dan3$&
+望鹤道士 biib $&半自动武塔 半自动武塔半自动武塔 eat ch dan;kill wuming xiake$&
+渡花 vvvv $&本4金兵 用互搏群邪辟易打副本 use wn dan;kill tan zi;kill gaoshou;kill shouling;perform force.pi twice$&
+渡花 vvvv $&本5破元 用互搏群邪辟易打副本 use wn dan;kill bing;kill tongling;kill duizhang;perform force.pi twice$&
+渡花 vvvv $&本6皇陵 用互搏群邪辟易打副本 use wn dan;kill e hun;kill li hun;kill di hun;perform force.pi twice$&
+渡花 vvvv $&万能挖宝 吃万能丹挖宝欧气满满 use wn dan;search$&
+渡花 vvvv $&秒杀师门 有秒杀卡的挂师门可选 zdsm;get putao;open qiandai zi$&
+渡花 vvvv $&存潜能 用于闭关室健身房存潜能 yinhang cun 900000$&
+渡断 diid $&用元宝票 嘟嘟嘟嘟嘟嘟嘟嘟嘟嘟 use yuanbaos;use yuanbaos;use yuanbaos;use yuanbaos;use yuanbaos$&
+渡花 vvvv $&五破元 无互搏葵魔连招打副本 use wn dan;kill bing;kill tongling;kill duizhang;perform force.wu$&
+渡花 vvvv $&六皇陵 无互搏葵魔连招打副本 use wn dan;kill e hun;kill li hun;kill di hun;perform force.wu$&
+渡花 vvvv $&七高手 无互搏葵魔连招打副本 use wn dan;kill gao shou;perform force.wu$&
+渡花 vvvv $&八武塔 无互搏葵魔连招打副本 use wn dan;kill wuming xiake;perform force.wu$&

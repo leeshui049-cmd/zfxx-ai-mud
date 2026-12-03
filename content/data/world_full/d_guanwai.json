@@ -1,0 +1,1318 @@
+{
+  "area": "d/guanwai",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/guanwai/milin1",
+        "north": "d/guanwai/xiaoyuan",
+        "south": "d/guanwai/jingji/enter",
+        "west": "d/guanwai/caoguduo"
+      },
+      "file": "d/guanwai/baihe.c",
+      "id": "d/guanwai/baihe",
+      "line": 7,
+      "long": "这里是长白山下的一个小村，只有四，五间粗陋的小木屋。这里并没有\n固定的居民，木屋都是进山采参的参客所盖，为的是在进山前能在这里好好\n的休息一下。东面就是巍峨耸立的长白大山。",
+      "objects": [],
+      "short": "白河",
+      "source": "d/guanwai/baihe.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/guanwai/tianchi1",
+        "north": "d/guanwai/luming",
+        "southwest": "d/guanwai/yuzhu"
+      },
+      "file": "d/guanwai/baiyun.c",
+      "id": "d/guanwai/baiyun",
+      "line": 7,
+      "long": "白云峰在天池之西，鹿鸣峰之南，为长白山主峰。山峰圆而高大，临天\n池而耸立，巍峨磅礴，如一口宝剑直插云天。天气晴好，天池十六峰毕露，\n惟独此峰常有烟云缭绕，终日不散。古人有“看罢归来回首顾，白山依旧白\n云封”的赞语。登临此峰，诚有飘飘欲仙之感。",
+      "objects": [],
+      "short": "白云峰",
+      "source": "d/guanwai/baiyun.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/guanwai/jishi",
+        "west": "d/guanwai/xiaoxiang"
+      },
+      "file": "d/guanwai/beicheng.c",
+      "id": "d/guanwai/beicheng",
+      "line": 7,
+      "long": "这里是用黄土铺就的街道，街上的行人不多，看起来很冷清。偶尔有几\n个身着异域服饰的行人走过，看起来是满族，鲜祖的居民。西面有一条幽深\n的小巷，不知通向何处。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/xiucai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiucai\""
+        }
+      ],
+      "short": "北城",
+      "source": "d/guanwai/beicheng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/damenkan",
+        "west": "d/guanwai/chuanchang"
+      },
+      "file": "d/guanwai/bingmian.c",
+      "id": "d/guanwai/bingmian",
+      "line": 7,
+      "long": "这里是松花江的江面，现已冻成了几尺厚的坚冰。行人或马匹，车辆均\n可横逾江面而绝无危险。冰面上留有厚厚的积雪，与两岸连成一片，只有中\n间经常行走之出，露出一条青色的冰路。",
+      "objects": [],
+      "short": "冰面",
+      "source": "d/guanwai/bingmian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/baihe",
+        "northwest": "d/guanwai/mantianxing"
+      },
+      "file": "d/guanwai/caoguduo.c",
+      "id": "d/guanwai/caoguduo",
+      "line": 7,
+      "long": "经过一番艰苦的跋涉，你的眼前出现了一片低矮的丘陵。远远看去象秋\n收后堆成的谷草垛，密密麻麻，数不清有多少个。翻过这片丘陵再向东行，\n就可进入长白大山了。东面的天边有一缕炊烟，看来似乎有人。",
+      "objects": [],
+      "short": "谷草垛",
+      "source": "d/guanwai/caoguduo.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/bingmian",
+        "south": "d/guanwai/xuedi3"
+      },
+      "file": "d/guanwai/chuanchang.c",
+      "id": "d/guanwai/chuanchang",
+      "line": 7,
+      "long": "这里是古镇船厂。船厂是位于关外大平原中部的一个古老的小镇，此镇\n西、南、北、三面是以高墙垒筑，利于坚守。东面临松花江天成天险，乃兵\n家必争的要地。松花江在冬春时结冰可通行，夏秋化冻你只好找船家帮忙了。",
+      "objects": [],
+      "short": "船厂",
+      "source": "d/guanwai/chuanchang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/shizilu"
+      },
+      "file": "d/guanwai/chufang.c",
+      "id": "d/guanwai/chufang",
+      "line": 7,
+      "long": "炊烟缭绕，蒸汽腾腾，香味扑鼻而来。靠墙有一个灶台，支着一\n口大锅，里面煮着香喷喷的米粥，旁边的一个火上蒸着白面馒头。一\n个老仆人聚精会神的整理着厨房里面物什。",
+      "objects": [
+        {
+          "path": "d/guanwai/obj/wan",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/wan\""
+        },
+        {
+          "path": "d/guanwai/obj/mantou",
+          "quantity": 5,
+          "raw": "__DIR__\"obj/mantou\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/guanwai/chufang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/guanwai/pubu",
+        "southwest": "d/guanwai/longmen"
+      },
+      "file": "d/guanwai/damen.c",
+      "id": "d/guanwai/damen",
+      "line": 7,
+      "long": "天池三面壅注不流，惟独北面偏东一线斜垂，白练飞舞，这就是达门。\n池水经达门外流，水流清冷，在石壁间冲撞有声。",
+      "objects": [],
+      "short": "达门",
+      "source": "d/guanwai/damen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/guanwai/ermenkan",
+        "west": "d/guanwai/bingmian"
+      },
+      "file": "d/guanwai/damenkan.c",
+      "id": "d/guanwai/damenkan",
+      "line": 7,
+      "long": "这里是沿江向东的古道，多为进山采参的参客所走，因此也称“参路”\n。前面一座小山截断去路，因其行似门坎，且为东去采参的第一道屏障，故\n被称为大门坎子。西面是宽阔的松花江。松花江在冬春时结冰可通行，夏秋\n化冻你只好找船家帮忙了。",
+      "objects": [],
+      "short": "大门坎子",
+      "source": "d/guanwai/damenkan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/guanwai/shizilu"
+      },
+      "file": "d/guanwai/dijiao.c",
+      "id": "d/guanwai/dijiao",
+      "line": 7,
+      "long": "这是一个无顶的地窖，似乎隐藏着什么秘密。",
+      "objects": [],
+      "short": "地窖",
+      "source": "d/guanwai/dijiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/xuedi1",
+        "northeast": "d/guanwai/huandi1",
+        "south": "d/guanwai/tuyaoguan",
+        "west": "d/guanwai/jishi"
+      },
+      "file": "d/guanwai/dongcheng.c",
+      "id": "d/guanwai/dongcheng",
+      "line": 7,
+      "long": "这里是用黄土铺就的街道，街上的行人不多，看起来很冷清。偶尔有几\n个身着异域服饰的行人走过，看起来是满族，鲜祖的居民。西面传来嘈杂的\n叫卖声。南面是一排黄泥垒成的土房，里面有嬉笑的声音。",
+      "objects": [],
+      "short": "东城",
+      "source": "d/guanwai/dongcheng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/mantianxing",
+        "northwest": "d/guanwai/damenkan"
+      },
+      "file": "d/guanwai/ermenkan.c",
+      "id": "d/guanwai/ermenkan",
+      "line": 7,
+      "long": "漫长的参路蜿蜒的消失在原处的天边，路上依稀还留有一些浅浅的足印\n，看来是前面的参客留下的。白茫茫的雪地反射出耀眼的银光，看得人头昏\n眼花。偶尔有几只雪兔飞驰而过，转眼就无影无踪了。",
+      "objects": [],
+      "short": "二门坎子",
+      "source": "d/guanwai/ermenkan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/guanwai/luming",
+        "west": "d/guanwai/famu1"
+      },
+      "file": "d/guanwai/famu.c",
+      "id": "d/guanwai/famu",
+      "line": 15,
+      "long": "这里是鹿鸣峰西坡下的一片森林，长着许多百年的参天大树，笔直挺拔，\n都是上好的木材，许多人在这里砍伐(famu)木料，然后运到中原供达官贵人\n们建筑豪宅。这里地处深山老林，时常有凶猛的野兽出没。",
+      "objects": [],
+      "short": "伐木场",
+      "source": "d/guanwai/famu.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/famu"
+      },
+      "file": "d/guanwai/famu1.c",
+      "id": "d/guanwai/famu1",
+      "line": 15,
+      "long": "这里是鹿鸣峰西坡下的一片森林，长着许多百年的参天大树，笔直挺拔，\n都是上好的木材，许多人在这里砍伐(famu)木料，然后运到中原供达官贵人\n们建筑豪宅。这里地处深山老林，时常有凶猛的野兽出没。",
+      "objects": [],
+      "short": "伐木场",
+      "source": "d/guanwai/famu1.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/xiaotianchi",
+        "westdown": "d/guanwai/milin3"
+      },
+      "file": "d/guanwai/heifengkou.c",
+      "id": "d/guanwai/heifengkou",
+      "line": 7,
+      "long": "这里是密林中的险恶之境周围是为茂密的松林，不见天光。林中传来野\n兽饥饿之极的嘶吼。四处有不知名的草菰和野果，可你一点也不敢尝尝。林\n木幽暗深邃，似乎暗藏杀机。你到了此处，心胆俱裂，只想快点离开。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/bear",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bear\""
+        }
+      ],
+      "short": "黑风口",
+      "source": "d/guanwai/heifengkou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/liangong",
+        "north": "d/guanwai/shizilu",
+        "south": "d/guanwai/xiaowu",
+        "west": "d/guanwai/jingxiu"
+      },
+      "file": "d/guanwai/houyuan.c",
+      "id": "d/guanwai/houyuan",
+      "line": 7,
+      "long": "这是胡家的后院，虽然不大，但是收拾得颇为整齐利落，看来是\n有人常用心打扫的缘故。东面隐隐的传来打斗声，西面静一些。而北\n面望过去是一条铺满碎石子的小路，隐隐飘来阵阵饭香。",
+      "objects": [],
+      "short": "后院",
+      "source": "d/guanwai/houyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/tianhuo",
+        "westdown": "d/guanwai/tianchi1"
+      },
+      "file": "d/guanwai/huagai.c",
+      "id": "d/guanwai/huagai",
+      "line": 7,
+      "long": "长白东侧最高峰，自古以来，华盖峰就是风雨云雾的故道。云雾起处，\n恰似掀开锅盖一般，雾气翻滚，池水云天，一脉相连，气壮华夏，故名华盖\n峰。",
+      "objects": [],
+      "short": "华盖峰",
+      "source": "d/guanwai/huagai.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/guanwai/huandi2",
+        "southwest": "d/guanwai/dongcheng"
+      },
+      "file": "d/guanwai/huandi1.c",
+      "id": "d/guanwai/huandi1",
+      "line": 7,
+      "long": "这是城东的一条荒路，路旁杂乱的长着齐膝的荒草，远近荒无一人。两\n旁干枯的老树上落满了成群的乌鸦，凄凉的鸣叫声在荒野上远远传去，一派\n凄凉的景象。",
+      "objects": [
+        {
+          "path": "kungfu/class/murong/longcheng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"murong\") + \"/longcheng\""
+        }
+      ],
+      "short": "荒路",
+      "source": "d/guanwai/huandi1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/guanwai/shanshenmiao",
+        "southwest": "d/guanwai/huandi1"
+      },
+      "file": "d/guanwai/huandi2.c",
+      "id": "d/guanwai/huandi2",
+      "line": 7,
+      "long": "这是城东的一条荒路，路旁杂乱的长着齐膝的荒草，远近荒无一人。两\n旁干枯的老树上落满了成群的乌鸦，凄凉的鸣叫声在荒野上远远传去，一派\n凄凉的景象。",
+      "objects": [],
+      "short": "荒路",
+      "source": "d/guanwai/huandi2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/jingji/east",
+        "north": "d/guanwai/jingji/north",
+        "south": "d/guanwai/jingji/south",
+        "west": "d/guanwai/jingji/west"
+      },
+      "file": "d/guanwai/jingji/center.c",
+      "id": "d/guanwai/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/guanwai/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/guanwai/jingji/north",
+        "southwest": "d/guanwai/jingji/south",
+        "west": "d/guanwai/jingji/center"
+      },
+      "file": "d/guanwai/jingji/east.c",
+      "id": "d/guanwai/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/guanwai/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/baihe"
+      },
+      "file": "d/guanwai/jingji/enter.c",
+      "id": "d/guanwai/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 north 经静态展开解析为 d/guanwai/baihe（原文 '\"north\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/guanwai/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/guanwai/jingji/center",
+        "southeast": "d/guanwai/jingji/east",
+        "southwest": "d/guanwai/jingji/west"
+      },
+      "file": "d/guanwai/jingji/north.c",
+      "id": "d/guanwai/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/guanwai/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/jingji/center",
+        "northeast": "d/guanwai/jingji/east",
+        "northwest": "d/guanwai/jingji/west"
+      },
+      "file": "d/guanwai/jingji/south.c",
+      "id": "d/guanwai/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/guanwai/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/jingji/center",
+        "northeast": "d/guanwai/jingji/north",
+        "southeast": "d/guanwai/jingji/south"
+      },
+      "file": "d/guanwai/jingji/west.c",
+      "id": "d/guanwai/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/guanwai/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/houyuan"
+      },
+      "file": "d/guanwai/jingxiu.c",
+      "id": "d/guanwai/jingxiu",
+      "item_desc": [
+        {
+          "label": "【小门】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_men :)"
+        }
+      ],
+      "line": 15,
+      "long": "这里是静修室，屋中有一些胡家弟子在这里打坐练功。南面有一\n扇小门(men)，里面隐隐传来了鼾声。",
+      "objects": [
+        {
+          "path": "clone/weapon/mudao",
+          "quantity": 3,
+          "raw": "\"/clone/weapon/mudao\""
+        }
+      ],
+      "short": "静修室",
+      "source": "d/guanwai/jingxiu.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/dongcheng",
+        "north": "d/guanwai/beicheng",
+        "south": "d/guanwai/nancheng",
+        "west": "d/guanwai/kedian"
+      },
+      "file": "d/guanwai/jishi.c",
+      "id": "d/guanwai/jishi",
+      "line": 7,
+      "long": "这里是城中一片开阔的广场，乃是来往客商交易毛皮，药材以及其它杂\n物的集市。由于附近方圆百里仅有这么一个集市，因此这里的人最多，货物\n也最全。不同的服饰，不同的语言都可以在这里看到，听到。杂乱的人群中\n传出各种吆喝，叫卖的声音。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/pihuoshang",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/pihuoshang\""
+        },
+        {
+          "path": "d/guanwai/npc/hadani",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hadani\""
+        }
+      ],
+      "short": "集市",
+      "source": "d/guanwai/jishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/jishi",
+        "up": "d/guanwai/kedian2",
+        "west": "d/guanwai/majiu"
+      },
+      "file": "d/guanwai/kedian.c",
+      "id": "d/guanwai/kedian",
+      "line": 6,
+      "long": "这是城里唯一的一家小客栈，专门接待过往客商，生意非常兴隆。\n店小二里里外外忙得团团转。此间虽偏远，却不因势坑宰客人，住店一\n宿只要五两银子。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "客店",
+      "source": "d/guanwai/kedian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/guanwai/kedian"
+      },
+      "file": "d/guanwai/kedian2.c",
+      "id": "d/guanwai/kedian2",
+      "line": 7,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，\n不少客人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，\n你蹑手蹑脚地走了过去。",
+      "objects": [],
+      "short": "客店二楼",
+      "source": "d/guanwai/kedian2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/guanwai/shanhaiguan",
+        "southwest": "d/beijing/road3"
+      },
+      "file": "d/guanwai/laolongtou.c",
+      "id": "d/guanwai/laolongtou",
+      "line": 5,
+      "long": "老龙头是万里长城最东端。澄海楼巍峨高踞城头，楼上“雄襟万里”的\n横匾居高临下，直俯大海。自澄海楼筑有一石城逐级而下伸入大海，站在石\n城终端楼平台上四眺，海天一色，无边无际，气象万千。",
+      "objects": [],
+      "short": "老龙头",
+      "source": "d/guanwai/laolongtou.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/liangonge",
+        "south": "d/guanwai/liangongs",
+        "west": "d/guanwai/houyuan"
+      },
+      "file": "d/guanwai/liangong.c",
+      "id": "d/guanwai/liangong",
+      "line": 7,
+      "long": "这里是练功房，屋中立着一些练武者常用的木人。东面似乎还有\n一间房子。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练功房",
+      "source": "d/guanwai/liangong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/guanwai/liangong"
+      },
+      "file": "d/guanwai/liangonge.c",
+      "id": "d/guanwai/liangonge",
+      "line": 7,
+      "long": "这里是东面的练功房，屋中立着一些练武者常用的木人。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "东练功房",
+      "source": "d/guanwai/liangonge.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/liangong"
+      },
+      "file": "d/guanwai/liangongs.c",
+      "id": "d/guanwai/liangongs",
+      "line": 7,
+      "long": "这里是南面的练功房，屋中立着一些练武者常用的木人。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "南练功房",
+      "source": "d/guanwai/liangongs.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/tianhuo",
+        "northeast": "d/guanwai/damen",
+        "southdown": "d/guanwai/tianchi1",
+        "west": "d/guanwai/luming"
+      },
+      "file": "d/guanwai/longmen.c",
+      "id": "d/guanwai/longmen",
+      "line": 7,
+      "long": "龙门峰在乘槎河西岸，因状如门形，故名龙门。崇崖峻壁，形态奇特，\n宛如卧龙吸水，传说大禹治水曾到此峰，旁有蝌蚪形石柱。",
+      "objects": [],
+      "short": "龙门峰",
+      "source": "d/guanwai/longmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/longmen",
+        "northdown": "d/guanwai/famu",
+        "south": "d/guanwai/baiyun"
+      },
+      "file": "d/guanwai/luming.c",
+      "id": "d/guanwai/luming",
+      "line": 7,
+      "long": "龙门峰西侧就是鹿鸣峰。鹿鸣峰又称芝盘峰，因峰上有一草甸子，形圆\n如盖，有热气从地下冒出，每到严冬，其它峰均积雪甚厚，唯鹿鸣峰依然植\n物茂盛，且盛产芝草，鹿多居之。常有鹤、雀、雕、燕飞落其上，有“鹿鸣\n翠谷，雕飞芝盖”之称。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/buck",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/buck\""
+        },
+        {
+          "path": "d/guanwai/npc/doe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/doe\""
+        },
+        {
+          "path": "d/guanwai/npc/diao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/diao\""
+        }
+      ],
+      "short": "鹿鸣峰",
+      "source": "d/guanwai/luming.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/kedian"
+      },
+      "file": "d/guanwai/majiu.c",
+      "id": "d/guanwai/majiu",
+      "line": 7,
+      "long": "这是关外的马厩，关外苦寒之地，颇乏新鲜草料。但东北大汉惯能吃\n苦，马夫们会把马牵到马厩好生照看，将它们喂饱饮足，再洗刷得干乾净\n净，一直伺候到客人上路。马厩雪披下的木柱上钉着一块破木牌。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/guanwai/majiu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/guanwai/caoguduo",
+        "west": "d/guanwai/ermenkan"
+      },
+      "file": "d/guanwai/mantianxing.c",
+      "id": "d/guanwai/mantianxing",
+      "line": 7,
+      "long": "这里是一片开阔的平原，附近不但没有任何小山丘陵，就连一棵树也找\n不到。抬眼望去，地平线笔直的将蓝天与雪原分隔在两边。据说夜间因这里\n无物遮挡，可遍观满天星斗。进山的人们多在此祈求上苍的保佑。",
+      "objects": [],
+      "short": "满天星",
+      "source": "d/guanwai/mantianxing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/guanwai/milin2",
+        "west": "d/guanwai/baihe"
+      },
+      "file": "d/guanwai/milin1.c",
+      "id": "d/guanwai/milin1",
+      "line": 7,
+      "long": "这是一片茂密的松林，杂乱的生长在倾斜的山坡上。每棵松树都有三四\n抱粗细，高达十几丈。树冠枝多叶密，将天空完全遮住，因此林内显得有些\n昏暗。树木之间长着很多灌木杂草，使行走很艰难，据说人参就生长在这些\n杂草之中。",
+      "objects": [],
+      "short": "密林",
+      "source": "d/guanwai/milin1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/guanwai/milin3",
+        "westdown": "d/guanwai/milin1"
+      },
+      "file": "d/guanwai/milin2.c",
+      "id": "d/guanwai/milin2",
+      "line": 7,
+      "long": "这是一片茂密的松林，杂乱的生长在倾斜的山坡上。每棵松树都有三四\n抱粗细，高达十几丈。树冠枝多叶密，将天空完全遮住，因此林内显得有些\n昏暗。树木之间长着很多灌木杂草，使行走很艰难，据说人参就生长在这些\n杂草之中。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/dongbeihu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dongbeihu\""
+        }
+      ],
+      "short": "密林",
+      "source": "d/guanwai/milin2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/guanwai/heifengkou",
+        "northdown": "d/guanwai/milin2"
+      },
+      "file": "d/guanwai/milin3.c",
+      "id": "d/guanwai/milin3",
+      "line": 7,
+      "long": "这是一片茂密的松林，杂乱的生长在倾斜的山坡上。每棵松树都有三四\n抱粗细，高达十几丈。树冠枝多叶密，将天空完全遮住，因此林内显得有些\n昏暗。树木之间长着很多灌木杂草，使行走很艰难，据说人参就生长在这些\n杂草之中。",
+      "objects": [],
+      "short": "密林",
+      "source": "d/guanwai/milin3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/nancheng",
+        "south": "d/guanwai/road8"
+      },
+      "file": "d/guanwai/muqiao.c",
+      "id": "d/guanwai/muqiao",
+      "line": 7,
+      "long": "这是一座年久失修的破木桥，由几根树干捆扎而成。下面的河水早以结\n成坚冰。这里本是赫图阿拉城的护城河，现已废弃不用了。河岸北面是用黄\n土堆成的城墙，很多处都已坍塌。由此向北就是赫图阿拉城了。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/yuzhenzi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yuzhenzi\""
+        }
+      ],
+      "short": "木桥",
+      "source": "d/guanwai/muqiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/jishi",
+        "south": "d/guanwai/muqiao",
+        "southeast": "d/guanwai/tulu",
+        "west": "d/guanwai/rouguan"
+      },
+      "file": "d/guanwai/nancheng.c",
+      "id": "d/guanwai/nancheng",
+      "line": 7,
+      "long": "这里是用黄土铺就的街道，街上的行人不多，看起来很冷清。偶尔有几\n个身着异域服饰的行人走过，看起来是满族，鲜祖的居民。西面有一座低埃\n的土房，门口挂着一个写满鲜文的幌子，还传来阵阵的肉香，看起来象一个\n小饭馆。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/tengyilei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tengyilei\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "南城",
+      "source": "d/guanwai/nancheng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/guanwai/road4",
+        "south": "d/guanwai/road3"
+      },
+      "file": "d/guanwai/ningyuan.c",
+      "id": "d/guanwai/ningyuan",
+      "line": 9,
+      "long": "这里是关外驻防的军事重镇。城高河宽，守备森严，城楼上不但有大量\n的官兵驻防，甚至还有几门红衣火炮，架设其上。城门旁几名官兵正在检察\n来往行人的物品，不时传来几声叱骂之声。",
+      "objects": [],
+      "short": "宁远",
+      "source": "d/guanwai/ningyuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/guanwai/damen",
+        "westdown": "d/guanwai/xiaotianchi"
+      },
+      "file": "d/guanwai/pubu.c",
+      "id": "d/guanwai/pubu",
+      "line": 7,
+      "long": "天池水从两百余尺高飞流跌落，轰鸣之声远传数里，水花直落大嶂谷，\n与天然屏障玉壁、金壁相映，恰似白练当空，水柱扑向深深的谷底，溅起几\n丈高的飞浪，犹如仙女散花，阳光照射下，虹飞氤跃，璀灿壮观之极。古人\n诗云：“白河两岸景清幽，碧水悬崖万古留；疑似龙池喷瑞雪，如同天际挂\n飞流。不须鞭石渡沧海，直可乘槎问斗牛？欲识林泉真乐趣，明朝结伴再来\n游。”",
+      "objects": [],
+      "short": "长白瀑布",
+      "source": "d/guanwai/pubu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/guanwai/road2",
+        "southwest": "d/guanwai/shanhaiguan"
+      },
+      "file": "d/guanwai/road1.c",
+      "id": "d/guanwai/road1",
+      "line": 6,
+      "long": "这里是通往关外的官道，几米宽的大道，全部由黄土铺成，可并行三四\n辆马车而不显拥挤。这里是进出关口的必经之路，路上三俩成群的行人都是\n往来贩运皮货，药材的生意人。偶尔有身着官兵骑马飞驰而过。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/xiaoyuanshan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoyuanshan\""
+        }
+      ],
+      "short": "官道",
+      "source": "d/guanwai/road1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/guanwai/road3",
+        "southwest": "d/guanwai/road1"
+      },
+      "file": "d/guanwai/road2.c",
+      "id": "d/guanwai/road2",
+      "line": 6,
+      "long": "这里是通往关外的官道，几米宽的大道，全部由黄土铺成，可并行三四\n辆马车而不显拥挤。这里是进出关口的必经之路，路上三俩成群的行人都是\n往来贩运皮货，药材的生意人。偶尔有身着官兵骑马飞驰而过。",
+      "objects": [],
+      "short": "官道",
+      "source": "d/guanwai/road2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/ningyuan",
+        "southwest": "d/guanwai/road2"
+      },
+      "file": "d/guanwai/road3.c",
+      "id": "d/guanwai/road3",
+      "line": 6,
+      "long": "这里是通往关外的官道，几米宽的大道，全部由黄土铺成，可并行三四\n辆马车而不显拥挤。这里是进出关口的必经之路，路上三俩成群的行人都是\n往来贩运皮货，药材的生意人。偶尔有身着官兵骑马飞驰而过。",
+      "objects": [],
+      "short": "官道",
+      "source": "d/guanwai/road3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/guanwai/road5",
+        "southwest": "d/guanwai/ningyuan"
+      },
+      "file": "d/guanwai/road4.c",
+      "id": "d/guanwai/road4",
+      "line": 6,
+      "long": "你走在一条碎石铺成的大道上，道两旁种着笔直通天的白杨树，放眼向\n两侧望去，全是无边无际的田野，天边处仿佛有几座低矮的丘陵，为平坦的\n大地增加了几许柔和的曲线。路上行人渐渐稀少起来。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/dahu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dahu\""
+        }
+      ],
+      "short": "大道",
+      "source": "d/guanwai/road4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/road6",
+        "southwest": "d/guanwai/road4"
+      },
+      "file": "d/guanwai/road5.c",
+      "id": "d/guanwai/road5",
+      "line": 6,
+      "long": "你走在一条碎石铺成的大道上，道两旁种着笔直通天的白杨树，放眼向\n两侧望去，全是无边无际的田野，天边处仿佛有几座低矮的丘陵，为平坦的\n大地增加了几许柔和的曲线。路上行人渐渐稀少起来。天气也渐渐变凉了。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/erhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/erhu\""
+        },
+        {
+          "path": "d/guanwai/npc/sihu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/sihu\""
+        }
+      ],
+      "short": "大道",
+      "source": "d/guanwai/road5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/road7",
+        "south": "d/guanwai/road5"
+      },
+      "file": "d/guanwai/road6.c",
+      "id": "d/guanwai/road6",
+      "line": 6,
+      "long": "你走在一条碎石铺成的大道上，道两旁种着笔直通天的白杨树，放眼向\n两侧望去，全是无边无际的田野，天边处仿佛有几座低矮的丘陵，为平坦的\n大地增加了几许柔和的曲线。路上渐渐的出现了一些积雪。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/sanhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/sanhu\""
+        }
+      ],
+      "short": "大道",
+      "source": "d/guanwai/road6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/road8",
+        "south": "d/guanwai/road6"
+      },
+      "file": "d/guanwai/road7.c",
+      "id": "d/guanwai/road7",
+      "line": 6,
+      "long": "你走在一条碎石铺成的大道上，道两旁种着笔直通天的白杨树，放眼向\n两侧望去，全是无边无际的田野，天边处仿佛有几座低矮的丘陵，为平坦的\n大地增加了几许柔和的曲线。呼啸而过的狂风冻得人直打哆嗦。",
+      "objects": [],
+      "short": "大道",
+      "source": "d/guanwai/road7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/muqiao",
+        "south": "d/guanwai/road7"
+      },
+      "file": "d/guanwai/road8.c",
+      "id": "d/guanwai/road8",
+      "line": 6,
+      "long": "你走在一条碎石铺成的大道上。四周的田野已经被积雪覆盖，放眼望去\n发现自己已经置身于无边无际的雪原中。狂风夹杂着雪花呼啸而过，冻得人\n浑身发抖。北面的天边似乎有一缕炊烟升起。",
+      "objects": [],
+      "short": "大道",
+      "source": "d/guanwai/road8.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/nancheng"
+      },
+      "file": "d/guanwai/rouguan.c",
+      "id": "d/guanwai/rouguan",
+      "line": 7,
+      "long": "这是一间很小的狗肉馆，屋内有一个很大的土炕，几乎占去了房间的一\n半。炕中是一个火灶，上架一口大铁锅，香喷喷的热气从锅中不断冒出。饭\n馆的老板坐在锅旁，不断的给客人盛上一碗碗热腾腾的肉汤。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/laoban",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laoban\""
+        }
+      ],
+      "short": "香肉馆",
+      "source": "d/guanwai/rouguan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/guanwai/road1",
+        "southeast": "d/guanwai/laolongtou"
+      },
+      "file": "d/guanwai/shanhaiguan.c",
+      "id": "d/guanwai/shanhaiguan",
+      "item_desc": [
+        {
+          "label": "bian",
+          "text": "\n    ※※※※※※※※※※※※※※※※※※※\n    ※※※※　　　　　　　　　　　※※※※\n    ※※※※　天  下  第  一  关  ※※※※\n    ※※※※　　　　　　　　　　　※※※※\n    ※※※※※※※※※※※※※※※※※※※\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里就是万里长城最东面的重要关口--山海关。这里地势险要，自古就\n是关外通往中原的必经之地。站在关楼上北望，角山，古堡，烽火台历历在\n目，南沿长城远眺，直深入海的老龙头依稀可见。城楼二楼上悬挂着一块巨\n幅横匾(bian)。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/wujiang\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "山海关",
+      "source": "d/guanwai/shanhaiguan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/guanwai/huandi2"
+      },
+      "file": "d/guanwai/shanshenmiao.c",
+      "id": "d/guanwai/shanshenmiao",
+      "item_desc": [
+        {
+          "label": "lingwei",
+          "text": "\n**************\n*\t    *\n*     山     *\n*     神     *\n*     爷     *\n*     老     *\n*     把     *\n*     头     *\n*\t    *\n*     孙     *\n*     良     *\n*\t    *\n*     之     *\n*     位     *\n*\t    *\n**************\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是一个用木板和石头垒成的小庙，庙前地上散落着一些然过的灰烬。\n庙里供奉着山神爷老把头的灵位(lingwei)。传说他是所有采参人的祖师爷，\n所以每个进山挖参的参客都要来这里祭拜，希望能得到他老人家的保佑。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/yanji",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yanji\""
+        }
+      ],
+      "short": "山神庙",
+      "source": "d/guanwai/shanshenmiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/guanwai/tulu"
+      },
+      "file": "d/guanwai/shichang.c",
+      "id": "d/guanwai/shichang",
+      "line": 9,
+      "long": "这里是山脚，眼前蓦然耸立着一座大山，不过一侧已经被炸得支离\n破碎，工人们来来往往，搬运着石料。在北方也有这么大的石山，你不\n禁有些惊讶。眼前有一个人，看起来像个监工。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/jiangong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiangong\""
+        }
+      ],
+      "short": "采石场",
+      "source": "d/guanwai/shichang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/taxue",
+        "north": "d/guanwai/dijiao",
+        "south": "d/guanwai/houyuan",
+        "west": "d/guanwai/chufang"
+      },
+      "file": "d/guanwai/shizilu.c",
+      "id": "d/guanwai/shizilu",
+      "line": 7,
+      "long": "这是一条碎石子铺的小路，西面烟雾缭绕的，墙壁都有些发黑了，\n看上去有些刺眼，不过里面却飘来阵阵香气，看来是厨房。东面则是\n一个显得有些荒凉的小院子，似乎没什么东西。时不时有一些胡家的\n弟子匆匆而过。",
+      "objects": [],
+      "short": "石路",
+      "source": "d/guanwai/shizilu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/guanwai/songhuajiang.c",
+      "id": "d/guanwai/songhuajiang",
+      "line": 9,
+      "long": "这里是松花江的江面，冰面早已解冻，清澈的江水涛涛北去，两岸是如\n烟如雾松支，柳条。船夫悠闲地在船尾把着舵。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "松花江面",
+      "source": "d/guanwai/songhuajiang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/guanwai/shizilu"
+      },
+      "file": "d/guanwai/taxue.c",
+      "id": "d/guanwai/taxue",
+      "line": 9,
+      "long": "这是一条碎石子铺的小路，西面烟雾缭绕的，墙壁都有些发黑了，\n看上去有些刺眼，不过里面却飘来阵阵香气，看来是厨房。东面则是\n一个显得有些荒凉的小院子，似乎没什么东西。时不时有一些胡家的\n弟子匆匆而过。",
+      "objects": [],
+      "short": "踏雪院",
+      "source": "d/guanwai/taxue.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/guanwai/huagai",
+        "northup": "d/guanwai/longmen",
+        "south": "d/guanwai/tianchi2",
+        "westup": "d/guanwai/baiyun"
+      },
+      "file": "d/guanwai/tianchi1.c",
+      "id": "d/guanwai/tianchi1",
+      "line": 7,
+      "long": "“天池在长白山巅中心点，群峰环抱，离地高约二十里，故名天池。”\n天池碧波盈盈，清澈湛蓝。湖周围峭壁百丈，峰影云影倒映其中，湖光山色、\n岚影云天十分诱人。湖岸周遭芳草茵茵，百花吐艳。古人诗云：“周迥八十\n里，峭壁立池边。水满疑天池，云低别有天。江山宜漫画，鹿逐结前缘。予\n卜携书隐，遨游慰晚年。”",
+      "objects": [],
+      "short": "白头山天池",
+      "source": "d/guanwai/tianchi1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/tianchi1"
+      },
+      "file": "d/guanwai/tianchi2.c",
+      "id": "d/guanwai/tianchi2",
+      "line": 7,
+      "long": "天池十天九雾，云蒸雾绕，变幻无穷。瞬息万变的雾霭风雨，使天池时\n而清亮如蓝天明镜，时而缥缈如轻莹薄纱，时而腾跃如大海波涛，景色大观\n令人神往。",
+      "objects": [],
+      "short": "白头山天池",
+      "source": "d/guanwai/tianchi2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/guanwai/huagai",
+        "west": "d/guanwai/longmen"
+      },
+      "file": "d/guanwai/tianhuo.c",
+      "id": "d/guanwai/tianhuo",
+      "line": 7,
+      "long": "乘槎河东岸，与龙门峰对峙。峰顶如鹰嘴般的峻峭山峰破石而出，伸向\n天池，故又名鹰嘴峰。古书载：“峰起双尖，中辟一线，有豁然开朗、令人\n不可思议之趣”，相传为大禹治水所劈，石多赤色，犹如二龙蟠踞，妙趣横\n生。",
+      "objects": [],
+      "short": "天豁峰",
+      "source": "d/guanwai/tianhuo.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/guanwai/yuzhu"
+      },
+      "file": "d/guanwai/tiyun.c",
+      "id": "d/guanwai/tiyun",
+      "line": 7,
+      "long": "玉柱峰北，有一山峰，峰脊出梯河瀑布，远望如腾白如云，纵列如梯，\n故名梯云峰。",
+      "objects": [],
+      "short": "梯云峰",
+      "source": "d/guanwai/tiyun.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/shichang",
+        "northwest": "d/guanwai/nancheng"
+      },
+      "file": "d/guanwai/tulu.c",
+      "id": "d/guanwai/tulu",
+      "line": 7,
+      "long": "这是一条用黄土铺就的道路。许多马车不断来往，似乎在搬运石料。\n你抬头了望，一辆辆满载石料的车子往西北城中而去，而一辆辆的空车\n却源源不断的开向东边。直弄得土路上尘土飞扬。",
+      "objects": [],
+      "short": "土路",
+      "source": "d/guanwai/tulu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/xiaoxiang"
+      },
+      "file": "d/guanwai/tuwu.c",
+      "id": "d/guanwai/tuwu",
+      "item_desc": [
+        {
+          "label": "【小洞】",
+          "text": "一个在角落里隐藏得很好的小洞。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一座用黄土垒成的小屋，屋内打扫的很干净。四周的墙壁上\n挂满了各种棍子，钎子，开山斧，小锯子等工具，看来似乎是采参所\n用的工具。屋内西面的火炕上坐着一位上了年纪的老人，正在吸着旱\n烟袋。角落里有一个小洞。",
+      "objects": [],
+      "short": "小土屋",
+      "source": "d/guanwai/tuwu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/dongcheng"
+      },
+      "file": "d/guanwai/tuyaoguan.c",
+      "id": "d/guanwai/tuyaoguan",
+      "line": 7,
+      "long": "一迈进这间小房，一股脂粉混合着大蒜的味道扑鼻而来，差点把你呛了\n一个跟头。屋内点着很多蜡烛和灯笼，把四壁照得通红。很多穿着破烂的汉\n子，一手搂着姑娘，一个握着酒壶，正在高谈阔论。一个肥胖的老鸦一遍招\n待着客人，一遍大声催促的这里的伴当和姑娘们。",
+      "objects": [
+        {
+          "path": "d/guanwai/npc/jiaowenqi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiaowenqi\""
+        }
+      ],
+      "short": "土窑馆",
+      "source": "d/guanwai/tuyaoguan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/guanwai/pubu",
+        "west": "d/guanwai/heifengkou"
+      },
+      "file": "d/guanwai/xiaotianchi.c",
+      "id": "d/guanwai/xiaotianchi",
+      "line": 7,
+      "long": "小天池又称长白镜湖，圆圆如镜。湖水碧蓝，林海峭壁倒映其间，风光\n幽丽，一层绿里透红的细沙，均匀地铺在湖底，恰似展开着的一幅金丝绒毯。\n相传天上仙女每日天池中沐浴，洗毕就到天豁峰的峰颠，坐在两个峰尖中间\n的开阔岩石上，对着小天池打扮梳妆，故名镜湖。",
+      "objects": [],
+      "short": "小天池",
+      "source": "d/guanwai/xiaotianchi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/houyuan",
+        "south": "d/guanwai/xiaoyuan"
+      },
+      "file": "d/guanwai/xiaowu.c",
+      "id": "d/guanwai/xiaowu",
+      "line": 7,
+      "long": "这是一座用长白山松木垒成的小屋，屋内打扫的很干净。剥离的\n墙壁上挂满了兽皮和雪橇，一张小小的桌旁坐着一个虬髯大汉。北面\n看来一扇小门，后面似乎别有洞天。",
+      "objects": [
+        {
+          "path": "kungfu/class/hu/hufei",
+          "quantity": 1,
+          "raw": "CLASS_D(\"hu\") + \"/hufei\""
+        }
+      ],
+      "short": "小茅屋",
+      "source": "d/guanwai/xiaowu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/beicheng",
+        "south": "d/guanwai/tuwu"
+      },
+      "file": "d/guanwai/xiaoxiang.c",
+      "id": "d/guanwai/xiaoxiang",
+      "line": 7,
+      "long": "这是一个僻静幽深的小巷，四周寂静无声，一个人影也没有。长长的石\n板路上落了一层厚厚的积雪，踩在脚下发出“咯吱”的响声。小巷的尽头有\n一座土屋。",
+      "objects": [],
+      "short": "小巷",
+      "source": "d/guanwai/xiaoxiang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/xiaowu",
+        "south": "d/guanwai/baihe"
+      },
+      "file": "d/guanwai/xiaoyuan.c",
+      "id": "d/guanwai/xiaoyuan",
+      "line": 7,
+      "long": "这是山间民居前的一座小院子，北面有一个小屋，院中有一个老人正在\n打扫。",
+      "objects": [
+        {
+          "path": "kungfu/class/hu/pingsi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"hu\") + \"/pingsi\""
+        }
+      ],
+      "short": "小院子",
+      "source": "d/guanwai/xiaoyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/guanwai/xiuxishi.c",
+      "id": "d/guanwai/xiuxishi",
+      "line": 14,
+      "long": "这是间整洁的厢房，因门窗常闭着，光线很昏暗。房里别无他物，\n只有中间放着一张收拾得舒舒服服的大床，看着就让人想睡觉。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "休息室",
+      "source": "d/guanwai/xiuxishi.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/guanwai/xuedi2",
+        "west": "d/guanwai/dongcheng"
+      },
+      "file": "d/guanwai/xuedi1.c",
+      "id": "d/guanwai/xuedi1",
+      "line": 9,
+      "long": "这里是一片白茫茫的雪地，一眼望不到边际。四周一个人影也没有，厚\n厚的积雪踩起来发出咯吱的响声，大地上留下一串孤独的脚印。寒冷的北风\n呼啸而过，吹得脸生痛。暗淡的太阳低悬在天边，显得那么苍白。",
+      "objects": [],
+      "short": "雪地",
+      "source": "d/guanwai/xuedi1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/guanwai/xuedi3",
+        "southwest": "d/guanwai/xuedi1"
+      },
+      "file": "d/guanwai/xuedi2.c",
+      "id": "d/guanwai/xuedi2",
+      "line": 9,
+      "long": "这里是一片白茫茫的雪地，一眼望不到边际。四周一个人影也没有，厚\n厚的积雪踩起来发出咯吱的响声，大地上留下一串孤独的脚印。寒冷的北风\n呼啸而过，吹得脸生痛。暗淡的太阳低悬在天边，显得那么苍白。",
+      "objects": [],
+      "short": "雪地",
+      "source": "d/guanwai/xuedi2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/chuanchang",
+        "west": "d/guanwai/xuedi2"
+      },
+      "file": "d/guanwai/xuedi3.c",
+      "id": "d/guanwai/xuedi3",
+      "line": 9,
+      "long": "这里是一片白茫茫的雪地，一眼望不到边际。四周一个人影也没有，厚\n厚的积雪踩起来发出咯吱的响声，大地上留下一串孤独的脚印。寒冷的北风\n呼啸而过，吹得脸生痛。暗淡的太阳低悬在天边，显得那么苍白。",
+      "objects": [],
+      "short": "雪地",
+      "source": "d/guanwai/xuedi3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/guanwai/tiyun",
+        "northeast": "d/guanwai/baiyun"
+      },
+      "file": "d/guanwai/yuzhu.c",
+      "id": "d/guanwai/yuzhu",
+      "line": 7,
+      "long": "白云峰西南，有峰高耸挺秀，多峰突起，形如玉柱。东麓泻出一水，悬\n流如线，注入天池，就是古籍所载的“金线泉”了。",
+      "objects": [],
+      "short": "玉柱峰",
+      "source": "d/guanwai/yuzhu.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/guanwai/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 155,
+    "exits_dynamic": 0,
+    "exits_resolved": 155,
+    "exits_static": 155,
+    "exits_unresolved": 0,
+    "object_ref_entries": 36,
+    "rooms": 75,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 26,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 2
+  },
+  "strict_exits": false
+}

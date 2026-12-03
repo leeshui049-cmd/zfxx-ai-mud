@@ -1,0 +1,1568 @@
+{
+  "schema": "zfxx-cn-aliases/1",
+  "note": "中文命令别名与中文房间动作命令是**本内核新增能力（非原服）**：原服只有英文命令名与 add_action 动词，中文只出现在按钮标签/参数里。这里按按钮标签、help 文本、命令定义的中文动作语义补中文入口，英文原命令保持不变，两者映射到同一个 handler，输出逐字节一致。",
+  "source_priority": [
+    "label",
+    "alias",
+    "help",
+    "supplemented"
+  ],
+  "generated_from": "content/data/room_actions.json + ZFXX/zfxx 的 help()/命令定义；由 kernel/evidence/cn_commands/build_cn_aliases.py 生成",
+  "commands": [
+    {
+      "cn": "查看",
+      "target": "look",
+      "primary": true,
+      "source": "cmds/std/look.c:1563 help「这个指令让你查看你所在的环境」"
+    },
+    {
+      "cn": "看",
+      "target": "look",
+      "source": "cmdline.py:126 既有别名（M1）"
+    },
+    {
+      "cn": "走",
+      "target": "go",
+      "primary": true,
+      "source": "cmds/std/go.c:365 help「让你往指定的方向移动」"
+    },
+    {
+      "cn": "前往",
+      "target": "go",
+      "source": "cmds/std/go.c:365 help「往指定的方向移动」的动作语义"
+    },
+    {
+      "cn": "出口",
+      "target": "exits",
+      "primary": true,
+      "source": "cmdline.py:135 既有别名（出口行由本内核按 look.c:240-289 提供）"
+    },
+    {
+      "cn": "说",
+      "target": "say",
+      "primary": true,
+      "source": "cmds/std/say.c:53 help「说话」；cmdline.py:129 既有别名"
+    },
+    {
+      "cn": "说话",
+      "target": "say",
+      "source": "cmds/std/say.c:53 help 正文「说话」"
+    },
+    {
+      "cn": "帮助",
+      "target": "help",
+      "primary": true,
+      "source": "cmds/usr/help.c:61 help「提供你针对某一主题的详细说明文件」"
+    },
+    {
+      "cn": "说明",
+      "target": "help",
+      "source": "cmds/usr/help.c:61 help 正文「详细说明文件」"
+    },
+    {
+      "cn": "退出",
+      "target": "quit",
+      "primary": true,
+      "source": "cmds/usr/quit.c:152 help「想暂时离开时, 可利用此一指令」"
+    },
+    {
+      "cn": "离开",
+      "target": "quit",
+      "source": "cmds/usr/quit.c:152 help 正文「暂时离开」"
+    },
+    {
+      "cn": "杀",
+      "target": "kill",
+      "primary": true,
+      "source": "cmds/std/kill.c:91 help「主动开始攻击一个人物，并且试图打没对方」"
+    },
+    {
+      "cn": "档案",
+      "target": "score",
+      "primary": true,
+      "source": "kernel/zfxx_kernel/score.py:71「【个人档案】」；cmds/usr/score.c 面板"
+    },
+    {
+      "cn": "属性",
+      "target": "score",
+      "source": "cmds/usr/score.c:176-179【膂力】【悟性】【根骨】【身法】"
+    },
+    {
+      "cn": "状态",
+      "target": "hp",
+      "primary": true,
+      "source": "cmds/usr/hp.c:209 help「显示你...的精, 气, 神数值」"
+    },
+    {
+      "cn": "气血",
+      "target": "hp",
+      "source": "cmds/usr/score.c:241「【气血】」；hp 面板的 M6 主行"
+    },
+    {
+      "cn": "升级",
+      "target": "uplv",
+      "primary": true,
+      "source": "cmds/usr/uplv.c:51 help「消耗经验提升等级」"
+    },
+    {
+      "cn": "练",
+      "target": "practice",
+      "primary": true,
+      "source": "cmds/skill/practice.c:148 help「练习某个种类的技能」"
+    },
+    {
+      "cn": "练习",
+      "target": "practice",
+      "source": "cmds/skill/practice.c:148 help 正文「练习」"
+    },
+    {
+      "cn": "打坐",
+      "target": "exercise",
+      "primary": true,
+      "source": "cmds/skill/dazuo.alias:1（内容 exercise）；exercise.c:210 help「运气练功」"
+    },
+    {
+      "cn": "练功",
+      "target": "exercise",
+      "source": "cmds/skill/exercise.c:210 help 正文「运气练功」"
+    },
+    {
+      "cn": "学",
+      "target": "learn",
+      "primary": true,
+      "source": "cmds/skill/learn.c:290 help「学习」「请教」"
+    },
+    {
+      "cn": "学习",
+      "target": "learn",
+      "source": "cmds/skill/learn.c:290 help 正文「学习」"
+    },
+    {
+      "cn": "自定义",
+      "target": "mycmds",
+      "primary": true,
+      "source": "cmds/usr/mycmds.c:261 help「设定游戏默认的自定义按钮」"
+    },
+    {
+      "cn": "按钮",
+      "target": "mycmds",
+      "source": "cmds/usr/mycmds.c:261 help 正文「自定义按钮」"
+    },
+    {
+      "cn": "套路",
+      "target": "taolu",
+      "primary": true,
+      "source": "cmds/usr/taolu.c 全文「招式/套路」设置（taolu 即套路）"
+    },
+    {
+      "cn": "招式",
+      "target": "taolu",
+      "source": "cmds/usr/taolu.c:34「招式说明」"
+    },
+    {
+      "cn": "物品",
+      "target": "inventory",
+      "primary": true,
+      "source": "cmds/usr/inventory.c:80 help「列出你目前身上所携带的所有物品」"
+    },
+    {
+      "cn": "背包",
+      "target": "inventory",
+      "source": "cmds/usr/inventory.c:80 help 正文「身上所携带」"
+    },
+    {
+      "cn": "行囊",
+      "target": "inventory",
+      "source": "cmds/usr/inventory.c:80 help 正文「身上所携带」"
+    },
+    {
+      "cn": "技能",
+      "target": "skills",
+      "primary": true,
+      "source": "cmds/skill/skills.c:542 help「技能」；cmds/usr/mycmds.c:22「查看技能」"
+    },
+    {
+      "cn": "激发",
+      "target": "enable",
+      "primary": true,
+      "source": "cmds/skill/jifa.alias:1（内容 enable）；enable.c:138 help「指定所要用的技能」"
+    },
+    {
+      "cn": "捡",
+      "target": "get",
+      "primary": true,
+      "source": "cmds/std/get.c:223 help「捡起地上或容器内的某样物品」"
+    },
+    {
+      "cn": "拿",
+      "target": "get",
+      "source": "cmds/std/get.c:223 help 动作语义「捡起」"
+    },
+    {
+      "cn": "拾取",
+      "target": "get",
+      "source": "cmds/std/get.c:223 help 动作语义「捡起」"
+    },
+    {
+      "cn": "丢",
+      "target": "drop",
+      "primary": true,
+      "source": "cmds/std/drop.c:168 help「丢下你所携带的物品」"
+    },
+    {
+      "cn": "放下",
+      "target": "drop",
+      "source": "cmds/std/drop.c:168 help 正文「丢下」"
+    },
+    {
+      "cn": "装备",
+      "target": "wield",
+      "primary": true,
+      "source": "cmds/std/wield.c:80 help「装备某件物品作武器」"
+    },
+    {
+      "cn": "卸下",
+      "target": "unwield",
+      "primary": true,
+      "source": "cmds/std/unwield.c:45 help「放下手中的武器」"
+    },
+    {
+      "cn": "穿",
+      "target": "wear",
+      "primary": true,
+      "source": "cmds/std/wear.c:125 help「装备某件防具」"
+    },
+    {
+      "cn": "穿上",
+      "target": "wear",
+      "source": "cmds/std/wear.c:125 help 动作语义「装备防具」"
+    },
+    {
+      "cn": "脱",
+      "target": "remove",
+      "primary": true,
+      "source": "cmds/std/remove.c:97 help「脱掉身上某件防具」"
+    },
+    {
+      "cn": "脱下",
+      "target": "remove",
+      "source": "cmds/std/remove.c:97 help 正文「脱掉」"
+    },
+    {
+      "cn": "使用",
+      "target": "use",
+      "primary": true,
+      "source": "cmds/std/use.c:132 help「使用道具」"
+    },
+    {
+      "cn": "列表",
+      "target": "list",
+      "primary": true,
+      "source": "feature/dealer.c 货单列表；cmds/skill/../usr/sellob.c 无 list"
+    },
+    {
+      "cn": "列",
+      "target": "list",
+      "source": "feature/dealer.c 货单列表的动作语义"
+    },
+    {
+      "cn": "买",
+      "target": "buy",
+      "primary": true,
+      "source": "feature/dealer.c buy 分支「购买」"
+    },
+    {
+      "cn": "购买",
+      "target": "buy",
+      "source": "feature/dealer.c buy 分支「购买」"
+    },
+    {
+      "cn": "卖",
+      "target": "sell",
+      "primary": true,
+      "source": "cmds/usr/sellob.c:122 help「随身卖东西」的卖出动作"
+    },
+    {
+      "cn": "出售",
+      "target": "sell",
+      "source": "cmds/usr/sellob.c:122 help 动作语义「卖」"
+    },
+    {
+      "cn": "吃",
+      "target": "eat",
+      "primary": true,
+      "source": "cmds/std/eat.c:169 help「让你吃食物」"
+    },
+    {
+      "cn": "喝",
+      "target": "drink",
+      "primary": true,
+      "source": "cmds/std/drink.c:185 help「喝容器里面的液体」"
+    },
+    {
+      "cn": "读",
+      "target": "study",
+      "primary": true,
+      "source": "cmds/skill/study.c:205 help「通过阅读秘笈...自学」"
+    },
+    {
+      "cn": "阅读",
+      "target": "study",
+      "source": "cmds/skill/study.c:205 help 正文「阅读秘笈」"
+    },
+    {
+      "cn": "读书",
+      "target": "study",
+      "source": "cmds/skill/study.c:205 help 正文「读书」"
+    },
+    {
+      "cn": "详情",
+      "target": "lookmore",
+      "primary": true,
+      "source": "cmds/usr/lookmore.c:116 help「查看物品的详细信息」"
+    },
+    {
+      "cn": "展示",
+      "target": "showitem",
+      "primary": true,
+      "source": "cmds/usr/showitem.c:41 help「物品展示和查看」"
+    },
+    {
+      "cn": "拿出",
+      "target": "hand",
+      "primary": true,
+      "source": "cmds/std/hand.c:60 help「拿出一样你所携带的物品」"
+    },
+    {
+      "cn": "手持",
+      "target": "hand",
+      "source": "cmds/std/hand.c:60 help 动作语义「随时准备使用」"
+    },
+    {
+      "cn": "随身卖",
+      "target": "sellob",
+      "primary": true,
+      "source": "cmds/usr/sellob.c:122 help「随身卖东西」"
+    },
+    {
+      "cn": "任务",
+      "target": "quest",
+      "primary": true,
+      "source": "cmds/usr/quest.c:114 help「领取任务」"
+    },
+    {
+      "cn": "给",
+      "target": "give",
+      "primary": true,
+      "source": "cmds/usr/give.c:259 help「将某样物品给别人」"
+    },
+    {
+      "cn": "给予",
+      "target": "give",
+      "source": "cmds/usr/give.c:259 help 动作语义「给别人」"
+    }
+  ],
+  "conflicts": [
+    {
+      "alias": "退出",
+      "target": "quit",
+      "rule": "裸「退出」永远是全局 quit；房间按钮的全名是「退出挑战」。房间动作匹配在 cmdline 之前，所以「退出挑战」在名人堂擂台/挑战副本里走 do_exit/do_quit，而「退出」不会命中它（否则玩家会意外退出游戏）。"
+    },
+    {
+      "alias": "看/查看",
+      "target": "look",
+      "rule": "两者同义，都归 look；房间按钮「查看资源」「查看时间」是全名，按房间动作优先匹配。「查看 游讯」= look 游讯。"
+    },
+    {
+      "alias": "状态",
+      "target": "hp",
+      "rule": "「状态」只给 hp（精/气/神面板）；score 用「档案」（score.py 的【个人档案】）与「属性」，不共用「状态」，避免两条面板撞车。"
+    },
+    {
+      "alias": "物品",
+      "target": "inventory",
+      "rule": "「物品」= inventory；黑石街按钮「物品列表」是房间动作全名，两者词形不同，按全名区分。"
+    },
+    {
+      "alias": "装备/穿",
+      "target": "wield/wear",
+      "rule": "「装备」= wield（武器），「穿/穿上」= wear（防具），与源码 help 的分工一致；不提供裸「装」。"
+    },
+    {
+      "alias": "杀",
+      "target": "kill",
+      "rule": "只有「杀」映射 kill；不提供「打」——「打桩」「打沙袋」是房间动作全名，且「打」容易与未移植的 fight/hit 混淆。"
+    },
+    {
+      "alias": "练/练功",
+      "target": "practice/exercise",
+      "rule": "「练」「练习」= practice；「练功」「打坐」= exercise。两个命令词形不同，不互相兜底。"
+    },
+    {
+      "alias": "学/读",
+      "target": "learn/study",
+      "rule": "「学」「学习」= learn（向人请教）；「读」「阅读」「读书」= study（读秘笈）。learn.c 与 study.c 是两个命令。"
+    },
+    {
+      "alias": "走",
+      "target": "go",
+      "rule": "「走」必须带方向（可带中文方向：走 北/南/东/西/上/下/里/外）；裸「走」按 go 的用法报错，不猜方向。"
+    },
+    {
+      "alias": "列",
+      "target": "list",
+      "rule": "「列」「列表」= 商人的货单 list；不把「列表」拆给 look，look 用「看/查看」。"
+    }
+  ],
+  "room_actions": {
+    "cmds/bz/zhong|bmbz": {
+      "room_id": "cmds/bz/zhong",
+      "label": "报名帮战",
+      "command": "bmbz",
+      "args": "",
+      "cn": [
+        "报名帮战"
+      ],
+      "verbs": [
+        [
+          "报名帮战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "cmds/bz/zhong.c:24 按钮标签「报名帮战」"
+    },
+    "cmds/bz/zhong|lookzy": {
+      "room_id": "cmds/bz/zhong",
+      "label": "查看资源",
+      "command": "lookzy",
+      "args": "",
+      "cn": [
+        "查看资源"
+      ],
+      "verbs": [
+        [
+          "查看资源",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "cmds/bz/zhong.c:25 按钮标签「查看资源」"
+    },
+    "d/changan/prison|maitong": {
+      "room_id": "d/changan/prison",
+      "label": "打点狱卒",
+      "command": "maitong",
+      "args": "",
+      "cn": [
+        "打点狱卒"
+      ],
+      "verbs": [
+        [
+          "打点狱卒",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/changan/prison.c:12 按钮标签「打点狱卒」"
+    },
+    "d/changan/prison|ptime": {
+      "room_id": "d/changan/prison",
+      "label": "查看时间",
+      "command": "ptime",
+      "args": "",
+      "cn": [
+        "查看时间"
+      ],
+      "verbs": [
+        [
+          "查看时间",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/changan/prison.c:13 按钮标签「查看时间」"
+    },
+    "d/city/bang/a1|zaoh": {
+      "room_id": "d/city/bang/a1",
+      "label": "占据圣地",
+      "command": "zaoh",
+      "args": "",
+      "cn": [
+        "占据圣地"
+      ],
+      "verbs": [
+        [
+          "占据圣地",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/bang/a1.c:18 按钮标签「占据圣地」"
+    },
+    "d/city/banghui|banghui create": {
+      "room_id": "d/city/banghui",
+      "label": "建立帮会",
+      "command": "banghui create",
+      "args": "create",
+      "cn": [
+        "建立帮会"
+      ],
+      "verbs": [
+        [
+          "建立帮会",
+          "create"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/banghui.c:15 按钮标签「建立帮会」"
+    },
+    "d/city/gbxiaowu|zhenjie dragon-strike": {
+      "room_id": "d/city/gbxiaowu",
+      "label": "武学真解",
+      "command": "zhenjie dragon-strike",
+      "args": "dragon-strike",
+      "cn": [
+        "武学真解"
+      ],
+      "verbs": [
+        [
+          "武学真解",
+          "dragon-strike"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/gbxiaowu.c:25 按钮标签「武学真解」"
+    },
+    "d/city/guangchang|kaifu_zhuli": {
+      "room_id": "d/city/guangchang",
+      "label": "开服助力",
+      "command": "kaifu_zhuli",
+      "args": "",
+      "cn": [
+        "开服助力"
+      ],
+      "verbs": [
+        [
+          "开服助力",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/guangchang.c:25 按钮标签「开服助力」"
+    },
+    "d/city/heishi|jishou": {
+      "room_id": "d/city/heishi",
+      "label": "寄售物品",
+      "command": "jishou",
+      "args": "",
+      "cn": [
+        "寄售物品"
+      ],
+      "verbs": [
+        [
+          "寄售物品",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/heishi.c:14 按钮标签「寄售物品」"
+    },
+    "d/city/heishi|jylist": {
+      "room_id": "d/city/heishi",
+      "label": "物品列表",
+      "command": "jylist",
+      "args": "",
+      "cn": [
+        "物品列表"
+      ],
+      "verbs": [
+        [
+          "物品列表",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/heishi.c:15 按钮标签「物品列表」"
+    },
+    "d/city/heishi|shoptuzhi": {
+      "room_id": "d/city/heishi",
+      "label": "购买图纸",
+      "command": "shoptuzhi",
+      "args": "",
+      "cn": [
+        "购买图纸"
+      ],
+      "verbs": [
+        [
+          "购买图纸",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/heishi.c:17 按钮标签「购买图纸」"
+    },
+    "d/city/kedian|do_fly": {
+      "room_id": "d/city/kedian",
+      "label": "新手拜师",
+      "command": "do_fly",
+      "args": "",
+      "cn": [
+        "新手拜师"
+      ],
+      "verbs": [
+        [
+          "新手拜师",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/kedian.c:33 按钮标签「新手拜师」"
+    },
+    "d/city/mingrt|mrt": {
+      "room_id": "d/city/mingrt",
+      "label": "江湖留名",
+      "command": "mrt",
+      "args": "",
+      "cn": [
+        "江湖留名"
+      ],
+      "verbs": [
+        [
+          "江湖留名",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/mingrt.c:17 按钮标签「江湖留名」"
+    },
+    "d/city/mrtroom|exit": {
+      "room_id": "d/city/mrtroom",
+      "label": "退出挑战",
+      "command": "exit",
+      "args": "",
+      "cn": [
+        "退出挑战"
+      ],
+      "verbs": [
+        [
+          "退出挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/mrtroom.c:9 按钮标签「退出挑战」"
+    },
+    "d/city/shengxiantang|xunshi": {
+      "room_id": "d/city/shengxiantang",
+      "label": "寻求师傅",
+      "command": "xunshi",
+      "args": "",
+      "cn": [
+        "寻求师傅"
+      ],
+      "verbs": [
+        [
+          "寻求师傅",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/shengxiantang.c:18 按钮标签「寻求师傅」"
+    },
+    "d/city/shengxiantang|daoshizg": {
+      "room_id": "d/city/shengxiantang",
+      "label": "导师认证",
+      "command": "daoshizg",
+      "args": "",
+      "cn": [
+        "导师认证"
+      ],
+      "verbs": [
+        [
+          "导师认证",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/shengxiantang.c:19 按钮标签「导师认证」"
+    },
+    "d/city/shengxiantang|chushili": {
+      "room_id": "d/city/shengxiantang",
+      "label": "行出师礼",
+      "command": "chushili",
+      "args": "",
+      "cn": [
+        "行出师礼"
+      ],
+      "verbs": [
+        [
+          "行出师礼",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/shengxiantang.c:20 按钮标签「行出师礼」"
+    },
+    "d/city/shengxiantang|quzhu": {
+      "room_id": "d/city/shengxiantang",
+      "label": "管理弟子",
+      "command": "quzhu",
+      "args": "",
+      "cn": [
+        "管理弟子"
+      ],
+      "verbs": [
+        [
+          "管理弟子",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/shengxiantang.c:21 按钮标签「管理弟子」"
+    },
+    "d/city/shengxiantang|tuoli": {
+      "room_id": "d/city/shengxiantang",
+      "label": "脱离关系",
+      "command": "tuoli",
+      "args": "",
+      "cn": [
+        "脱离关系"
+      ],
+      "verbs": [
+        [
+          "脱离关系",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/shengxiantang.c:22 按钮标签「脱离关系」"
+    },
+    "d/city/wudou|wudou": {
+      "room_id": "d/city/wudou",
+      "label": "进入擂台",
+      "command": "wudou",
+      "args": "",
+      "cn": [
+        "进入擂台"
+      ],
+      "verbs": [
+        [
+          "进入擂台",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wudou.c:13 按钮标签「进入擂台」"
+    },
+    "d/city/wuguan/caidi|chu 草": {
+      "room_id": "d/city/wuguan/caidi",
+      "label": "锄草",
+      "command": "chu 草",
+      "args": "草",
+      "cn": [
+        "锄草"
+      ],
+      "verbs": [
+        [
+          "锄",
+          "草"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "alias",
+      "evidence": "d/city/wuguan/caidi.c:26 按钮标签「锄草」；d/city/wuguan/caidi.c:34 add_action(\"do_chu\", \"锄\")"
+    },
+    "d/city/wuguan/caiyuan|jiao 水": {
+      "room_id": "d/city/wuguan/caiyuan",
+      "label": "浇水",
+      "command": "jiao 水",
+      "args": "水",
+      "cn": [
+        "浇水"
+      ],
+      "verbs": [
+        [
+          "浇",
+          "水"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "alias",
+      "evidence": "d/city/wuguan/caiyuan.c:27 按钮标签「浇水」；d/city/wuguan/caiyuan.c:35 add_action(\"do_jiao\", \"浇\")"
+    },
+    "d/city/wuguan/chaifang|pi 柴": {
+      "room_id": "d/city/wuguan/chaifang",
+      "label": "劈柴",
+      "command": "pi 柴",
+      "args": "柴",
+      "cn": [
+        "劈柴"
+      ],
+      "verbs": [
+        [
+          "劈",
+          "柴"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "alias",
+      "evidence": "d/city/wuguan/chaifang.c:27 按钮标签「劈柴」；d/city/wuguan/chaifang.c:35 add_action(\"do_pi\", \"劈\")"
+    },
+    "d/city/wuguan/citang|zuan dong": {
+      "room_id": "d/city/wuguan/citang",
+      "label": "钻洞",
+      "command": "zuan dong",
+      "args": "dong",
+      "cn": [
+        "钻洞"
+      ],
+      "verbs": [
+        [
+          "钻",
+          "洞"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/citang.c:23 按钮标签「钻洞」（do_enter 到后院）"
+    },
+    "d/city/wuguan/houyuan2|tiao chuang": {
+      "room_id": "d/city/wuguan/houyuan2",
+      "label": "跳窗",
+      "command": "tiao chuang",
+      "args": "chuang",
+      "cn": [
+        "跳窗"
+      ],
+      "verbs": [
+        [
+          "跳",
+          "窗"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/houyuan2.c:17 按钮标签「跳窗」（do_jump 到冬暖阁）"
+    },
+    "d/city/wuguan/houyuan2|zuan dong": {
+      "room_id": "d/city/wuguan/houyuan2",
+      "label": "钻洞",
+      "command": "zuan dong",
+      "args": "dong",
+      "cn": [
+        "钻洞"
+      ],
+      "verbs": [
+        [
+          "钻",
+          "洞"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/houyuan2.c:18 按钮标签「钻洞」（do_enter 回破祠堂）"
+    },
+    "d/city/wuguan/mafang|clean 马房": {
+      "room_id": "d/city/wuguan/mafang",
+      "label": "打扫马房",
+      "command": "clean 马房",
+      "args": "马房",
+      "cn": [
+        "打扫马房"
+      ],
+      "verbs": [
+        [
+          "打扫",
+          "马房"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/mafang.c:25 按钮标签「打扫马房」（do_sao）"
+    },
+    "d/city/wuguan/mufang|ju 木头": {
+      "room_id": "d/city/wuguan/mufang",
+      "label": "锯木头",
+      "command": "ju 木头",
+      "args": "木头",
+      "cn": [
+        "锯木头"
+      ],
+      "verbs": [
+        [
+          "锯",
+          "木头"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "alias",
+      "evidence": "d/city/wuguan/mufang.c:26 按钮标签「锯木头」；d/city/wuguan/mufang.c:34 add_action(\"do_ju\", \"锯\")"
+    },
+    "d/city/wuguan/qianting|ask_job 1": {
+      "room_id": "d/city/wuguan/qianting",
+      "label": "武馆训练",
+      "command": "ask_job 1",
+      "args": "1",
+      "cn": [
+        "武馆训练"
+      ],
+      "verbs": [
+        [
+          "武馆训练",
+          "1"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/qianting.c:37 按钮标签「武馆训练」"
+    },
+    "d/city/wuguan/shuifang|tiao 水": {
+      "room_id": "d/city/wuguan/shuifang",
+      "label": "挑水",
+      "command": "tiao 水",
+      "args": "水",
+      "cn": [
+        "挑水"
+      ],
+      "verbs": [
+        [
+          "挑",
+          "水"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "alias",
+      "evidence": "d/city/wuguan/shuifang.c:31 按钮标签「挑水」；d/city/wuguan/shuifang.c:39 add_action(\"do_tiao\", \"挑\")"
+    },
+    "d/city/wuguan/woshi|tiao chuang": {
+      "room_id": "d/city/wuguan/woshi",
+      "label": "跳窗",
+      "command": "tiao chuang",
+      "args": "chuang",
+      "cn": [
+        "跳窗"
+      ],
+      "verbs": [
+        [
+          "跳",
+          "窗"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/woshi.c:22 按钮标签「跳窗」（do_jump 回后院）"
+    },
+    "d/city/wuguan/wuchang1|da zhuang": {
+      "room_id": "d/city/wuguan/wuchang1",
+      "label": "打桩",
+      "command": "da zhuang",
+      "args": "zhuang",
+      "cn": [
+        "打桩"
+      ],
+      "verbs": [
+        [
+          "打",
+          "桩"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/wuchang1.c:40 按钮标签「打桩」（do_da）"
+    },
+    "d/city/wuguan/wuchang2|chuo shadai": {
+      "room_id": "d/city/wuguan/wuchang2",
+      "label": "戳沙袋",
+      "command": "chuo shadai",
+      "args": "shadai",
+      "cn": [
+        "戳沙袋"
+      ],
+      "verbs": [
+        [
+          "戳",
+          "沙袋"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/wuchang2.c:41 按钮标签「戳沙袋」（do_chuo）"
+    },
+    "d/city/wuguan/wuchang2|pai shadai": {
+      "room_id": "d/city/wuguan/wuchang2",
+      "label": "拍沙袋",
+      "command": "pai shadai",
+      "args": "shadai",
+      "cn": [
+        "拍沙袋"
+      ],
+      "verbs": [
+        [
+          "拍",
+          "沙袋"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/wuchang2.c:42 按钮标签「拍沙袋」（do_pai）"
+    },
+    "d/city/wuguan/wuchang2|da shadai": {
+      "room_id": "d/city/wuguan/wuchang2",
+      "label": "打沙袋",
+      "command": "da shadai",
+      "args": "shadai",
+      "cn": [
+        "打沙袋"
+      ],
+      "verbs": [
+        [
+          "打",
+          "沙袋"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/wuchang2.c:43 按钮标签「打沙袋」（do_da）"
+    },
+    "d/city/wuguan/wuchang2|zhua shadai": {
+      "room_id": "d/city/wuguan/wuchang2",
+      "label": "抓沙袋",
+      "command": "zhua shadai",
+      "args": "shadai",
+      "cn": [
+        "抓沙袋"
+      ],
+      "verbs": [
+        [
+          "抓",
+          "沙袋"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/wuchang2.c:44 按钮标签「抓沙袋」（do_zhua）"
+    },
+    "d/city/wuguan/wuchang3|tiao shakeng": {
+      "room_id": "d/city/wuguan/wuchang3",
+      "label": "跳沙坑",
+      "command": "tiao shakeng",
+      "args": "shakeng",
+      "cn": [
+        "跳沙坑"
+      ],
+      "verbs": [
+        [
+          "跳",
+          "沙坑"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wuguan/wuchang3.c:41 按钮标签「跳沙坑」（do_tiao）"
+    },
+    "d/city/wumiao|getreward -daysign": {
+      "room_id": "d/city/wumiao",
+      "label": "每日签到",
+      "command": "getreward -daysign",
+      "args": "-daysign",
+      "cn": [
+        "每日签到"
+      ],
+      "verbs": [
+        [
+          "每日签到",
+          "-daysign"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wumiao.c:32 按钮标签「每日签到」"
+    },
+    "d/city/wumiao|gong": {
+      "room_id": "d/city/wumiao",
+      "label": "功德箱",
+      "command": "gong",
+      "args": "",
+      "cn": [
+        "功德箱"
+      ],
+      "verbs": [
+        [
+          "功德箱",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wumiao.c:33 按钮标签「功德箱」"
+    },
+    "d/city/wumiao2|xingge": {
+      "room_id": "d/city/wumiao2",
+      "label": "更换性格",
+      "command": "xingge",
+      "args": "",
+      "cn": [
+        "更换性格"
+      ],
+      "verbs": [
+        [
+          "更换性格",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wumiao2.c:26 按钮标签「更换性格」"
+    },
+    "d/city/wumiao2|xidian": {
+      "room_id": "d/city/wumiao2",
+      "label": "重新洗点",
+      "command": "xidian",
+      "args": "",
+      "cn": [
+        "重新洗点"
+      ],
+      "verbs": [
+        [
+          "重新洗点",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/wumiao2.c:27 按钮标签「重新洗点」"
+    },
+    "d/city/xiaohuayuan|zhonghua": {
+      "room_id": "d/city/xiaohuayuan",
+      "label": "种花",
+      "command": "zhonghua",
+      "args": "",
+      "cn": [
+        "种花"
+      ],
+      "verbs": [
+        [
+          "种花",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/xiaohuayuan.c:23 按钮标签「种花」"
+    },
+    "d/city/xiaohuayuan|jiaoshui": {
+      "room_id": "d/city/xiaohuayuan",
+      "label": "浇花",
+      "command": "jiaoshui",
+      "args": "",
+      "cn": [
+        "浇花"
+      ],
+      "verbs": [
+        [
+          "浇花",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/xiaohuayuan.c:24 按钮标签「浇花」"
+    },
+    "d/city/xiaohuayuan|peiyu": {
+      "room_id": "d/city/xiaohuayuan",
+      "label": "培育",
+      "command": "peiyu",
+      "args": "",
+      "cn": [
+        "培育"
+      ],
+      "verbs": [
+        [
+          "培育",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/xiaohuayuan.c:25 按钮标签「培育」"
+    },
+    "d/city/yamen|xuanshang": {
+      "room_id": "d/city/yamen",
+      "label": "悬赏通缉",
+      "command": "xuanshang",
+      "args": "",
+      "cn": [
+        "悬赏通缉"
+      ],
+      "verbs": [
+        [
+          "悬赏通缉",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/city/yamen.c:22 按钮标签「悬赏通缉」"
+    },
+    "d/fuben/qianchipu/qianchipu|niliu": {
+      "room_id": "d/fuben/qianchipu/qianchipu",
+      "label": "逆流而上",
+      "command": "niliu",
+      "args": "",
+      "cn": [
+        "逆流而上"
+      ],
+      "verbs": [
+        [
+          "逆流而上",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/qianchipu/qianchipu.c:20 按钮标签「逆流而上」"
+    },
+    "d/fuben/qianchipu/qianchipu2|slover": {
+      "room_id": "d/fuben/qianchipu/qianchipu2",
+      "label": "结束挑战",
+      "command": "slover",
+      "args": "",
+      "cn": [
+        "结束挑战"
+      ],
+      "verbs": [
+        [
+          "结束挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/qianchipu/qianchipu2.c:17 按钮标签「结束挑战」"
+    },
+    "d/fuben/shenshou/ruko|tiaozhan": {
+      "room_id": "d/fuben/shenshou/ruko",
+      "label": "神兽试炼",
+      "command": "tiaozhan",
+      "args": "",
+      "cn": [
+        "神兽试炼"
+      ],
+      "verbs": [
+        [
+          "神兽试炼",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/shenshou/ruko.c:22 按钮标签「神兽试炼」"
+    },
+    "d/fuben/tiaozhan/enter|quits": {
+      "room_id": "d/fuben/tiaozhan/enter",
+      "label": "退出挑战",
+      "command": "quits",
+      "args": "",
+      "cn": [
+        "退出挑战"
+      ],
+      "verbs": [
+        [
+          "退出挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/tiaozhan/enter.c:17 按钮标签「退出挑战」"
+    },
+    "d/fuben/tiaozhan/enter1|quits": {
+      "room_id": "d/fuben/tiaozhan/enter1",
+      "label": "退出挑战",
+      "command": "quits",
+      "args": "",
+      "cn": [
+        "退出挑战"
+      ],
+      "verbs": [
+        [
+          "退出挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/tiaozhan/enter1.c:17 按钮标签「退出挑战」"
+    },
+    "d/fuben/tiaozhan/enter2|quits": {
+      "room_id": "d/fuben/tiaozhan/enter2",
+      "label": "退出挑战",
+      "command": "quits",
+      "args": "",
+      "cn": [
+        "退出挑战"
+      ],
+      "verbs": [
+        [
+          "退出挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/tiaozhan/enter2.c:17 按钮标签「退出挑战」"
+    },
+    "d/fuben/tiaozhan/enter3|quits": {
+      "room_id": "d/fuben/tiaozhan/enter3",
+      "label": "退出挑战",
+      "command": "quits",
+      "args": "",
+      "cn": [
+        "退出挑战"
+      ],
+      "verbs": [
+        [
+          "退出挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/tiaozhan/enter3.c:17 按钮标签「退出挑战」"
+    },
+    "d/fuben/tiaozhan/enter4|quits": {
+      "room_id": "d/fuben/tiaozhan/enter4",
+      "label": "退出挑战",
+      "command": "quits",
+      "args": "",
+      "cn": [
+        "退出挑战"
+      ],
+      "verbs": [
+        [
+          "退出挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/tiaozhan/enter4.c:17 按钮标签「退出挑战」"
+    },
+    "d/fuben/tiaozhan/enter5|quits": {
+      "room_id": "d/fuben/tiaozhan/enter5",
+      "label": "退出挑战",
+      "command": "quits",
+      "args": "",
+      "cn": [
+        "退出挑战"
+      ],
+      "verbs": [
+        [
+          "退出挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/tiaozhan/enter5.c:17 按钮标签「退出挑战」"
+    },
+    "d/fuben/xixia/jiaochang|tiaozhan": {
+      "room_id": "d/fuben/xixia/jiaochang",
+      "label": "校场挑战",
+      "command": "tiaozhan",
+      "args": "",
+      "cn": [
+        "校场挑战"
+      ],
+      "verbs": [
+        [
+          "校场挑战",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/fuben/xixia/jiaochang.c:22 按钮标签「校场挑战」"
+    },
+    "d/gaibang/jingji/enter|jjsign": {
+      "room_id": "d/gaibang/jingji/enter",
+      "label": "活动报名",
+      "command": "jjsign",
+      "args": "",
+      "cn": [
+        "活动报名"
+      ],
+      "verbs": [
+        [
+          "活动报名",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/gaibang/jingji/enter.c:20 按钮标签「活动报名」"
+    },
+    "d/guiyun/yixing|kan grass": {
+      "room_id": "d/guiyun/yixing",
+      "label": "割草",
+      "command": "kan grass",
+      "args": "grass",
+      "cn": [
+        "割草"
+      ],
+      "verbs": [
+        [
+          "割",
+          "草"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/guiyun/yixing.c:26 按钮标签「割草」（do_kan）"
+    },
+    "d/shaolin/fzlou2|zhenjie jingang-bore": {
+      "room_id": "d/shaolin/fzlou2",
+      "label": "武学真解",
+      "command": "zhenjie jingang-bore",
+      "args": "jingang-bore",
+      "cn": [
+        "武学真解"
+      ],
+      "verbs": [
+        [
+          "武学真解",
+          "jingang-bore"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/shaolin/fzlou2.c:18 按钮标签「武学真解」"
+    },
+    "d/shaolin/jingji/enter|jjsign": {
+      "room_id": "d/shaolin/jingji/enter",
+      "label": "活动报名",
+      "command": "jjsign",
+      "args": "",
+      "cn": [
+        "活动报名"
+      ],
+      "verbs": [
+        [
+          "活动报名",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/shaolin/jingji/enter.c:20 按钮标签「活动报名」"
+    },
+    "d/wudang/jingji/enter|jjsign": {
+      "room_id": "d/wudang/jingji/enter",
+      "label": "活动报名",
+      "command": "jjsign",
+      "args": "",
+      "cn": [
+        "活动报名"
+      ],
+      "verbs": [
+        [
+          "活动报名",
+          ""
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/wudang/jingji/enter.c:20 按钮标签「活动报名」"
+    },
+    "d/wudang/xiaoyuan|zhenjie liangyi-sword": {
+      "room_id": "d/wudang/xiaoyuan",
+      "label": "武学真解",
+      "command": "zhenjie liangyi-sword",
+      "args": "liangyi-sword",
+      "cn": [
+        "武学真解"
+      ],
+      "verbs": [
+        [
+          "武学真解",
+          "liangyi-sword"
+        ]
+      ],
+      "source": "label",
+      "verb_source": "label",
+      "evidence": "d/wudang/xiaoyuan.c:24 按钮标签「武学真解」"
+    }
+  },
+  "stats": {
+    "room_actions": 61,
+    "room_action_sources": {
+      "label": 61
+    },
+    "room_action_verb_sources": {
+      "label": 56,
+      "alias": 5
+    },
+    "command_aliases": 63,
+    "command_targets": 37,
+    "command_target_list": [
+      "buy",
+      "drink",
+      "drop",
+      "eat",
+      "enable",
+      "exercise",
+      "exits",
+      "get",
+      "give",
+      "go",
+      "hand",
+      "help",
+      "hp",
+      "inventory",
+      "kill",
+      "learn",
+      "list",
+      "look",
+      "lookmore",
+      "mycmds",
+      "practice",
+      "quest",
+      "quit",
+      "remove",
+      "say",
+      "score",
+      "sell",
+      "sellob",
+      "showitem",
+      "skills",
+      "study",
+      "taolu",
+      "unwield",
+      "uplv",
+      "use",
+      "wear",
+      "wield"
+    ]
+  }
+}

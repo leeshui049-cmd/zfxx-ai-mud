@@ -1,0 +1,116 @@
+{
+  "name": "buttons",
+  "description": "手机客户端按钮全链路：look / mycmds help / help ditu / halt / recall / recallev / huijia / lunsword；每步都要求 2s 内有可见回包，关键帧单独断言。",
+  "version_line": "客户端任意一行",
+  "account": {
+    "id": "hcli_buttons",
+    "password": "pass123",
+    "version_key": "byz0rmpISExtQ",
+    "email": "hcli_buttons@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "糖果"
+  },
+  "handshake": {
+    "greeting": {
+      "timeout": 1.5,
+      "contains": ["ver1.0:"],
+      "not_contains": ["版本验证成功"]
+    },
+    "version_gate": {
+      "timeout": 1.5,
+      "contains": ["版本验证成功"]
+    },
+    "login": {
+      "timeout": 1.5,
+      "channels": [0],
+      "contains": ["0008"]
+    },
+    "create_immediate": {
+      "timeout": 1.5,
+      "channels": [0],
+      "contains": ["0007"],
+      "not_contains": ["0008"]
+    },
+    "create_world": {
+      "timeout": 4.0,
+      "channels": [2, 3, 4, 6, 21, 100],
+      "sequence": [6, 21, 2, 4, 3, 100],
+      "contains": ["中央广场"]
+    }
+  },
+  "steps": [
+    {
+      "name": "look",
+      "send": "look",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [2, 3, 4],
+        "contains": ["中央广场"]
+      }
+    },
+    {
+      "name": "mycmds help",
+      "send": "mycmds help",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [6],
+        "contains": ["更新", "指南", "help anews"]
+      }
+    },
+    {
+      "name": "help ditu",
+      "send": "help ditu",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [9],
+        "contains": ["请选择你要前往的地点分类", "城市:help city"]
+      }
+    },
+    {
+      "name": "halt",
+      "send": "halt",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true
+      }
+    },
+    {
+      "name": "recall",
+      "send": "recall",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true
+      }
+    },
+    {
+      "name": "recalle",
+      "send": "recalle",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true
+      }
+    },
+    {
+      "name": "huijia",
+      "send": "huijia",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true
+      }
+    },
+    {
+      "name": "lunsword",
+      "send": "lunsword",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,1426 @@
+{
+  "area": "d/gumu",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "northup": "d/gumu/shanlu6"
+      },
+      "file": "d/gumu/baimatang.c",
+      "id": "d/gumu/baimatang",
+      "line": 11,
+      "long": "这个潭为於终南山主峰一带，一条名叫库峪河的上游。潭边有一\n块比三间房子还要大的白石头，这石头中间低两头高，石头的前半截\n伸在水里，後半截留在岸上。由伸在水中的那半截石头下面还不时冒\n出一串串白沫，老远看去活似一匹腾空欲飞的烈马，因此当地人都叫\n此潭为白马潭。往北是一条崎岖的山路。",
+      "objects": [],
+      "short": "白马潭",
+      "source": "d/gumu/baimatang.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/gumu/shulin9",
+        "west": "d/gumu/shulin8"
+      },
+      "file": "d/gumu/baoziyan.c",
+      "id": "d/gumu/baoziyan",
+      "line": 8,
+      "long": "一路过来，山路是越来越险。只见光秃秃的山路，左旁尽是怪石，\n而右则是万丈深渊，渺不见底。前方不远处的一块巨石，便是有名的\n抱子岩。再看几眼，觉那岩生得甚是奇怪，就如一个妇人抱着个孩子\n般，细心呵护。往南和西各是一片密林。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/chen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/chen\""
+        }
+      ],
+      "short": "抱子岩",
+      "source": "d/gumu/baoziyan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/caodi2",
+        "north": "d/gumu/shulin3",
+        "south": "d/gumu/mumen"
+      },
+      "file": "d/gumu/caodi.c",
+      "id": "d/gumu/caodi",
+      "line": 8,
+      "long": "这里是一片草地，草很深，几乎淹没了小腿。草间散布着一些奇\n花，微风吹过，芬芳扑鼻。你听到时而有“嗡嗡嗡”的声音，看见有\n一些个头奇大的白色的蜜蜂在草地上飞舞盘旋。",
+      "objects": [
+        {
+          "path": "d/gumu/npc/yufeng",
+          "quantity": null,
+          "quantity_raw": "random(5)",
+          "raw": "__DIR__\"npc/yufeng\""
+        }
+      ],
+      "short": "草地",
+      "source": "d/gumu/caodi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/gumu/hanshuitan",
+        "west": "d/gumu/caodi"
+      },
+      "file": "d/gumu/caodi2.c",
+      "id": "d/gumu/caodi2",
+      "line": 8,
+      "long": "这里是一片草地，草很深，几乎淹没了小腿。草间散布着一些奇\n花，微风吹过，芬芳扑鼻。你听到时而有“嗡嗡嗡”的声音，看见有\n一些个头奇大的白色的蜜蜂在草地上飞舞盘旋。",
+      "objects": [
+        {
+          "path": "d/gumu/npc/yufeng",
+          "quantity": null,
+          "quantity_raw": "random(3)",
+          "raw": "__DIR__\"npc/yufeng\""
+        }
+      ],
+      "short": "草地",
+      "source": "d/gumu/caodi2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/gumu/shanlu7"
+      },
+      "file": "d/gumu/caotangsi.c",
+      "id": "d/gumu/caotangsi",
+      "line": 8,
+      "long": "这是一座位於终南山北麓的小寺。寺院中的一口古井，名为烟雾\n井。因为每天清晨都会有一股巨大的烟雾，自井里袅袅升起，不少游\n客来此，就是为了一观此奇景。往南上是一条崎岖的山道。往北是一\n条阴森森的小径。",
+      "objects": [],
+      "short": "草堂寺",
+      "source": "d/gumu/caotangsi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/gumu/daxiaochang"
+      },
+      "file": "d/gumu/chongyanggate.c",
+      "id": "d/gumu/chongyanggate",
+      "line": 8,
+      "long": "你已走到了终南山半山腰，前面就是全真教的总部重阳宫了。殿\n宇依山而筑，高低错落有致。周围古木森森，翠竹成林，景色清幽。\n正前方黄墙碧瓦，飞檐翘檩，正中一道二丈来宽，三丈来高的朱红杉\n木包铜大门(door)。上方一块大匾，龙飞凤舞地书着『重阳宫』三个\n大字。南下是广场。\n    全真派暂不开放。",
+      "objects": [],
+      "short": "重阳宫大门",
+      "source": "d/gumu/chongyanggate.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/shijie1",
+        "southdown": "d/gumu/shanlu8",
+        "westup": "d/gumu/shanlu7"
+      },
+      "file": "d/gumu/daxiaochang.c",
+      "id": "d/gumu/daxiaochang",
+      "line": 8,
+      "long": "这是一个位於终南山山腰的圆坪，四周群山环抱。山脚下有一座\n大池。每年腊月，全真派便於此地举行大校，以考察门下弟子在这一\n年间的进境。往南是一条崎岖的山道。往西是一条通往峰顶的山路。\n往北行便是重阳宫。只见远处十馀幢道观屋宇疏疏落落的散处山间。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/pi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/pi\""
+        }
+      ],
+      "short": "大校场",
+      "source": "d/gumu/daxiaochang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/shenheyuan"
+      },
+      "file": "d/gumu/foyezhang.c",
+      "id": "d/gumu/foyezhang",
+      "line": 8,
+      "long": "只见此处颇为荒凉，是一处寺院的遗址。四周青松翠柏环绕，寺\n院的断垣残璧依稀可见，似乎还是一座不小的寺院。往北是一片平原。",
+      "objects": [],
+      "short": "佛爷掌",
+      "source": "d/gumu/foyezhang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gumu/caodi2"
+      },
+      "file": "d/gumu/hanshuitan.c",
+      "id": "d/gumu/hanshuitan",
+      "item_desc": [
+        {
+          "label": "【水潭】",
+          "text": "一口很深的水潭(tan)，不知道可不可以潜(qian)下到这水底世界去？\n\u001b009潜水:qian tan\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是草地的边缘，青草已经很稀疏了，仍然有一二玉蜂来回地\n飞过寻觅食物。你的面前是一个清波荡漾的大水潭 (tan)，水很清，\n隐约可以见过水底的怪石嶙峋，一二游鱼倏地从水底游过，又不知道\n躲到哪块石头后面藏身去了。阳光映照下，水面泛起了一道七色彩虹，\n望着这般美景，你俗念尽消。",
+      "objects": [
+        {
+          "path": "d/gumu/npc/yufeng",
+          "quantity": null,
+          "quantity_raw": "random(3)",
+          "raw": "__DIR__\"npc/yufeng\""
+        }
+      ],
+      "short": "寒水潭",
+      "source": "d/gumu/hanshuitan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westup": "d/gumu/shulin7"
+      },
+      "file": "d/gumu/heifengdong.c",
+      "id": "d/gumu/heifengdong",
+      "line": 8,
+      "long": "此处位於终南山脉东部的太阳山上。只见山峰直上直下，像刀切\n般的陡峭，只山腰上有一个碾盘子粗的石洞，不时冒出一股黑气，怪\n可怕的。往西是一片树林。",
+      "objects": [],
+      "short": "黑凤洞",
+      "source": "d/gumu/heifengdong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/zhengting"
+      },
+      "file": "d/gumu/houting.c",
+      "id": "d/gumu/houting",
+      "item_desc": [
+        {
+          "label": "【画卷】",
+          "text": "画中是一个中年道士的背影，看不出什么相貌，画中人一手指天，画角题着‘\u001b[35m活死人像\u001b[2;37;0m’几个大字。\n"
+        },
+        {
+          "label": "【棺材】",
+          "text": "用厚厚的石板做成的棺材，棺板合上后，就没有一丝的缝隙了。\n\u001b009躺进去:tang coffin\n"
+        }
+      ],
+      "line": 10,
+      "long": "这里是古墓的后厅，密封得严严实实，没有一丝的缝隙。在昏暗\n的灯光下，你发现墙上悬挂着一幅画 (picture)，似乎是一幅人物的\n肖像。在厅的中央，摆放着几具棺材(coffin)，其中只有一具棺材的\n棺板没有合上，棺材中好象空空如也。",
+      "objects": [],
+      "short": "后厅",
+      "source": "d/gumu/houting.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/mumen"
+      },
+      "file": "d/gumu/huangshalin.c",
+      "id": "d/gumu/huangshalin",
+      "line": 11,
+      "long": "此处位於终南山西部。只见远处王曲原上，孤立着一座由荒沙堆\n积而成的山岭，波纹为奇特。据当地人说，这是在商朝，一位名叫陆\n亚仙的人，用法力遣来一股黄沙而成。往东是一片密林。",
+      "objects": [],
+      "short": "黄沙岭",
+      "source": "d/gumu/huangshalin.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/jingji/east",
+        "north": "d/gumu/jingji/north",
+        "south": "d/gumu/jingji/south",
+        "west": "d/gumu/jingji/west"
+      },
+      "file": "d/gumu/jingji/center.c",
+      "id": "d/gumu/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/gumu/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/gumu/jingji/north",
+        "southwest": "d/gumu/jingji/south",
+        "west": "d/gumu/jingji/center"
+      },
+      "file": "d/gumu/jingji/east.c",
+      "id": "d/gumu/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/gumu/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/gumu/mumen"
+      },
+      "file": "d/gumu/jingji/enter.c",
+      "id": "d/gumu/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/gumu/mumen（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/gumu/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/gumu/jingji/center",
+        "southeast": "d/gumu/jingji/east",
+        "southwest": "d/gumu/jingji/west"
+      },
+      "file": "d/gumu/jingji/north.c",
+      "id": "d/gumu/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/gumu/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/jingji/center",
+        "northeast": "d/gumu/jingji/east",
+        "northwest": "d/gumu/jingji/west"
+      },
+      "file": "d/gumu/jingji/south.c",
+      "id": "d/gumu/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/gumu/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/jingji/center",
+        "northeast": "d/gumu/jingji/north",
+        "southeast": "d/gumu/jingji/south"
+      },
+      "file": "d/gumu/jingji/west.c",
+      "id": "d/gumu/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/gumu/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/gumu/shanlu11",
+        "westup": "d/gumu/shanlu10"
+      },
+      "file": "d/gumu/jinliange.c",
+      "id": "d/gumu/jinliange",
+      "item_desc": [
+        {
+          "label": "shibei",
+          "text": "\n\n\t\t欲 分 白 太\n\t\t投 野 云 乙\n\t\t何 中 回 近  终\n\t\t处 峰 望 天  南\n\t\t宿 变 合 都  山\n\t\t， ， ， ，\n\t\t隔 阴 青 连\n\t\t水 晴 霭 山  王\n\t\t问 众 入 到  维\n\t\t樵 壑 看 海\n\t\t夫 殊 无 隅\n\t\t。 ； 。 ；\n\n"
+        }
+      ],
+      "line": 8,
+      "long": "这金莲阁位於终南山山腰间，形势颇为险要。金莲阁後有一口碗\n口粗的涌泉，泉水碧绿透明，香甜诱人，在当地颇为有名，不少人特\n别来此，只为了取这ㄦ的水来泡茶。那寺前的一块石碑(shibei)，刻\n了一收首王维的诗。往南看去是一条山路。往西走是一条蜿蜒的山路。",
+      "objects": [],
+      "short": "金莲阁",
+      "source": "d/gumu/jinliange.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/gumu/shanlu8",
+        "southdown": "d/gumu/shulin7"
+      },
+      "file": "d/gumu/juyan.c",
+      "id": "d/gumu/juyan",
+      "line": 8,
+      "long": "一路过来，山路是越来越险。只见一块大岩石挡在路中，自空凭\n临，宛似一个老妇弯腰俯视，但形状阴森可怖，令人望而生畏。不少\n游客在此驻足观看，往南是一片茂密的松林。往北上是一条陡峭的山\n路。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/ji",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/ji\""
+        }
+      ],
+      "short": "老妪岩",
+      "source": "d/gumu/juyan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/gumu/shanlu1",
+        "south": "d/gumu/shulin4",
+        "west": "d/gumu/shulin5"
+      },
+      "file": "d/gumu/kongdi.c",
+      "id": "d/gumu/kongdi",
+      "line": 8,
+      "long": "这是终南山山腰处的一块空地，地势平坦。北面一条小路直攀山\n璧而上，通往是终南山主峰。南边和西边一大片密林，只闻阵阵琴声\n自林中传出。往北是一条山路。往南和西各有一条小径。",
+      "objects": [],
+      "short": "空地",
+      "source": "d/gumu/kongdi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/zhengting",
+        "south": "d/gumu/liangong2"
+      },
+      "file": "d/gumu/liangong.c",
+      "id": "d/gumu/liangong",
+      "line": 8,
+      "long": "这座石室形状甚是奇特，前窄後宽，成为梯形，东边半圆，西边\n却作三角形状，原来这是以前重阳祖师的练功室，前窄练掌，後宽使\n拳，东圆研剑，西角发镖。南面有个小门洞，通向里面的练功室。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "北练功室",
+      "source": "d/gumu/liangong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/liangong",
+        "south": "d/gumu/liangong3"
+      },
+      "file": "d/gumu/liangong2.c",
+      "id": "d/gumu/liangong2",
+      "line": 7,
+      "long": "这座石室形状甚是奇特，前窄後宽，成为梯形，东边半圆，西边\n却作三角形状，原来这是以前重阳祖师的练功室，前窄练掌，後宽使\n拳，东圆研剑，西角发镖。北面有个小门洞，通向外面的练功室和古\n墓内部。南面有一个小石室。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "南练功室",
+      "source": "d/gumu/liangong2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/liangong2"
+      },
+      "file": "d/gumu/liangong3.c",
+      "id": "d/gumu/liangong3",
+      "line": 7,
+      "long": "这里是一个小小的石室，地方狭窄，却摆了几个木人，不知道是\n练功房摆不下还是因为别的什么原因。地上有些杂乱，看来不是经常\n打扫。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "小练功室",
+      "source": "d/gumu/liangong3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/gumu/hanshuitan"
+      },
+      "file": "d/gumu/mishi1.c",
+      "id": "d/gumu/mishi1",
+      "item_desc": [
+        {
+          "label": "【青砖】",
+          "text": "几块普通的青砖，看不出有什么特别的。\n\u001b009$2,2,9,30#敲打敲打:ci brick$zj#粘出来:zhan brick\n"
+        }
+      ],
+      "line": 10,
+      "long": "这里是古墓中的密室，四周密不透风，你只能借着墙上昏暗的灯\n光来勉强分辨方向。墙是用整块的青石砌合起来的，接合的甚是完美，\n你难以从中找出一丝缝隙。你正在欣赏，突然间发觉墙上似乎有几块\n砖 (brick)高高凸起，与周围的砖很不和谐。",
+      "objects": [],
+      "short": "密室",
+      "source": "d/gumu/mishi1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/mishi3",
+        "north": "d/gumu/mishi2",
+        "south": "d/gumu/mishi2",
+        "up": "d/gumu/houting"
+      },
+      "file": "d/gumu/mishi2.c",
+      "id": "d/gumu/mishi2",
+      "item_desc": [
+        {
+          "label": "【墙壁】",
+          "text": "\u001b[37m一堵用整块青石砌合而成的墙，上面雕刻着很多文字，似乎记载了一些鞭法的窍决所在。\u001b[2;37;0m\n\u001b009参悟:canwu wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是古墓中的密室，四周密不透风，你只能借着墙上昏暗的灯\n光来勉强分辨方向。墙是用整块的青石砌合起来的，接合的甚是完美，\n你难以从中找出一丝缝隙。墙上(wall)好象雕有一些文字。",
+      "notes": [
+        "出口 north 经静态展开解析为 d/gumu/mishi2（原文 '\"north\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/gumu/mishi2（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密室",
+      "source": "d/gumu/mishi2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/mishi4",
+        "north": "d/gumu/mishi5",
+        "south": "d/gumu/mishi6",
+        "west": "d/gumu/mishi2"
+      },
+      "file": "d/gumu/mishi3.c",
+      "id": "d/gumu/mishi3",
+      "line": 6,
+      "long": "这里是古墓中的密室，四周密不透风，你只能借着墙上昏暗的灯\n光来勉强分辨方向。墙是用整块的青石砌合起来的，接合的甚是完美，\n你难以从中找出一丝缝隙。墙上好象雕有一些图形。",
+      "objects": [],
+      "short": "密室",
+      "source": "d/gumu/mishi3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/mishi4",
+        "north": "d/gumu/mishi4",
+        "south": "d/gumu/mishi4",
+        "west": "d/gumu/mishi3"
+      },
+      "file": "d/gumu/mishi4.c",
+      "id": "d/gumu/mishi4",
+      "line": 6,
+      "long": "这里是古墓中的密室，四周密不透风，你只能借着墙上昏暗的灯\n光来勉强分辨方向。墙是用整块的青石砌合起来的，接合的甚是完美，\n你难以从中找出一丝缝隙。墙上好象雕有一些诗句。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/gumu/mishi4（原文 '\"east\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/gumu/mishi4（原文 '\"north\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/gumu/mishi4（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密室",
+      "source": "d/gumu/mishi4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/mishi5",
+        "north": "d/gumu/mishi5",
+        "south": "d/gumu/mishi3",
+        "west": "d/gumu/mishi5"
+      },
+      "file": "d/gumu/mishi5.c",
+      "id": "d/gumu/mishi5",
+      "line": 6,
+      "long": "这里是古墓中的密室，四周密不透风，你只能借着墙上昏暗的灯\n光来勉强分辨方向。墙是用整块的青石砌合起来的，接合的甚是完美，\n你难以从中找出一丝缝隙。墙上好象雕有一些符号。",
+      "notes": [
+        "出口 north 经静态展开解析为 d/gumu/mishi5（原文 '\"north\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/gumu/mishi5（原文 '\"west\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/gumu/mishi5（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密室",
+      "source": "d/gumu/mishi5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/mishi6",
+        "north": "d/gumu/mishi3",
+        "south": "d/gumu/mishi7",
+        "west": "d/gumu/mishi6"
+      },
+      "file": "d/gumu/mishi6.c",
+      "id": "d/gumu/mishi6",
+      "line": 6,
+      "long": "这里是古墓中的密室，四周密不透风，你只能借着墙上昏暗的灯\n光来勉强分辨方向。墙是用整块的青石砌合起来的，接合的甚是完美，\n你难以从中找出一丝缝隙。墙上好象雕有一些浮雕。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/gumu/mishi6（原文 '\"east\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/gumu/mishi6（原文 '\"west\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密室",
+      "source": "d/gumu/mishi6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/mishi8",
+        "north": "d/gumu/mishi6",
+        "south": "d/gumu/mishi7",
+        "west": "d/gumu/mishi7"
+      },
+      "file": "d/gumu/mishi7.c",
+      "id": "d/gumu/mishi7",
+      "line": 6,
+      "long": "这里是古墓中的密室，四周密不透风，你只能借着墙上昏暗的灯\n光来勉强分辨方向。墙是用整块的青石砌合起来的，接合的甚是完美，\n你难以从中找出一丝缝隙。墙上好象雕有一些飞禽。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/gumu/mishi7（原文 '\"south\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/gumu/mishi7（原文 '\"west\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密室",
+      "source": "d/gumu/mishi7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/city/guangchang",
+        "west": "d/gumu/mishi7"
+      },
+      "file": "d/gumu/mishi8.c",
+      "id": "d/gumu/mishi8",
+      "line": 6,
+      "long": "这里是古墓中的密室，四周密不透风，你只能借着墙上昏暗的灯\n光来勉强分辨方向。墙是用整块的青石砌合起来的，接合的甚是完美，\n你难以从中找出一丝缝隙。密室中摆放着一些简单的家居用具，原来\n这是古墓派祖师林朝英的居室。",
+      "objects": [
+        {
+          "path": "kungfu/class/gumu/lin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gumu\") + \"/lin\""
+        }
+      ],
+      "short": "密室",
+      "source": "d/gumu/mishi8.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/jingji/enter",
+        "north": "d/gumu/caodi",
+        "west": "d/gumu/huangshalin"
+      },
+      "file": "d/gumu/mumen.c",
+      "id": "d/gumu/mumen",
+      "item_desc": [
+        {
+          "label": "【巨石】",
+          "text": "这是块巨石，怕不有万斤上下，好象锩着‘\u001b[33m降龙石\u001b[2;37;0m’几个字。\n\u001b009推一下:move shi\n"
+        }
+      ],
+      "line": 7,
+      "long": "你走过了草地，眼前突然了一片开阔地，突兀地耸立着一座大墓，\n墓上砌的石头已经班驳了，看的出来这是座古墓。墓前没有立碑，也\n没有任何的标记，不知道这是前朝哪位王公大臣的墓穴。墓门口被一\n块黑黝黝的大石头(shi)封闭得丝毫不透。",
+      "objects": [
+        {
+          "path": "d/gumu/npc/yufeng",
+          "quantity": null,
+          "quantity_raw": "1+random(3)",
+          "raw": "__DIR__\"npc/yufeng\""
+        }
+      ],
+      "short": "墓门",
+      "source": "d/gumu/mumen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/gumu/shanlu13"
+      },
+      "file": "d/gumu/puguangsi.c",
+      "id": "d/gumu/puguangsi",
+      "line": 8,
+      "long": "这是一个位於终南山下的小寺庙，庙门横额写着 \"普光寺\" 三个\n大字。由於此庙是上终南山的必经之路，大多数的游客都会在此落脚\n休息，也因此此处香火也颇为鼎盛。庙前的几株松树下，立着一块石\n碑(shibei)，几乎快被周围的长草给遮掩了。往西走是一条小路.",
+      "objects": [],
+      "short": "普光寺",
+      "source": "d/gumu/puguangsi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/mumen",
+        "south": "d/gumu/xiaoting"
+      },
+      "file": "d/gumu/qianting.c",
+      "id": "d/gumu/qianting",
+      "line": 8,
+      "long": "这里是古墓的前厅，黑黝黝的，你几乎什么也看不清。全靠大厅\n正中间的梁上悬挂着一颗夜明珠，映射出淡淡的黄光。厅柱都是由硕\n大的石柱砌成的，上面似乎还写着一些什么字--你怎么也看不清楚了。",
+      "objects": [],
+      "short": "前厅",
+      "source": "d/gumu/qianting.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/gumu/shanlu10",
+        "northup": "d/gumu/shanlu9"
+      },
+      "file": "d/gumu/riyueyan.c",
+      "id": "d/gumu/riyueyan",
+      "line": 8,
+      "long": "一路过来，只见光秃秃的山路两旁，怪石林立，颇为吓人。尤其\n是前方不远处的两块巨石，左边的一块像月亮，右边的那块像太阳，\n夹道而立，便如一对门神，只留当中一条宽约一人多的小道，让人通\n过。往东下和北上走都是一条蜿蜒的山路。",
+      "objects": [],
+      "short": "日月岩",
+      "source": "d/gumu/riyueyan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/gumu/shandao2",
+        "southeast": "d/gumu/shanlu7"
+      },
+      "file": "d/gumu/shandao1.c",
+      "id": "d/gumu/shandao1",
+      "line": 8,
+      "long": "此段山路是沿着峭壁而开凿出来的，特别崎岖难行。有时峭壁边\n必须面贴山璧，侧身而过。尤其当山凤吹来时，更需特别小心，不然\n一失足，就要掉进万丈深渊了。往东南是一块广大的空地。往北下通\n往后山脚，远远可以望见一个较大的湖。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/gumu/shandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/gumu/shulin10",
+        "southup": "d/gumu/shandao1"
+      },
+      "file": "d/gumu/shandao2.c",
+      "id": "d/gumu/shandao2",
+      "line": 8,
+      "long": "此段山路是沿着峭壁而开凿出来的，特别崎岖难行。有时峭壁边\n必须面贴山璧，侧身而过。尤其当山凤吹来时，更需特别小心，不然\n一失足，就要掉进万丈深渊了。往东南是一块广大的空地。往北下通\n往后山脚，远远可以望见一个较大的湖。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/gumu/shandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/gumu/taiyi1",
+        "southup": "d/gumu/shulin12"
+      },
+      "file": "d/gumu/shandao3.c",
+      "id": "d/gumu/shandao3",
+      "line": 8,
+      "long": "此段山路是通往后山脚。往南上是一大片树林。往北下可以望见\n一个较大的湖。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/gumu/shandao3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/gumu/xiaohebian",
+        "westdown": "d/gumu/mishi7"
+      },
+      "file": "d/gumu/shandong.c",
+      "id": "d/gumu/shandong",
+      "item_desc": [
+        {
+          "label": "dong",
+          "text": "一个深邃、幽暗、恐怖的小山洞。\n"
+        }
+      ],
+      "line": 9,
+      "long": "在这小山洞的深处，一股强大的水流自地上流出，形成一条小河\n流向洞外。如果想再进一步深入的话，就得要跳入水中了。往外可到\n小河边。往里就要潜水了。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/gumu/shandong.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/gumu/zhufeng",
+        "southdown": "d/gumu/kongdi"
+      },
+      "file": "d/gumu/shanlu1.c",
+      "id": "d/gumu/shanlu1",
+      "line": 8,
+      "long": "这条山路盘终南山主峰而上，山路贴着石璧凿出，只容一人可过，\n形势极为险峻。往远处望去。群山环绕，列於脚下，百里美景尽收眼\n底，顿时令人豪气陡声，想要长啸一声。往南下是一片空地。往北上\n就是终南山主峰。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/gumu/jinliange",
+        "westup": "d/gumu/riyueyan"
+      },
+      "file": "d/gumu/shanlu10.c",
+      "id": "d/gumu/shanlu10",
+      "line": 8,
+      "long": "这是一条非常崎岖难行的山路，一路蜿蜒盘山ㄦ上，沿途均是葱\n郁的古柏山林，蔚然森秀。在此处可眺望终南山的景色，只见山险岭\n峻，山川毓秀，不少鸟ㄦ在枝头高声啼唱不绝。往东下是莲花寺。往\n西上是一条山路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/gumu/jinliange",
+        "southdown": "d/gumu/shanlu12"
+      },
+      "file": "d/gumu/shanlu11.c",
+      "id": "d/gumu/shanlu11",
+      "line": 8,
+      "long": "这是一条非常崎岖难行的山路，一路蜿蜒盘山ㄦ上，沿途均是葱\n郁的古柏山林，蔚然森秀。在此处可眺望终南山的景色，只见山险岭\n峻，山川毓秀。往北上走是金莲阁。往南走是崎岖的山路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu11.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/gumu/shanlu11",
+        "southdown": "d/gumu/shanlu13"
+      },
+      "file": "d/gumu/shanlu12.c",
+      "id": "d/gumu/shanlu12",
+      "line": 8,
+      "long": "这是一条非常崎岖难行的山路，一路蜿蜒盘山ㄦ上，沿途均是葱\n郁的古柏山林，蔚然森秀。在此处可眺望终南山的景色，只见山险岭\n峻，山川毓秀，往南下是一条道路。往北上走是一条蜿蜒的山路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu12.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/puguangsi",
+        "northup": "d/gumu/shanlu12",
+        "south": "d/quanzhen/shanjiao",
+        "west": "d/gumu/shanlu14"
+      },
+      "file": "d/gumu/shanlu13.c",
+      "id": "d/gumu/shanlu13",
+      "line": 8,
+      "long": "此处位於终南山山脚。巍峨的终南山，自古以来就是历代名人游\n览的圣地。它西起甘肃的岐山，东至陕西的潼关，其间跨越十馀县，\n连绵八百馀里。素有万里终南山之称。往东可看见一座寺庙。往西是\n一条通往密林的幽静小路。往北可上终南山.",
+      "objects": [],
+      "short": "道路",
+      "source": "d/gumu/shanlu13.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/shanlu13",
+        "northwest": "d/gumu/shanlu15"
+      },
+      "file": "d/gumu/shanlu14.c",
+      "id": "d/gumu/shanlu14",
+      "line": 8,
+      "long": "这是一条位於终南山脚，鲜为人知的小径。四周古木叁天，树林\n苍翠，遍地山花，枝头啼鸟唱和不绝。往东可看到一条道路。往西北\n可通往山林深处。",
+      "objects": [],
+      "short": "山间小径",
+      "source": "d/gumu/shanlu14.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/gumu/shanlu14",
+        "west": "d/gumu/shanlu16"
+      },
+      "file": "d/gumu/shanlu15.c",
+      "id": "d/gumu/shanlu15",
+      "line": 8,
+      "long": "这是一条位於终南山脚，鲜为人知的小径。四周古木叁天，树林\n苍翠，遍地山花，枝头啼鸟唱和不绝。往西和东南可通往山林深处。",
+      "objects": [],
+      "short": "山间小径",
+      "source": "d/gumu/shanlu15.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/shanlu15",
+        "south": "d/gumu/xiaohebian"
+      },
+      "file": "d/gumu/shanlu16.c",
+      "id": "d/gumu/shanlu16",
+      "line": 8,
+      "long": "这是一条位於终南山脚，鲜为人知的小径。四周古木叁天，树林\n苍翠，遍地山花，枝头啼鸟唱和不绝。往南可看到一条小河。往东\n可通往山林深处。",
+      "objects": [],
+      "short": "山间小径",
+      "source": "d/gumu/shanlu16.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/gumu/zhufeng",
+        "northdown": "d/gumu/shanlu3"
+      },
+      "file": "d/gumu/shanlu2.c",
+      "id": "d/gumu/shanlu2",
+      "line": 8,
+      "long": "这条山路盘终南山主峰而上，山路贴着石璧凿出，只容一人可过，\n形势极为险峻。往远处望去。群山环绕，列於脚下，百里美景尽收眼\n底，顿时令人豪气陡声，想要长啸一声。往北下是一条山路。往东上\n就是终南山主峰。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/gumu/shanlu4",
+        "southup": "d/gumu/shanlu2"
+      },
+      "file": "d/gumu/shanlu3.c",
+      "id": "d/gumu/shanlu3",
+      "line": 8,
+      "long": "这条山路盘终南山主峰而上，山路贴着石璧凿出，只容一人可过，\n形势极为险峻。往远处望去。群山环绕，列於脚下，百里美景尽收眼\n底，顿时令人豪气陡声，想要长啸一声。往东下和南上各是一条山路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/gumu/shanlu5",
+        "westup": "d/gumu/shanlu3"
+      },
+      "file": "d/gumu/shanlu4.c",
+      "id": "d/gumu/shanlu4",
+      "line": 8,
+      "long": "这条山路盘终南山主峰而上，山路贴着石璧凿出，只容一人可过，\n形势极为险峻。往远处望去。群山环绕，列於脚下，百里美景尽收眼\n底，顿时令人豪气陡声，想要长啸一声。往东下和西上各是一条山路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/gumu/shanlu6",
+        "westup": "d/gumu/shanlu4"
+      },
+      "file": "d/gumu/shanlu5.c",
+      "id": "d/gumu/shanlu5",
+      "line": 8,
+      "long": "这条山路盘终南山主峰而上，山路贴着石璧凿出，只容一人可过，\n形势极为险峻。往远处望去。群山环绕，列於脚下，百里美景尽收眼\n底，顿时令人豪气陡声，想要长啸一声。往南下和西上各是一条山路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/gumu/shanlu7",
+        "northup": "d/gumu/shanlu5",
+        "southdown": "d/gumu/baimatang"
+      },
+      "file": "d/gumu/shanlu6.c",
+      "id": "d/gumu/shanlu6",
+      "line": 8,
+      "long": "这条山路盘终南山主峰而上，山路贴着石璧凿出，只容一人可过，\n形势极为险峻。往远处望去。群山环绕，列於脚下，百里美景尽收眼\n底，顿时令人豪气陡声，想要长啸一声。往东下和北上各是一条山路。\n往南下是白马潭。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/gumu/daxiaochang",
+        "northdown": "d/gumu/caotangsi",
+        "northwest": "d/gumu/shandao1",
+        "westup": "d/gumu/shanlu6"
+      },
+      "file": "d/gumu/shanlu7.c",
+      "id": "d/gumu/shanlu7",
+      "line": 8,
+      "long": "这是一条非常崎岖难行的山路，一路蜿蜒盘山ㄦ上，沿途均是葱\n郁的古柏山林，蔚然森秀。在此处可眺望终南山的景色，只见山险岭\n峻，山川毓秀，不少鸟ㄦ在枝头高声啼唱不绝。往北下是草堂寺。往\n西上是一条山路。往东是一块广大的空地。往西北通往后山下。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/gumu/daxiaochang",
+        "southdown": "d/gumu/juyan"
+      },
+      "file": "d/gumu/shanlu8.c",
+      "id": "d/gumu/shanlu8",
+      "line": 8,
+      "long": "此段山路是沿着峭壁而开凿出来的，特别崎岖难行。有时峭壁边\n必须面贴山璧，侧身而过。尤其当山凤吹来时，更需特别小心，不然\n一失足，就要掉进万丈深渊了。往北是一块广大的空地。往南下是一\n块巨岩。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/gumu/shanlu8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/gumu/shulin9",
+        "southdown": "d/gumu/riyueyan"
+      },
+      "file": "d/gumu/shanlu9.c",
+      "id": "d/gumu/shanlu9",
+      "line": 8,
+      "long": "这是一条非常崎岖难行的山路，一路蜿蜒盘山ㄦ上，沿途均是葱\n郁的古柏山林，蔚然森秀。在此处可眺望终南山的景色，只见山险岭\n峻，山川毓秀，不少鸟ㄦ在枝头高声啼唱不绝。往南下是两块耸天而\n立的巨石。往北是一片蓊郁的山林。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/gumu/shanlu9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/shulin7",
+        "southeast": "d/gumu/shulin8",
+        "west": "d/gumu/foyezhang"
+      },
+      "file": "d/gumu/shenheyuan.c",
+      "id": "d/gumu/shenheyuan",
+      "line": 8,
+      "long": "此处位於终南山中部的翠华山附近。放眼望去，只见一片坦荡无\n垠的大平原，夹在群山之间。传说商朝末年，姜子牙率兵伐纣攻打长\n安时，粮草短缺，在此获神禾老汉之助，得米万斛，因此命名为神禾\n原。往东南和北上各是一片树林。往南是一处遗迹。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/seller",
+          "quantity": 1,
+          "raw": "\"/d/quanzhen/npc/seller\""
+        }
+      ],
+      "short": "神禾原",
+      "source": "d/gumu/shenheyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/shulin6",
+        "north": "d/gumu/shulin4",
+        "southup": "d/gumu/shulin1",
+        "west": "d/gumu/shulin5"
+      },
+      "file": "d/gumu/shulin0.c",
+      "id": "d/gumu/shulin0",
+      "item_desc": [
+        {
+          "label": "shibei",
+          "text": "\n\n\t\t\t终南古墓，\n\t\t\t外人止步。\n\n"
+        }
+      ],
+      "line": 8,
+      "long": "走在林中，你只闻铮铮琴声，一股淡淡白烟，带着极甜的花香，\n自密林深处传出。一群乳白色的蜜蜂在你身旁飞来飞去。只见一块石\n碑(shibei)立在当眼ㄦ处。往东是一块空地。其它方向尽是茂密的树\n林。",
+      "objects": [],
+      "short": "小树林",
+      "source": "d/gumu/shulin0.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/gumu/shulin0",
+        "southwest": "d/gumu/shulin2"
+      },
+      "file": "d/gumu/shulin1.c",
+      "id": "d/gumu/shulin1",
+      "line": 8,
+      "long": "这是一片小树林，周围的树木都很高。间杂着一些叫不出名字的\n鲜花，五彩缤纷。你隐隐地有些担心起来：不会迷路了吧，转头间却\n看见东南边似乎有一条小路，隐藏在树丛之中。",
+      "objects": [],
+      "short": "小树林",
+      "source": "d/gumu/shulin1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/shulin11",
+        "southup": "d/gumu/shandao2"
+      },
+      "file": "d/gumu/shulin10.c",
+      "id": "d/gumu/shulin10",
+      "line": 8,
+      "long": "这位於终南山间的一大片树林，生的颇为茂密。走在其间，只听\n得脚下沙沙的落叶声，四周昏昏暗暗的，不时几道日光穿过浓密的枝\n头，投射而下。偶而远处几声兽吼声，更添了一份神密感。往北、南\n各有一条小径。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/bee",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/bee\""
+        }
+      ],
+      "short": "树林",
+      "source": "d/gumu/shulin10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/gumu/shulin12",
+        "south": "d/gumu/shulin10"
+      },
+      "file": "d/gumu/shulin11.c",
+      "id": "d/gumu/shulin11",
+      "line": 8,
+      "long": "这位於终南山间的一大片树林，生的颇为茂密。走在其间，只听\n得脚下沙沙的落叶声，四周昏昏暗暗的，不时几道日光穿过浓密的枝\n头，投射而下。偶而远处几声兽吼声，更添了一份神密感。往北、南\n各有一条小径。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/gumu/shulin11.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/gumu/shandao3",
+        "southup": "d/gumu/shulin11"
+      },
+      "file": "d/gumu/shulin12.c",
+      "id": "d/gumu/shulin12",
+      "line": 8,
+      "long": "这位於终南山间的一大片树林，生的颇为茂密。走在其间，只听\n得脚下沙沙的落叶声，四周昏昏暗暗的，不时几道日光穿过浓密的枝\n头，投射而下。偶而远处几声兽吼声，更添了一份神密感。往北、南\n各有一条小径。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/monkey",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/monkey\""
+        }
+      ],
+      "short": "树林",
+      "source": "d/gumu/shulin12.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gumu/shulin1",
+        "southwest": "d/gumu/shulin3"
+      },
+      "file": "d/gumu/shulin2.c",
+      "id": "d/gumu/shulin2",
+      "line": 8,
+      "long": "你走在一条林间的小道上，四周都是树。远处似乎有一角建筑的\n飞檐从树丛中露了出来，也许附近的山上有一座道观之类。这些树你\n大都叫不出名字来，树龄都已经很长了。",
+      "objects": [],
+      "short": "小树林",
+      "source": "d/gumu/shulin2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/gumu/shulin2",
+        "south": "d/gumu/caodi"
+      },
+      "file": "d/gumu/shulin3.c",
+      "id": "d/gumu/shulin3",
+      "line": 8,
+      "long": "这里是树林的边缘，参天古树已经很稀少了。东面有一座高山，\n隐约看见山间云雾缭绕中，似乎有什么廊檐的建筑。山势缓和，但\n山上郁郁葱葱地栽满了树木。",
+      "objects": [],
+      "short": "小树林",
+      "source": "d/gumu/shulin3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/shulin6",
+        "north": "d/gumu/kongdi",
+        "south": "d/gumu/shulin0",
+        "west": "d/gumu/shulin5"
+      },
+      "file": "d/gumu/shulin4.c",
+      "id": "d/gumu/shulin4",
+      "line": 8,
+      "long": "走在林中，你只闻铮铮琴声，一股淡淡白烟，带着极甜的花香，\n自密林深处传出。一群乳白色的蜜蜂在你身旁飞来飞去。不论往哪ㄦ\n走尽是茂密的树林。",
+      "objects": [],
+      "short": "小树林",
+      "source": "d/gumu/shulin4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/shulin0",
+        "north": "d/gumu/shulin5",
+        "south": "d/gumu/shulin4",
+        "west": "d/gumu/shulin5"
+      },
+      "file": "d/gumu/shulin5.c",
+      "id": "d/gumu/shulin5",
+      "line": 8,
+      "long": "走在林中，你只闻铮铮琴声，一股淡淡白烟，带着极甜的花香，\n自密林深处传出。一群乳白色的蜜蜂在你身旁飞来飞去。不论往哪ㄦ\n走尽是茂密的树林。",
+      "notes": [
+        "出口 north 经静态展开解析为 d/gumu/shulin5（原文 '\"north\"  : __FILE__'）",
+        "出口 west 经静态展开解析为 d/gumu/shulin5（原文 '\"west\"   : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "小树林",
+      "source": "d/gumu/shulin5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/shulin6",
+        "north": "d/gumu/shulin4",
+        "south": "d/gumu/shulin6",
+        "west": "d/gumu/shulin0"
+      },
+      "file": "d/gumu/shulin6.c",
+      "id": "d/gumu/shulin6",
+      "line": 8,
+      "long": "走在林中，你只闻铮铮琴声，一股淡淡白烟，带着极甜的花香，\n自密林深处传出。一群乳白色的蜜蜂在你身旁飞来飞去。不论往哪ㄦ\n走尽是茂密的树林。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/gumu/shulin6（原文 '\"south\"  : __FILE__'）",
+        "出口 east 经静态展开解析为 d/gumu/shulin6（原文 '\"east\"   : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "小树林",
+      "source": "d/gumu/shulin6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/gumu/heifengdong",
+        "northup": "d/gumu/juyan",
+        "south": "d/gumu/shenheyuan"
+      },
+      "file": "d/gumu/shulin7.c",
+      "id": "d/gumu/shulin7",
+      "line": 8,
+      "long": "这位於终南山间的一大片树林，生的颇为茂密。走在其间，只听\n得脚下沙沙的落叶声，四周昏昏暗暗的，不时几道日光穿过浓密的枝\n头，投射而下。偶而远处几声兽吼声，更添了一份神密感。往北、南、\n和东各有一条小径。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/gumu/shulin7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/baoziyan",
+        "northwest": "d/gumu/shenheyuan"
+      },
+      "file": "d/gumu/shulin8.c",
+      "id": "d/gumu/shulin8",
+      "line": 8,
+      "long": "这位於终南山间的一大片树林，生的颇为茂密。走在其间，只听\n得脚下沙沙的落叶声，四周昏昏暗暗的，不时几道日光穿过浓密的枝\n头，投射而下。偶而远处几声兽吼声，更添了一份神密感。往西北和\n往东各有一条小径。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/deer",
+          "quantity": 1,
+          "raw": "\"/d/quanzhen/npc/deer\""
+        }
+      ],
+      "short": "树林",
+      "source": "d/gumu/shulin8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/baoziyan",
+        "southdown": "d/gumu/shanlu9"
+      },
+      "file": "d/gumu/shulin9.c",
+      "id": "d/gumu/shulin9",
+      "line": 8,
+      "long": "这位於终南山间的一大片树林，生的颇为茂密。走在其间，只听\n得脚下沙沙的落叶声，四周昏昏暗暗的，不时几道日光穿过浓密的枝\n头，投射而下。偶而远处几声兽吼声，更添了一份神密感。往北和往\n南各有一条小径。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/gumu/shulin9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/gumu/shandao3"
+      },
+      "file": "d/gumu/taiyi1.c",
+      "id": "d/gumu/taiyi1",
+      "item_desc": [
+        {
+          "label": "【水中】",
+          "text": "\u001b[1;32m\n这是一个很大的山间湖，碧波荡漾，湖水清澈见底，让人忍不住想跳(jump)下去畅游一番。\n\u001b[2;37;0m\n\u001b009跳下去:jump chi\n"
+        }
+      ],
+      "line": 8,
+      "long": "你眼前出现一个山间湖泊，这就是著名的太乙池 (chi)，传为唐\n天宝年间地震造成，四周高峰环列，池面碧波荡漾，山光水影，风景\n十分优美。",
+      "objects": [],
+      "short": "太乙池",
+      "source": "d/gumu/taiyi1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/gumu/taiyi2.c",
+      "id": "d/gumu/taiyi2",
+      "item_desc": [
+        {
+          "label": "【岸边】",
+          "text": "这里离东岸不远，随时可以爬上去。\n\u001b009爬上岸:climb up\n"
+        },
+        {
+          "label": "【远山】",
+          "text": "远处山峰之间似乎有个大洞，从没有人游过去过，却不知为什么仍有人时常在此游来游去，莫非是在练什么功夫？\n\u001b009游过去:swim\n"
+        }
+      ],
+      "line": 7,
+      "long": "你身在湖水里，只觉得湖水冰凉透骨。但见四周高峰环列，池面\n碧波荡漾，山光水影，风景贻人。这里原来是太乙池的东岸，太累的\n话，你可以爬(climb) 上岸。远远望去，西边的山峰之间似乎有一个\n大洞。想不想游(swim)过去看？",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "太乙池",
+      "source": "d/gumu/taiyi2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/gumu/shandong",
+        "north": "d/gumu/shanlu16"
+      },
+      "file": "d/gumu/xiaohebian.c",
+      "id": "d/gumu/xiaohebian",
+      "item_desc": [
+        {
+          "label": "dong",
+          "text": "一个深邃、幽暗、恐怖的小山洞。\n"
+        }
+      ],
+      "line": 8,
+      "long": "此处位於终南山角一偏僻处，只见浓荫匝地，花光浮动，周围尽\n是叁天古木，颇具幽静之美。不远处的小河由山洞(dong)中涌出的泉\n水所形成，淙淙的水声更让你觉得身心顺畅。往北可通往山林深处。\n往西可进入山洞中。",
+      "objects": [],
+      "short": "小河边",
+      "source": "d/gumu/xiaohebian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/xiaowu2",
+        "north": "d/gumu/qianting",
+        "south": "d/gumu/zhengting",
+        "west": "d/gumu/xiaowu1"
+      },
+      "file": "d/gumu/xiaoting.c",
+      "id": "d/gumu/xiaoting",
+      "line": 8,
+      "long": "这里是一个小小的厅堂，也许是为了连接前厅与正厅用的。你走\n到这里，周围的光线亮了一些，你发觉壁上燃点着一些油灯。厅里的\n布置整洁而不简陋，一桌一椅都收拾的井井有条。",
+      "objects": [],
+      "short": "小厅",
+      "source": "d/gumu/xiaoting.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/xiaoting"
+      },
+      "file": "d/gumu/xiaowu1.c",
+      "id": "d/gumu/xiaowu1",
+      "line": 8,
+      "long": "你走进了一间小屋，房间很小，除了一张小床放不下别的东西了。\n床上好象有几件叠得整整齐齐的粗布衫，洗的干干净净。",
+      "objects": [
+        {
+          "path": "d/gumu/obj/fengjiang",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/fengjiang\""
+        },
+        {
+          "path": "d/gumu/obj/fengmi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fengmi\""
+        }
+      ],
+      "short": "小屋",
+      "source": "d/gumu/xiaowu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/xiaowu3",
+        "west": "d/gumu/xiaoting"
+      },
+      "file": "d/gumu/xiaowu2.c",
+      "id": "d/gumu/xiaowu2",
+      "line": 8,
+      "long": "这里是小龙女喂养训练玉蜂的蜂屋，屋角上挂着很多个六角形的\n蜂巢，还未进门，就闻得到一阵蜂蜜的甜香。",
+      "objects": [
+        {
+          "path": "d/gumu/obj/fengjiang",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/fengjiang\""
+        },
+        {
+          "path": "d/gumu/obj/fengmi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fengmi\""
+        }
+      ],
+      "short": "蜂屋",
+      "source": "d/gumu/xiaowu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/gumu/xiaowu2"
+      },
+      "file": "d/gumu/xiaowu3.c",
+      "id": "d/gumu/xiaowu3",
+      "line": 8,
+      "long": "这里是远离正厅的一间小屋，收拾得整整洁洁一尘不染。摆设就\n如普通人家一般，红木的桌椅，细磁的杯壶，沉香的大床。你简直想\n象不到这幽深的古墓之中还有这等摆设。",
+      "objects": [
+        {
+          "path": "d/gumu/obj/ping",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/ping\""
+        },
+        {
+          "path": "d/gumu/npc/sun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/sun\""
+        }
+      ],
+      "short": "小屋",
+      "source": "d/gumu/xiaowu3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/gumu/zhengting"
+      },
+      "file": "d/gumu/xiuxishi.c",
+      "id": "d/gumu/xiuxishi",
+      "line": 8,
+      "long": "这是间很大的房间，光线非常昏暗。房里没有什么别的东西，只\n有中间放着一张收拾得舒舒服服的大床，床上的被褥也整理得整整洁\n洁，看着就让人想睡觉。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/gumu/xiuxishi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/gumu/xiuxishi",
+        "north": "d/gumu/xiaoting",
+        "south": "d/gumu/houting",
+        "west": "d/gumu/liangong"
+      },
+      "file": "d/gumu/zhengting.c",
+      "id": "d/gumu/zhengting",
+      "item_desc": [
+        {
+          "label": "寒玉床",
+          "text": "这是一张用\u001b[1;34m千年寒玉\u001b[2;37;0m雕成的寒玉床。\n\u001b009躺上去:sleep\n"
+        }
+      ],
+      "line": 10,
+      "long": "这里是古墓的正厅，本来应该停放灵柩棺木之类的东西，却不知\n道被人般到哪里去了。厅正中端坐着一位白衣少女，厅角上摆放着一\n张石头做成的大床(chuang)，厅中横系着一条绳子，不知道做什么用\n的，除此之外，别无摆设。",
+      "objects": [
+        {
+          "path": "kungfu/class/gumu/longnv",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gumu\") + \"/longnv\""
+        },
+        {
+          "path": "kungfu/class/gumu/yang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"gumu\") + \"/yang\""
+        }
+      ],
+      "short": "正厅",
+      "source": "d/gumu/zhengting.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/gumu/shanlu1",
+        "westdown": "d/gumu/shanlu2"
+      },
+      "file": "d/gumu/zhufeng.c",
+      "id": "d/gumu/zhufeng",
+      "item_desc": [
+        {
+          "label": "诗句",
+          "text": "\n\t\t於人妄矫重异要佐子\n\t\t今传迹矫阳人伴汉房\n\t\t终入复英起与赤开志\n\t\t南道知雄全异松鸿亡\n\t\t山初非姿真书游举秦\n\t\t，，，，，，，，，\n\t\t殿二收乘高造功屹曾\n\t\t阁仙心时视物成然进\n\t\t凌此活或仍不拂天桥\n\t\t烟相死割阔轻衣一下\n\t\t雾遇墓据步付去柱履\n\t\t。。。。。。。。。\n"
+        }
+      ],
+      "line": 8,
+      "long": "此时你已身在终南山主峰，视野更为广阔。往低望去，群山尽皆\n匍匐在脚下。重阳宫的翠绿琉瓦在山腰处，晶莹生辉。只见不少殿宇\n散布於山坳间，景色颇为美妙。一块巨石 (shi)立在一旁，似乎刻了\n什麽东西。往西和南各是一条山路。",
+      "objects": [],
+      "short": "终南山主峰",
+      "source": "d/gumu/zhufeng.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/gumu/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 183,
+    "exits_dynamic": 0,
+    "exits_resolved": 183,
+    "exits_static": 183,
+    "exits_unresolved": 0,
+    "object_ref_entries": 23,
+    "rooms": 80,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 19,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

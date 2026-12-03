@@ -1,0 +1,13 @@
+{
+  "name": "login_room",
+  "description": "登录/建角 → 首屏 → look 看房间：断言握手后的首屏块（006/021/002/004/003/005/100/012）与 look 的 002→004→003 顺序。",
+  "account": {
+    "id_prefix": "proto_login",
+    "password": "pass123",
+    "email": "proto_login@example.com"
+  },
+  "create": {"gender": "男性", "avatar": "", "nickname": "糖果"},
+  "steps": [
+    {"name": "look", "send": "look", "timeout": 2.0}
+  ]
+}

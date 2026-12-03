@@ -1,0 +1,1065 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T14:46:15+08:00",
+  "source_root": "mudlib",
+  "project_root": ".",
+  "git_head": "119de2a7",
+  "gate_baseline": "5163 passed, 8 skipped, 2 xfailed, exit 0",
+  "scan": {
+    "files_scanned": 13035,
+    "files_skipped": 0,
+    "bytes_scanned": 22523771,
+    "encodings": {
+      "utf-8": 13035
+    },
+    "excluded_dirs": [
+      ".git",
+      "__pycache__",
+      "backup",
+      "log"
+    ],
+    "patterns": {
+      "add_action": 1954,
+      "entry_actions": 60,
+      "new_calls": 1494,
+      "set_skill": 11526,
+      "map_skill": 4140,
+      "perform_defs": 542,
+      "exert_defs": 165,
+      "inherit_npc": 1699,
+      "inherit_room": 5137,
+      "set_exits": 5111,
+      "action_list": 194,
+      "set_objects": 2758,
+      "place_npc": 24,
+      "hook_defs": 367
+    }
+  },
+  "families": [
+    {
+      "id": "perform",
+      "label": "招式（perform / exert）",
+      "status": "wired",
+      "data_files": [
+        "content/data/perform_rules.json",
+        "content/data/perform_effects.json"
+      ],
+      "source_scopes": [
+        "kungfu/skill/"
+      ],
+      "source_note": "kungfu/skill/**/*.c 的 perform/exert 函数定义",
+      "relevant_keys": [
+        "perform_defs",
+        "exert_defs"
+      ],
+      "extraction": {
+        "total": 692,
+        "in_data": 692,
+        "wired": 25,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 25,
+        "total": 692,
+        "ratio": 0.0361
+      },
+      "source_stats": {
+        "add_action": 4,
+        "entry_actions": 0,
+        "new_calls": 3,
+        "set_skill": 5,
+        "map_skill": 1,
+        "perform_defs": 528,
+        "exert_defs": 164,
+        "inherit_npc": 0,
+        "inherit_room": 0,
+        "set_exits": 0,
+        "action_list": 0,
+        "set_objects": 0,
+        "place_npc": 0,
+        "add_action_cmds_total": 4,
+        "hook_defs": 231,
+        "add_action_cmds_unique": 2,
+        "add_action_cmds_sample": [
+          "do_play",
+          "do_play",
+          "do_hubo",
+          "do_play"
+        ],
+        "files_matched": 1944,
+        "files_with_hits": 692
+      },
+      "evidence": [
+        "content/data/perform_rules.json:stats.total=692（528 perform + 164 exert）",
+        "content/data/perform_effects.json:effects=29、executable=25",
+        "kungfu/skill/enmeiryu/shiden.c:45（target busy 样本）",
+        "kungfu/skill/xiyang-jian/lian.c:38（perform 内 query_skill_mapped 门）"
+      ],
+      "notes": [
+        "源码扫描 perform_defs + exert_defs 应与 692 完全一致；不一致会进 unresolved。",
+        "wired=25 只表示 25 条有可执行效果表；其余 667 条已抽取但无执行器。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "damage_hook",
+      "label": "伤害钩子（hit_ob / valid_damage / force_hit_ob）",
+      "status": "wired",
+      "data_files": [
+        "content/data/damage_hook_policy.json",
+        "content/data/damage_hooks_static.json"
+      ],
+      "source_scopes": [
+        "kungfu/skill/"
+      ],
+      "source_note": "kungfu/skill/**/*.c 的 hook 函数定义（排除 prototype/继承基类）",
+      "relevant_keys": [
+        "hook_defs"
+      ],
+      "extraction": {
+        "total": 229,
+        "in_data": 229,
+        "wired": 160,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 160,
+        "total": 229,
+        "ratio": 0.6987
+      },
+      "source_stats": {
+        "add_action": 4,
+        "entry_actions": 0,
+        "new_calls": 3,
+        "set_skill": 5,
+        "map_skill": 1,
+        "perform_defs": 528,
+        "exert_defs": 164,
+        "inherit_npc": 0,
+        "inherit_room": 0,
+        "set_exits": 0,
+        "action_list": 0,
+        "set_objects": 0,
+        "place_npc": 0,
+        "add_action_cmds_total": 4,
+        "hook_defs": 231,
+        "add_action_cmds_unique": 2,
+        "add_action_cmds_sample": [
+          "do_play",
+          "do_play",
+          "do_hubo",
+          "do_play"
+        ],
+        "files_matched": 1944,
+        "files_with_hits": 222
+      },
+      "evidence": [
+        "content/data/damage_hook_policy.json:counts total=229（34+192+3）",
+        "content/data/damage_hooks_static.json:counts.total=160",
+        "kungfu/skill/feitian-yujianliu.c:293（hit_ob 样本）"
+      ],
+      "notes": [
+        "策略表排除的 2 条定义由脚本自动算出并写入 unresolved（当前为 jiechen-dao.c:121、qufannao-zhi.c:147）。",
+        "wired=160 为静态表已接执行路径的钩子；其余 69 条已抽取未接线。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "npc_behavior",
+      "label": "NPC 静态行为（npc_behavior_full）",
+      "status": "wired",
+      "data_files": [
+        "content/data/npc_behavior_full.json"
+      ],
+      "source_scopes": [
+        "d/",
+        "clone/npc/",
+        "adm/npc/",
+        "fuben/"
+      ],
+      "source_note": "d/**/npc、clone/npc、adm/npc、fuben/**/npc 的 NPC 源文件",
+      "relevant_keys": [
+        "inherit_npc"
+      ],
+      "extraction": {
+        "total": 1490,
+        "in_data": 1490,
+        "wired": 1490,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 1490,
+        "total": 1490,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 1457,
+        "entry_actions": 48,
+        "new_calls": 770,
+        "set_skill": 6390,
+        "map_skill": 2099,
+        "perform_defs": 0,
+        "exert_defs": 1,
+        "inherit_npc": 1345,
+        "inherit_room": 4959,
+        "set_exits": 4944,
+        "action_list": 178,
+        "set_objects": 2713,
+        "place_npc": 0,
+        "add_action_cmds_total": 1457,
+        "hook_defs": 29,
+        "add_action_cmds_unique": 351,
+        "add_action_cmds_sample": [
+          "show_baowu",
+          "do_choose",
+          "do_buy",
+          "do_list",
+          "do_name",
+          "do_name",
+          "do_desc",
+          "do_desc"
+        ],
+        "files_matched": 7885,
+        "files_with_hits": 1345
+      },
+      "evidence": [
+        "content/data/npc_behavior_full.json:stats.candidates=1489、dynamic_npcs=1",
+        "d/fuben_wutad/wuxita.c:30（create() 内 new() 动态 NPC 生成点）",
+        "d/fuben_wutad/npc/wmxke.c:30（lvl=sllv*10 公式）"
+      ],
+      "notes": [
+        "wired=1490：静态 1489 + 动态 1（wmxke）均已被运行时数据读取。",
+        "new_calls 是全部对象创建命中，不等同于动态 NPC 数；动态 NPC 以数据 sidecar 为准。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "city_npc_combat",
+      "label": "城市 NPC 战斗（city_npc_combat）",
+      "status": "wired",
+      "data_files": [
+        "content/data/city_npc_combat.json"
+      ],
+      "source_scopes": [
+        "d/city/"
+      ],
+      "source_note": "d/city/** 的 NPC 候选（含 1 个动态 wmxke 引用）",
+      "relevant_keys": [
+        "inherit_npc"
+      ],
+      "extraction": {
+        "total": 116,
+        "in_data": 116,
+        "wired": 116,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 116,
+        "total": 116,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 177,
+        "entry_actions": 1,
+        "new_calls": 80,
+        "set_skill": 243,
+        "map_skill": 36,
+        "perform_defs": 0,
+        "exert_defs": 0,
+        "inherit_npc": 87,
+        "inherit_room": 204,
+        "set_exits": 212,
+        "action_list": 27,
+        "set_objects": 141,
+        "place_npc": 0,
+        "add_action_cmds_total": 177,
+        "hook_defs": 0,
+        "add_action_cmds_unique": 88,
+        "add_action_cmds_sample": [
+          "discmds",
+          "discmds",
+          "discmds",
+          "discmds",
+          "discmds",
+          "names",
+          "do_gamble",
+          "do_order"
+        ],
+        "files_matched": 473,
+        "files_with_hits": 87
+      },
+      "evidence": [
+        "content/data/city_npc_combat.json:stats.candidates=115、dynamic_npcs=1",
+        "content/data/city_npc_combat.json:stats.no_fight_rooms=108"
+      ],
+      "notes": [
+        "wired=116：静态 115 + 动态 1；no_fight 房 108 条。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "economy",
+      "label": "经济（economy_full）",
+      "status": "wired",
+      "data_files": [
+        "content/data/economy_full.json"
+      ],
+      "source_scopes": [
+        "cmds/usr/",
+        "adm/daemons/",
+        "clone/money/",
+        "inherit/"
+      ],
+      "source_note": "拍卖/银行/寄售/典当/修理/兑换/配方/货币的源码证据点",
+      "relevant_keys": [
+        "add_action",
+        "new_calls"
+      ],
+      "extraction": {
+        "total": 196,
+        "in_data": 196,
+        "wired": 196,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 196,
+        "total": 196,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 80,
+        "entry_actions": 2,
+        "new_calls": 176,
+        "set_skill": 78,
+        "map_skill": 21,
+        "perform_defs": 0,
+        "exert_defs": 0,
+        "inherit_npc": 17,
+        "inherit_room": 10,
+        "set_exits": 0,
+        "action_list": 3,
+        "set_objects": 0,
+        "place_npc": 13,
+        "add_action_cmds_total": 80,
+        "hook_defs": 6,
+        "add_action_cmds_unique": 47,
+        "add_action_cmds_sample": [
+          "do_check",
+          "do_locate",
+          "do_task",
+          "do_give",
+          "do_give",
+          "do_give",
+          "do_give",
+          "do_give"
+        ],
+        "files_matched": 432,
+        "files_with_hits": 127
+      },
+      "evidence": [
+        "content/data/economy_full.json:stats.citations=196",
+        "adm/daemons/saled.c:132（寄售托管费样本）",
+        "adm/daemons/auctiond.c:91（拍卖扣款样本）"
+      ],
+      "notes": [
+        "total 取 citations（196 条源码证据），不是「玩法规则」条数；operational 计数见 stats。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "social",
+      "label": "社交（social_full）",
+      "status": "wired",
+      "data_files": [
+        "content/data/social_full.json"
+      ],
+      "source_scopes": [
+        "cmds/chat/",
+        "cmds/std/",
+        "cmds/usr/",
+        "adm/daemons/"
+      ],
+      "source_note": "频道/表情/帮会/队伍/关系/排行榜源码",
+      "relevant_keys": [
+        "add_action",
+        "place_npc"
+      ],
+      "extraction": {
+        "total": 924,
+        "in_data": 924,
+        "wired": 924,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 924,
+        "total": 924,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 29,
+        "entry_actions": 0,
+        "new_calls": 166,
+        "set_skill": 71,
+        "map_skill": 19,
+        "perform_defs": 0,
+        "exert_defs": 0,
+        "inherit_npc": 5,
+        "inherit_room": 2,
+        "set_exits": 0,
+        "action_list": 3,
+        "set_objects": 0,
+        "place_npc": 13,
+        "add_action_cmds_total": 29,
+        "hook_defs": 0,
+        "add_action_cmds_unique": 4,
+        "add_action_cmds_sample": [
+          "do_check",
+          "do_locate",
+          "do_task",
+          "do_give",
+          "do_give",
+          "do_give",
+          "do_give",
+          "do_give"
+        ],
+        "files_matched": 431,
+        "files_with_hits": 38
+      },
+      "evidence": [
+        "content/data/social_full.json:counts.channels=16、emotes=908",
+        "content/data/social_full.json:counts.provenance_refs=1387"
+      ],
+      "notes": [
+        "total = 16 频道 + 908 表情；帮会/队伍等按其 counts 另列。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "virtual_room",
+      "label": "虚拟坐标房间（virtual_rooms）",
+      "status": "wired",
+      "data_files": [
+        "content/data/virtual_rooms.json"
+      ],
+      "source_scopes": [
+        "d/fuben_langhuan/",
+        "d/fuben_wutad/"
+      ],
+      "source_note": "langhuan7 / wuxita 两族 varargs create(int x,int y,int z)",
+      "relevant_keys": [
+        "action_list",
+        "set_exits"
+      ],
+      "extraction": {
+        "total": 2,
+        "in_data": 2,
+        "wired": 2,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 2,
+        "total": 2,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 1,
+        "entry_actions": 0,
+        "new_calls": 4,
+        "set_skill": 2,
+        "map_skill": 0,
+        "perform_defs": 0,
+        "exert_defs": 0,
+        "inherit_npc": 0,
+        "inherit_room": 2,
+        "set_exits": 2,
+        "action_list": 1,
+        "set_objects": 3,
+        "place_npc": 0,
+        "add_action_cmds_total": 1,
+        "hook_defs": 0,
+        "add_action_cmds_unique": 1,
+        "add_action_cmds_sample": [
+          "choisefloor"
+        ],
+        "files_matched": 5,
+        "files_with_hits": 2
+      },
+      "evidence": [
+        "content/data/virtual_rooms.json:families=2",
+        "d/fuben_langhuan/langhuan7.c:4（varargs create）",
+        "d/fuben_wutad/wuxita.c:7（varargs create）"
+      ],
+      "notes": [
+        "provider 已接 world.py；D-41 走廊无描述由内核兜底。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "entry_point",
+      "label": "非 exits 入口（entry_points）",
+      "status": "wired",
+      "data_files": [
+        "content/data/entry_points.json"
+      ],
+      "source_scopes": [
+        "d/",
+        "cmds/usr/",
+        "adm/npc/"
+      ],
+      "source_note": "马车 goto / 副本报名等非出口入口",
+      "relevant_keys": [
+        "entry_actions"
+      ],
+      "extraction": {
+        "total": 40,
+        "in_data": 40,
+        "wired": 31,
+        "deferred": 9,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 31,
+        "total": 40,
+        "ratio": 0.775
+      },
+      "source_stats": {
+        "add_action": 1438,
+        "entry_actions": 48,
+        "new_calls": 777,
+        "set_skill": 6292,
+        "map_skill": 2085,
+        "perform_defs": 0,
+        "exert_defs": 1,
+        "inherit_npc": 1314,
+        "inherit_room": 4594,
+        "set_exits": 4578,
+        "action_list": 166,
+        "set_objects": 2447,
+        "place_npc": 0,
+        "add_action_cmds_total": 1438,
+        "hook_defs": 24,
+        "add_action_cmds_unique": 347,
+        "add_action_cmds_sample": [
+          "show_baowu",
+          "do_choose",
+          "do_buy",
+          "do_list",
+          "do_name",
+          "do_name",
+          "do_desc",
+          "do_desc"
+        ],
+        "files_matched": 7636,
+        "files_with_hits": 47
+      },
+      "evidence": [
+        "content/data/entry_points.json:stats.entries_total=40、deferred_rooms=9",
+        "d/gaibang/undertre.c:20（马车 goto 入口样本）"
+      ],
+      "notes": [
+        "已入世界可达性模型（reachability_full.json）；deferred 9 = 帮会 7 + 卧龙 2。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "world",
+      "label": "世界（world_full）",
+      "status": "wired",
+      "data_files": [
+        "content/data/world_full.json"
+      ],
+      "source_scopes": [
+        "d/",
+        "data/",
+        "fuben/",
+        "cmds/bz/",
+        "u/"
+      ],
+      "source_note": "所有房间源文件（inherit ROOM / set(\"exits\")）",
+      "relevant_keys": [
+        "inherit_room",
+        "set_exits"
+      ],
+      "extraction": {
+        "total": 4774,
+        "in_data": 4774,
+        "wired": 4774,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 4774,
+        "total": 4774,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 1396,
+        "entry_actions": 48,
+        "new_calls": 680,
+        "set_skill": 6271,
+        "map_skill": 2074,
+        "perform_defs": 0,
+        "exert_defs": 1,
+        "inherit_npc": 1320,
+        "inherit_room": 5121,
+        "set_exits": 5106,
+        "action_list": 183,
+        "set_objects": 2758,
+        "place_npc": 0,
+        "add_action_cmds_total": 1396,
+        "hook_defs": 29,
+        "add_action_cmds_unique": 331,
+        "add_action_cmds_sample": [
+          "do_bmbz",
+          "do_lookzy",
+          "discmds",
+          "do_ok",
+          "do_exit",
+          "do_exit",
+          "do_move",
+          "do_cut"
+        ],
+        "files_matched": 8044,
+        "files_with_hits": 5203
+      },
+      "evidence": [
+        "content/data/world_full.json:stats.rooms=4774、exits_resolved=10764",
+        "content/data/world_full.json:stats.exits_unresolved=7（坐标变量）",
+        "content/data/reachability_full.json（可达 3947=82.677%）"
+      ],
+      "notes": [
+        "wired=4774 表示全部房间已入数据；可达 3947（82.677%）是另一维指标。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "room_action",
+      "label": "房间动作（room_actions）",
+      "status": "wired",
+      "data_files": [
+        "content/data/room_actions.json"
+      ],
+      "source_scopes": [
+        "d/",
+        "data/",
+        "fuben/",
+        "cmds/bz/",
+        "u/"
+      ],
+      "source_note": "房间 set(\"action_list\") / add_action 命中",
+      "relevant_keys": [
+        "action_list"
+      ],
+      "extraction": {
+        "total": 61,
+        "in_data": 61,
+        "wired": 12,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 12,
+        "total": 61,
+        "ratio": 0.1967
+      },
+      "source_stats": {
+        "add_action": 1396,
+        "entry_actions": 48,
+        "new_calls": 680,
+        "set_skill": 6271,
+        "map_skill": 2074,
+        "perform_defs": 0,
+        "exert_defs": 1,
+        "inherit_npc": 1320,
+        "inherit_room": 5121,
+        "set_exits": 5106,
+        "action_list": 183,
+        "set_objects": 2758,
+        "place_npc": 0,
+        "add_action_cmds_total": 1396,
+        "hook_defs": 29,
+        "add_action_cmds_unique": 331,
+        "add_action_cmds_sample": [
+          "do_bmbz",
+          "do_lookzy",
+          "discmds",
+          "do_ok",
+          "do_exit",
+          "do_exit",
+          "do_move",
+          "do_cut"
+        ],
+        "files_matched": 8044,
+        "files_with_hits": 182
+      },
+      "evidence": [
+        "content/data/room_actions.json:stats.entries=61、implemented=12",
+        "content/data/room_actions.json:stats.unimplemented=49",
+        "d/baituo/storeroom.c:27（add_action do_open 样本）"
+      ],
+      "notes": [
+        "wired=12 为已实现动作；49 条 unimplemented 尚未接线（非显式 deferred）。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "quest",
+      "label": "任务接收点（quest_supply / explore / search / deliver）",
+      "status": "wired",
+      "data_files": [
+        "kernel/zfxx_kernel/data/quest_supply.json",
+        "kernel/zfxx_kernel/data/quest_explore.json",
+        "kernel/zfxx_kernel/data/quest_search.json",
+        "kernel/zfxx_kernel/data/quest_deliver.json"
+      ],
+      "source_scopes": [
+        "adm/daemons/quest/",
+        "adm/daemons/questd.c",
+        "clone/quest/",
+        "adm/daemons/npcd.c"
+      ],
+      "source_note": "adm/daemons/quest/*.c + npcd place 池 + clone/quest/*",
+      "relevant_keys": [
+        "place_npc",
+        "new_calls",
+        "add_action"
+      ],
+      "extraction": {
+        "total": 144,
+        "in_data": 144,
+        "wired": 144,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 144,
+        "total": 144,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 0,
+        "entry_actions": 0,
+        "new_calls": 35,
+        "set_skill": 4,
+        "map_skill": 0,
+        "perform_defs": 0,
+        "exert_defs": 0,
+        "inherit_npc": 0,
+        "inherit_room": 0,
+        "set_exits": 0,
+        "action_list": 0,
+        "set_objects": 0,
+        "place_npc": 13,
+        "add_action_cmds_total": 0,
+        "hook_defs": 0,
+        "add_action_cmds_unique": 0,
+        "add_action_cmds_sample": [],
+        "files_matched": 18,
+        "files_with_hits": 16
+      },
+      "evidence": [
+        "kernel/zfxx_kernel/data/quest_supply.json:counts.registered=24",
+        "kernel/zfxx_kernel/data/quest_explore.json:counts.registered=18",
+        "kernel/zfxx_kernel/data/quest_search.json:counts.registered_total=60",
+        "kernel/zfxx_kernel/data/quest_deliver.json:counts.receiver_pool=41"
+      ],
+      "notes": [
+        "144 个静态接收点 = 24+18+60+42；connected 可玩 23、full 129。",
+        "search/deliver 的运行时随机 NPC 原服为动态生成，内核用固定真实 NPC 近似。"
+      ],
+      "extra": {
+        "connected_playable": 23,
+        "full_playable": 129
+      }
+    },
+    {
+      "id": "quest_mirror",
+      "label": "宝镜任务（quest_mirror）",
+      "status": "wired",
+      "data_files": [
+        "kernel/zfxx_kernel/data/quest_mirror.json"
+      ],
+      "source_scopes": [
+        "clone/quest/",
+        "adm/daemons/questd.c"
+      ],
+      "source_note": "clone/quest/mirror.c + questd 状态机",
+      "relevant_keys": [
+        "new_calls",
+        "add_action"
+      ],
+      "extraction": {
+        "total": 26,
+        "in_data": 26,
+        "wired": 26,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 26,
+        "total": 26,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 0,
+        "entry_actions": 0,
+        "new_calls": 23,
+        "set_skill": 1,
+        "map_skill": 0,
+        "perform_defs": 0,
+        "exert_defs": 0,
+        "inherit_npc": 0,
+        "inherit_room": 0,
+        "set_exits": 0,
+        "action_list": 0,
+        "set_objects": 0,
+        "place_npc": 12,
+        "add_action_cmds_total": 0,
+        "hook_defs": 0,
+        "add_action_cmds_unique": 0,
+        "add_action_cmds_sample": [],
+        "files_matched": 9,
+        "files_with_hits": 7
+      },
+      "evidence": [
+        "kernel/zfxx_kernel/data/quest_mirror.json:deferred=10",
+        "kernel/zfxx_kernel/data/quest_mirror.json:items=16"
+      ],
+      "notes": [
+        "deferred=10 为默认 955 世界不可达（C-05 等）；任务运行时未完整接入。"
+      ],
+      "extra": {}
+    },
+    {
+      "id": "quest_shen",
+      "label": "师门/追杀任务（quest_shen）",
+      "status": "wired",
+      "data_files": [
+        "kernel/zfxx_kernel/data/quest_shen.json"
+      ],
+      "source_scopes": [
+        "clone/quest/shen.c",
+        "adm/daemons/quest/shen.c",
+        "kungfu/class/generate/"
+      ],
+      "source_note": "13 门派 shennpc + 2 分支（飞贼/反贼）+ 21 place",
+      "relevant_keys": [
+        "set_skill",
+        "map_skill",
+        "new_calls"
+      ],
+      "extraction": {
+        "total": 13,
+        "in_data": 13,
+        "wired": 13,
+        "deferred": 0,
+        "missing": 0
+      },
+      "coverage": {
+        "wired": 13,
+        "total": 13,
+        "ratio": 1.0
+      },
+      "source_stats": {
+        "add_action": 2,
+        "entry_actions": 0,
+        "new_calls": 9,
+        "set_skill": 351,
+        "map_skill": 175,
+        "perform_defs": 0,
+        "exert_defs": 0,
+        "inherit_npc": 3,
+        "inherit_room": 0,
+        "set_exits": 0,
+        "action_list": 0,
+        "set_objects": 0,
+        "place_npc": 3,
+        "add_action_cmds_total": 2,
+        "hook_defs": 0,
+        "add_action_cmds_unique": 2,
+        "add_action_cmds_sample": [
+          "do_name",
+          "do_nick"
+        ],
+        "files_matched": 18,
+        "files_with_hits": 10
+      },
+      "evidence": [
+        "kernel/zfxx_kernel/data/quest_shen.json:families=13",
+        "kernel/zfxx_kernel/data/quest_shen.json:branches=2",
+        "kernel/zfxx_kernel/data/quest_shen.json:places=21"
+      ],
+      "notes": [
+        "ShenQuest 类已接；动态目标 NPC 由引擎生成。"
+      ],
+      "extra": {}
+    }
+  ],
+  "unresolved": [
+    {
+      "family": "damage_hook",
+      "count": 2,
+      "source": "kungfu/skill/**/*.c 定义 vs content/data/damage_hook_policy.json records",
+      "examples": [
+        "kungfu/skill/jiechen-dao.c:121",
+        "kungfu/skill/qufannao-zhi.c:147"
+      ],
+      "note": "策略表排除的定义（prototype/继承基类/重复定义），不计入 229。"
+    },
+    {
+      "family": "perform",
+      "count": 166,
+      "source": "content/data/perform_rules.json:unresolved",
+      "examples": [
+        "damage_bonus",
+        "neili_cost",
+        "level_req",
+        "neili_req",
+        "weapon_req",
+        "enable_req",
+        "qi_cost",
+        "jing_cost"
+      ],
+      "note": ""
+    },
+    {
+      "family": "npc_behavior",
+      "count": 85,
+      "source": "content/data/npc_behavior_full.json:unresolved",
+      "examples": [
+        "set(\"age\", ...) 的值不是静态字面量",
+        "set(\"age\", ...) 的值不是静态字面量",
+        "set(\"age\", ...) 的值不是静态字面量",
+        "set(\"age\", ...) 的值不是静态字面量",
+        "set(\"age\", ...) 的值不是静态字面量"
+      ],
+      "note": ""
+    },
+    {
+      "family": "city_npc_combat",
+      "count": 5,
+      "source": "content/data/city_npc_combat.json:unresolved",
+      "examples": [
+        "未能静态识别武器/防具数值",
+        "装备源文件不存在",
+        "未能静态识别武器/防具数值",
+        "未能静态识别武器/防具数值",
+        "未能静态识别武器/防具数值"
+      ],
+      "note": ""
+    },
+    {
+      "family": "economy",
+      "count": 15,
+      "source": "content/data/economy_full.json:unresolved",
+      "examples": [
+        "unresolved.suit_point.grant",
+        "unresolved.huishou.registration",
+        "unresolved.consign.fees_unused",
+        "unresolved.make.nofight_condition",
+        "unresolved.command.registration"
+      ],
+      "note": ""
+    },
+    {
+      "family": "social",
+      "count": 18,
+      "source": "content/data/social_full.json:unresolved",
+      "examples": [
+        "channel_intermud_registration",
+        "channel_runtime_enabled",
+        "channel_tune_biaoqing",
+        "emote_runtime_load",
+        "emote_time_zero"
+      ],
+      "note": ""
+    },
+    {
+      "family": "quest",
+      "count": 2,
+      "source": "kernel/zfxx_kernel/data/quest_supply.json:unresolved",
+      "examples": [
+        "d-dali-bingying-missing-in-full",
+        "runtime-dynamic-npc"
+      ],
+      "note": ""
+    },
+    {
+      "family": "quest",
+      "count": 10,
+      "source": "kernel/zfxx_kernel/data/quest_explore.json:unresolved",
+      "examples": [
+        "daemon-heartbeat",
+        "dynamic-killer",
+        "generic-loot",
+        "room-temp-restore",
+        "npc-startroom"
+      ],
+      "note": ""
+    },
+    {
+      "family": "quest",
+      "count": 11,
+      "source": "kernel/zfxx_kernel/data/quest_search.json:unresolved",
+      "examples": [
+        "dynamic-npcs",
+        "two-distinct-places",
+        "kill-and-loot",
+        "whisper-to",
+        "ask-command-side-effects"
+      ],
+      "note": ""
+    },
+    {
+      "family": "quest",
+      "count": 7,
+      "source": "kernel/zfxx_kernel/data/quest_deliver.json:unresolved",
+      "examples": [
+        "NPC_D->random_place(({\"西域\"}))、CLASS_D(\"generate\")+\"/questnpc\"、NPC_D->place_npc 都是运行时 daemon 行为，静态仓库不含实际地点表/生成名；内核没有对应服务。",
+        "源码由 adm/daemons/quest/deliver.c 心跳每 100+random(100) 秒调用 start_quest 最多 3 次，并受 children>6 限制；本内核没有 C daemon 调度线程，engine.py 也未接生成器。",
+        "源码 do_bonus 延迟 2+random(2) 秒、do_finish 延迟 4 秒并用 status=stopping 等待 bonus 清空；内核没有 call_out。",
+        "内核 ItemInstance 没有 item_make 标记，源码该分支只在玩家自制物品上命中。",
+        "register_information / can_rumor_by(random(10)<2) 依赖 QUEST_D->information 与 knower 系统，本内核未建模（与 supply/mirror 相同）。"
+      ],
+      "note": ""
+    },
+    {
+      "family": "quest_shen",
+      "count": 6,
+      "source": "kernel/zfxx_kernel/data/quest_shen.json:unresolved",
+      "examples": [
+        "daemon-heartbeat",
+        "random-move-heartbeat",
+        "delay-bonus",
+        "party-attribution",
+        "world-reachability"
+      ],
+      "note": ""
+    },
+    {
+      "family": "world",
+      "count": 7,
+      "source": "content/data/world_full.json:stats.exits_unresolved",
+      "examples": [
+        "fuben_langhuan / fuben_wutad 坐标变量"
+      ],
+      "note": "需运行时坐标状态；非数据缺口。"
+    }
+  ],
+  "notes": [
+    "本文件由 verify/build_rule_ledger.py 生成，勿手改；改数据后重跑脚本。",
+    "状态规则：missing=无数据；deferred=显式延后；in_data=已抽取无运行时消费者；wired=有运行时消费者（coverage 给出比例）。",
+    "不变式：in_data + missing == total；wired <= in_data；deferred <= in_data。",
+    "源码统计为静态文本扫描，不执行 LPC、不展开 inherit 链；new_calls 含全部对象创建，不等同于动态 NPC。",
+    "scan.patterns 是全库原始命中（含非规则族目录），与各族 source_stats/extraction 的 scope 口径不同；族计数看 families[]。",
+    "原服只读；本脚本不修改 mudlib。"
+  ],
+  "sha256": "aa749dae47cab70b1cb9c220af6d6ed10614558dc56e1d65c606bc9e2517788b"
+}

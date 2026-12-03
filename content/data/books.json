@@ -1,0 +1,6044 @@
+{
+  "books": {
+    "clone/book/18muou": {
+      "female_only": false,
+      "file": "clone/book/18muou.c",
+      "ids": [
+        "shiba muou",
+        "muou"
+      ],
+      "long": "这是一个小木盒，盒中垫着棉花，并列着三排木偶，神情或喜悦不禁，或痛哭流泪，或裂嘴大怒，或慈和可亲，无一相同。\n",
+      "material": "wood",
+      "name": "十八木偶",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/18muou",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10,
+        "jing_cost": 40,
+        "max_skill": 180,
+        "min_skill": 0,
+        "name": "luohan-fumo",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/18muou.c:7",
+        "long": "clone/book/18muou.c:13",
+        "material": "clone/book/18muou.c:15",
+        "name": "clone/book/18muou.c:7",
+        "skill": "clone/book/18muou.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#luohan-fumo type=martial",
+        "unit": "clone/book/18muou.c:12",
+        "value": "clone/book/18muou.c:14",
+        "weight": "clone/book/18muou.c:8"
+      },
+      "unit": "盒",
+      "value": 5000,
+      "weight": 600
+    },
+    "clone/book/18niou": {
+      "female_only": false,
+      "file": "clone/book/18niou.c",
+      "ids": [
+        "shiba niou",
+        "niou"
+      ],
+      "long": "这是一个小木盒，盒中垫着棉花，并列着三排泥制玩偶，每排六个，共是一十八个。泥偶\u001b[u:cmds:nie niou]捏\u001b[2;37;0m制精巧，每个都是裸体的男人，皮肤上涂了白垩，画满了一条条红线，更有无数黑点，都是脉络和穴道的方位。\n",
+      "material": "mud",
+      "name": "十八泥偶",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/18niou",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 30,
+        "max_skill": 59,
+        "min_skill": 30,
+        "name": "force",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/18niou.c:7",
+        "long": "clone/book/18niou.c:13",
+        "material": "clone/book/18niou.c:15",
+        "name": "clone/book/18niou.c:7",
+        "skill": "clone/book/18niou.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#force type=martial",
+        "unit": "clone/book/18niou.c:12",
+        "value": "clone/book/18niou.c:14",
+        "weight": "clone/book/18niou.c:8"
+      },
+      "unit": "盒",
+      "value": 5000,
+      "weight": 600
+    },
+    "clone/book/advance-blade": {
+      "female_only": false,
+      "file": "clone/book/advance-blade.c",
+      "ids": [
+        "blade book",
+        "book"
+      ],
+      "long": "封面上写著「刀法详解）」\n",
+      "material": "paper",
+      "name": "刀法详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-blade",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "blade",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-blade.c:7",
+        "long": "clone/book/advance-blade.c:13",
+        "material": "clone/book/advance-blade.c:16",
+        "name": "clone/book/advance-blade.c:7",
+        "skill": "clone/book/advance-blade.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#blade type=martial",
+        "unit": "clone/book/advance-blade.c:12",
+        "value": "clone/book/advance-blade.c:15",
+        "weight": "clone/book/advance-blade.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-club": {
+      "female_only": false,
+      "file": "clone/book/advance-club.c",
+      "ids": [
+        "club book",
+        "book"
+      ],
+      "long": "封面上写著「棍法详解」\n",
+      "material": "paper",
+      "name": "棍法详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-club",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "club",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-club.c:7",
+        "long": "clone/book/advance-club.c:13",
+        "material": "clone/book/advance-club.c:15",
+        "name": "clone/book/advance-club.c:7",
+        "skill": "clone/book/advance-club.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#club type=martial",
+        "unit": "clone/book/advance-club.c:12",
+        "value": "clone/book/advance-club.c:14",
+        "weight": "clone/book/advance-club.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-dagger": {
+      "female_only": false,
+      "file": "clone/book/advance-dagger.c",
+      "ids": [
+        "dagger book",
+        "book"
+      ],
+      "long": "封面上写著「短兵详解）」\n",
+      "material": "paper",
+      "name": "短兵详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-dagger",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "dagger",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-dagger.c:7",
+        "long": "clone/book/advance-dagger.c:13",
+        "material": "clone/book/advance-dagger.c:16",
+        "name": "clone/book/advance-dagger.c:7",
+        "skill": "clone/book/advance-dagger.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#dagger type=martial",
+        "unit": "clone/book/advance-dagger.c:12",
+        "value": "clone/book/advance-dagger.c:15",
+        "weight": "clone/book/advance-dagger.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-dodge": {
+      "female_only": false,
+      "file": "clone/book/advance-dodge.c",
+      "ids": [
+        "dodge book",
+        "book"
+      ],
+      "long": "封面上写著「轻功详解）」\n",
+      "material": "paper",
+      "name": "轻功详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-dodge",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "dodge",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-dodge.c:7",
+        "long": "clone/book/advance-dodge.c:13",
+        "material": "clone/book/advance-dodge.c:16",
+        "name": "clone/book/advance-dodge.c:7",
+        "skill": "clone/book/advance-dodge.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#dodge type=martial",
+        "unit": "clone/book/advance-dodge.c:12",
+        "value": "clone/book/advance-dodge.c:15",
+        "weight": "clone/book/advance-dodge.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-force": {
+      "female_only": false,
+      "file": "clone/book/advance-force.c",
+      "ids": [
+        "force book",
+        "book"
+      ],
+      "long": "封面上写著「内功详解）」\n",
+      "material": "paper",
+      "name": "内功详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-force",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "force",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-force.c:7",
+        "long": "clone/book/advance-force.c:13",
+        "material": "clone/book/advance-force.c:16",
+        "name": "clone/book/advance-force.c:7",
+        "skill": "clone/book/advance-force.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#force type=martial",
+        "unit": "clone/book/advance-force.c:12",
+        "value": "clone/book/advance-force.c:15",
+        "weight": "clone/book/advance-force.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-parry": {
+      "female_only": false,
+      "file": "clone/book/advance-parry.c",
+      "ids": [
+        "parry book",
+        "book"
+      ],
+      "long": "封面上写著「招架详解）」\n",
+      "material": "paper",
+      "name": "招架详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-parry",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "parry",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-parry.c:7",
+        "long": "clone/book/advance-parry.c:13",
+        "material": "clone/book/advance-parry.c:16",
+        "name": "clone/book/advance-parry.c:7",
+        "skill": "clone/book/advance-parry.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#parry type=martial",
+        "unit": "clone/book/advance-parry.c:12",
+        "value": "clone/book/advance-parry.c:15",
+        "weight": "clone/book/advance-parry.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-staff": {
+      "female_only": false,
+      "file": "clone/book/advance-staff.c",
+      "ids": [
+        "staff book",
+        "book"
+      ],
+      "long": "封面上写著「杖法详解）」\n",
+      "material": "paper",
+      "name": "杖法详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-staff",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "staff",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-staff.c:7",
+        "long": "clone/book/advance-staff.c:13",
+        "material": "clone/book/advance-staff.c:16",
+        "name": "clone/book/advance-staff.c:7",
+        "skill": "clone/book/advance-staff.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#staff type=martial",
+        "unit": "clone/book/advance-staff.c:12",
+        "value": "clone/book/advance-staff.c:15",
+        "weight": "clone/book/advance-staff.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-sword": {
+      "female_only": false,
+      "file": "clone/book/advance-sword.c",
+      "ids": [
+        "sword book",
+        "book"
+      ],
+      "long": "封面上写著「剑法详解）」\n",
+      "material": "paper",
+      "name": "剑法详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-sword",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-sword.c:7",
+        "long": "clone/book/advance-sword.c:13",
+        "material": "clone/book/advance-sword.c:16",
+        "name": "clone/book/advance-sword.c:7",
+        "skill": "clone/book/advance-sword.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#sword type=martial",
+        "unit": "clone/book/advance-sword.c:12",
+        "value": "clone/book/advance-sword.c:15",
+        "weight": "clone/book/advance-sword.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-throwing": {
+      "female_only": false,
+      "file": "clone/book/advance-throwing.c",
+      "ids": [
+        "throwing book",
+        "book"
+      ],
+      "long": "封面上写著「暗器详解）」\n",
+      "material": "paper",
+      "name": "暗器详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-throwing",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "throwing",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-throwing.c:7",
+        "long": "clone/book/advance-throwing.c:13",
+        "material": "clone/book/advance-throwing.c:16",
+        "name": "clone/book/advance-throwing.c:7",
+        "skill": "clone/book/advance-throwing.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#throwing type=martial",
+        "unit": "clone/book/advance-throwing.c:12",
+        "value": "clone/book/advance-throwing.c:15",
+        "weight": "clone/book/advance-throwing.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-unarmed": {
+      "female_only": false,
+      "file": "clone/book/advance-unarmed.c",
+      "ids": [
+        "unarmed book",
+        "book"
+      ],
+      "long": "封面上写著「拳脚详解）」\n",
+      "material": "paper",
+      "name": "拳脚详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-unarmed",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "unarmed",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-unarmed.c:7",
+        "long": "clone/book/advance-unarmed.c:13",
+        "material": "clone/book/advance-unarmed.c:16",
+        "name": "clone/book/advance-unarmed.c:7",
+        "skill": "clone/book/advance-unarmed.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#unarmed type=martial",
+        "unit": "clone/book/advance-unarmed.c:12",
+        "value": "clone/book/advance-unarmed.c:15",
+        "weight": "clone/book/advance-unarmed.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/advance-whip": {
+      "female_only": false,
+      "file": "clone/book/advance-whip.c",
+      "ids": [
+        "whip book",
+        "book"
+      ],
+      "long": "封面上写著「鞭法详解）」\n",
+      "material": "paper",
+      "name": "鞭法详解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/advance-whip",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "whip",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/advance-whip.c:7",
+        "long": "clone/book/advance-whip.c:13",
+        "material": "clone/book/advance-whip.c:16",
+        "name": "clone/book/advance-whip.c:7",
+        "skill": "clone/book/advance-whip.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#whip type=martial",
+        "unit": "clone/book/advance-whip.c:12",
+        "value": "clone/book/advance-whip.c:15",
+        "weight": "clone/book/advance-whip.c:8"
+      },
+      "unit": "本",
+      "value": 30000,
+      "weight": 600
+    },
+    "clone/book/bagua0": {
+      "female_only": false,
+      "file": "clone/book/bagua0.c",
+      "ids": [
+        "hetu",
+        "tu"
+      ],
+      "long": "这是一本用薄绢写成的书。上书二字古篆：“河图”。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "silk",
+      "name": "\u001b[1;36m「河图」\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/bagua0",
+      "skill": {
+        "difficulty": 20,
+        "jing_cost": 25,
+        "max_skill": 69,
+        "min_skill": 40,
+        "name": "count",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/bagua0.c:9",
+        "long": "clone/book/bagua0.c:15",
+        "material": "clone/book/bagua0.c:18",
+        "name": "clone/book/bagua0.c:9",
+        "skill": "clone/book/bagua0.c:19-25",
+        "skill_type": "skillmeta/data/skill_meta.json#count type=knowledge",
+        "unit": "clone/book/bagua0.c:14",
+        "value": "clone/book/bagua0.c:17",
+        "weight": "clone/book/bagua0.c:10"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/bagua1": {
+      "female_only": false,
+      "file": "clone/book/bagua1.c",
+      "ids": [
+        "luoshu",
+        "shu"
+      ],
+      "long": "这是一本用薄绢写成的书。上书二字古篆：“洛书”。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "silk",
+      "name": "\u001b[1;36m「洛书」\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/bagua1",
+      "skill": {
+        "difficulty": 30,
+        "jing_cost": 40,
+        "max_skill": 149,
+        "min_skill": 100,
+        "name": "count",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/bagua1.c:9",
+        "long": "clone/book/bagua1.c:15",
+        "material": "clone/book/bagua1.c:18",
+        "name": "clone/book/bagua1.c:9",
+        "skill": "clone/book/bagua1.c:19-25",
+        "skill_type": "skillmeta/data/skill_meta.json#count type=knowledge",
+        "unit": "clone/book/bagua1.c:14",
+        "value": "clone/book/bagua1.c:17",
+        "weight": "clone/book/bagua1.c:10"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/basic-blade": {
+      "female_only": false,
+      "file": "clone/book/basic-blade.c",
+      "ids": [
+        "blade book",
+        "book"
+      ],
+      "long": "封面上写著「刀法入门）」\n",
+      "material": "paper",
+      "name": "刀法入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-blade",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "name": "blade",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-blade.c:7",
+        "long": "clone/book/basic-blade.c:13",
+        "material": "clone/book/basic-blade.c:15",
+        "name": "clone/book/basic-blade.c:7",
+        "skill": "clone/book/basic-blade.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#blade type=martial",
+        "unit": "clone/book/basic-blade.c:12",
+        "value": "clone/book/basic-blade.c:14",
+        "weight": "clone/book/basic-blade.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-club": {
+      "female_only": false,
+      "file": "clone/book/basic-club.c",
+      "ids": [
+        "club book",
+        "book"
+      ],
+      "long": "封面上写著「棍法入门」\n",
+      "material": "paper",
+      "name": "棍法入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-club",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "name": "club",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-club.c:7",
+        "long": "clone/book/basic-club.c:13",
+        "material": "clone/book/basic-club.c:15",
+        "name": "clone/book/basic-club.c:7",
+        "skill": "clone/book/basic-club.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#club type=martial",
+        "unit": "clone/book/basic-club.c:12",
+        "value": "clone/book/basic-club.c:14",
+        "weight": "clone/book/basic-club.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-dagger": {
+      "female_only": false,
+      "file": "clone/book/basic-dagger.c",
+      "ids": [
+        "dagger book",
+        "book"
+      ],
+      "long": "封面上写著「短兵入门）」\n",
+      "material": "paper",
+      "name": "短兵入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-dagger",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 20,
+        "name": "dagger",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-dagger.c:7",
+        "long": "clone/book/basic-dagger.c:13",
+        "material": "clone/book/basic-dagger.c:16",
+        "name": "clone/book/basic-dagger.c:7",
+        "skill": "clone/book/basic-dagger.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#dagger type=martial",
+        "unit": "clone/book/basic-dagger.c:12",
+        "value": "clone/book/basic-dagger.c:15",
+        "weight": "clone/book/basic-dagger.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-dodge": {
+      "female_only": false,
+      "file": "clone/book/basic-dodge.c",
+      "ids": [
+        "dodge book",
+        "book"
+      ],
+      "long": "封面上写著「轻功入门）」\n",
+      "material": "paper",
+      "name": "轻功入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-dodge",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "name": "dodge",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-dodge.c:7",
+        "long": "clone/book/basic-dodge.c:13",
+        "material": "clone/book/basic-dodge.c:16",
+        "name": "clone/book/basic-dodge.c:7",
+        "skill": "clone/book/basic-dodge.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#dodge type=martial",
+        "unit": "clone/book/basic-dodge.c:12",
+        "value": "clone/book/basic-dodge.c:15",
+        "weight": "clone/book/basic-dodge.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-force": {
+      "female_only": false,
+      "file": "clone/book/basic-force.c",
+      "ids": [
+        "force book",
+        "book"
+      ],
+      "long": "封面上写著「内功入门）」\n",
+      "material": "paper",
+      "name": "内功入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-force",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "name": "force",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-force.c:7",
+        "long": "clone/book/basic-force.c:13",
+        "material": "clone/book/basic-force.c:16",
+        "name": "clone/book/basic-force.c:7",
+        "skill": "clone/book/basic-force.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#force type=martial",
+        "unit": "clone/book/basic-force.c:12",
+        "value": "clone/book/basic-force.c:15",
+        "weight": "clone/book/basic-force.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-parry": {
+      "female_only": false,
+      "file": "clone/book/basic-parry.c",
+      "ids": [
+        "parry book",
+        "book"
+      ],
+      "long": "封面上写著「招架入门）」\n",
+      "material": "paper",
+      "name": "招架入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-parry",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "name": "parry",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-parry.c:7",
+        "long": "clone/book/basic-parry.c:13",
+        "material": "clone/book/basic-parry.c:16",
+        "name": "clone/book/basic-parry.c:7",
+        "skill": "clone/book/basic-parry.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#parry type=martial",
+        "unit": "clone/book/basic-parry.c:12",
+        "value": "clone/book/basic-parry.c:15",
+        "weight": "clone/book/basic-parry.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-staff": {
+      "female_only": false,
+      "file": "clone/book/basic-staff.c",
+      "ids": [
+        "staff book",
+        "book"
+      ],
+      "long": "封面上写著「杖法入门）」\n",
+      "material": "paper",
+      "name": "杖法入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-staff",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "name": "staff",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-staff.c:7",
+        "long": "clone/book/basic-staff.c:13",
+        "material": "clone/book/basic-staff.c:16",
+        "name": "clone/book/basic-staff.c:7",
+        "skill": "clone/book/basic-staff.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#staff type=martial",
+        "unit": "clone/book/basic-staff.c:12",
+        "value": "clone/book/basic-staff.c:15",
+        "weight": "clone/book/basic-staff.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-sword": {
+      "female_only": false,
+      "file": "clone/book/basic-sword.c",
+      "ids": [
+        "sword book",
+        "book"
+      ],
+      "long": "封面上写著「剑法入门）」\n",
+      "material": "paper",
+      "name": "剑法入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-sword",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "name": "sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-sword.c:7",
+        "long": "clone/book/basic-sword.c:13",
+        "material": "clone/book/basic-sword.c:16",
+        "name": "clone/book/basic-sword.c:7",
+        "skill": "clone/book/basic-sword.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#sword type=martial",
+        "unit": "clone/book/basic-sword.c:12",
+        "value": "clone/book/basic-sword.c:15",
+        "weight": "clone/book/basic-sword.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-throwing": {
+      "female_only": false,
+      "file": "clone/book/basic-throwing.c",
+      "ids": [
+        "throwing book",
+        "book"
+      ],
+      "long": "封面上写著「暗器入门）」\n",
+      "material": "paper",
+      "name": "暗器入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-throwing",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 20,
+        "name": "throwing",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-throwing.c:7",
+        "long": "clone/book/basic-throwing.c:13",
+        "material": "clone/book/basic-throwing.c:16",
+        "name": "clone/book/basic-throwing.c:7",
+        "skill": "clone/book/basic-throwing.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#throwing type=martial",
+        "unit": "clone/book/basic-throwing.c:12",
+        "value": "clone/book/basic-throwing.c:15",
+        "weight": "clone/book/basic-throwing.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-unarmed": {
+      "female_only": false,
+      "file": "clone/book/basic-unarmed.c",
+      "ids": [
+        "unarmed book",
+        "book"
+      ],
+      "long": "封面上写著「拳脚入门）」\n",
+      "material": "paper",
+      "name": "拳脚入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-unarmed",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "name": "unarmed",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-unarmed.c:7",
+        "long": "clone/book/basic-unarmed.c:13",
+        "material": "clone/book/basic-unarmed.c:16",
+        "name": "clone/book/basic-unarmed.c:7",
+        "skill": "clone/book/basic-unarmed.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#unarmed type=martial",
+        "unit": "clone/book/basic-unarmed.c:12",
+        "value": "clone/book/basic-unarmed.c:15",
+        "weight": "clone/book/basic-unarmed.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/basic-whip": {
+      "female_only": false,
+      "file": "clone/book/basic-whip.c",
+      "ids": [
+        "whip book",
+        "book"
+      ],
+      "long": "封面上写著「鞭法入门）」\n",
+      "material": "paper",
+      "name": "鞭法入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/basic-whip",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 20,
+        "name": "whip",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/basic-whip.c:7",
+        "long": "clone/book/basic-whip.c:13",
+        "material": "clone/book/basic-whip.c:16",
+        "name": "clone/book/basic-whip.c:7",
+        "skill": "clone/book/basic-whip.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#whip type=martial",
+        "unit": "clone/book/basic-whip.c:12",
+        "value": "clone/book/basic-whip.c:15",
+        "weight": "clone/book/basic-whip.c:8"
+      },
+      "unit": "本",
+      "value": 10000,
+      "weight": 600
+    },
+    "clone/book/blade-book": {
+      "female_only": false,
+      "file": "clone/book/blade-book.c",
+      "ids": [
+        "blade book",
+        "book"
+      ],
+      "long": "这是一本胡家刀谱，记录了刀法微妙之处。\n",
+      "material": "paper",
+      "name": "胡家刀谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/blade-book",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 149,
+        "min_skill": 30,
+        "name": "blade",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/blade-book.c:7",
+        "long": "clone/book/blade-book.c:13",
+        "material": "clone/book/blade-book.c:15",
+        "name": "clone/book/blade-book.c:7",
+        "skill": "clone/book/blade-book.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#blade type=martial",
+        "unit": "clone/book/blade-book.c:12",
+        "value": "clone/book/blade-book.c:14",
+        "weight": "clone/book/blade-book.c:8"
+      },
+      "unit": "本",
+      "value": 50,
+      "weight": 200
+    },
+    "clone/book/bojuan": {
+      "female_only": false,
+      "file": "clone/book/bojuan.c",
+      "ids": [
+        "bo juan",
+        "bo",
+        "juan"
+      ],
+      "long": "这是一卷帛卷，里面写着 ：\n庄子“逍遥游”有云：穷发之北有冥海者，天池也。有鱼焉，其广数千里。。。。\n",
+      "material": "silk",
+      "name": "帛卷",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/bojuan",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 19,
+        "min_skill": 10,
+        "name": "beiming-shengong",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/bojuan.c:7",
+        "long": "clone/book/bojuan.c:14",
+        "material": "clone/book/bojuan.c:18",
+        "name": "clone/book/bojuan.c:7",
+        "no_sell": "clone/book/bojuan.c:9",
+        "skill": "clone/book/bojuan.c:19-26",
+        "skill_type": "skillmeta/data/skill_meta.json#beiming-shengong type=martial",
+        "unit": "clone/book/bojuan.c:13",
+        "value": "clone/book/bojuan.c:17",
+        "weight": "clone/book/bojuan.c:8"
+      },
+      "unit": "卷",
+      "value": 500,
+      "weight": 50
+    },
+    "clone/book/book-bamboo": {
+      "female_only": false,
+      "file": "clone/book/book-bamboo.c",
+      "ids": [
+        "bamboo",
+        "shu",
+        "book"
+      ],
+      "long": "易筋经轻功篇\n这是一片两边去皮的旧竹片，正面和背面都画了无数个飞翔纵跃的小图形。\n",
+      "material": "bamboo",
+      "name": "旧竹片",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/book-bamboo",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "dodge",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/book-bamboo.c:7",
+        "long": "clone/book/book-bamboo.c:13",
+        "material": "clone/book/book-bamboo.c:17",
+        "name": "clone/book/book-bamboo.c:7",
+        "skill": "clone/book/book-bamboo.c:18-24",
+        "skill_type": "skillmeta/data/skill_meta.json#dodge type=martial",
+        "unit": "clone/book/book-bamboo.c:12",
+        "value": "clone/book/book-bamboo.c:16",
+        "weight": "clone/book/book-bamboo.c:8"
+      },
+      "unit": "片",
+      "value": 500,
+      "weight": 100
+    },
+    "clone/book/book-iron": {
+      "female_only": false,
+      "file": "clone/book/book-iron.c",
+      "ids": [
+        "iron hand",
+        "hand",
+        "shu",
+        "book"
+      ],
+      "long": "易筋经攻防篇\n这是一块铁手掌，上面凹凹凸凸刻满了人形搏击的场面。\n",
+      "material": "steel",
+      "name": "铁手掌",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/book-iron",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "parry",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/book-iron.c:9",
+        "long": "clone/book/book-iron.c:16",
+        "material": "clone/book/book-iron.c:20",
+        "name": "clone/book/book-iron.c:9",
+        "skill": "clone/book/book-iron.c:25-31",
+        "skill_type": "skillmeta/data/skill_meta.json#parry type=martial",
+        "unit": "clone/book/book-iron.c:15",
+        "value": "clone/book/book-iron.c:19",
+        "weight": "clone/book/book-iron.c:10"
+      },
+      "unit": "块",
+      "value": 500,
+      "weight": 2000
+    },
+    "clone/book/book-paper": {
+      "female_only": false,
+      "file": "clone/book/book-paper.c",
+      "ids": [
+        "shu",
+        "book"
+      ],
+      "long": "这是一本薄薄的小册，上面密密麻麻的写满了蝇头小楷，八股文章。\n",
+      "material": "silk",
+      "name": "易筋经文学篇",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/book-paper",
+      "skill": {
+        "difficulty": 20,
+        "jing_cost": 20,
+        "max_skill": 19,
+        "min_skill": 10,
+        "name": "literate",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/book-paper.c:7",
+        "long": "clone/book/book-paper.c:13",
+        "material": "clone/book/book-paper.c:15",
+        "name": "clone/book/book-paper.c:7",
+        "skill": "clone/book/book-paper.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#literate type=knowledge",
+        "unit": "clone/book/book-paper.c:12",
+        "value": "clone/book/book-paper.c:14",
+        "weight": "clone/book/book-paper.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 50
+    },
+    "clone/book/book-silk": {
+      "female_only": false,
+      "file": "clone/book/book-silk.c",
+      "ids": [
+        "silk",
+        "shu",
+        "book"
+      ],
+      "long": "这是小册易筋经修行篇\n由一束薄绢钉成，里面密密麻麻的画了不少打坐吐呐的姿势。\n",
+      "material": "silk",
+      "name": "薄绢",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/book-silk",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "force",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/book-silk.c:7",
+        "long": "clone/book/book-silk.c:13",
+        "material": "clone/book/book-silk.c:17",
+        "name": "clone/book/book-silk.c:7",
+        "skill": "clone/book/book-silk.c:18-24",
+        "skill_type": "skillmeta/data/skill_meta.json#force type=martial",
+        "unit": "clone/book/book-silk.c:12",
+        "value": "clone/book/book-silk.c:16",
+        "weight": "clone/book/book-silk.c:8"
+      },
+      "unit": "束",
+      "value": 500,
+      "weight": 50
+    },
+    "clone/book/book-stone": {
+      "dynamic": {
+        "arrays": {
+          "skills": [
+            "finger",
+            "claw",
+            "strike",
+            "cuff",
+            "hand"
+          ]
+        },
+        "index_source": "clone/book/book-stone.c:15",
+        "kind": "index",
+        "skill_field": "skills",
+        "source": "clone/book/book-stone.c:28-34"
+      },
+      "female_only": false,
+      "file": "clone/book/book-stone.c",
+      "ids": [
+        "stone",
+        "shu",
+        "book"
+      ],
+      "long": "易筋经拳法篇\n这是一块园园的石板，似乎用手指刻划了数个指印。\n",
+      "material": "stone",
+      "name": "石板",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/book-stone",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 20,
+        "max_skill": 29,
+        "name": "finger",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/book-stone.c:17",
+        "long": "clone/book/book-stone.c:23",
+        "material": "clone/book/book-stone.c:27",
+        "name": "clone/book/book-stone.c:17",
+        "skill": "clone/book/book-stone.c:28-34",
+        "skill_type": "skillmeta/data/skill_meta.json#finger type=martial",
+        "unit": "clone/book/book-stone.c:22",
+        "value": "clone/book/book-stone.c:26",
+        "weight": "clone/book/book-stone.c:18"
+      },
+      "unit": "块",
+      "value": 500,
+      "weight": 500
+    },
+    "clone/book/bufa": {
+      "female_only": false,
+      "file": "clone/book/bufa.c",
+      "ids": [
+        "bufa book",
+        "bufa",
+        "shu",
+        "book"
+      ],
+      "long": "这是一本意形步步法。\n",
+      "material": "paper",
+      "name": "意形步法",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/bufa",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 60,
+        "min_skill": 10,
+        "name": "yixingbu",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/bufa.c:6",
+        "long": "clone/book/bufa.c:12",
+        "material": "clone/book/bufa.c:14",
+        "name": "clone/book/bufa.c:6",
+        "skill": "clone/book/bufa.c:15-22",
+        "skill_type": "skillmeta/data/skill_meta.json#yixingbu type=martial",
+        "unit": "clone/book/bufa.c:11",
+        "value": "clone/book/bufa.c:13",
+        "weight": "clone/book/bufa.c:7"
+      },
+      "unit": "本",
+      "value": 5000,
+      "weight": 200
+    },
+    "clone/book/daodejing": {
+      "female_only": false,
+      "file": "clone/book/daodejing.c",
+      "ids": [
+        "shu",
+        "book"
+      ],
+      "long": "这是一册道德经。\n",
+      "material": "paper",
+      "name": "道德经",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/daodejing",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/daodejing.c:7",
+        "long": "clone/book/daodejing.c:13",
+        "material": "clone/book/daodejing.c:15",
+        "name": "clone/book/daodejing.c:7",
+        "skill": "clone/book/daodejing.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/daodejing.c:12",
+        "value": "clone/book/daodejing.c:14",
+        "weight": "clone/book/daodejing.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/daodejing-i": {
+      "female_only": false,
+      "file": "clone/book/daodejing-i.c",
+      "ids": [
+        "jing",
+        "daode jing"
+      ],
+      "long": "这是一册道德经「上卷」，由体道第一始至去用第四十止。\n",
+      "material": "paper",
+      "name": "道德经「上卷」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/daodejing-i",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 20,
+        "max_skill": 49,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/daodejing-i.c:7",
+        "long": "clone/book/daodejing-i.c:13",
+        "material": "clone/book/daodejing-i.c:15",
+        "name": "clone/book/daodejing-i.c:7",
+        "skill": "clone/book/daodejing-i.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/daodejing-i.c:12",
+        "value": "clone/book/daodejing-i.c:14",
+        "weight": "clone/book/daodejing-i.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/daodejing-ii": {
+      "female_only": false,
+      "file": "clone/book/daodejing-ii.c",
+      "ids": [
+        "jing",
+        "daode jing"
+      ],
+      "long": "这是一册道德经「下卷」，由同异第四十一始至显质第八十一止。\n",
+      "material": "paper",
+      "name": "道德经「下卷」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/daodejing-ii",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/daodejing-ii.c:7",
+        "long": "clone/book/daodejing-ii.c:13",
+        "material": "clone/book/daodejing-ii.c:15",
+        "name": "clone/book/daodejing-ii.c:7",
+        "skill": "clone/book/daodejing-ii.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/daodejing-ii.c:12",
+        "value": "clone/book/daodejing-ii.c:14",
+        "weight": "clone/book/daodejing-ii.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/douzhuan-book": {
+      "female_only": false,
+      "file": "clone/book/douzhuan-book.c",
+      "ids": [
+        "douzhuan book",
+        "douzhuan",
+        "book"
+      ],
+      "long": "这是一本记载了慕容家斗转星移的秘籍。\n",
+      "material": "paper",
+      "name": "\u001b[36m斗转星移\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/douzhuan-book",
+      "skill": {
+        "difficulty": 40,
+        "exp_required": 100000,
+        "jing_cost": 50,
+        "max_skill": 179,
+        "min_skill": 100,
+        "name": "douzhuan-xingyi",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/douzhuan-book.c:9",
+        "long": "clone/book/douzhuan-book.c:17",
+        "material": "clone/book/douzhuan-book.c:19",
+        "name": "clone/book/douzhuan-book.c:9",
+        "no_sell": "clone/book/douzhuan-book.c:16",
+        "skill": "clone/book/douzhuan-book.c:20-27",
+        "skill_type": "skillmeta/data/skill_meta.json#douzhuan-xingyi type=martial",
+        "unit": "clone/book/douzhuan-book.c:15",
+        "value": "clone/book/douzhuan-book.c:18",
+        "weight": "clone/book/douzhuan-book.c:10"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 500
+    },
+    "clone/book/dujing_1": {
+      "female_only": false,
+      "file": "clone/book/dujing_1.c",
+      "ids": [
+        "du jing1",
+        "book1"
+      ],
+      "long": "\n\t\t 『星宿毒经〖上册〗』\n\n　　毒经为星宿宝典，凡以此经及经内所载药物私与他人，即视为欺师灭祖、\n背叛师门。对叛师之徒，虽上天入地，吾弟子必予诛之。外人持有本经者，吾\n弟子见一个杀一个，见十个杀十个，断不容私阅本门宝典者苟存于世。\n\n　　　　　　　　　　　　　　　　　　　　　　　　　　星宿老仙　丁\n【蒙汗药】\n　用法：将药倒入酒水中诱人喝下（pour yao in <容器>）。\n　药性：不致命，可使人昏厥。对内力极强者，药效不显。\n\n【春药】\n　用法：将药倒入酒水中诱人喝下（pour yao in <容器>）。\n　药性：不论男女，服后欲火如焚，可为我所用。\n\n【断肠散】\n　用法：将药倒入酒水中诱人喝下（pour yao in <容器>）。\n　药性：服药后肝肠寸断而亡。对内力强者，药效不显。\n\n【清心散】\n　用法：吞服（eat san）。\n　药性：为本门毒门解药，可解断肠散和星宿毒掌之毒。\n    \n",
+      "material": "paper",
+      "name": "『星宿毒经〖上册〗』",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [
+        "无 set(\"skill\")，也没有自定义 study 动作"
+      ],
+      "only_do_effect": false,
+      "path": "clone/book/dujing_1",
+      "skill": null,
+      "sources": {
+        "ids": "clone/book/dujing_1.c:7",
+        "long": "clone/book/dujing_1.c:13",
+        "material": "clone/book/dujing_1.c:33",
+        "name": "clone/book/dujing_1.c:7",
+        "unit": "clone/book/dujing_1.c:12",
+        "value": "clone/book/dujing_1.c:32",
+        "weight": "clone/book/dujing_1.c:8"
+      },
+      "unit": "张",
+      "value": 50,
+      "weight": 10
+    },
+    "clone/book/dujing_2": {
+      "female_only": false,
+      "file": "clone/book/dujing_2.c",
+      "ids": [
+        "du jing2",
+        "book2"
+      ],
+      "long": "\n\t\t 『星宿毒经〖下册〗』\n\n",
+      "material": "paper",
+      "name": "『星宿毒经〖下册〗』",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/dujing_2",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 50000,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "poison",
+        "type": "other"
+      },
+      "sources": {
+        "ids": "clone/book/dujing_2.c:7",
+        "long": "clone/book/dujing_2.c:13",
+        "material": "clone/book/dujing_2.c:15",
+        "name": "clone/book/dujing_2.c:7",
+        "skill": "clone/book/dujing_2.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#poison type=other",
+        "unit": "clone/book/dujing_2.c:12",
+        "value": "clone/book/dujing_2.c:14",
+        "weight": "clone/book/dujing_2.c:8"
+      },
+      "unit": "本",
+      "value": 50,
+      "weight": 10
+    },
+    "clone/book/expert-blade": {
+      "female_only": false,
+      "file": "clone/book/expert-blade.c",
+      "ids": [
+        "blade book",
+        "book"
+      ],
+      "long": "封面上写著「刀法秘要）」\n",
+      "material": "paper",
+      "name": "刀法秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-blade",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "blade",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-blade.c:7",
+        "long": "clone/book/expert-blade.c:13",
+        "material": "clone/book/expert-blade.c:16",
+        "name": "clone/book/expert-blade.c:7",
+        "skill": "clone/book/expert-blade.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#blade type=martial",
+        "unit": "clone/book/expert-blade.c:12",
+        "value": "clone/book/expert-blade.c:15",
+        "weight": "clone/book/expert-blade.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-club": {
+      "female_only": false,
+      "file": "clone/book/expert-club.c",
+      "ids": [
+        "club book",
+        "book"
+      ],
+      "long": "封面上写著「棍法秘要」\n",
+      "material": "paper",
+      "name": "棍法秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-club",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "club",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-club.c:7",
+        "long": "clone/book/expert-club.c:13",
+        "material": "clone/book/expert-club.c:15",
+        "name": "clone/book/expert-club.c:7",
+        "skill": "clone/book/expert-club.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#club type=martial",
+        "unit": "clone/book/expert-club.c:12",
+        "value": "clone/book/expert-club.c:14",
+        "weight": "clone/book/expert-club.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-dagger": {
+      "female_only": false,
+      "file": "clone/book/expert-dagger.c",
+      "ids": [
+        "dagger book",
+        "book"
+      ],
+      "long": "封面上写著「短兵秘要）」\n",
+      "material": "paper",
+      "name": "短兵秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-dagger",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "dagger",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-dagger.c:7",
+        "long": "clone/book/expert-dagger.c:13",
+        "material": "clone/book/expert-dagger.c:16",
+        "name": "clone/book/expert-dagger.c:7",
+        "skill": "clone/book/expert-dagger.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#dagger type=martial",
+        "unit": "clone/book/expert-dagger.c:12",
+        "value": "clone/book/expert-dagger.c:15",
+        "weight": "clone/book/expert-dagger.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-dodge": {
+      "female_only": false,
+      "file": "clone/book/expert-dodge.c",
+      "ids": [
+        "dodge book",
+        "book"
+      ],
+      "long": "封面上写著「轻功秘要）」\n",
+      "material": "paper",
+      "name": "轻功秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-dodge",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 20,
+        "name": "dodge",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-dodge.c:7",
+        "long": "clone/book/expert-dodge.c:13",
+        "material": "clone/book/expert-dodge.c:16",
+        "name": "clone/book/expert-dodge.c:7",
+        "skill": "clone/book/expert-dodge.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#dodge type=martial",
+        "unit": "clone/book/expert-dodge.c:12",
+        "value": "clone/book/expert-dodge.c:15",
+        "weight": "clone/book/expert-dodge.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-force": {
+      "female_only": false,
+      "file": "clone/book/expert-force.c",
+      "ids": [
+        "force book",
+        "book"
+      ],
+      "long": "封面上写著「内功秘要）」\n",
+      "material": "paper",
+      "name": "内功秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-force",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 20,
+        "name": "force",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-force.c:7",
+        "long": "clone/book/expert-force.c:13",
+        "material": "clone/book/expert-force.c:16",
+        "name": "clone/book/expert-force.c:7",
+        "skill": "clone/book/expert-force.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#force type=martial",
+        "unit": "clone/book/expert-force.c:12",
+        "value": "clone/book/expert-force.c:15",
+        "weight": "clone/book/expert-force.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-parry": {
+      "female_only": false,
+      "file": "clone/book/expert-parry.c",
+      "ids": [
+        "parry book",
+        "book"
+      ],
+      "long": "封面上写著「招架秘要）」\n",
+      "material": "paper",
+      "name": "招架秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-parry",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "parry",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-parry.c:7",
+        "long": "clone/book/expert-parry.c:13",
+        "material": "clone/book/expert-parry.c:16",
+        "name": "clone/book/expert-parry.c:7",
+        "skill": "clone/book/expert-parry.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#parry type=martial",
+        "unit": "clone/book/expert-parry.c:12",
+        "value": "clone/book/expert-parry.c:15",
+        "weight": "clone/book/expert-parry.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-staff": {
+      "female_only": false,
+      "file": "clone/book/expert-staff.c",
+      "ids": [
+        "staff book",
+        "book"
+      ],
+      "long": "封面上写著「杖法秘要）」\n",
+      "material": "paper",
+      "name": "杖法秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-staff",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 20,
+        "name": "staff",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-staff.c:7",
+        "long": "clone/book/expert-staff.c:13",
+        "material": "clone/book/expert-staff.c:16",
+        "name": "clone/book/expert-staff.c:7",
+        "skill": "clone/book/expert-staff.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#staff type=martial",
+        "unit": "clone/book/expert-staff.c:12",
+        "value": "clone/book/expert-staff.c:15",
+        "weight": "clone/book/expert-staff.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-sword": {
+      "female_only": false,
+      "file": "clone/book/expert-sword.c",
+      "ids": [
+        "sword book",
+        "book"
+      ],
+      "long": "封面上写著「剑法秘要）」\n",
+      "material": "paper",
+      "name": "剑法秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-sword",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 20,
+        "name": "sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-sword.c:7",
+        "long": "clone/book/expert-sword.c:13",
+        "material": "clone/book/expert-sword.c:16",
+        "name": "clone/book/expert-sword.c:7",
+        "skill": "clone/book/expert-sword.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#sword type=martial",
+        "unit": "clone/book/expert-sword.c:12",
+        "value": "clone/book/expert-sword.c:15",
+        "weight": "clone/book/expert-sword.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-throwing": {
+      "female_only": false,
+      "file": "clone/book/expert-throwing.c",
+      "ids": [
+        "throwing book",
+        "book"
+      ],
+      "long": "封面上写著「暗器秘要）」\n",
+      "material": "paper",
+      "name": "暗器秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-throwing",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "throwing",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-throwing.c:7",
+        "long": "clone/book/expert-throwing.c:13",
+        "material": "clone/book/expert-throwing.c:16",
+        "name": "clone/book/expert-throwing.c:7",
+        "skill": "clone/book/expert-throwing.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#throwing type=martial",
+        "unit": "clone/book/expert-throwing.c:12",
+        "value": "clone/book/expert-throwing.c:15",
+        "weight": "clone/book/expert-throwing.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-unarmed": {
+      "female_only": false,
+      "file": "clone/book/expert-unarmed.c",
+      "ids": [
+        "unarmed book",
+        "book"
+      ],
+      "long": "封面上写著「拳脚秘要）」\n",
+      "material": "paper",
+      "name": "拳脚秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-unarmed",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 20,
+        "name": "unarmed",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-unarmed.c:7",
+        "long": "clone/book/expert-unarmed.c:13",
+        "material": "clone/book/expert-unarmed.c:16",
+        "name": "clone/book/expert-unarmed.c:7",
+        "skill": "clone/book/expert-unarmed.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#unarmed type=martial",
+        "unit": "clone/book/expert-unarmed.c:12",
+        "value": "clone/book/expert-unarmed.c:15",
+        "weight": "clone/book/expert-unarmed.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/expert-whip": {
+      "female_only": false,
+      "file": "clone/book/expert-whip.c",
+      "ids": [
+        "whip book",
+        "book"
+      ],
+      "long": "封面上写著「鞭法秘要）」\n",
+      "material": "paper",
+      "name": "鞭法秘要",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/expert-whip",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 50,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "whip",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/expert-whip.c:7",
+        "long": "clone/book/expert-whip.c:13",
+        "material": "clone/book/expert-whip.c:16",
+        "name": "clone/book/expert-whip.c:7",
+        "skill": "clone/book/expert-whip.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#whip type=martial",
+        "unit": "clone/book/expert-whip.c:12",
+        "value": "clone/book/expert-whip.c:15",
+        "weight": "clone/book/expert-whip.c:8"
+      },
+      "unit": "本",
+      "value": 50000,
+      "weight": 600
+    },
+    "clone/book/force_book": {
+      "female_only": false,
+      "file": "clone/book/force_book.c",
+      "ids": [
+        "shu",
+        "book"
+      ],
+      "long": "这是一本线装书，里面密密麻麻的画了不少打坐吐呐的姿势。\n",
+      "material": "paper",
+      "name": "太极十三式",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/force_book",
+      "skill": {
+        "difficulty": 10,
+        "exp_required": 0,
+        "jing_cost": 30,
+        "max_skill": 30,
+        "name": "force",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/force_book.c:7",
+        "long": "clone/book/force_book.c:13",
+        "material": "clone/book/force_book.c:15",
+        "name": "clone/book/force_book.c:7",
+        "skill": "clone/book/force_book.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#force type=martial",
+        "unit": "clone/book/force_book.c:12",
+        "value": "clone/book/force_book.c:14",
+        "weight": "clone/book/force_book.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 600
+    },
+    "clone/book/guigu": {
+      "female_only": false,
+      "file": "clone/book/guigu.c",
+      "ids": [
+        "guigu book",
+        "book",
+        "shu"
+      ],
+      "long": "\u001b[1;37m传说是当年鬼谷子所著的奇书。注：可以读到300级，需要150级基础可以读。\n\u001b[2;37;0m",
+      "material": "silk",
+      "name": "\u001b[37m鬼谷神算\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": "这...这值什么钱？\n",
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/guigu",
+      "skill": {
+        "difficulty": 40,
+        "jing_cost": 150,
+        "max_skill": 300,
+        "min_skill": 150,
+        "name": "mathematics",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/guigu.c:9",
+        "long": "clone/book/guigu.c:17",
+        "material": "clone/book/guigu.c:20",
+        "name": "clone/book/guigu.c:9",
+        "no_sell": "clone/book/guigu.c:19",
+        "skill": "clone/book/guigu.c:21-27",
+        "skill_type": "skillmeta/data/skill_meta.json#mathematics type=knowledge",
+        "unit": "clone/book/guigu.c:16",
+        "value": "clone/book/guigu.c:18",
+        "weight": "clone/book/guigu.c:10"
+      },
+      "unit": "本",
+      "value": 100,
+      "weight": 300
+    },
+    "clone/book/hand_book": {
+      "female_only": false,
+      "file": "clone/book/hand_book.c",
+      "ids": [
+        "qi pu",
+        "pu"
+      ],
+      "long": "这是一本薄薄的小册，上面密密麻麻的写满了蝇头小楷，横竖棋格。\n",
+      "material": "silk",
+      "name": "棋谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/hand_book",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 20,
+        "max_skill": 29,
+        "name": "hand",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/hand_book.c:7",
+        "long": "clone/book/hand_book.c:13",
+        "material": "clone/book/hand_book.c:15",
+        "name": "clone/book/hand_book.c:7",
+        "skill": "clone/book/hand_book.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#hand type=martial",
+        "unit": "clone/book/hand_book.c:12",
+        "value": "clone/book/hand_book.c:14",
+        "weight": "clone/book/hand_book.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 50
+    },
+    "clone/book/hujia-book": {
+      "female_only": false,
+      "file": "clone/book/hujia-book.c",
+      "ids": [
+        "daopu zongjue",
+        "zongjue"
+      ],
+      "long": "这是胡家刀谱总诀，记录了精妙的胡家刀法。\n",
+      "material": "paper",
+      "name": "胡家刀谱总决",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/hujia-book",
+      "skill": {
+        "difficulty": 32,
+        "exp_required": 10000,
+        "jing_cost": 40,
+        "max_skill": 149,
+        "min_skill": 30,
+        "name": "hujia-daofa",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/hujia-book.c:7",
+        "long": "clone/book/hujia-book.c:13",
+        "material": "clone/book/hujia-book.c:15",
+        "name": "clone/book/hujia-book.c:7",
+        "skill": "clone/book/hujia-book.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#hujia-daofa type=martial",
+        "unit": "clone/book/hujia-book.c:12",
+        "value": "clone/book/hujia-book.c:14",
+        "weight": "clone/book/hujia-book.c:8"
+      },
+      "unit": "本",
+      "value": 50,
+      "weight": 200
+    },
+    "clone/book/jinshe1": {
+      "female_only": false,
+      "file": "clone/book/jinshe1.c",
+      "ids": [
+        "jinshe book1",
+        "book1"
+      ],
+      "long": "这是一本用薄纸写成的书。上书：「金蛇秘芨」。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "paper",
+      "name": "\u001b[33m「金蛇秘芨」\u001b[2;37;0m上册",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jinshe1",
+      "skill": {
+        "difficulty": 38,
+        "exp_required": 1000,
+        "jing_cost": 55,
+        "max_skill": 119,
+        "min_skill": 50,
+        "name": "jinshe-jian",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/jinshe1.c:13",
+        "long": "clone/book/jinshe1.c:20",
+        "material": "clone/book/jinshe1.c:19",
+        "name": "clone/book/jinshe1.c:13",
+        "skill": "clone/book/jinshe1.c:23-30",
+        "skill_type": "skillmeta/data/skill_meta.json#jinshe-jian type=martial",
+        "unit": "clone/book/jinshe1.c:18",
+        "weight": "clone/book/jinshe1.c:14"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/jinshe2": {
+      "female_only": false,
+      "file": "clone/book/jinshe2.c",
+      "ids": [
+        "jinshe book2",
+        "book2"
+      ],
+      "long": "这是一本用薄纸写成的书。上书：「金蛇秘芨」。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "paper",
+      "name": "\u001b[33m「金蛇秘芨」\u001b[2;37;0m中册",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jinshe2",
+      "skill": {
+        "difficulty": 35,
+        "exp_required": 100000,
+        "jing_cost": 40,
+        "max_skill": 119,
+        "name": "jinshe-zhui",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/jinshe2.c:12",
+        "long": "clone/book/jinshe2.c:19",
+        "material": "clone/book/jinshe2.c:18",
+        "name": "clone/book/jinshe2.c:12",
+        "skill": "clone/book/jinshe2.c:22-28",
+        "skill_type": "skillmeta/data/skill_meta.json#jinshe-zhui type=martial",
+        "unit": "clone/book/jinshe2.c:17",
+        "weight": "clone/book/jinshe2.c:13"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/jinshe3": {
+      "female_only": false,
+      "file": "clone/book/jinshe3.c",
+      "ids": [
+        "jinshe book3",
+        "book3"
+      ],
+      "long": "这是一本用薄纸写成的书。上书：「金蛇秘芨」。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "paper",
+      "name": "\u001b[33m「金蛇秘芨」\u001b[2;37;0m下册",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jinshe3",
+      "skill": {
+        "difficulty": 35,
+        "exp_required": 100000,
+        "jing_cost": 50,
+        "max_skill": 119,
+        "name": "jinshe-zhang",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/jinshe3.c:13",
+        "long": "clone/book/jinshe3.c:20",
+        "material": "clone/book/jinshe3.c:19",
+        "name": "clone/book/jinshe3.c:13",
+        "skill": "clone/book/jinshe3.c:23-29",
+        "skill_type": "skillmeta/data/skill_meta.json#jinshe-zhang type=martial",
+        "unit": "clone/book/jinshe3.c:18",
+        "weight": "clone/book/jinshe3.c:14"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/jinyantu": {
+      "female_only": false,
+      "file": "clone/book/jinyantu.c",
+      "ids": [
+        "jinyan tu",
+        "tu"
+      ],
+      "long": "这是本很普通的书，书里面好象有一些小人飞舞的图形。\n",
+      "material": "paper",
+      "name": "\u001b[1;36m金雁图谱\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jinyantu",
+      "skill": {
+        "difficulty": 18,
+        "exp_required": 10000,
+        "jing_cost": 25,
+        "max_skill": 60,
+        "min_skill": 10,
+        "name": "jinyan-gong",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/jinyantu.c:10",
+        "long": "clone/book/jinyantu.c:16",
+        "material": "clone/book/jinyantu.c:19",
+        "name": "clone/book/jinyantu.c:10",
+        "skill": "clone/book/jinyantu.c:20-27",
+        "skill_type": "skillmeta/data/skill_meta.json#jinyan-gong type=martial",
+        "unit": "clone/book/jinyantu.c:15",
+        "weight": "clone/book/jinyantu.c:11"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 800
+    },
+    "clone/book/jiuyang-book": {
+      "female_only": false,
+      "file": "clone/book/jiuyang-book.c",
+      "ids": [
+        "jiuyang zhenjing",
+        "jiuyang",
+        "zhenjing"
+      ],
+      "long": "\u001b[1;37m这是一本薄薄的经书，只因油布包得紧密，虽长期藏在猿腹之中，书页仍然完好无损。书面上写著几个弯弯曲曲的文字，你一个也不识得，翻开来一看，四本书中尽是这些怪文，但每一行之间，却以蝇头小楷写满了中国文字。\n",
+      "material": "paper",
+      "name": "\u001b[1;31m「九阳真经」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jiuyang-book",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 100000,
+        "jing_cost": 120,
+        "max_skill": 180,
+        "min_skill": 30,
+        "name": "jiuyang-shengong",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/jiuyang-book.c:8",
+        "long": "clone/book/jiuyang-book.c:14",
+        "material": "clone/book/jiuyang-book.c:18",
+        "name": "clone/book/jiuyang-book.c:8",
+        "no_sell": "clone/book/jiuyang-book.c:17",
+        "skill": "clone/book/jiuyang-book.c:19-26",
+        "skill_type": "skillmeta/data/skill_meta.json#jiuyang-shengong type=martial",
+        "unit": "clone/book/jiuyang-book.c:13",
+        "value": "clone/book/jiuyang-book.c:16",
+        "weight": "clone/book/jiuyang-book.c:9"
+      },
+      "unit": "本",
+      "value": 1,
+      "weight": 500
+    },
+    "clone/book/jiuyin1": {
+      "female_only": false,
+      "file": "clone/book/jiuyin1.c",
+      "ids": [
+        "jiuyin zhenjing1",
+        "zhenjing1"
+      ],
+      "long": "这是一本用薄绢写成的书。上书：“九阴真经(上)”。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "silk",
+      "name": "「九阴真经」上册",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jiuyin1",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 100000,
+        "jing_cost": 40,
+        "max_skill": 199,
+        "min_skill": 100,
+        "name": "force",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/jiuyin1.c:8",
+        "long": "clone/book/jiuyin1.c:14",
+        "material": "clone/book/jiuyin1.c:19",
+        "name": "clone/book/jiuyin1.c:8",
+        "no_put": "clone/book/jiuyin1.c:18",
+        "skill": "clone/book/jiuyin1.c:20-27",
+        "skill_type": "skillmeta/data/skill_meta.json#force type=martial",
+        "unit": "clone/book/jiuyin1.c:13",
+        "value": "clone/book/jiuyin1.c:17",
+        "weight": "clone/book/jiuyin1.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/jiuyin2": {
+      "female_only": false,
+      "file": "clone/book/jiuyin2.c",
+      "ids": [
+        "jiuyin zhenjing2",
+        "zhenjing2"
+      ],
+      "long": "这是一本用薄绢写成的书。上书：九阴真经(下)”。\n笔法清秀脱俗，看来出于女子手笔。\n",
+      "material": "silk",
+      "name": "「九阴真经」下册",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jiuyin2",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10000,
+        "jing_cost": 30,
+        "max_skill": 99,
+        "min_skill": 0,
+        "name": "jiuyin-baiguzhao",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/jiuyin2.c:8",
+        "long": "clone/book/jiuyin2.c:14",
+        "material": "clone/book/jiuyin2.c:19",
+        "name": "clone/book/jiuyin2.c:8",
+        "no_put": "clone/book/jiuyin2.c:18",
+        "skill": "clone/book/jiuyin2.c:20-27",
+        "skill_type": "skillmeta/data/skill_meta.json#jiuyin-baiguzhao type=martial",
+        "unit": "clone/book/jiuyin2.c:13",
+        "value": "clone/book/jiuyin2.c:17",
+        "weight": "clone/book/jiuyin2.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/jiuyin3": {
+      "female_only": false,
+      "file": "clone/book/jiuyin3.c",
+      "ids": [
+        "jiuyin zhenjing3"
+      ],
+      "long": "这是一本手抄本，上面记录了一些武功秘诀。\n",
+      "material": "paper",
+      "name": "「九阴真经」残本",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jiuyin3",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 100000,
+        "jing_cost": 45,
+        "max_skill": 149,
+        "min_skill": 100,
+        "name": "force",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/jiuyin3.c:8",
+        "long": "clone/book/jiuyin3.c:14",
+        "material": "clone/book/jiuyin3.c:17",
+        "name": "clone/book/jiuyin3.c:8",
+        "no_put": "clone/book/jiuyin3.c:16",
+        "skill": "clone/book/jiuyin3.c:18-25",
+        "skill_type": "skillmeta/data/skill_meta.json#force type=martial",
+        "unit": "clone/book/jiuyin3.c:13",
+        "value": "clone/book/jiuyin3.c:15",
+        "weight": "clone/book/jiuyin3.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 400
+    },
+    "clone/book/jiuzhang": {
+      "female_only": false,
+      "file": "clone/book/jiuzhang.c",
+      "ids": [
+        "jiuzhang",
+        "shu"
+      ],
+      "long": "这是一本薄薄的小册子，上面写着“九章算术”四个古篆小字。\n",
+      "material": "paper",
+      "name": "\u001b[1;33m「九章算术」\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/jiuzhang",
+      "skill": {
+        "difficulty": 30,
+        "jing_cost": 100,
+        "max_skill": 149,
+        "min_skill": 80,
+        "name": "mathematics",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/jiuzhang.c:9",
+        "long": "clone/book/jiuzhang.c:15",
+        "material": "clone/book/jiuzhang.c:18",
+        "name": "clone/book/jiuzhang.c:9",
+        "skill": "clone/book/jiuzhang.c:19-25",
+        "skill_type": "skillmeta/data/skill_meta.json#mathematics type=knowledge",
+        "unit": "clone/book/jiuzhang.c:14",
+        "value": "clone/book/jiuzhang.c:17",
+        "weight": "clone/book/jiuzhang.c:10"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/kuihua": {
+      "female_only": false,
+      "file": "clone/book/kuihua.c",
+      "ids": [
+        "kuihua baodian",
+        "baodian",
+        "book",
+        "kuihua"
+      ],
+      "long": "\u001b[1;31m这就是武林第一秘籍《葵花宝典》，相传是一位宫中太监所作。\u001b[2;37;0m\n",
+      "material": "paper",
+      "name": "\u001b[1;31m《葵花宝典》\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": true,
+      "notes": [
+        "无 set(\"skill\")，走自定义动作：du→do_du、study→do_du（未迁移）"
+      ],
+      "only_do_effect": false,
+      "path": "clone/book/kuihua",
+      "skill": null,
+      "sources": {
+        "ids": "clone/book/kuihua.c:16",
+        "long": "clone/book/kuihua.c:22",
+        "material": "clone/book/kuihua.c:24",
+        "name": "clone/book/kuihua.c:16",
+        "no_put": "clone/book/kuihua.c:25",
+        "no_sell": "clone/book/kuihua.c:26",
+        "unit": "clone/book/kuihua.c:21",
+        "value": "clone/book/kuihua.c:23",
+        "weight": "clone/book/kuihua.c:17"
+      },
+      "unit": "本",
+      "value": 1,
+      "weight": 600
+    },
+    "clone/book/kuihua2": {
+      "female_only": false,
+      "file": "clone/book/kuihua2.c",
+      "ids": [
+        "kuihua shengong",
+        "baodian2",
+        "book2",
+        "kuihua2"
+      ],
+      "long": "\u001b[1;31m这就是武林第一秘籍《葵花神功》，相传是一位宫中太监所作的手抄真迹，你可以\u001b[u:cmds:study kuihua shengong]\u001b[s:22]研读\u001b[2;37;0m\u001b[1;31m看看。\u001b[2;37;0m\n",
+      "material": "paper",
+      "name": "\u001b[1;37m《葵花神功》\u001b[2;37;0m",
+      "no_drop": true,
+      "no_get": true,
+      "no_give": true,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [
+        "无 set(\"skill\")，走自定义动作：du→do_du、study→do_du（未迁移）"
+      ],
+      "only_do_effect": false,
+      "path": "clone/book/kuihua2",
+      "skill": null,
+      "sources": {
+        "ids": "clone/book/kuihua2.c:16",
+        "long": "clone/book/kuihua2.c:22",
+        "material": "clone/book/kuihua2.c:25",
+        "name": "clone/book/kuihua2.c:16",
+        "no_drop": "clone/book/kuihua2.c:27",
+        "no_get": "clone/book/kuihua2.c:28",
+        "no_give": "clone/book/kuihua2.c:29",
+        "no_sell": "clone/book/kuihua2.c:26",
+        "unit": "clone/book/kuihua2.c:21",
+        "value": "clone/book/kuihua2.c:24",
+        "weight": "clone/book/kuihua2.c:17"
+      },
+      "unit": "本",
+      "value": 1,
+      "weight": 600
+    },
+    "clone/book/laozi1": {
+      "female_only": false,
+      "file": "clone/book/laozi1.c",
+      "ids": [
+        "jing",
+        "daode jing"
+      ],
+      "long": "\u001b[36m\n\t\t\t第一章\n\n\n\t道可道，非常道。名可名，非常名。\n\t无名天地之始；有名万物之母。\n\t故常无，欲以观其妙；常有，欲以观其徼。\n\t此两者，同出而异名，同谓之玄。玄之又玄，众妙之门。\n\n\u001b[2;37;0m",
+      "material": "paper",
+      "name": "道德经「第一章」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/laozi1",
+      "skill": {
+        "difficulty": 15,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/laozi1.c:10",
+        "long": "clone/book/laozi1.c:16",
+        "material": "clone/book/laozi1.c:26",
+        "name": "clone/book/laozi1.c:10",
+        "skill": "clone/book/laozi1.c:27-33",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/laozi1.c:15",
+        "value": "clone/book/laozi1.c:25",
+        "weight": "clone/book/laozi1.c:11"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/laozi13": {
+      "female_only": false,
+      "file": "clone/book/laozi13.c",
+      "ids": [
+        "jing",
+        "daode jing"
+      ],
+      "long": "\u001b[36m\n\n\t\t\t第十三章\n\n\t宠辱若惊，贵大患若身。\n\t何谓宠辱若惊？宠为下，得之若惊，失之若惊，是谓宠辱若惊。\n\t何谓贵大患若身？吾所以有大患者，为吾有身，及吾无身，吾有\n何患？\n\t故贵以身为天下，若可寄天下；爱以身为天下，若可托天下。\n\u001b[2;37;0m\n",
+      "material": "paper",
+      "name": "道德经「第十三章」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/laozi13",
+      "skill": {
+        "difficulty": 15,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/laozi13.c:9",
+        "long": "clone/book/laozi13.c:15",
+        "material": "clone/book/laozi13.c:26",
+        "name": "clone/book/laozi13.c:9",
+        "skill": "clone/book/laozi13.c:27-33",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/laozi13.c:14",
+        "value": "clone/book/laozi13.c:25",
+        "weight": "clone/book/laozi13.c:10"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/laozi16": {
+      "female_only": false,
+      "file": "clone/book/laozi16.c",
+      "ids": [
+        "jing",
+        "daode jing"
+      ],
+      "long": "\u001b[36m\n\n\t\t\t第十六\n\n\t致虚极，守静笃。\n\t万物并作，吾以观复。\n\t夫物芸芸，各复归其根。归根曰静，静曰复命。复命曰常，知常\n曰明。不知常，妄作凶。\n\t知常容，容乃公，公乃全，全乃天，天乃道，道乃久，没身不殆。\n\u001b[2;37;0m\n",
+      "material": "paper",
+      "name": "道德经「第十六章」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/laozi16",
+      "skill": {
+        "difficulty": 15,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/laozi16.c:9",
+        "long": "clone/book/laozi16.c:15",
+        "material": "clone/book/laozi16.c:26",
+        "name": "clone/book/laozi16.c:9",
+        "skill": "clone/book/laozi16.c:27-33",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/laozi16.c:14",
+        "value": "clone/book/laozi16.c:25",
+        "weight": "clone/book/laozi16.c:10"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/laozi18": {
+      "female_only": false,
+      "file": "clone/book/laozi18.c",
+      "ids": [
+        "jing",
+        "daode jing"
+      ],
+      "long": "\u001b[36m\n\n\t\t\t第十八章\n\n\t大道废，有仁义；智慧出，有大伪；六亲不和，有孝慈；国家昏\n乱，有忠臣。\n\u001b[2;37;0m\n",
+      "material": "paper",
+      "name": "道德经「第十八章」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/laozi18",
+      "skill": {
+        "difficulty": 15,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/laozi18.c:9",
+        "long": "clone/book/laozi18.c:15",
+        "material": "clone/book/laozi18.c:23",
+        "name": "clone/book/laozi18.c:9",
+        "skill": "clone/book/laozi18.c:24-30",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/laozi18.c:14",
+        "value": "clone/book/laozi18.c:22",
+        "weight": "clone/book/laozi18.c:10"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/laozi2": {
+      "female_only": false,
+      "file": "clone/book/laozi2.c",
+      "ids": [
+        "jing",
+        "daode jing"
+      ],
+      "long": "\u001b[36m\n\n\t\t\t第二章\n\n\t天下皆知美之为美，斯恶已。皆知善之为善，斯不善已。\n\t有无相生，难易相成，长短相形，高下相盈，音声相和，前后相\n随。恒也。\n\t是以圣人处无为之事，行不言之教；万物作而弗始，生而弗有，\n为而弗恃，功成而不居。夫唯弗居，是以不去。\n\u001b[2;37;0m\n",
+      "material": "paper",
+      "name": "道德经「第二章」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/laozi2",
+      "skill": {
+        "difficulty": 15,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/laozi2.c:9",
+        "long": "clone/book/laozi2.c:15",
+        "material": "clone/book/laozi2.c:26",
+        "name": "clone/book/laozi2.c:9",
+        "skill": "clone/book/laozi2.c:27-33",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/laozi2.c:14",
+        "value": "clone/book/laozi2.c:25",
+        "weight": "clone/book/laozi2.c:10"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/laozi8": {
+      "female_only": false,
+      "file": "clone/book/laozi8.c",
+      "ids": [
+        "jing",
+        "daode jing"
+      ],
+      "long": "\u001b[36m\n\n\t\t\t第八章\n\n\t上善若水。水善利万物而不争，处众人之所恶，故几于道。\n\t居善地，心善渊，与善仁，言善信，政善治，事善能，动善时。\n夫唯不争，故无尤。\n\u001b[2;37;0m\n",
+      "material": "paper",
+      "name": "道德经「第八章」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/laozi8",
+      "skill": {
+        "difficulty": 15,
+        "exp_required": 0,
+        "jing_cost": 10,
+        "max_skill": 29,
+        "name": "taoism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/laozi8.c:10",
+        "long": "clone/book/laozi8.c:16",
+        "material": "clone/book/laozi8.c:25",
+        "name": "clone/book/laozi8.c:10",
+        "skill": "clone/book/laozi8.c:26-32",
+        "skill_type": "skillmeta/data/skill_meta.json#taoism type=knowledge",
+        "unit": "clone/book/laozi8.c:15",
+        "value": "clone/book/laozi8.c:24",
+        "weight": "clone/book/laozi8.c:11"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/lbook1": {
+      "female_only": false,
+      "file": "clone/book/lbook1.c",
+      "ids": [
+        "literateb1",
+        "shu1",
+        "book1"
+      ],
+      "long": "读书人必读的三字经。\n",
+      "material": "paper",
+      "name": "\u001b[33m三字经\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/lbook1",
+      "skill": {
+        "difficulty": 25,
+        "jing_cost": 15,
+        "max_skill": 29,
+        "name": "literate",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/lbook1.c:6",
+        "long": "clone/book/lbook1.c:13",
+        "material": "clone/book/lbook1.c:15",
+        "name": "clone/book/lbook1.c:6",
+        "skill": "clone/book/lbook1.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#literate type=knowledge",
+        "unit": "clone/book/lbook1.c:12",
+        "value": "clone/book/lbook1.c:14",
+        "weight": "clone/book/lbook1.c:7"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 500
+    },
+    "clone/book/lbook2": {
+      "female_only": false,
+      "file": "clone/book/lbook2.c",
+      "ids": [
+        "literateb2",
+        "shu2",
+        "book2"
+      ],
+      "long": "读书人必读的百家姓。\n",
+      "material": "paper",
+      "name": "\u001b[33m百家姓\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/lbook2",
+      "skill": {
+        "difficulty": 20,
+        "jing_cost": 25,
+        "max_skill": 49,
+        "min_skill": 30,
+        "name": "literate",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/lbook2.c:6",
+        "long": "clone/book/lbook2.c:13",
+        "material": "clone/book/lbook2.c:15",
+        "name": "clone/book/lbook2.c:6",
+        "skill": "clone/book/lbook2.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#literate type=knowledge",
+        "unit": "clone/book/lbook2.c:12",
+        "value": "clone/book/lbook2.c:14",
+        "weight": "clone/book/lbook2.c:7"
+      },
+      "unit": "本",
+      "value": 5000,
+      "weight": 500
+    },
+    "clone/book/lbook3": {
+      "female_only": false,
+      "file": "clone/book/lbook3.c",
+      "ids": [
+        "literateb3",
+        "shu3",
+        "book3"
+      ],
+      "long": "读书人必读的千字文。\n",
+      "material": "paper",
+      "name": "\u001b[33m千字文\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/lbook3",
+      "skill": {
+        "difficulty": 20,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "literate",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/lbook3.c:6",
+        "long": "clone/book/lbook3.c:13",
+        "material": "clone/book/lbook3.c:15",
+        "name": "clone/book/lbook3.c:6",
+        "skill": "clone/book/lbook3.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#literate type=knowledge",
+        "unit": "clone/book/lbook3.c:12",
+        "value": "clone/book/lbook3.c:14",
+        "weight": "clone/book/lbook3.c:7"
+      },
+      "unit": "本",
+      "value": 20000,
+      "weight": 500
+    },
+    "clone/book/lbook4": {
+      "female_only": false,
+      "file": "clone/book/lbook4.c",
+      "ids": [
+        "literateb4",
+        "shu4",
+        "book4"
+      ],
+      "long": "一本孔夫子的《论语》。\n",
+      "material": "paper",
+      "name": "\u001b[33m论语\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/lbook4",
+      "skill": {
+        "difficulty": 35,
+        "jing_cost": 55,
+        "max_skill": 119,
+        "min_skill": 100,
+        "name": "literate",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/lbook4.c:6",
+        "long": "clone/book/lbook4.c:12",
+        "material": "clone/book/lbook4.c:15",
+        "name": "clone/book/lbook4.c:6",
+        "no_put": "clone/book/lbook4.c:14",
+        "skill": "clone/book/lbook4.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#literate type=knowledge",
+        "unit": "clone/book/lbook4.c:11",
+        "value": "clone/book/lbook4.c:13",
+        "weight": "clone/book/lbook4.c:7"
+      },
+      "unit": "本",
+      "value": 400,
+      "weight": 300
+    },
+    "clone/book/ling1": {
+      "female_only": false,
+      "file": "clone/book/ling1.c",
+      "ids": [
+        "shenghuo ling",
+        "ling"
+      ],
+      "long": "\u001b[36m这是一柄两尺来长的黑牌，非金非铁。质地坚硬无比，似透明，令\n中隐隐似有火焰飞腾，实则是令质映光，颜色变幻。令上刻得有不\n少波斯文，似乎和武学有关，内容深奥，看来要仔细研读一番才行。\u001b[2;37;0m\n",
+      "material": "steel",
+      "name": "\u001b[36m圣火令\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": "他奶奶的，这种破铁牌也值钱？",
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/ling1",
+      "skill": {
+        "difficulty": 46,
+        "exp_required": 1000000,
+        "jing_cost": 80,
+        "max_skill": 49,
+        "min_skill": 0,
+        "name": "shenghuo-ling",
+        "need": {
+          "sanscrit": 150
+        },
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/ling1.c:9",
+        "long": "clone/book/ling1.c:20",
+        "material": "clone/book/ling1.c:17",
+        "name": "clone/book/ling1.c:9",
+        "no_put": "clone/book/ling1.c:18",
+        "no_sell": "clone/book/ling1.c:19",
+        "skill": "clone/book/ling1.c:29-37",
+        "skill_type": "skillmeta/data/skill_meta.json#shenghuo-ling type=martial",
+        "unit": "clone/book/ling1.c:15",
+        "value": "clone/book/ling1.c:16",
+        "weight": "clone/book/ling1.c:10"
+      },
+      "unit": "把",
+      "value": 10000,
+      "weight": 1000
+    },
+    "clone/book/ling2": {
+      "female_only": false,
+      "file": "clone/book/ling2.c",
+      "ids": [
+        "shenghuo ling",
+        "ling"
+      ],
+      "long": "\u001b[36m这是一柄两尺来长的黑牌，非金非铁。质地坚硬无比，似透明，令\n中隐隐似有火焰飞腾，实则是令质映光，颜色变幻。令上刻得有不\n少波斯文，似乎和武学有关，内容深奥，看来要仔细研读一番才行。\u001b[2;37;0m\n",
+      "material": "steel",
+      "name": "\u001b[1;31m圣火令\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": "他奶奶的，这种破铁牌也值钱？",
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/ling2",
+      "skill": {
+        "difficulty": 47,
+        "exp_required": 1200000,
+        "jing_cost": 100,
+        "max_skill": 119,
+        "min_skill": 50,
+        "name": "shenghuo-ling",
+        "need": {
+          "sanscrit": 150
+        },
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/ling2.c:9",
+        "long": "clone/book/ling2.c:20",
+        "material": "clone/book/ling2.c:17",
+        "name": "clone/book/ling2.c:9",
+        "no_put": "clone/book/ling2.c:18",
+        "no_sell": "clone/book/ling2.c:19",
+        "skill": "clone/book/ling2.c:29-37",
+        "skill_type": "skillmeta/data/skill_meta.json#shenghuo-ling type=martial",
+        "unit": "clone/book/ling2.c:15",
+        "value": "clone/book/ling2.c:16",
+        "weight": "clone/book/ling2.c:10"
+      },
+      "unit": "把",
+      "value": 10000,
+      "weight": 1000
+    },
+    "clone/book/ling3": {
+      "female_only": false,
+      "file": "clone/book/ling3.c",
+      "ids": [
+        "shenghuo ling",
+        "ling"
+      ],
+      "long": "\u001b[36m这是一柄两尺来长的黑牌，非金非铁。质地坚硬无比，似透明，令\n中隐隐似有火焰飞腾，实则是令质映光，颜色变幻。令上刻得有不\n少波斯文，似乎和武学有关，内容深奥，看来要仔细研读一番才行。\u001b[2;37;0m\n",
+      "material": "steel",
+      "name": "\u001b[1;37m圣火令\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": "他奶奶的，这种破铁牌也值钱？",
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/ling3",
+      "skill": {
+        "difficulty": 50,
+        "exp_required": 1500000,
+        "jing_cost": 120,
+        "max_skill": 179,
+        "min_skill": 119,
+        "name": "shenghuo-ling",
+        "need": {
+          "sanscrit": 150
+        },
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/ling3.c:9",
+        "long": "clone/book/ling3.c:20",
+        "material": "clone/book/ling3.c:17",
+        "name": "clone/book/ling3.c:9",
+        "no_put": "clone/book/ling3.c:18",
+        "no_sell": "clone/book/ling3.c:19",
+        "skill": "clone/book/ling3.c:29-37",
+        "skill_type": "skillmeta/data/skill_meta.json#shenghuo-ling type=martial",
+        "unit": "clone/book/ling3.c:15",
+        "value": "clone/book/ling3.c:16",
+        "weight": "clone/book/ling3.c:10"
+      },
+      "unit": "把",
+      "value": 10000,
+      "weight": 1000
+    },
+    "clone/book/liuyang_book1": {
+      "female_only": false,
+      "file": "clone/book/liuyang_book1.c",
+      "ids": [
+        "zhangfa tu1",
+        "tu1"
+      ],
+      "long": "这是六阳掌法上册，上面画着一些纷繁复杂的招式及修练法门。\n",
+      "material": "paper",
+      "name": "天山六阳掌法图上册",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/liuyang_book1",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 49,
+        "min_skill": 10,
+        "name": "liuyang-zhang",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/liuyang_book1.c:5",
+        "long": "clone/book/liuyang_book1.c:11",
+        "material": "clone/book/liuyang_book1.c:14",
+        "name": "clone/book/liuyang_book1.c:5",
+        "no_put": "clone/book/liuyang_book1.c:13",
+        "skill": "clone/book/liuyang_book1.c:15-22",
+        "skill_type": "skillmeta/data/skill_meta.json#liuyang-zhang type=martial",
+        "unit": "clone/book/liuyang_book1.c:10",
+        "value": "clone/book/liuyang_book1.c:12",
+        "weight": "clone/book/liuyang_book1.c:6"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/liuyang_book2": {
+      "female_only": false,
+      "file": "clone/book/liuyang_book2.c",
+      "ids": [
+        "zhangfa tu2",
+        "tu2"
+      ],
+      "long": "这是六阳掌法下册，上面画着一些纷繁复杂的招式及修练法门。\n",
+      "material": "paper",
+      "name": "天山六阳掌法图下册",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/liuyang_book2",
+      "skill": {
+        "difficulty": 40,
+        "exp_required": 100000,
+        "jing_cost": 40,
+        "max_skill": 149,
+        "min_skill": 100,
+        "name": "liuyang-zhang",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/liuyang_book2.c:5",
+        "long": "clone/book/liuyang_book2.c:11",
+        "material": "clone/book/liuyang_book2.c:14",
+        "name": "clone/book/liuyang_book2.c:5",
+        "no_put": "clone/book/liuyang_book2.c:13",
+        "skill": "clone/book/liuyang_book2.c:15-22",
+        "skill_type": "skillmeta/data/skill_meta.json#liuyang-zhang type=martial",
+        "unit": "clone/book/liuyang_book2.c:10",
+        "value": "clone/book/liuyang_book2.c:12",
+        "weight": "clone/book/liuyang_book2.c:6"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/mengzi": {
+      "female_only": false,
+      "file": "clone/book/mengzi.c",
+      "ids": [
+        "mengzi book",
+        "shu"
+      ],
+      "long": "这本书记载了当年孟子许多言行哲论，是儒家经典书籍。\n",
+      "material": "paper",
+      "name": "\u001b[37m孟子\u001b[2;37;0m",
+      "no_drop": true,
+      "no_get": false,
+      "no_give": true,
+      "no_put": false,
+      "no_sell": "这...这值什么钱？\n",
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/mengzi",
+      "skill": {
+        "difficulty": 40,
+        "jing_cost": 100,
+        "max_skill": 300,
+        "min_skill": 150,
+        "name": "literate",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/mengzi.c:9",
+        "long": "clone/book/mengzi.c:17",
+        "material": "clone/book/mengzi.c:22",
+        "name": "clone/book/mengzi.c:9",
+        "no_drop": "clone/book/mengzi.c:19",
+        "no_give": "clone/book/mengzi.c:20",
+        "no_sell": "clone/book/mengzi.c:21",
+        "skill": "clone/book/mengzi.c:23-29",
+        "skill_type": "skillmeta/data/skill_meta.json#literate type=knowledge",
+        "unit": "clone/book/mengzi.c:16",
+        "value": "clone/book/mengzi.c:18",
+        "weight": "clone/book/mengzi.c:10"
+      },
+      "unit": "本",
+      "value": 100,
+      "weight": 300
+    },
+    "clone/book/mizong_book": {
+      "female_only": false,
+      "file": "clone/book/mizong_book.c",
+      "ids": [
+        "jing",
+        "shu",
+        "book"
+      ],
+      "long": "这是一册密宗心经,记载着佛学的要旨。\n",
+      "material": "paper",
+      "name": "密宗心经",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/mizong_book",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 30,
+        "max_skill": 99,
+        "name": "lamaism",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/mizong_book.c:7",
+        "long": "clone/book/mizong_book.c:13",
+        "material": "clone/book/mizong_book.c:15",
+        "name": "clone/book/mizong_book.c:7",
+        "skill": "clone/book/mizong_book.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#lamaism type=knowledge",
+        "unit": "clone/book/mizong_book.c:12",
+        "value": "clone/book/mizong_book.c:14",
+        "weight": "clone/book/mizong_book.c:8"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 200
+    },
+    "clone/book/parry_book": {
+      "female_only": false,
+      "file": "clone/book/parry_book.c",
+      "ids": [
+        "parry book",
+        "book"
+      ],
+      "long": "这是一本走江湖武师写的关于趋避招架的书籍。\n",
+      "material": "paper",
+      "name": "招架入门",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/parry_book",
+      "skill": {
+        "difficulty": 10,
+        "exp_required": 1,
+        "jing_cost": 10,
+        "max_skill": 19,
+        "min_skill": 0,
+        "name": "parry",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/parry_book.c:7",
+        "long": "clone/book/parry_book.c:13",
+        "material": "clone/book/parry_book.c:15",
+        "name": "clone/book/parry_book.c:7",
+        "skill": "clone/book/parry_book.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#parry type=martial",
+        "unit": "clone/book/parry_book.c:12",
+        "value": "clone/book/parry_book.c:14",
+        "weight": "clone/book/parry_book.c:8"
+      },
+      "unit": "本",
+      "value": 1500,
+      "weight": 200
+    },
+    "clone/book/pixie_book": {
+      "female_only": false,
+      "file": "clone/book/pixie_book.c",
+      "ids": [
+        "pixie_sword_book",
+        "book"
+      ],
+      "long": "这是一本林家的辟邪剑谱。\n",
+      "material": "paper",
+      "name": "辟邪剑谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [
+        "set(\"skill\") 没有 jing_cost（pixie_book.c:21 写成 \"sen_cost\"），study.c:113 读到 0"
+      ],
+      "only_do_effect": false,
+      "path": "clone/book/pixie_book",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 10000,
+        "max_skill": 100,
+        "min_skill": 0,
+        "name": "pixie-sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/pixie_book.c:7",
+        "long": "clone/book/pixie_book.c:13",
+        "material": "clone/book/pixie_book.c:16",
+        "name": "clone/book/pixie_book.c:7",
+        "skill": "clone/book/pixie_book.c:17-27",
+        "skill_type": "skillmeta/data/skill_meta.json#pixie-sword type=martial",
+        "unit": "clone/book/pixie_book.c:12",
+        "value": "clone/book/pixie_book.c:15",
+        "weight": "clone/book/pixie_book.c:8"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 600
+    },
+    "clone/book/qiankun_book": {
+      "female_only": false,
+      "file": "clone/book/qiankun_book.c",
+      "ids": [
+        "qiankunbook",
+        "skin"
+      ],
+      "long": "这是一张羊皮，一面有毛，一面光滑。第一行是“明教圣\n火心法，乾坤大挪移”十一个字。原来这就是武林第一秘\n籍《乾坤大挪移》心法，相传来自西域山中老人所作。",
+      "material": "paper",
+      "name": "羊皮",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/qiankun_book",
+      "skill": {
+        "difficulty": 45,
+        "exp_required": 1000000,
+        "jing_cost": 200,
+        "max_skill": 310,
+        "name": "qiankun-danuoyi",
+        "need": {
+          "sanscrit": 200
+        },
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/qiankun_book.c:14",
+        "long": "clone/book/qiankun_book.c:20",
+        "material": "clone/book/qiankun_book.c:25",
+        "name": "clone/book/qiankun_book.c:14",
+        "skill": "clone/book/qiankun_book.c:26-34",
+        "skill_type": "skillmeta/data/skill_meta.json#qiankun-danuoyi type=martial",
+        "unit": "clone/book/qiankun_book.c:19",
+        "weight": "clone/book/qiankun_book.c:15"
+      },
+      "unit": "张",
+      "value": 0,
+      "weight": 600
+    },
+    "clone/book/qijianpu": {
+      "female_only": false,
+      "file": "clone/book/qijianpu.c",
+      "ids": [
+        "jian pu",
+        "pu"
+      ],
+      "long": "这是一本天羽奇剑剑谱，上面画着一些纷繁复杂的招式及修练法门。\n",
+      "material": "paper",
+      "name": "天羽奇剑剑谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/qijianpu",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 100000,
+        "jing_cost": 30,
+        "max_skill": 150,
+        "min_skill": 50,
+        "name": "tianyu-qijian",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/qijianpu.c:5",
+        "long": "clone/book/qijianpu.c:11",
+        "material": "clone/book/qijianpu.c:14",
+        "name": "clone/book/qijianpu.c:5",
+        "no_put": "clone/book/qijianpu.c:13",
+        "skill": "clone/book/qijianpu.c:15-22",
+        "skill_type": "skillmeta/data/skill_meta.json#tianyu-qijian type=martial",
+        "unit": "clone/book/qijianpu.c:10",
+        "value": "clone/book/qijianpu.c:12",
+        "weight": "clone/book/qijianpu.c:6"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/qin": {
+      "female_only": false,
+      "file": "clone/book/qin.c",
+      "ids": [
+        "qin pu",
+        "pu"
+      ],
+      "long": "这是一本薄薄的琴谱，记载了一些弹琴的方法。\n",
+      "material": "paper",
+      "name": "琴谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/qin",
+      "skill": {
+        "difficulty": 20,
+        "jing_cost": 20,
+        "max_skill": 150,
+        "min_skill": 10,
+        "name": "tanqin-jifa",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/qin.c:7",
+        "long": "clone/book/qin.c:13",
+        "material": "clone/book/qin.c:15",
+        "name": "clone/book/qin.c:7",
+        "skill": "clone/book/qin.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#tanqin-jifa type=knowledge",
+        "unit": "clone/book/qin.c:12",
+        "value": "clone/book/qin.c:14",
+        "weight": "clone/book/qin.c:8"
+      },
+      "unit": "本",
+      "value": 10,
+      "weight": 500
+    },
+    "clone/book/quanpu": {
+      "female_only": false,
+      "file": "clone/book/quanpu.c",
+      "ids": [
+        "shu",
+        "book"
+      ],
+      "long": "这是一本拳谱总诀。\n",
+      "material": "paper",
+      "name": "拳谱总诀",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/quanpu",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "unarmed",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/quanpu.c:7",
+        "long": "clone/book/quanpu.c:13",
+        "material": "clone/book/quanpu.c:15",
+        "name": "clone/book/quanpu.c:7",
+        "skill": "clone/book/quanpu.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#unarmed type=martial",
+        "unit": "clone/book/quanpu.c:12",
+        "value": "clone/book/quanpu.c:14",
+        "weight": "clone/book/quanpu.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/qunxing-tu": {
+      "female_only": false,
+      "file": "clone/book/qunxing-tu.c",
+      "ids": [
+        "qunxing tu",
+        "tu",
+        "book"
+      ],
+      "long": "这是一本描写着天上群星运动的书。\n但似乎并没有那么简单。\n",
+      "material": "paper",
+      "name": "群星璀璨图",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/qunxing-tu",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 100,
+        "jing_cost": 10,
+        "max_skill": 120,
+        "name": "array",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/qunxing-tu.c:6",
+        "long": "clone/book/qunxing-tu.c:12",
+        "material": "clone/book/qunxing-tu.c:15",
+        "name": "clone/book/qunxing-tu.c:6",
+        "skill": "clone/book/qunxing-tu.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#array type=knowledge",
+        "unit": "clone/book/qunxing-tu.c:11",
+        "value": "clone/book/qunxing-tu.c:14",
+        "weight": "clone/book/qunxing-tu.c:7"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 600
+    },
+    "clone/book/shenghuo-ling": {
+      "female_only": false,
+      "file": "clone/book/shenghuo-ling.c",
+      "ids": [
+        "shenghuo ling",
+        "shenghuo",
+        "ling"
+      ],
+      "long": "这是一柄两尺来长的黑牌，非金非铁。质地坚硬无比，\n似透明，令中隐隐似有火焰飞腾，实则是令质映光，颜\n色变幻。令上刻得有不少波斯文字。 \n",
+      "material": "steel",
+      "name": "圣火令",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/shenghuo-ling",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 50000,
+        "jing_cost": 40,
+        "max_skill": 200,
+        "min_skill": 100,
+        "name": "shenghuo-ling",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/shenghuo-ling.c:10",
+        "long": "clone/book/shenghuo-ling.c:20",
+        "material": "clone/book/shenghuo-ling.c:18",
+        "name": "clone/book/shenghuo-ling.c:10",
+        "no_drop": "clone/book/shenghuo-ling.c:19",
+        "skill": "clone/book/shenghuo-ling.c:26-33",
+        "skill_type": "skillmeta/data/skill_meta.json#shenghuo-ling type=martial",
+        "unit": "clone/book/shenghuo-ling.c:16",
+        "value": "clone/book/shenghuo-ling.c:17",
+        "weight": "clone/book/shenghuo-ling.c:11"
+      },
+      "unit": "把",
+      "value": 10000,
+      "weight": 1000
+    },
+    "clone/book/shenzhaojing": {
+      "female_only": false,
+      "file": "clone/book/shenzhaojing.c",
+      "ids": [
+        "shenzhao jing",
+        "shenzhao",
+        "jing"
+      ],
+      "long": "一本薄薄的经书，封面上写着「神照经」三个大字。\n",
+      "material": "paper",
+      "name": "「神照经」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/shenzhaojing",
+      "skill": {
+        "difficulty": 40,
+        "exp_required": 100000,
+        "jing_cost": 120,
+        "max_skill": 180,
+        "min_skill": 40,
+        "name": "shenzhaojing",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/shenzhaojing.c:6",
+        "long": "clone/book/shenzhaojing.c:12",
+        "material": "clone/book/shenzhaojing.c:15",
+        "name": "clone/book/shenzhaojing.c:6",
+        "no_sell": "clone/book/shenzhaojing.c:14",
+        "skill": "clone/book/shenzhaojing.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#shenzhaojing type=martial",
+        "unit": "clone/book/shenzhaojing.c:11",
+        "value": "clone/book/shenzhaojing.c:13",
+        "weight": "clone/book/shenzhaojing.c:7"
+      },
+      "unit": "本",
+      "value": 1,
+      "weight": 500
+    },
+    "clone/book/shoufa": {
+      "female_only": false,
+      "file": "clone/book/shoufa.c",
+      "ids": [
+        "shoufa book",
+        "shoufa",
+        "shu",
+        "book"
+      ],
+      "long": "这是一本神龙八式手法。\n",
+      "material": "paper",
+      "name": "神龙八式手法",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/shoufa",
+      "skill": {
+        "difficulty": 40,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 60,
+        "min_skill": 20,
+        "name": "shenlong-bashi",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/shoufa.c:6",
+        "long": "clone/book/shoufa.c:12",
+        "material": "clone/book/shoufa.c:14",
+        "name": "clone/book/shoufa.c:6",
+        "skill": "clone/book/shoufa.c:15-22",
+        "skill_type": "skillmeta/data/skill_meta.json#shenlong-bashi type=martial",
+        "unit": "clone/book/shoufa.c:11",
+        "value": "clone/book/shoufa.c:13",
+        "weight": "clone/book/shoufa.c:7"
+      },
+      "unit": "本",
+      "value": 5000,
+      "weight": 200
+    },
+    "clone/book/six_book": {
+      "conditional": {
+        "closures": {
+          "name": "(: skl_name :)"
+        },
+        "kind": "runtime",
+        "source": "clone/book/six_book.c:20-28",
+        "unresolved": {
+          "name": "sks[random(sizeof(sks))]"
+        }
+      },
+      "female_only": false,
+      "file": "clone/book/six_book.c",
+      "ids": [
+        "sixfinger book",
+        "book"
+      ],
+      "long": "这是一幅图。上面都是纵横交叉的直线、圆圈和弧形。\n",
+      "material": "paper",
+      "name": "\u001b[1;36m六脉神剑谱\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/six_book",
+      "skill": {
+        "difficulty": 45,
+        "exp_required": 500000,
+        "jing_cost": 100,
+        "max_skill": 120,
+        "min_skill": 0,
+        "need": {
+          "force": 240
+        }
+      },
+      "sources": {
+        "ids": "clone/book/six_book.c:11",
+        "long": "clone/book/six_book.c:17",
+        "material": "clone/book/six_book.c:19",
+        "name": "clone/book/six_book.c:11",
+        "skill": "clone/book/six_book.c:20-28",
+        "unit": "clone/book/six_book.c:16",
+        "value": "clone/book/six_book.c:18",
+        "weight": "clone/book/six_book.c:12"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/skin": {
+      "female_only": false,
+      "file": "clone/book/skin.c",
+      "ids": [
+        "skin",
+        "shu",
+        "book"
+      ],
+      "long": "这是一张羊皮，上面画着几个舞剑的小人。\n",
+      "material": "paper",
+      "name": "羊皮书",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/skin",
+      "skill": {
+        "difficulty": 40,
+        "exp_required": 200000,
+        "jing_cost": 40,
+        "max_skill": 119,
+        "min_skill": 100,
+        "name": "sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/skin.c:8",
+        "long": "clone/book/skin.c:14",
+        "material": "clone/book/skin.c:15",
+        "name": "clone/book/skin.c:8",
+        "skill": "clone/book/skin.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#sword type=martial",
+        "unit": "clone/book/skin.c:13",
+        "weight": "clone/book/skin.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 200
+    },
+    "clone/book/skin-hammer": {
+      "female_only": false,
+      "file": "clone/book/skin-hammer.c",
+      "ids": [
+        "skin"
+      ],
+      "long": "这是一张羊皮质地的卷轴，上面画着一些古怪的符号。\n",
+      "material": "paper",
+      "name": "羊皮卷轴",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/skin-hammer",
+      "skill": {
+        "difficulty": 40,
+        "exp_required": 200000,
+        "jing_cost": 40,
+        "max_skill": 150,
+        "min_skill": 20,
+        "name": "hammer",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/skin-hammer.c:8",
+        "long": "clone/book/skin-hammer.c:14",
+        "material": "clone/book/skin-hammer.c:15",
+        "name": "clone/book/skin-hammer.c:8",
+        "skill": "clone/book/skin-hammer.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#hammer type=martial",
+        "unit": "clone/book/skin-hammer.c:13",
+        "weight": "clone/book/skin-hammer.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 200
+    },
+    "clone/book/staff_book": {
+      "female_only": false,
+      "file": "clone/book/staff_book.c",
+      "ids": [
+        "staff paper",
+        "shu",
+        "book"
+      ],
+      "long": "这是一本破纸片，上面画着舞杖的小人。\n",
+      "material": "paper",
+      "name": "杖法通解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/staff_book",
+      "skill": {
+        "difficulty": 22,
+        "exp_required": 10000,
+        "jing_cost": 50,
+        "max_skill": 139,
+        "min_skill": 80,
+        "name": "staff",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/staff_book.c:7",
+        "long": "clone/book/staff_book.c:13",
+        "material": "clone/book/staff_book.c:15",
+        "name": "clone/book/staff_book.c:7",
+        "skill": "clone/book/staff_book.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#staff type=martial",
+        "unit": "clone/book/staff_book.c:12",
+        "value": "clone/book/staff_book.c:14",
+        "weight": "clone/book/staff_book.c:8"
+      },
+      "unit": "本",
+      "value": 100,
+      "weight": 200
+    },
+    "clone/book/strike_book": {
+      "female_only": false,
+      "file": "clone/book/strike_book.c",
+      "ids": [
+        "shu",
+        "book"
+      ],
+      "long": "这是一本薄薄的小册，上面密密麻麻的写满了蝇头小楷，手势图形。\n",
+      "material": "silk",
+      "name": "掌法总谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/strike_book",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 20,
+        "max_skill": 30,
+        "name": "strike",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/strike_book.c:7",
+        "long": "clone/book/strike_book.c:13",
+        "material": "clone/book/strike_book.c:15",
+        "name": "clone/book/strike_book.c:7",
+        "skill": "clone/book/strike_book.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#strike type=martial",
+        "unit": "clone/book/strike_book.c:12",
+        "value": "clone/book/strike_book.c:14",
+        "weight": "clone/book/strike_book.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 50
+    },
+    "clone/book/sun_book": {
+      "female_only": false,
+      "file": "clone/book/sun_book.c",
+      "ids": [
+        "sunfinger book",
+        "book"
+      ],
+      "long": "这是一本一阳指密诀。\n",
+      "material": "paper",
+      "name": "\u001b[1;31m一阳指诀\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/sun_book",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "min_skill": 10,
+        "name": "sun-finger",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/sun_book.c:7",
+        "long": "clone/book/sun_book.c:13",
+        "material": "clone/book/sun_book.c:15",
+        "name": "clone/book/sun_book.c:7",
+        "skill": "clone/book/sun_book.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#sun-finger type=martial",
+        "unit": "clone/book/sun_book.c:12",
+        "value": "clone/book/sun_book.c:14",
+        "weight": "clone/book/sun_book.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/sword_book": {
+      "female_only": false,
+      "file": "clone/book/sword_book.c",
+      "ids": [
+        "sword book",
+        "book"
+      ],
+      "long": "封面上写著「华山剑法 -- 卷一（入门）」\n",
+      "material": "paper",
+      "name": "华山剑谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/sword_book",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 30,
+        "name": "sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/sword_book.c:7",
+        "long": "clone/book/sword_book.c:13",
+        "material": "clone/book/sword_book.c:16",
+        "name": "clone/book/sword_book.c:7",
+        "skill": "clone/book/sword_book.c:17-23",
+        "skill_type": "skillmeta/data/skill_meta.json#sword type=martial",
+        "unit": "clone/book/sword_book.c:12",
+        "value": "clone/book/sword_book.c:15",
+        "weight": "clone/book/sword_book.c:8"
+      },
+      "unit": "本",
+      "value": 100,
+      "weight": 600
+    },
+    "clone/book/sword_book2": {
+      "female_only": false,
+      "file": "clone/book/sword_book2.c",
+      "ids": [
+        "sword book",
+        "book"
+      ],
+      "long": "封面上写著「华山剑法 -- 卷二（进阶）」\n",
+      "material": "paper",
+      "name": "华山剑谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/sword_book2",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 99,
+        "min_skill": 30,
+        "name": "huashan-sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/sword_book2.c:7",
+        "long": "clone/book/sword_book2.c:13",
+        "material": "clone/book/sword_book2.c:16",
+        "name": "clone/book/sword_book2.c:7",
+        "skill": "clone/book/sword_book2.c:17-27",
+        "skill_type": "skillmeta/data/skill_meta.json#huashan-sword type=martial",
+        "unit": "clone/book/sword_book2.c:12",
+        "value": "clone/book/sword_book2.c:15",
+        "weight": "clone/book/sword_book2.c:8"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 600
+    },
+    "clone/book/swordsbook": {
+      "female_only": false,
+      "file": "clone/book/swordsbook.c",
+      "ids": [
+        "sword sbook",
+        "sbook"
+      ],
+      "long": "这是一册不知哪位高人撰写的基础剑法秘籍，上面记载了常人不可领悟的高深剑法经验。\n",
+      "material": "paper",
+      "name": "剑法神解",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/swordsbook",
+      "skill": {
+        "difficulty": 80,
+        "exp_required": 1000000,
+        "jing_cost": 20,
+        "max_skill": 500,
+        "name": "sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/swordsbook.c:7",
+        "long": "clone/book/swordsbook.c:13",
+        "material": "clone/book/swordsbook.c:15",
+        "name": "clone/book/swordsbook.c:7",
+        "skill": "clone/book/swordsbook.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#sword type=martial",
+        "unit": "clone/book/swordsbook.c:12",
+        "value": "clone/book/swordsbook.c:14",
+        "weight": "clone/book/swordsbook.c:8"
+      },
+      "unit": "本",
+      "value": 5000,
+      "weight": 200
+    },
+    "clone/book/tangshi300": {
+      "female_only": false,
+      "file": "clone/book/tangshi300.c",
+      "ids": [
+        "tangshi 300",
+        "tangshisanbai"
+      ],
+      "long": "这是一本唐诗三百首，书中记录了三百多首唐诗，似乎隐藏着某种高深剑法。\n",
+      "material": "wood",
+      "name": "\u001b[1;33m唐诗三百首\u001b[2;37;0m",
+      "no_drop": true,
+      "no_get": false,
+      "no_give": true,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/tangshi300",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10,
+        "jing_cost": 40,
+        "max_skill": 180,
+        "min_skill": 0,
+        "name": "tangshi-jian",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/tangshi300.c:7",
+        "long": "clone/book/tangshi300.c:13",
+        "material": "clone/book/tangshi300.c:18",
+        "name": "clone/book/tangshi300.c:7",
+        "no_drop": "clone/book/tangshi300.c:16",
+        "no_give": "clone/book/tangshi300.c:17",
+        "no_sell": "clone/book/tangshi300.c:15",
+        "skill": "clone/book/tangshi300.c:19-26",
+        "skill_type": "skillmeta/data/skill_meta.json#tangshi-jian type=martial",
+        "unit": "clone/book/tangshi300.c:12",
+        "value": "clone/book/tangshi300.c:14",
+        "weight": "clone/book/tangshi300.c:8"
+      },
+      "unit": "本",
+      "value": 5000,
+      "weight": 600
+    },
+    "clone/book/taohua": {
+      "female_only": false,
+      "file": "clone/book/taohua.c",
+      "ids": [
+        "taohua yaoshu",
+        "yaoshu"
+      ],
+      "long": "这是一本泛黄的书籍，上面用古篆书写着“桃花药术”几个字。\n",
+      "material": "paper",
+      "name": "\u001b[1;32m桃花药术\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/taohua",
+      "skill": {
+        "difficulty": 40,
+        "jing_cost": 60,
+        "max_skill": 160,
+        "min_skill": 30,
+        "name": "taohua-yaoli",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/taohua.c:10",
+        "long": "clone/book/taohua.c:16",
+        "material": "clone/book/taohua.c:20",
+        "name": "clone/book/taohua.c:10",
+        "skill": "clone/book/taohua.c:21-27",
+        "skill_type": "skillmeta/data/skill_meta.json#taohua-yaoli type=knowledge",
+        "unit": "clone/book/taohua.c:15",
+        "weight": "clone/book/taohua.c:11"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/throw_book": {
+      "female_only": false,
+      "file": "clone/book/throw_book.c",
+      "ids": [
+        "throwing book",
+        "book"
+      ],
+      "long": "这是一本星宿派武功密籍。\n",
+      "material": "paper",
+      "name": "\u001b[32m天山器法\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/throw_book",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "min_skill": 10,
+        "name": "feixing-shu",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/throw_book.c:7",
+        "long": "clone/book/throw_book.c:13",
+        "material": "clone/book/throw_book.c:15",
+        "name": "clone/book/throw_book.c:7",
+        "skill": "clone/book/throw_book.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#feixing-shu type=martial",
+        "unit": "clone/book/throw_book.c:12",
+        "value": "clone/book/throw_book.c:14",
+        "weight": "clone/book/throw_book.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/wudang": {
+      "female_only": false,
+      "file": "clone/book/wudang.c",
+      "ids": [
+        "wudang yaoli",
+        "yaoli",
+        "book",
+        "shu"
+      ],
+      "long": "\u001b[37m一本陈旧的书册，封面用草书写有「武当药理」四字。\u001b[2;37;0m\n",
+      "material": "paper",
+      "name": "\u001b[37m「武当药理」\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": "嘿，这本破书也能卖钱？",
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/wudang",
+      "skill": {
+        "difficulty": 50,
+        "jing_cost": 40,
+        "max_skill": 149,
+        "min_skill": 50,
+        "name": "liandan-shu",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/wudang.c:8",
+        "long": "clone/book/wudang.c:14",
+        "material": "clone/book/wudang.c:15",
+        "name": "clone/book/wudang.c:8",
+        "no_sell": "clone/book/wudang.c:17",
+        "skill": "clone/book/wudang.c:18-24",
+        "skill_type": "skillmeta/data/skill_meta.json#liandan-shu type=knowledge",
+        "unit": "clone/book/wudang.c:13",
+        "value": "clone/book/wudang.c:16",
+        "weight": "clone/book/wudang.c:9"
+      },
+      "unit": "本",
+      "value": 1,
+      "weight": 500
+    },
+    "clone/book/wuji1": {
+      "dynamic": {
+        "arrays": {
+          "skills": [
+            "fengyun-shou",
+            "qianye-shou",
+            "jingang-quan",
+            "luohan-quan",
+            "banruo-zhang",
+            "sanhua-zhang",
+            "zui-quan"
+          ],
+          "titles": [
+            "风云手手法",
+            "如来千叶手手法",
+            "大金刚拳法",
+            "罗汉拳法",
+            "般若掌法",
+            "散花掌法",
+            "醉拳"
+          ]
+        },
+        "index_source": "clone/book/wuji1.c:27",
+        "jing_cost_random": 30,
+        "kind": "index",
+        "long_template": "这是一册￿NAME￿\n",
+        "name_field": "titles",
+        "skill_field": "skills",
+        "source": "clone/book/wuji1.c:37-43"
+      },
+      "female_only": false,
+      "file": "clone/book/wuji1.c",
+      "ids": [
+        "shaolin wuji",
+        "wuji"
+      ],
+      "long": null,
+      "material": "paper",
+      "name": "风云手手法",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/wuji1",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 10000,
+        "jing_cost": 15,
+        "max_skill": 99,
+        "name": "fengyun-shou",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/wuji1.c:29",
+        "long": "clone/book/wuji1.c:32",
+        "material": "clone/book/wuji1.c:36",
+        "name": "clone/book/wuji1.c:29",
+        "no_put": "clone/book/wuji1.c:35",
+        "no_sell": "clone/book/wuji1.c:34",
+        "skill": "clone/book/wuji1.c:37-43",
+        "skill_type": "skillmeta/data/skill_meta.json#fengyun-shou type=martial",
+        "unit": "clone/book/wuji1.c:31",
+        "value": "clone/book/wuji1.c:33",
+        "weight": "clone/book/wuji1.c:30"
+      },
+      "unit": "册",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/wuji2": {
+      "dynamic": {
+        "arrays": {
+          "skills": [
+            "longzhua-gong",
+            "yingzhua-gong",
+            "nianhua-zhi",
+            "yizhi-chan",
+            "cibei-dao",
+            "xiuluo-dao"
+          ],
+          "titles": [
+            "龙爪功法",
+            "鹰爪功法",
+            "拈花指法",
+            "一指禅功",
+            "慈悲刀法",
+            "修罗刀法"
+          ]
+        },
+        "index_source": "clone/book/wuji2.c:25",
+        "jing_cost_random": 30,
+        "kind": "index",
+        "long_template": "这是一册￿NAME￿\n",
+        "name_field": "titles",
+        "skill_field": "skills",
+        "source": "clone/book/wuji2.c:35-41"
+      },
+      "female_only": false,
+      "file": "clone/book/wuji2.c",
+      "ids": [
+        "shaolin wuji",
+        "wuji"
+      ],
+      "long": null,
+      "material": "paper",
+      "name": "龙爪功法",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/wuji2",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 10000,
+        "jing_cost": 15,
+        "max_skill": 99,
+        "name": "longzhua-gong",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/wuji2.c:27",
+        "long": "clone/book/wuji2.c:30",
+        "material": "clone/book/wuji2.c:34",
+        "name": "clone/book/wuji2.c:27",
+        "no_put": "clone/book/wuji2.c:33",
+        "no_sell": "clone/book/wuji2.c:32",
+        "skill": "clone/book/wuji2.c:35-41",
+        "skill_type": "skillmeta/data/skill_meta.json#longzhua-gong type=martial",
+        "unit": "clone/book/wuji2.c:29",
+        "value": "clone/book/wuji2.c:31",
+        "weight": "clone/book/wuji2.c:28"
+      },
+      "unit": "册",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/wuji3": {
+      "dynamic": {
+        "arrays": {
+          "skills": [
+            "weituo-gun",
+            "zui-gun",
+            "wuchang-zhang",
+            "pudu-zhang",
+            "fumo-jian",
+            "damo-jian"
+          ],
+          "titles": [
+            "韦陀棍法",
+            "醉棍棍法",
+            "无常杖法",
+            "普渡杖法",
+            "伏魔剑法",
+            "达摩剑法"
+          ]
+        },
+        "index_source": "clone/book/wuji3.c:25",
+        "jing_cost_random": 30,
+        "kind": "index",
+        "long_template": "这是一册￿NAME￿\n",
+        "name_field": "titles",
+        "skill_field": "skills",
+        "source": "clone/book/wuji3.c:35-41"
+      },
+      "female_only": false,
+      "file": "clone/book/wuji3.c",
+      "ids": [
+        "shaolin wuji",
+        "wuji"
+      ],
+      "long": null,
+      "material": "paper",
+      "name": "韦陀棍法",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/wuji3",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 10000,
+        "jing_cost": 15,
+        "max_skill": 99,
+        "name": "weituo-gun",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/wuji3.c:27",
+        "long": "clone/book/wuji3.c:30",
+        "material": "clone/book/wuji3.c:34",
+        "name": "clone/book/wuji3.c:27",
+        "no_put": "clone/book/wuji3.c:33",
+        "no_sell": "clone/book/wuji3.c:32",
+        "skill": "clone/book/wuji3.c:35-41",
+        "skill_type": "skillmeta/data/skill_meta.json#weituo-gun type=martial",
+        "unit": "clone/book/wuji3.c:29",
+        "value": "clone/book/wuji3.c:31",
+        "weight": "clone/book/wuji3.c:28"
+      },
+      "unit": "册",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/wuji4": {
+      "dynamic": {
+        "arrays": {
+          "skills": [
+            "xiuluo-zhi",
+            "shenzhang-bada",
+            "wuxiang-zhi",
+            "duoluoye-zhi",
+            "yipai-liangsan"
+          ],
+          "titles": [
+            "修罗指法",
+            "神掌八打",
+            "无相指法",
+            "多罗叶指",
+            "一拍两散"
+          ]
+        },
+        "index_source": "clone/book/wuji4.c:23",
+        "jing_cost_random": 30,
+        "kind": "index",
+        "long_template": "这是一册￿NAME￿\n",
+        "name_field": "titles",
+        "skill_field": "skills",
+        "source": "clone/book/wuji4.c:33-39"
+      },
+      "female_only": false,
+      "file": "clone/book/wuji4.c",
+      "ids": [
+        "shaolin wuji",
+        "wuji"
+      ],
+      "long": null,
+      "material": "paper",
+      "name": "修罗指法",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/wuji4",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 10000,
+        "jing_cost": 35,
+        "max_skill": 99,
+        "name": "xiuluo-zhi",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/wuji4.c:25",
+        "long": "clone/book/wuji4.c:28",
+        "material": "clone/book/wuji4.c:32",
+        "name": "clone/book/wuji4.c:25",
+        "no_put": "clone/book/wuji4.c:31",
+        "no_sell": "clone/book/wuji4.c:30",
+        "skill": "clone/book/wuji4.c:33-39",
+        "skill_type": "skillmeta/data/skill_meta.json#xiuluo-zhi type=martial",
+        "unit": "clone/book/wuji4.c:27",
+        "value": "clone/book/wuji4.c:29",
+        "weight": "clone/book/wuji4.c:26"
+      },
+      "unit": "册",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/xianglong": {
+      "female_only": false,
+      "file": "clone/book/xianglong.c",
+      "ids": [
+        "xianglong book",
+        "book"
+      ],
+      "long": "这是一本降龙十八掌秘籍。\n",
+      "material": "paper",
+      "name": "\u001b[36m降龙十八掌秘籍\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [
+        "set(\"skill\") 没有 difficulty，study.c:113 读到 0"
+      ],
+      "only_do_effect": false,
+      "path": "clone/book/xianglong",
+      "skill": {
+        "jing_cost": 50,
+        "max_skill": 180,
+        "name": "dragon-strike",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/xianglong.c:7",
+        "long": "clone/book/xianglong.c:13",
+        "material": "clone/book/xianglong.c:15",
+        "name": "clone/book/xianglong.c:7",
+        "skill": "clone/book/xianglong.c:16-21",
+        "skill_type": "skillmeta/data/skill_meta.json#dragon-strike type=martial",
+        "unit": "clone/book/xianglong.c:12",
+        "value": "clone/book/xianglong.c:14",
+        "weight": "clone/book/xianglong.c:8"
+      },
+      "unit": "本",
+      "value": 5000,
+      "weight": 200
+    },
+    "clone/book/xiaopu": {
+      "female_only": false,
+      "file": "clone/book/xiaopu.c",
+      "ids": [
+        "xiao pu",
+        "pu"
+      ],
+      "long": "这是一本薄薄的箫谱，记载了一些吹箫的方法。\n",
+      "material": "paper",
+      "name": "箫谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/xiaopu",
+      "skill": {
+        "difficulty": 20,
+        "jing_cost": 20,
+        "max_skill": 150,
+        "min_skill": 10,
+        "name": "chuixiao-jifa",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/xiaopu.c:7",
+        "long": "clone/book/xiaopu.c:13",
+        "material": "clone/book/xiaopu.c:15",
+        "name": "clone/book/xiaopu.c:7",
+        "skill": "clone/book/xiaopu.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#chuixiao-jifa type=knowledge",
+        "unit": "clone/book/xiaopu.c:12",
+        "value": "clone/book/xiaopu.c:14",
+        "weight": "clone/book/xiaopu.c:8"
+      },
+      "unit": "本",
+      "value": 10,
+      "weight": 500
+    },
+    "clone/book/xiaoyao": {
+      "female_only": false,
+      "file": "clone/book/xiaoyao.c",
+      "ids": [
+        "ziwu jing",
+        "jing"
+      ],
+      "long": "这是一本破破烂烂的书籍，上面用小楷写着“子午针灸经”几个字。\n",
+      "material": "paper",
+      "name": "\u001b[1;33m子午针灸经\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/xiaoyao",
+      "skill": {
+        "difficulty": 45,
+        "jing_cost": 50,
+        "max_skill": 160,
+        "min_skill": 30,
+        "name": "xiaoyao-qixue",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/xiaoyao.c:10",
+        "long": "clone/book/xiaoyao.c:16",
+        "material": "clone/book/xiaoyao.c:18",
+        "name": "clone/book/xiaoyao.c:10",
+        "skill": "clone/book/xiaoyao.c:19-25",
+        "skill_type": "skillmeta/data/skill_meta.json#xiaoyao-qixue type=knowledge",
+        "unit": "clone/book/xiaoyao.c:15",
+        "weight": "clone/book/xiaoyao.c:11"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/xisuijing": {
+      "female_only": false,
+      "file": "clone/book/xisuijing.c",
+      "ids": [
+        "xisui jing"
+      ],
+      "long": "这本破纸筒就是少林最高武学典籍，是达摩老祖面壁九年与易筋经一起\u001b[u:cmds:canwu1 xisui jing]\u001b[s:20]参悟\u001b[2;37;0m出来的绝世典籍。\n",
+      "material": "paper",
+      "name": "\u001b[33m洗髓经\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": true,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": true,
+      "notes": [
+        "无 set(\"skill\")，走自定义动作：canwu1→do_study（未迁移）"
+      ],
+      "only_do_effect": false,
+      "path": "clone/book/xisuijing",
+      "skill": null,
+      "sources": {
+        "ids": "clone/book/xisuijing.c:20",
+        "long": "clone/book/xisuijing.c:27",
+        "material": "clone/book/xisuijing.c:32",
+        "name": "clone/book/xisuijing.c:20",
+        "no_get": "clone/book/xisuijing.c:30",
+        "no_put": "clone/book/xisuijing.c:31",
+        "no_sell": "clone/book/xisuijing.c:29",
+        "unit": "clone/book/xisuijing.c:26",
+        "value": "clone/book/xisuijing.c:28",
+        "weight": "clone/book/xisuijing.c:21"
+      },
+      "unit": "卷",
+      "value": 10,
+      "weight": 100
+    },
+    "clone/book/xuanfeng_book": {
+      "female_only": false,
+      "file": "clone/book/xuanfeng_book.c",
+      "ids": [
+        "paper",
+        "shu",
+        "book"
+      ],
+      "long": "这是两张纸片，上面写的都是练功的口诀要旨，却是黄药师的\n亲笔，字迹遒劲挺拔，第一叶上右首写着题目，是“旋风扫叶\n腿法”六字。\n",
+      "material": "paper",
+      "name": "旋风扫叶腿法",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/xuanfeng_book",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 1000,
+        "jing_cost": 40,
+        "max_skill": 99,
+        "min_skill": 30,
+        "name": "xuanfeng-leg",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/xuanfeng_book.c:7",
+        "long": "clone/book/xuanfeng_book.c:13",
+        "material": "clone/book/xuanfeng_book.c:18",
+        "name": "clone/book/xuanfeng_book.c:7",
+        "skill": "clone/book/xuanfeng_book.c:19-26",
+        "skill_type": "skillmeta/data/skill_meta.json#xuanfeng-leg type=martial",
+        "unit": "clone/book/xuanfeng_book.c:12",
+        "value": "clone/book/xuanfeng_book.c:17",
+        "weight": "clone/book/xuanfeng_book.c:8"
+      },
+      "unit": "本",
+      "value": 100,
+      "weight": 200
+    },
+    "clone/book/xuedao-book": {
+      "female_only": false,
+      "file": "clone/book/xuedao-book.c",
+      "ids": [
+        "xuedao book",
+        "book"
+      ],
+      "long": "这是一本薄薄的小册子，上面写着血刀秘籍四个小字。\n",
+      "material": "silk",
+      "name": "血刀秘籍",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/xuedao-book",
+      "skill": {
+        "difficulty": 32,
+        "exp_required": 100000,
+        "jing_cost": 50,
+        "max_skill": 180,
+        "min_skill": 50,
+        "name": "xue-dao",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/xuedao-book.c:7",
+        "long": "clone/book/xuedao-book.c:13",
+        "material": "clone/book/xuedao-book.c:15",
+        "name": "clone/book/xuedao-book.c:7",
+        "no_sell": "clone/book/xuedao-book.c:14",
+        "skill": "clone/book/xuedao-book.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#xue-dao type=martial",
+        "unit": "clone/book/xuedao-book.c:12",
+        "weight": "clone/book/xuedao-book.c:8"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 200
+    },
+    "clone/book/xuedao-jing": {
+      "female_only": false,
+      "file": "clone/book/xuedao-jing.c",
+      "ids": [
+        "xuedao jing",
+        "jing"
+      ],
+      "long": "这是一本薄薄的丝织小册子，上面写着血刀经三个小字。\n",
+      "material": "silk",
+      "name": "血海魔经",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/xuedao-jing",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 50000,
+        "jing_cost": 45,
+        "max_skill": 150,
+        "min_skill": 40,
+        "name": "xuehai-mogong",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/xuedao-jing.c:7",
+        "long": "clone/book/xuedao-jing.c:13",
+        "material": "clone/book/xuedao-jing.c:15",
+        "name": "clone/book/xuedao-jing.c:7",
+        "no_sell": "clone/book/xuedao-jing.c:14",
+        "skill": "clone/book/xuedao-jing.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#xuehai-mogong type=martial",
+        "unit": "clone/book/xuedao-jing.c:12",
+        "weight": "clone/book/xuedao-jing.c:8"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 200
+    },
+    "clone/book/xx-book": {
+      "female_only": false,
+      "file": "clone/book/xx-book.c",
+      "ids": [
+        "ta ben",
+        "book"
+      ],
+      "long": "这是一张很普通的纸，上面抄录了一些口诀，似乎是一种叫做吸星大法\n的内功诀窍。\n",
+      "material": "paper",
+      "name": "拓本",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/xx-book",
+      "skill": {
+        "difficulty": 45,
+        "exp_required": 100000,
+        "jing_cost": 70,
+        "max_skill": 200,
+        "name": "xixing-dafa",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/xx-book.c:7",
+        "long": "clone/book/xx-book.c:13",
+        "material": "clone/book/xx-book.c:15",
+        "name": "clone/book/xx-book.c:7",
+        "skill": "clone/book/xx-book.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#xixing-dafa type=martial",
+        "unit": "clone/book/xx-book.c:12",
+        "weight": "clone/book/xx-book.c:8"
+      },
+      "unit": "张",
+      "value": 0,
+      "weight": 300
+    },
+    "clone/book/yaowang": {
+      "female_only": false,
+      "file": "clone/book/yaowang.c",
+      "ids": [
+        "yaowang shenpian",
+        "shu"
+      ],
+      "long": "这是一本薄薄的小册子，上面工工整整写着“药王神篇”几个字。\n",
+      "material": "paper",
+      "name": "\u001b[1;35m药王神篇\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yaowang",
+      "skill": {
+        "difficulty": 40,
+        "jing_cost": 60,
+        "max_skill": 200,
+        "min_skill": 30,
+        "name": "yaowang-miaoshu",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/yaowang.c:10",
+        "long": "clone/book/yaowang.c:16",
+        "material": "clone/book/yaowang.c:20",
+        "name": "clone/book/yaowang.c:10",
+        "skill": "clone/book/yaowang.c:21-27",
+        "skill_type": "skillmeta/data/skill_meta.json#yaowang-miaoshu type=knowledge",
+        "unit": "clone/book/yaowang.c:15",
+        "weight": "clone/book/yaowang.c:11"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/yijing0": {
+      "female_only": false,
+      "file": "clone/book/yijing0.c",
+      "ids": [
+        "yijing xugua",
+        "yijing0"
+      ],
+      "long": "这是一本用薄绢写成的书。上书：“易经序卦篇”。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "silk",
+      "name": "\u001b[1;33m「易经序卦篇」\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yijing0",
+      "skill": {
+        "difficulty": 22,
+        "jing_cost": 25,
+        "max_skill": 25,
+        "min_skill": 10,
+        "name": "qimen-wuxing",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/yijing0.c:8",
+        "long": "clone/book/yijing0.c:14",
+        "material": "clone/book/yijing0.c:20",
+        "name": "clone/book/yijing0.c:8",
+        "skill": "clone/book/yijing0.c:21-27",
+        "skill_type": "skillmeta/data/skill_meta.json#qimen-wuxing type=knowledge",
+        "unit": "clone/book/yijing0.c:13",
+        "value": "clone/book/yijing0.c:19",
+        "weight": "clone/book/yijing0.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/yijing1": {
+      "female_only": false,
+      "file": "clone/book/yijing1.c",
+      "ids": [
+        "yijing shuogua",
+        "yijing1"
+      ],
+      "long": "这是一本用薄绢写成的书。上书：“易经说卦篇”。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "silk",
+      "name": "\u001b[1;33m「易经说卦篇」\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yijing1",
+      "skill": {
+        "difficulty": 25,
+        "jing_cost": 30,
+        "max_skill": 50,
+        "min_skill": 25,
+        "name": "qimen-wuxing",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/yijing1.c:8",
+        "long": "clone/book/yijing1.c:14",
+        "material": "clone/book/yijing1.c:20",
+        "name": "clone/book/yijing1.c:8",
+        "skill": "clone/book/yijing1.c:21-27",
+        "skill_type": "skillmeta/data/skill_meta.json#qimen-wuxing type=knowledge",
+        "unit": "clone/book/yijing1.c:13",
+        "value": "clone/book/yijing1.c:19",
+        "weight": "clone/book/yijing1.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/yijing2": {
+      "female_only": false,
+      "file": "clone/book/yijing2.c",
+      "ids": [
+        "yijing zagua",
+        "yijing2"
+      ],
+      "long": "这是一本用薄绢写成的书。上书：“易经杂卦篇”。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "silk",
+      "name": "\u001b[1;33m「易经杂卦篇」\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yijing2",
+      "skill": {
+        "difficulty": 30,
+        "jing_cost": 40,
+        "max_skill": 75,
+        "min_skill": 50,
+        "name": "qimen-wuxing",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/yijing2.c:8",
+        "long": "clone/book/yijing2.c:14",
+        "material": "clone/book/yijing2.c:20",
+        "name": "clone/book/yijing2.c:8",
+        "skill": "clone/book/yijing2.c:21-27",
+        "skill_type": "skillmeta/data/skill_meta.json#qimen-wuxing type=knowledge",
+        "unit": "clone/book/yijing2.c:13",
+        "value": "clone/book/yijing2.c:19",
+        "weight": "clone/book/yijing2.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/yijing3": {
+      "female_only": false,
+      "file": "clone/book/yijing3.c",
+      "ids": [
+        "yijing xici",
+        "yijing3"
+      ],
+      "long": "这是一本用薄绢写成的书。上书：“易经系辞篇”。\n书皮泛黄，看来已经保存很久了。\n",
+      "material": "silk",
+      "name": "\u001b[1;33m「易经系辞篇」\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yijing3",
+      "skill": {
+        "difficulty": 35,
+        "jing_cost": 50,
+        "max_skill": 100,
+        "min_skill": 75,
+        "name": "qimen-wuxing",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/yijing3.c:8",
+        "long": "clone/book/yijing3.c:14",
+        "material": "clone/book/yijing3.c:20",
+        "name": "clone/book/yijing3.c:8",
+        "skill": "clone/book/yijing3.c:21-27",
+        "skill_type": "skillmeta/data/skill_meta.json#qimen-wuxing type=knowledge",
+        "unit": "clone/book/yijing3.c:13",
+        "value": "clone/book/yijing3.c:19",
+        "weight": "clone/book/yijing3.c:9"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/yijinjing": {
+      "conditional": {
+        "closures": {
+          "exp_required": "(: need_exp :)",
+          "name": "(: book_name :)"
+        },
+        "need_closures": {
+          "sanscrit": "(: need_level :)"
+        },
+        "source": "clone/book/yijinjing.c:23-30",
+        "variants": [
+          {
+            "skill": {
+              "exp_required": 200000,
+              "name": "freezing-force",
+              "need": {
+                "sanscrit": 0
+              },
+              "type": "martial"
+            },
+            "when": {
+              "has_skill": "freezing-force"
+            }
+          },
+          {
+            "skill": {
+              "exp_required": 1000000,
+              "name": "yijinjing",
+              "need": {
+                "sanscrit": 200
+              },
+              "type": "martial"
+            },
+            "when": null
+          }
+        ]
+      },
+      "female_only": false,
+      "file": "clone/book/yijinjing.c",
+      "ids": [
+        "yijin jing",
+        "jing",
+        "book"
+      ],
+      "long": "这是一卷古朴丝织经轴，看来很有年月了，上面文字古怪，不知你识\n也不识。\n",
+      "material": "silk",
+      "name": "yijinjing",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yijinjing",
+      "skill": {
+        "difficulty": 50,
+        "exp_required": 1000000,
+        "jing_cost": 100,
+        "max_skill": 180,
+        "name": "yijinjing",
+        "need": {
+          "sanscrit": 200
+        },
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/yijinjing.c:13",
+        "long": "clone/book/yijinjing.c:19",
+        "material": "clone/book/yijinjing.c:22",
+        "name": "clone/book/yijinjing.c:13",
+        "skill": "clone/book/yijinjing.c:23-30",
+        "skill_type": "skillmeta/data/skill_meta.json#yijinjing type=martial",
+        "unit": "clone/book/yijinjing.c:18",
+        "value": "clone/book/yijinjing.c:21",
+        "weight": "clone/book/yijinjing.c:14"
+      },
+      "unit": "卷",
+      "value": 10,
+      "weight": 300
+    },
+    "clone/book/ylbian": {
+      "female_only": false,
+      "file": "clone/book/ylbian.c",
+      "ids": [
+        "bian book",
+        "book"
+      ],
+      "long": "这是一本云龙鞭谱总诀。\n",
+      "material": "paper",
+      "name": "云龙鞭法",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/ylbian",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 59,
+        "min_skill": 30,
+        "name": "yunlong-bian",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/ylbian.c:7",
+        "long": "clone/book/ylbian.c:13",
+        "material": "clone/book/ylbian.c:15",
+        "name": "clone/book/ylbian.c:7",
+        "skill": "clone/book/ylbian.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#yunlong-bian type=martial",
+        "unit": "clone/book/ylbian.c:12",
+        "value": "clone/book/ylbian.c:14",
+        "weight": "clone/book/ylbian.c:8"
+      },
+      "unit": "本",
+      "value": 5000,
+      "weight": 200
+    },
+    "clone/book/yljian": {
+      "female_only": false,
+      "file": "clone/book/yljian.c",
+      "ids": [
+        "jian book",
+        "book"
+      ],
+      "long": "这是一本剑谱总诀。\n",
+      "material": "paper",
+      "name": "云龙剑谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yljian",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 119,
+        "min_skill": 80,
+        "name": "yunlong-jian",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/yljian.c:7",
+        "long": "clone/book/yljian.c:13",
+        "material": "clone/book/yljian.c:15",
+        "name": "clone/book/yljian.c:7",
+        "skill": "clone/book/yljian.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#yunlong-jian type=martial",
+        "unit": "clone/book/yljian.c:12",
+        "value": "clone/book/yljian.c:14",
+        "weight": "clone/book/yljian.c:8"
+      },
+      "unit": "本",
+      "value": 5000,
+      "weight": 200
+    },
+    "clone/book/yljianpu": {
+      "female_only": false,
+      "file": "clone/book/yljianpu.c",
+      "ids": [
+        "shu",
+        "book"
+      ],
+      "long": "这是一本云龙剑谱，封皮上一条长龙在云中若隐若现。\n",
+      "material": "paper",
+      "name": "云龙剑谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yljianpu",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 49,
+        "min_skill": 20,
+        "name": "yunlong-jian",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/yljianpu.c:7",
+        "long": "clone/book/yljianpu.c:13",
+        "material": "clone/book/yljianpu.c:15",
+        "name": "clone/book/yljianpu.c:7",
+        "skill": "clone/book/yljianpu.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#yunlong-jian type=martial",
+        "unit": "clone/book/yljianpu.c:12",
+        "value": "clone/book/yljianpu.c:14",
+        "weight": "clone/book/yljianpu.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/yljing": {
+      "female_only": false,
+      "file": "clone/book/yljing.c",
+      "ids": [
+        "shu",
+        "book"
+      ],
+      "long": "这是一册云龙经,封皮上一条长龙在云中若隐若现。\n",
+      "material": "paper",
+      "name": "云龙经",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yljing",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "name": "yunlong-xinfa",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/yljing.c:7",
+        "long": "clone/book/yljing.c:13",
+        "material": "clone/book/yljing.c:15",
+        "name": "clone/book/yljing.c:7",
+        "skill": "clone/book/yljing.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#yunlong-xinfa type=knowledge",
+        "unit": "clone/book/yljing.c:12",
+        "value": "clone/book/yljing.c:14",
+        "weight": "clone/book/yljing.c:8"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 200
+    },
+    "clone/book/yljing1": {
+      "female_only": false,
+      "file": "clone/book/yljing1.c",
+      "ids": [
+        "jing",
+        "yunlong jing"
+      ],
+      "long": "这是一册云龙经「上卷」，封皮上一条长龙在云中若隐若现。\n",
+      "material": "paper",
+      "name": "云龙经「上卷」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yljing1",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 0,
+        "jing_cost": 20,
+        "max_skill": 49,
+        "name": "yunlong-xinfa",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/yljing1.c:7",
+        "long": "clone/book/yljing1.c:13",
+        "material": "clone/book/yljing1.c:15",
+        "name": "clone/book/yljing1.c:7",
+        "skill": "clone/book/yljing1.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#yunlong-xinfa type=knowledge",
+        "unit": "clone/book/yljing1.c:12",
+        "value": "clone/book/yljing1.c:14",
+        "weight": "clone/book/yljing1.c:8"
+      },
+      "unit": "本",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/yljing2": {
+      "female_only": false,
+      "file": "clone/book/yljing2.c",
+      "ids": [
+        "jing",
+        "yunlong jing"
+      ],
+      "long": "\n这是一册云龙经「下卷」，封皮上一条长龙在云中若隐若现。\n",
+      "material": "paper",
+      "name": "云龙经「下卷」",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yljing2",
+      "skill": {
+        "difficulty": 25,
+        "exp_required": 0,
+        "jing_cost": 20,
+        "max_skill": 99,
+        "min_skill": 50,
+        "name": "yunlong-xinfa",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/yljing2.c:7",
+        "long": "clone/book/yljing2.c:13",
+        "material": "clone/book/yljing2.c:15",
+        "name": "clone/book/yljing2.c:7",
+        "skill": "clone/book/yljing2.c:16-23",
+        "skill_type": "skillmeta/data/skill_meta.json#yunlong-xinfa type=knowledge",
+        "unit": "clone/book/yljing2.c:12",
+        "value": "clone/book/yljing2.c:14",
+        "weight": "clone/book/yljing2.c:8"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 200
+    },
+    "clone/book/yunu_book": {
+      "female_only": false,
+      "file": "clone/book/yunu_book.c",
+      "ids": [
+        "yunu book",
+        "book"
+      ],
+      "long": "封面上写著「玉女剑法 」\n",
+      "material": "paper",
+      "name": "玉女剑谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yunu_book",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 1000,
+        "jing_cost": 30,
+        "max_skill": 40,
+        "min_skill": 15,
+        "name": "yunu-sword",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/yunu_book.c:7",
+        "long": "clone/book/yunu_book.c:13",
+        "material": "clone/book/yunu_book.c:16",
+        "name": "clone/book/yunu_book.c:7",
+        "skill": "clone/book/yunu_book.c:17-26",
+        "skill_type": "skillmeta/data/skill_meta.json#yunu-sword type=martial",
+        "unit": "clone/book/yunu_book.c:12",
+        "value": "clone/book/yunu_book.c:15",
+        "weight": "clone/book/yunu_book.c:8"
+      },
+      "unit": "本",
+      "value": 100,
+      "weight": 600
+    },
+    "clone/book/yunvjing1": {
+      "female_only": false,
+      "file": "clone/book/yunvjing1.c",
+      "ids": [
+        "jing1"
+      ],
+      "long": "这是一本写在薄绢上的书。封面上写着 玉女心经「上」。\n",
+      "material": "silk",
+      "name": "\u001b[1;35m玉女心经上册\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yunvjing1",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 30000,
+        "jing_cost": 40,
+        "max_skill": 60,
+        "min_skill": 30,
+        "name": "yunv-xinfa",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/yunvjing1.c:10",
+        "long": "clone/book/yunvjing1.c:16",
+        "material": "clone/book/yunvjing1.c:20",
+        "name": "clone/book/yunvjing1.c:10",
+        "skill": "clone/book/yunvjing1.c:21-28",
+        "skill_type": "skillmeta/data/skill_meta.json#yunv-xinfa type=martial",
+        "unit": "clone/book/yunvjing1.c:15",
+        "value": "clone/book/yunvjing1.c:19",
+        "weight": "clone/book/yunvjing1.c:11"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/yunvjing2": {
+      "female_only": false,
+      "file": "clone/book/yunvjing2.c",
+      "ids": [
+        "jing2"
+      ],
+      "long": "这是一本写在薄绢上的书。封面上写着 玉女心经「下」。\n",
+      "material": "silk",
+      "name": "\u001b[1;35m玉女心经下册\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/yunvjing2",
+      "skill": {
+        "difficulty": 32,
+        "exp_required": 65000,
+        "jing_cost": 42,
+        "max_skill": 100,
+        "min_skill": 50,
+        "name": "yunv-xinfa",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/yunvjing2.c:10",
+        "long": "clone/book/yunvjing2.c:16",
+        "material": "clone/book/yunvjing2.c:20",
+        "name": "clone/book/yunvjing2.c:10",
+        "skill": "clone/book/yunvjing2.c:21-28",
+        "skill_type": "skillmeta/data/skill_meta.json#yunv-xinfa type=martial",
+        "unit": "clone/book/yunvjing2.c:15",
+        "value": "clone/book/yunvjing2.c:19",
+        "weight": "clone/book/yunvjing2.c:11"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 500
+    },
+    "clone/book/zhangfapu": {
+      "female_only": false,
+      "file": "clone/book/zhangfapu.c",
+      "ids": [
+        "zhangfa pu",
+        "pu"
+      ],
+      "long": "这是一本很破旧的书，书里面好象还有一些小人挥舞拳脚的图形。\n",
+      "material": "paper",
+      "name": "\u001b[1;33m昊天掌法谱\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/zhangfapu",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10000,
+        "jing_cost": 30,
+        "max_skill": 80,
+        "min_skill": 10,
+        "name": "haotian-zhang",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/zhangfapu.c:10",
+        "long": "clone/book/zhangfapu.c:16",
+        "material": "clone/book/zhangfapu.c:19",
+        "name": "clone/book/zhangfapu.c:10",
+        "skill": "clone/book/zhangfapu.c:20-27",
+        "skill_type": "skillmeta/data/skill_meta.json#haotian-zhang type=martial",
+        "unit": "clone/book/zhangfapu.c:15",
+        "weight": "clone/book/zhangfapu.c:11"
+      },
+      "unit": "本",
+      "value": 0,
+      "weight": 1000
+    },
+    "clone/book/zhanyi": {
+      "female_only": false,
+      "file": "clone/book/zhanyi.c",
+      "ids": [
+        "xue yi",
+        "yi",
+        "cloth"
+      ],
+      "long": "一件上面绣有血色棋局的衣服。\n",
+      "material": "cloth",
+      "name": "血棋衣",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/zhanyi",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 100,
+        "name": "finger",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/zhanyi.c:6",
+        "long": "clone/book/zhanyi.c:12",
+        "material": "clone/book/zhanyi.c:15",
+        "name": "clone/book/zhanyi.c:6",
+        "skill": "clone/book/zhanyi.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#finger type=martial",
+        "unit": "clone/book/zhanyi.c:11",
+        "value": "clone/book/zhanyi.c:14",
+        "weight": "clone/book/zhanyi.c:7"
+      },
+      "unit": "件",
+      "value": 7000,
+      "weight": 600
+    },
+    "clone/book/zhemei_book1": {
+      "female_only": false,
+      "file": "clone/book/zhemei_book1.c",
+      "ids": [
+        "shoufa tu1",
+        "tu1"
+      ],
+      "long": "这是一幅天山折梅手法图，上面画着一些纷繁复杂的招式。\n",
+      "material": "paper",
+      "name": "天山折梅手法图上卷",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/zhemei_book1",
+      "skill": {
+        "difficulty": 20,
+        "exp_required": 10000,
+        "jing_cost": 20,
+        "max_skill": 49,
+        "min_skill": 10,
+        "name": "zhemei-shou",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/zhemei_book1.c:7",
+        "long": "clone/book/zhemei_book1.c:13",
+        "material": "clone/book/zhemei_book1.c:16",
+        "name": "clone/book/zhemei_book1.c:7",
+        "no_put": "clone/book/zhemei_book1.c:15",
+        "skill": "clone/book/zhemei_book1.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#zhemei-shou type=martial",
+        "unit": "clone/book/zhemei_book1.c:12",
+        "value": "clone/book/zhemei_book1.c:14",
+        "weight": "clone/book/zhemei_book1.c:8"
+      },
+      "unit": "幅",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/zhemei_book2": {
+      "female_only": false,
+      "file": "clone/book/zhemei_book2.c",
+      "ids": [
+        "shoufa tu2",
+        "tu2"
+      ],
+      "long": "这是一幅天山折梅手法图，上面画着一些纷繁复杂的招式。\n",
+      "material": "paper",
+      "name": "天山折梅手法图下卷",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": true,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/zhemei_book2",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 100000,
+        "jing_cost": 30,
+        "max_skill": 149,
+        "min_skill": 100,
+        "name": "zhemei-shou",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/zhemei_book2.c:7",
+        "long": "clone/book/zhemei_book2.c:13",
+        "material": "clone/book/zhemei_book2.c:16",
+        "name": "clone/book/zhemei_book2.c:7",
+        "no_put": "clone/book/zhemei_book2.c:15",
+        "skill": "clone/book/zhemei_book2.c:17-24",
+        "skill_type": "skillmeta/data/skill_meta.json#zhemei-shou type=martial",
+        "unit": "clone/book/zhemei_book2.c:12",
+        "value": "clone/book/zhemei_book2.c:14",
+        "weight": "clone/book/zhemei_book2.c:8"
+      },
+      "unit": "幅",
+      "value": 500,
+      "weight": 200
+    },
+    "clone/book/zhengpu": {
+      "female_only": false,
+      "file": "clone/book/zhengpu.c",
+      "ids": [
+        "qin pu",
+        "pu"
+      ],
+      "long": "这是一本薄薄的筝谱，记载了一些演奏古筝的方法。\n",
+      "material": "paper",
+      "name": "筝谱",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": false,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/zhengpu",
+      "skill": {
+        "difficulty": 20,
+        "jing_cost": 20,
+        "max_skill": 150,
+        "min_skill": 10,
+        "name": "guzheng-jifa",
+        "type": "knowledge"
+      },
+      "sources": {
+        "ids": "clone/book/zhengpu.c:7",
+        "long": "clone/book/zhengpu.c:13",
+        "material": "clone/book/zhengpu.c:15",
+        "name": "clone/book/zhengpu.c:7",
+        "skill": "clone/book/zhengpu.c:16-22",
+        "skill_type": "skillmeta/data/skill_meta.json#guzheng-jifa type=knowledge",
+        "unit": "clone/book/zhengpu.c:12",
+        "value": "clone/book/zhengpu.c:14",
+        "weight": "clone/book/zhengpu.c:8"
+      },
+      "unit": "本",
+      "value": 10,
+      "weight": 500
+    },
+    "clone/book/zihui-book": {
+      "female_only": false,
+      "file": "clone/book/zihui-book.c",
+      "ids": [
+        "zihui book",
+        "zihui",
+        "book"
+      ],
+      "long": "这是一本记载了慕容家紫徽心法的秘籍。\n",
+      "material": "paper",
+      "name": "\u001b[35m紫徽心法\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/zihui-book",
+      "skill": {
+        "difficulty": 40,
+        "exp_required": 100000,
+        "jing_cost": 50,
+        "max_skill": 179,
+        "min_skill": 100,
+        "name": "zihui-xinfa",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/zihui-book.c:9",
+        "long": "clone/book/zihui-book.c:17",
+        "material": "clone/book/zihui-book.c:19",
+        "name": "clone/book/zihui-book.c:9",
+        "no_sell": "clone/book/zihui-book.c:16",
+        "skill": "clone/book/zihui-book.c:20-30",
+        "skill_type": "skillmeta/data/skill_meta.json#zihui-xinfa type=martial",
+        "unit": "clone/book/zihui-book.c:15",
+        "value": "clone/book/zihui-book.c:18",
+        "weight": "clone/book/zihui-book.c:10"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 500
+    },
+    "clone/book/zixia_book": {
+      "female_only": false,
+      "file": "clone/book/zixia_book.c",
+      "ids": [
+        "zixia_book"
+      ],
+      "long": "学紫霞神功。\n",
+      "material": "paper",
+      "name": "\u001b[35m紫霞秘籍\u001b[2;37;0m",
+      "no_drop": false,
+      "no_get": false,
+      "no_give": false,
+      "no_put": false,
+      "no_sell": true,
+      "notes": [],
+      "only_do_effect": false,
+      "path": "clone/book/zixia_book",
+      "skill": {
+        "difficulty": 30,
+        "exp_required": 100000,
+        "jing_cost": 30,
+        "max_skill": 119,
+        "min_skill": 20,
+        "name": "zixia-shengong",
+        "type": "martial"
+      },
+      "sources": {
+        "ids": "clone/book/zixia_book.c:7",
+        "long": "clone/book/zixia_book.c:14",
+        "material": "clone/book/zixia_book.c:17",
+        "name": "clone/book/zixia_book.c:7",
+        "no_sell": "clone/book/zixia_book.c:13",
+        "skill": "clone/book/zixia_book.c:18-28",
+        "skill_type": "skillmeta/data/skill_meta.json#zixia-shengong type=martial",
+        "unit": "clone/book/zixia_book.c:12",
+        "value": "clone/book/zixia_book.c:16",
+        "weight": "clone/book/zixia_book.c:8"
+      },
+      "unit": "本",
+      "value": 1000,
+      "weight": 600
+    }
+  },
+  "generator": "kernel/tools/extract_books.py",
+  "schema": "zfxx-books/1",
+  "source_root": "mudlib",
+  "stats": {
+    "conditional": 2,
+    "dynamic": 5,
+    "files": 140,
+    "unresolved": 0,
+    "with_skill": 136,
+    "without_skill": 4
+  }
+}

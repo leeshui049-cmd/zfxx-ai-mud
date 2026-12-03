@@ -1,0 +1,227 @@
+{
+  "schema": "zfxx-next-guild-battlefields/1",
+  "note": "帮会 PvP 战场模板（设计 docs/GUILD_DESIGN.md §2.10）。静态模板描述目标点/出生点/复活点/入口安全区与归属；运行期按 war_id 实例化 arena_guild/<war_id>/x,y（guild.py 的 battlefield_room_views + BattlefieldRuntime，World.register_room 注册），命令面为 banghui zhan/jinzhan/zhanqing/zhanzhan/lichang。结算奖励与挂机踢出未接。",
+  "room_base": "arena_guild",
+  "battlefields": [
+    {
+      "id": "qingyun_ao",
+      "name": "青云坳",
+      "guild_war": true,
+      "no_drop": true,
+      "respawn_seconds": 3,
+      "min_members": 5,
+      "max_members": 20,
+      "flags": {
+        "A": "3,0",
+        "B": "0,3",
+        "C": "-3,0"
+      },
+      "spawns": {
+        "a": "-3,-3",
+        "b": "3,-3"
+      },
+      "respawns": {
+        "a": "-3,-4",
+        "b": "3,-4"
+      },
+      "rooms": [
+        {
+          "id": "0,0",
+          "kind": "entry",
+          "no_fight": true,
+          "short": "青云坳入口",
+          "long": "这里是青云坳战场的入口，战事未开或刚进场时在此整队。",
+          "exits": {
+            "north": "0,3",
+            "east": "3,0",
+            "west": "-3,0"
+          }
+        },
+        {
+          "id": "3,0",
+          "kind": "flag",
+          "point": "A",
+          "short": "东哨",
+          "long": "青云坳东侧的旗台，占领后每秒为占领方积一分。",
+          "exits": {
+            "west": "0,0",
+            "south": "3,-3"
+          }
+        },
+        {
+          "id": "0,3",
+          "kind": "flag",
+          "point": "B",
+          "short": "北哨",
+          "long": "青云坳北侧的旗台，地势最高，可俯瞰整个战场。",
+          "exits": {
+            "south": "0,0"
+          }
+        },
+        {
+          "id": "-3,0",
+          "kind": "flag",
+          "point": "C",
+          "short": "西哨",
+          "long": "青云坳西侧的旗台，背后就是攻方的出生点。",
+          "exits": {
+            "east": "0,0",
+            "south": "-3,-3"
+          }
+        },
+        {
+          "id": "-3,-3",
+          "kind": "spawn",
+          "owner": "a",
+          "short": "攻方出生点",
+          "long": "攻方在此集结，开战后由北侧通道进入争夺区。",
+          "exits": {
+            "north": "-3,0",
+            "south": "-3,-4"
+          }
+        },
+        {
+          "id": "3,-3",
+          "kind": "spawn",
+          "owner": "b",
+          "short": "守方出生点",
+          "long": "守方在此集结，开战后由北侧通道进入争夺区。",
+          "exits": {
+            "north": "3,0",
+            "south": "3,-4"
+          }
+        },
+        {
+          "id": "-3,-4",
+          "kind": "respawn",
+          "owner": "a",
+          "short": "攻方复活点",
+          "long": "阵亡的攻方成员在此复活，随后可继续投入战场。",
+          "exits": {
+            "north": "-3,-3"
+          }
+        },
+        {
+          "id": "3,-4",
+          "kind": "respawn",
+          "owner": "b",
+          "short": "守方复活点",
+          "long": "阵亡的守方成员在此复活，随后可继续投入战场。",
+          "exits": {
+            "north": "3,-3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "heifeng_kou",
+      "name": "黑风口",
+      "guild_war": true,
+      "no_drop": true,
+      "respawn_seconds": 3,
+      "min_members": 5,
+      "max_members": 10,
+      "flags": {
+        "A": "0,3",
+        "B": "3,0",
+        "C": "-3,0"
+      },
+      "spawns": {
+        "a": "-6,0",
+        "b": "6,0"
+      },
+      "respawns": {
+        "a": "-6,2",
+        "b": "6,2"
+      },
+      "rooms": [
+        {
+          "id": "0,0",
+          "kind": "entry",
+          "no_fight": true,
+          "short": "黑风口入口",
+          "long": "这里是黑风口战场的入口，三处旗台分列北、东、西三面。",
+          "exits": {
+            "north": "0,3",
+            "east": "3,0",
+            "west": "-3,0"
+          }
+        },
+        {
+          "id": "0,3",
+          "kind": "flag",
+          "point": "A",
+          "short": "北台",
+          "long": "黑风口北面的旗台，风势最急，旗帜猎猎作响。",
+          "exits": {
+            "south": "0,0"
+          }
+        },
+        {
+          "id": "3,0",
+          "kind": "flag",
+          "point": "B",
+          "short": "东台",
+          "long": "黑风口东面的旗台，与守方出生点由一条窄道相连。",
+          "exits": {
+            "west": "0,0",
+            "east": "6,0"
+          }
+        },
+        {
+          "id": "-3,0",
+          "kind": "flag",
+          "point": "C",
+          "short": "西台",
+          "long": "黑风口西面的旗台，与攻方出生点由一条窄道相连。",
+          "exits": {
+            "east": "0,0",
+            "west": "-6,0"
+          }
+        },
+        {
+          "id": "-6,0",
+          "kind": "spawn",
+          "owner": "a",
+          "short": "攻方出生点",
+          "long": "攻方在此集结，出门即抵西台。",
+          "exits": {
+            "east": "-3,0",
+            "north": "-6,2"
+          }
+        },
+        {
+          "id": "6,0",
+          "kind": "spawn",
+          "owner": "b",
+          "short": "守方出生点",
+          "long": "守方在此集结，出门即抵东台。",
+          "exits": {
+            "west": "3,0",
+            "north": "6,2"
+          }
+        },
+        {
+          "id": "-6,2",
+          "kind": "respawn",
+          "owner": "a",
+          "short": "攻方复活点",
+          "long": "阵亡的攻方成员在此复活，出门向南即回出生点。",
+          "exits": {
+            "south": "-6,0"
+          }
+        },
+        {
+          "id": "6,2",
+          "kind": "respawn",
+          "owner": "b",
+          "short": "守方复活点",
+          "long": "阵亡的守方成员在此复活，出门向南即回出生点。",
+          "exits": {
+            "south": "6,0"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-28T22:30:00+08:00",
+  "generated_by": "ai_status.py",
+  "source": "stub",
+  "players": [
+    {
+      "ai_id": "ai-0001",
+      "name": "【AI】青崖",
+      "owner": "testz9x1",
+      "level": 12,
+      "state": "online",
+      "goal": {
+        "id": "goal-0007",
+        "text": "把基本轻功练到 500 级",
+        "started_at": "2026-11-28T21:05:00+08:00",
+        "current": 312,
+        "target": 500,
+        "unit": "级"
+      },
+      "progress": {
+        "percent": 62,
+        "label": "基本轻功 312/500 级"
+      },
+      "next_step": "轻功够了就去扬州码头接「运镖」任务，路上顺便把落英身法升到 80。",
+      "completions_today": 3,
+      "recent_activity": [
+        {"at": "22:29:41", "text": "在城南空地练习基本轻功，熟练度 +3", "kind": "train"},
+        {"at": "22:27:10", "text": "向武馆教头请教基本轻功，消耗潜能 40", "kind": "learn"},
+        {"at": "22:21:55", "text": "完成「替王掌柜送信」，经验 +820", "kind": "quest"},
+        {"at": "22:15:02", "text": "在客栈打坐恢复内力，内力 +120", "kind": "rest"},
+        {"at": "22:08:37", "text": "与街口混混交手，命中 7 次、被击中 1 次", "kind": "fight"},
+        {"at": "22:03:19", "text": "购买干粮 3 份，花费 12 文", "kind": "trade"},
+        {"at": "21:58:44", "text": "从扬州城西门走到城南空地", "kind": "move"},
+        {"at": "21:52:08", "text": "在城南空地练习基本轻功，熟练度 +3", "kind": "train"},
+        {"at": "21:47:31", "text": "查看自身状态，气血 780/820", "kind": "observe"},
+        {"at": "21:40:12", "text": "完成「把气血上限练到 900」，耗时 55 分钟", "kind": "completion"},
+        {"at": "21:33:50", "text": "在药铺购买金创药 2 瓶", "kind": "trade"},
+        {"at": "21:20:05", "text": "登录并接取今日目标「练基本轻功」", "kind": "session"}
+      ],
+      "completions": [
+        {"at": "2026-11-28T21:40", "goal": "把气血上限练到 900", "duration_minutes": 55, "rewards": {"exp": 1250, "potential": 80, "level": 1}, "output": "气血上限 900"},
+        {"at": "2026-11-28T20:44", "goal": "学会基本轻功", "duration_minutes": 38, "rewards": {"exp": 640, "potential": 30, "level": 0}, "output": "基本轻功 1 级"},
+        {"at": "2026-11-28T19:58", "goal": "替王掌柜送信", "duration_minutes": 22, "rewards": {"exp": 820, "potential": 15, "level": 0}, "output": "扬州城声望 +5"},
+        {"at": "2026-11-28T18:12", "goal": "攒够 300 文买干粮", "duration_minutes": 47, "rewards": {"exp": 210, "potential": 0, "level": 0}, "output": "现银 312 文"},
+        {"at": "2026-11-28T17:20", "goal": "把内力上限练到 600", "duration_minutes": 66, "rewards": {"exp": 980, "potential": 64, "level": 0}, "output": "内力上限 600"},
+        {"at": "2026-11-28T16:31", "goal": "初次独立击杀街口混混", "duration_minutes": 12, "rewards": {"exp": 450, "potential": 8, "level": 0}, "output": "混混倒地"},
+        {"at": "2026-11-28T15:05", "goal": "拜入武馆学基本拳脚", "duration_minutes": 28, "rewards": {"exp": 300, "potential": 20, "level": 1}, "output": "基本拳脚 10 级"},
+        {"at": "2026-11-28T13:40", "goal": "在客栈睡到天亮", "duration_minutes": 15, "rewards": {"exp": 0, "potential": 0, "level": 0}, "output": "精力回满"},
+        {"at": "2026-11-28T11:22", "goal": "熟悉扬州城地图", "duration_minutes": 34, "rewards": {"exp": 120, "potential": 5, "level": 0}, "output": "解锁 9 个房间"},
+        {"at": "2026-11-28T10:10", "goal": "把食物买到 200", "duration_minutes": 20, "rewards": {"exp": 60, "potential": 0, "level": 0}, "output": "食物 200"},
+        {"at": "2026-11-27T22:48", "goal": "第一天习惯打坐恢复", "duration_minutes": 40, "rewards": {"exp": 90, "potential": 12, "level": 0}, "output": "内力 320"},
+        {"at": "2026-11-27T21:30", "goal": "创建角色并走出新手村", "duration_minutes": 8, "rewards": {"exp": 0, "potential": 0, "level": 1}, "output": "进入扬州城"}
+      ],
+      "achievements": [
+        {"id": "first-blood", "title": "初次见血", "desc": "第一次独立击杀 NPC", "first_at": "2026-11-28T16:31:00+08:00"},
+        {"id": "hundred-activity", "title": "百炼成钢", "desc": "累计完成 100 条活动", "first_at": "2026-11-28T21:40:00+08:00"},
+        {"id": "no-death-day", "title": "全身而退", "desc": "连续 24 小时没有死亡", "first_at": "2026-11-28T20:00:00+08:00"},
+        {"id": "first-quest", "title": "初接悬赏", "desc": "完成第一个任务", "first_at": "2026-11-28T19:58:00+08:00"}
+      ]
+    },
+    {
+      "ai_id": "ai-0002",
+      "name": "【AI】砚秋",
+      "owner": "testz9x1",
+      "level": 8,
+      "state": "paused",
+      "goal": {
+        "id": "goal-0011",
+        "text": "在药铺打工攒够 2000 文",
+        "started_at": "2026-11-28T20:10:00+08:00",
+        "current": 740,
+        "target": 2000,
+        "unit": "文"
+      },
+      "progress": {
+        "percent": 37,
+        "label": "现银 740/2000 文"
+      },
+      "next_step": "钱够之前先别接危险任务；攒够 2000 文去买一把铁剑。",
+      "completions_today": 1,
+      "recent_activity": [
+        {"at": "22:18:20", "text": "在药铺帮工，工钱 +40 文", "kind": "work"},
+        {"at": "22:02:44", "text": "暂停：等待玩家确认是否继续打工", "kind": "pause"},
+        {"at": "21:44:10", "text": "在药铺帮工，工钱 +40 文", "kind": "work"},
+        {"at": "21:20:33", "text": "购买干粮 1 份，花费 4 文", "kind": "trade"}
+      ],
+      "completions": [
+        {"at": "2026-11-28T20:55", "goal": "学会采药", "duration_minutes": 30, "rewards": {"exp": 260, "potential": 18, "level": 0}, "output": "采药 5 级"}
+      ],
+      "achievements": [
+        {"id": "first-coin", "title": "第一桶金", "desc": "攒到第一个 500 文", "first_at": "2026-11-28T21:10:00+08:00"}
+      ]
+    },
+    {
+      "ai_id": "ai-9001",
+      "name": "【AI】别人的",
+      "owner": "other_player",
+      "level": 30,
+      "state": "online",
+      "goal": {
+        "id": "goal-9001",
+        "text": "这条记录属于别人，用来验证归属校验",
+        "started_at": "2026-11-28T12:00:00+08:00",
+        "current": 1,
+        "target": 2,
+        "unit": "次"
+      },
+      "progress": {
+        "percent": 50,
+        "label": "不该被 testz9x1 看到"
+      },
+      "next_step": "不该出现在 testz9x1 的列表里。",
+      "completions_today": 9,
+      "recent_activity": [
+        {"at": "22:00:00", "text": "归属校验样本", "kind": "sample"}
+      ],
+      "completions": [],
+      "achievements": []
+    }
+  ]
+}

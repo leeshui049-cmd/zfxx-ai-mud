@@ -1,0 +1,475 @@
+{
+  "schema": "zfxx-herb-shop-stock-v1",
+  "shops": {
+    "d/city/npc/sell_yao": {
+      "room": "d/city/yaopu_neishi",
+      "room_src": "d/city/yaopu_neishi.c:14",
+      "goods": [
+        {
+          "path": "clone/herb/chaihu",
+          "name": "\u001b[36m柴胡\u001b[2;37;0m",
+          "price": 4000,
+          "price_src": "clone/herb/chaihu.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:17",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/chenpi",
+          "name": "\u001b[33m陈皮\u001b[2;37;0m",
+          "price": 10,
+          "price_src": "clone/herb/chenpi.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:18",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/chuanwu",
+          "name": "\u001b[37m川乌\u001b[2;37;0m",
+          "price": 200,
+          "price_src": "clone/herb/chuanwu.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:19",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/dahuang",
+          "name": "\u001b[1;33m大黄\u001b[2;37;0m",
+          "price": 7000,
+          "price_src": "clone/herb/dahuang.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:20",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/dangui",
+          "name": "\u001b[1;32m当归\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/dangui.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:21",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/duhuo",
+          "name": "\u001b[1;34m独活\u001b[2;37;0m",
+          "price": 4000,
+          "price_src": "clone/herb/duhuo.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:22",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/fangfeng",
+          "name": "\u001b[1;34m防风\u001b[2;37;0m",
+          "price": 5000,
+          "price_src": "clone/herb/fangfeng.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:23",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/fuzi",
+          "name": "\u001b[37m附子\u001b[2;37;0m",
+          "price": 1000,
+          "price_src": "clone/herb/fuzi.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:24",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/gsliu",
+          "name": "\u001b[36m干石榴\u001b[2;37;0m",
+          "price": 200,
+          "price_src": "clone/herb/gsliu.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:25",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/guiwei",
+          "name": "\u001b[37m归尾\u001b[2;37;0m",
+          "price": 3000,
+          "price_src": "clone/herb/guiwei.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:26",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/hafen",
+          "name": "\u001b[31m蛤粉\u001b[2;37;0m",
+          "price": 5000,
+          "price_src": "clone/herb/hafen.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:27",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/heshouwu",
+          "name": "\u001b[1;37m何首乌\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/heshouwu.c:13",
+          "shelf_src": "d/city/npc/sell_yao.c:28",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        }
+      ]
+    },
+    "d/city/npc/sell_yao1": {
+      "room": "d/city/yaopu_neishi1",
+      "room_src": "d/city/yaopu_neishi1.c:14",
+      "goods": [
+        {
+          "path": "clone/herb/honghua",
+          "name": "\u001b[1;31m红花\u001b[2;37;0m",
+          "price": 80,
+          "price_src": "clone/herb/honghua.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:17",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/hugu",
+          "name": "\u001b[1;37m虎骨\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/hugu.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:18",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/juhua",
+          "name": "\u001b[1;33m菊花\u001b[2;37;0m",
+          "price": 60,
+          "price_src": "clone/herb/juhua.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:19",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/lanhua",
+          "name": "\u001b[1;34m兰花\u001b[2;37;0m",
+          "price": 500,
+          "price_src": "clone/herb/lanhua.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:20",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/lingxian",
+          "name": "\u001b[35m灵仙\u001b[2;37;0m",
+          "price": 5000,
+          "price_src": "clone/herb/lingxian.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:21",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/lingzhi",
+          "name": "\u001b[1;32m灵芝\u001b[2;37;0m",
+          "price": 20000,
+          "price_src": "clone/herb/lingzhi.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:22",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/lurong",
+          "name": "\u001b[1;33m鹿茸\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/lurong.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:23",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/mahuang",
+          "name": "\u001b[1;33m麻黄\u001b[2;37;0m",
+          "price": 1000,
+          "price_src": "clone/herb/mahuang.c:11",
+          "shelf_src": "d/city/npc/sell_yao1.c:24",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/moyao",
+          "name": "\u001b[37m没药\u001b[2;37;0m",
+          "price": 300,
+          "price_src": "clone/herb/moyao.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:25",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/niuhuang",
+          "name": "\u001b[1;33m牛黄\u001b[2;37;0m",
+          "price": 1000,
+          "price_src": "clone/herb/niuhuang.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:26",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/niuxi",
+          "name": "\u001b[36m牛膝\u001b[2;37;0m",
+          "price": 2000,
+          "price_src": "clone/herb/niuxi.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:27",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/qianjinzi",
+          "name": "\u001b[1;33m千金子\u001b[2;37;0m",
+          "price": 3000,
+          "price_src": "clone/herb/qianjinzi.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:28",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/renshen",
+          "name": "\u001b[1;37m人参\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/renshen.c:13",
+          "shelf_src": "d/city/npc/sell_yao1.c:29",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        }
+      ]
+    },
+    "d/city/npc/sell_yao2": {
+      "room": "d/city/yaopu_neishi2",
+      "room_src": "d/city/yaopu_neishi2.c:14",
+      "goods": [
+        {
+          "path": "clone/herb/ruxiang",
+          "name": "\u001b[1;37m乳香\u001b[2;37;0m",
+          "price": 5000,
+          "price_src": "clone/herb/ruxiang.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:17",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/shadan",
+          "name": "\u001b[1;34m鲨胆\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/shadan.c:11",
+          "shelf_src": "d/city/npc/sell_yao2.c:18",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/shancha",
+          "name": "\u001b[37m山茶花\u001b[2;37;0m",
+          "price": 200,
+          "price_src": "clone/herb/shancha.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:19",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/shanjia",
+          "name": "\u001b[32m山甲\u001b[2;37;0m",
+          "price": 2000,
+          "price_src": "clone/herb/shanjia.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:20",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/shengdi",
+          "name": "\u001b[37m生地\u001b[2;37;0m",
+          "price": 500,
+          "price_src": "clone/herb/shengdi.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:21",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/shenglg",
+          "name": "\u001b[36m生龙骨\u001b[2;37;0m",
+          "price": 4000,
+          "price_src": "clone/herb/shenglg.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:22",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/sumu",
+          "name": "\u001b[37m苏木\u001b[2;37;0m",
+          "price": 5000,
+          "price_src": "clone/herb/sumu.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:23",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/taoxian",
+          "name": "\u001b[35m桃仙\u001b[2;37;0m",
+          "price": 5000,
+          "price_src": "clone/herb/taoxian.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:24",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/tenghuang",
+          "name": "\u001b[1;33m藤黄\u001b[2;37;0m",
+          "price": 5000,
+          "price_src": "clone/herb/tenghuang.c:11",
+          "shelf_src": "d/city/npc/sell_yao2.c:25",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/tianqi",
+          "name": "\u001b[37m田七\u001b[2;37;0m",
+          "price": 400,
+          "price_src": "clone/herb/tianqi.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:26",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/tugou",
+          "name": "\u001b[33m土狗\u001b[2;37;0m",
+          "price": 8000,
+          "price_src": "clone/herb/tugou.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:27",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/wulingzhi",
+          "name": "\u001b[35m五灵脂\u001b[2;37;0m",
+          "price": 5000,
+          "price_src": "clone/herb/wulingzhi.c:13",
+          "shelf_src": "d/city/npc/sell_yao2.c:28",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        }
+      ]
+    },
+    "d/city/npc/sell_yao3": {
+      "room": "d/city/yaopu_neishi3",
+      "room_src": "d/city/yaopu_neishi3.c:14",
+      "goods": [
+        {
+          "path": "clone/herb/xiefen",
+          "name": "\u001b[1;35m蝎粉\u001b[2;37;0m",
+          "price": 500,
+          "price_src": "clone/herb/xiefen.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:17",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/xijiao",
+          "name": "\u001b[37m犀角\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/xijiao.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:18",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/xiongdan",
+          "name": "\u001b[1;31m熊胆\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/xiongdan.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:19",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/xionghuang",
+          "name": "\u001b[1;33m雄黄\u001b[2;37;0m",
+          "price": 500,
+          "price_src": "clone/herb/xionghuang.c:11",
+          "shelf_src": "d/city/npc/sell_yao3.c:20",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/xuejie",
+          "name": "\u001b[31m血竭\u001b[2;37;0m",
+          "price": 200,
+          "price_src": "clone/herb/xuejie.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:21",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/xuelian",
+          "name": "\u001b[1;37m雪莲\u001b[2;37;0m",
+          "price": 30000,
+          "price_src": "clone/herb/xuelian.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:22",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/yanwo",
+          "name": "\u001b[1;37m燕窝\u001b[2;37;0m",
+          "price": 50000,
+          "price_src": "clone/herb/yanwo.c:11",
+          "shelf_src": "d/city/npc/sell_yao3.c:23",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/yjhua",
+          "name": "\u001b[33m洋金花\u001b[2;37;0m",
+          "price": 400,
+          "price_src": "clone/herb/yjhua.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:24",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/yuanzhi",
+          "name": "\u001b[1;34m远志\u001b[2;37;0m",
+          "price": 3000,
+          "price_src": "clone/herb/yuanzhi.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:25",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/zihua",
+          "name": "\u001b[35m紫花\u001b[2;37;0m",
+          "price": 50,
+          "price_src": "clone/herb/zihua.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:26",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/zzfen",
+          "name": "\u001b[1;37m珍珠粉\u001b[2;37;0m",
+          "price": 10000,
+          "price_src": "clone/herb/zzfen.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:27",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        },
+        {
+          "path": "clone/herb/shedan",
+          "name": "\u001b[1;32m蛇胆\u001b[2;37;0m",
+          "price": 6000,
+          "price_src": "clone/herb/shedan.c:13",
+          "shelf_src": "d/city/npc/sell_yao3.c:28",
+          "stock": "unlimited_clone",
+          "stock_src": "feature/dealer.c:262-282,399-406"
+        }
+      ]
+    }
+  },
+  "unresolved": [],
+  "notes": [
+    "vendor_goods arrays clone items on purchase; no finite stock or refresh counter in source",
+    "bank supplement is new-kernel behavior, not original dealer behavior"
+  ]
+}

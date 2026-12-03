@@ -1,0 +1,11 @@
+房间数: 217（预期 217）
+heredoc long: 175（预期 175）
+exits 全静态: recon 口径 201（预期 201）；严格口径 180（预期 180）
+short 字面量: 217 / long 字面量: 42 / long 缺失: 0 / 无 exits: 6 / 未解析出口房间: 31 / 静态出口条目: 396
+路径写法: 绝对 31 / __DIR__ 363 / 纯相对 2
+片区外目标: 21 / border short 命中 14 / 文件缺失 7 / 不可解析 0
+绝对路径独立复核: 错配 0 处
+已写入 .\content\data\city_rooms.json
+已写入 .\content\data\exit_report.md
+已写入 .\content\data\border_shorts.json
+断言全部达成（房间/heredoc/双口径 exits/border 覆盖）。

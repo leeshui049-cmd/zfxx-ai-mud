@@ -1,0 +1,1094 @@
+{
+  "area": "d/jueqing",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/jueqing/dating",
+        "west": "d/jueqing/shufang"
+      },
+      "file": "d/jueqing/changlang1.c",
+      "id": "d/jueqing/changlang1",
+      "line": 5,
+      "long": "这是连接大厅和书房的长廊，虽不见花木，但也能闻到淡\n淡的花香。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/jueqing/changlang1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jueqing/changlang3",
+        "south": "d/jueqing/neitang"
+      },
+      "file": "d/jueqing/changlang2.c",
+      "id": "d/jueqing/changlang2",
+      "line": 5,
+      "long": "这是连接内堂和后堂的长廊，虽不见花木，但也能闻到淡\n淡的花香。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/jueqing/changlang2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/xiangfang2",
+        "north": "d/jueqing/changlang4",
+        "south": "d/jueqing/changlang2",
+        "west": "d/jueqing/xiangfang1"
+      },
+      "file": "d/jueqing/changlang3.c",
+      "id": "d/jueqing/changlang3",
+      "line": 5,
+      "long": "这是连接内堂和后堂的长廊，虽不见花木，但也能闻到淡\n淡的花香。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/jueqing/changlang3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jueqing/houtang",
+        "south": "d/jueqing/changlang3"
+      },
+      "file": "d/jueqing/changlang4.c",
+      "id": "d/jueqing/changlang4",
+      "line": 5,
+      "long": "这是连接内堂和后堂的长廊，虽不见花木，但也能闻到淡\n淡的花香。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/jueqing/changlang4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/jueqing/houtang"
+      },
+      "file": "d/jueqing/chucangshi.c",
+      "id": "d/jueqing/chucangshi",
+      "line": 5,
+      "long": "这里是绝情谷的储藏室，里面堆放着一些杂物。",
+      "objects": [],
+      "short": "储藏室",
+      "source": "d/jueqing/chucangshi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/neitang"
+      },
+      "file": "d/jueqing/chufang.c",
+      "id": "d/jueqing/chufang",
+      "line": 7,
+      "long": "这里是绝情谷内堂西侧一间厨房，平常绝情谷的弟子们饿\n了便可以到这里来要(serve)些食物吃。房中灶火正旺，一个\n厨师正忙的满头大汗。屋角放着一个大水缸。",
+      "objects": [
+        {
+          "path": "d/jueqing/npc/chushi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chushi\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/jueqing/chufang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/jueqing/shufang",
+        "west": "d/jueqing/zhulin3"
+      },
+      "file": "d/jueqing/danfang.c",
+      "id": "d/jueqing/danfang",
+      "line": 7,
+      "long": "行至这里，顿感炽热更盛，只见里面是间丈许见方的石室。\n石室中央摆有一个一人多高的火炉(huo lu)。两名粗工正在搬\n堆柴炭，这两人上身赤膊，下身只穿一条牛头短裤，全身大汗\n淋漓。",
+      "objects": [],
+      "short": "丹房",
+      "source": "d/jueqing/danfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/xiaojing",
+        "north": "d/jueqing/neitang",
+        "out": "d/jueqing/shanzhuang",
+        "west": "d/jueqing/changlang1"
+      },
+      "file": "d/jueqing/dating.c",
+      "id": "d/jueqing/dating",
+      "line": 7,
+      "long": "绝情谷大厅正中摆放着一个红棕色茶几，四周并排着几个\n椅子，椅背上刻有些许图案，虽单调了点，但也显得非常别致，\n厅角的几盆花木散发出阵阵清香。",
+      "objects": [
+        {
+          "path": "d/jueqing/npc/dizi1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi1\""
+        },
+        {
+          "path": "d/jueqing/npc/dizi2",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi2\""
+        }
+      ],
+      "short": "大厅",
+      "source": "d/jueqing/dating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/shulin2",
+        "north": "d/jueqing/shanlu7",
+        "southdown": "d/jueqing/shanlu5"
+      },
+      "file": "d/jueqing/duanchang.c",
+      "id": "d/jueqing/duanchang",
+      "item_desc": [
+        {
+          "label": "字",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_zi :)"
+        }
+      ],
+      "line": 10,
+      "long": "到得此处只见崖壁上刻了“断肠崖”三字，自此而上，数\n十丈光溜溜的寸草不生，终年云雾环绕，天风猛烈，便飞鸟也\n甚难在峰顶停足。山崖下临深渊，自渊口下望，黑黝黝的深不\n见底。“断肠崖”前后风景清幽，只因地势实在太险，山石滑\n溜溜，极易掉入深渊崖，俯视深谷，但见灰雾茫茫四下里山石\n嶙峋，树木茂密。隐约可见崖壁上用利器刻着两行字(zi)。抬\n头见一座山峰冲天而起，正是绝险之地的绝情峰。",
+      "objects": [],
+      "short": "断肠崖",
+      "source": "d/jueqing/duanchang.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/jueqing/eyutan1.c",
+      "id": "d/jueqing/eyutan1",
+      "item_desc": [
+        {
+          "label": "潭",
+          "text": "\u001b[1;36m潭中鄂鱼成群，凶猛无比。 恐怕只有施展轻功穿(cross)过去了。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 7,
+      "long": "鄂鱼潭深处地底，寒似冰窟。潭中(tan)一团黑子晃动，仔\n细一看竟是许多凶猛的鄂鱼。 只见不远处似有一个洞口，但由\n于深潭相隔，不知如何过去。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "鄂鱼潭岸上",
+      "source": "d/jueqing/eyutan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/jueqing/eyutan2.c",
+      "id": "d/jueqing/eyutan2",
+      "line": 6,
+      "long": "鄂鱼潭中寒水刺骨，深不见底，潭底水声潺潺，令人毛骨\n悚然。看来要离开这里只有游(swim)回岸边(bank)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "clone/quarry/eyu",
+          "quantity": null,
+          "quantity_raw": "1 + random(6)",
+          "raw": "\"/clone/quarry/eyu\""
+        }
+      ],
+      "short": "鄂鱼潭中",
+      "source": "d/jueqing/eyutan2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/jueqing/hole1"
+      },
+      "file": "d/jueqing/eyutan3.c",
+      "id": "d/jueqing/eyutan3",
+      "line": 7,
+      "long": "这里是鄂鱼潭的对岸，但见前方有一洞口(dong)，些许阳\n光从里面射了进来。",
+      "objects": [],
+      "short": "鄂鱼潭对岸",
+      "source": "d/jueqing/eyutan3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/jueqing/hole2",
+        "out": "d/jueqing/eyutan3"
+      },
+      "file": "d/jueqing/hole1.c",
+      "id": "d/jueqing/hole1",
+      "line": 5,
+      "long": "鳄潭水气蒸浸，洞中潮湿滑溜，腥臭难闻。",
+      "objects": [],
+      "short": "潭底洞内",
+      "source": "d/jueqing/hole1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/jueqing/undertan",
+        "southwest": "d/jueqing/hole1"
+      },
+      "file": "d/jueqing/hole2.c",
+      "id": "d/jueqing/hole2",
+      "line": 5,
+      "long": "鳄潭水气蒸浸，洞中潮湿滑溜，腥臭难闻。",
+      "objects": [],
+      "short": "潭底洞内",
+      "source": "d/jueqing/hole2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/jueqing/underya2"
+      },
+      "file": "d/jueqing/house.c",
+      "id": "d/jueqing/house",
+      "line": 5,
+      "long": "这是绝情谷底的一间小茅屋，这里似乎很久没有来过了。",
+      "objects": [
+        {
+          "path": "d/gumu/obj/fengmi",
+          "quantity": 2,
+          "raw": "\"/d/gumu/obj/fengmi\""
+        }
+      ],
+      "short": "小屋",
+      "source": "d/jueqing/house.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/jueqing/shanlu3"
+      },
+      "file": "d/jueqing/houshan.c",
+      "id": "d/jueqing/houshan",
+      "line": 5,
+      "long": "谷西是绝情谷后山，这里地势偏僻平时很少有人来。俯瞰\n山下千沟万壑，云雾缭绕。翘首北望，只见峭壁绝险，云雾深\n锁。",
+      "objects": [],
+      "short": "后山",
+      "source": "d/jueqing/houshan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/chucangshi",
+        "north": "d/jueqing/jianshi",
+        "south": "d/jueqing/changlang4",
+        "west": "d/jueqing/zhifang"
+      },
+      "file": "d/jueqing/houtang.c",
+      "id": "d/jueqing/houtang",
+      "line": 5,
+      "long": "绝情谷后堂摆放着各种珍奇的古董和陶瓷，正中靠墙处的\n柜子上供着一尊泥像，泥像下轻烟缭绕，想必是绝情谷开山祖\n师的灵位。",
+      "objects": [],
+      "short": "后堂",
+      "source": "d/jueqing/houtang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jueqing/zizhuxuan",
+        "west": "d/jueqing/xiaojing"
+      },
+      "file": "d/jueqing/huayuan.c",
+      "id": "d/jueqing/huayuan",
+      "line": 5,
+      "long": "这是绝情谷的后花园，但见园中群花争奇斗艳，偶闻花香\n扑鼻，醉人心扉。四周翠木丛生，飞禽追逐嬉戏，别有一番景\n致。",
+      "objects": [],
+      "short": "后花园",
+      "source": "d/jueqing/huayuan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jueqing/danfang",
+        "south": "d/jueqing/shufang"
+      },
+      "file": "d/jueqing/huohuanshi.c",
+      "id": "d/jueqing/huohuanshi",
+      "line": 5,
+      "long": "这里便是绝情谷的火浣室。谷主规定每日有一个时辰焚烧\n烈火。",
+      "objects": [],
+      "short": "火浣室",
+      "source": "d/jueqing/huohuanshi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/jueqing/houtang"
+      },
+      "file": "d/jueqing/jianshi.c",
+      "id": "d/jueqing/jianshi",
+      "item_desc": [
+        {
+          "label": "古画",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "( : look_hua :)"
+        }
+      ],
+      "line": 12,
+      "long": "只见室中的壁上、桌上、架上、摆满了各类兵刃，式样繁\n多，十之八九都是古剑，或长逾七尺，或短仅数寸，有的铁斑\n驳，有的寒光逼人，直看得人眼光撩乱。不远处的墙壁上挂着\n有一副古画(hua)。",
+      "objects": [],
+      "short": "剑室",
+      "source": "d/jueqing/jianshi.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/jingji/east",
+        "north": "d/jueqing/jingji/north",
+        "south": "d/jueqing/jingji/south",
+        "west": "d/jueqing/jingji/west"
+      },
+      "file": "d/jueqing/jingji/center.c",
+      "id": "d/jueqing/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/jueqing/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/jueqing/jingji/north",
+        "southwest": "d/jueqing/jingji/south",
+        "west": "d/jueqing/jingji/center"
+      },
+      "file": "d/jueqing/jingji/east.c",
+      "id": "d/jueqing/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/jueqing/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/jueqing/zhulin4"
+      },
+      "file": "d/jueqing/jingji/enter.c",
+      "id": "d/jueqing/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/jueqing/zhulin4（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/jueqing/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/jueqing/jingji/center",
+        "southeast": "d/jueqing/jingji/east",
+        "southwest": "d/jueqing/jingji/west"
+      },
+      "file": "d/jueqing/jingji/north.c",
+      "id": "d/jueqing/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/jueqing/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jueqing/jingji/center",
+        "northeast": "d/jueqing/jingji/east",
+        "northwest": "d/jueqing/jingji/west"
+      },
+      "file": "d/jueqing/jingji/south.c",
+      "id": "d/jueqing/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/jueqing/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/jingji/center",
+        "northeast": "d/jueqing/jingji/north",
+        "southeast": "d/jueqing/jingji/south"
+      },
+      "file": "d/jueqing/jingji/west.c",
+      "id": "d/jueqing/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/jueqing/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/jueqing/shanlu8"
+      },
+      "file": "d/jueqing/jueqing.c",
+      "id": "d/jueqing/jueqing",
+      "line": 7,
+      "long": "这里便是绝情谷绝顶之处绝情峰，矗立此处俯瞰群峰，但\n见群峰间云雾缭绕，轻烟缕缕。峰下千沟万壑，树木丛生，刺\n骨的山风吹过，令人感到阵阵寒意。",
+      "objects": [],
+      "short": "绝情峰",
+      "source": "d/jueqing/jueqing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/jueqing/shanlu6"
+      },
+      "file": "d/jueqing/ligui.c",
+      "id": "d/jueqing/ligui",
+      "line": 7,
+      "long": "此处是绝情谷东面的厉鬼峰，谷中世代相传，峰上有厉鬼\n作崇，是以谁也不敢上来。一到这里狂风大作，吹得人不禁毛\n骨悚然，担了一个寒颤。",
+      "objects": [],
+      "short": "厉鬼峰",
+      "source": "d/jueqing/ligui.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/pianting",
+        "north": "d/jueqing/changlang2",
+        "south": "d/jueqing/dating",
+        "west": "d/jueqing/chufang"
+      },
+      "file": "d/jueqing/neitang.c",
+      "id": "d/jueqing/neitang",
+      "line": 5,
+      "long": "绝情谷内堂较大厅要宽敞一些，四周陈设甚多，但四周仍\n摆放着几盆花木，清香四溢。可见谷主是个爱花之人。",
+      "objects": [],
+      "short": "内堂",
+      "source": "d/jueqing/neitang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/jueqing/undertan",
+        "up": "d/jueqing/ontree2"
+      },
+      "file": "d/jueqing/ontree1.c",
+      "id": "d/jueqing/ontree1",
+      "line": 7,
+      "long": "这里是石窟内的一棵百仗高的大枣树上，但见此处被树叶\n所盖，密不透风。",
+      "notes": [
+        "short 原文含宏 ['NOR', 'RED', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "大枣树上",
+      "source": "d/jueqing/ontree1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/jueqing/ontree1",
+        "up": "d/jueqing/ontree3"
+      },
+      "file": "d/jueqing/ontree2.c",
+      "id": "d/jueqing/ontree2",
+      "line": 7,
+      "long": "这里是石窟内的一棵百仗高的大枣树上，但见此处被树叶\n所盖，密不透风。",
+      "notes": [
+        "short 原文含宏 ['NOR', 'RED', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "大枣树上",
+      "source": "d/jueqing/ontree2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/jueqing/ontree2"
+      },
+      "file": "d/jueqing/ontree3.c",
+      "id": "d/jueqing/ontree3",
+      "item_desc": [
+        {
+          "label": "树藤",
+          "text": "\u001b[1;32m\n看来可以借这根树藤爬(climb)出石窟。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 7,
+      "long": "这里是枣树顶，四下望去，突然感觉一阵眩晕，原来这里\n离地面已有百来仗高了。抬头一看，猛然间你眼光一闪，发现\n上面竟有一根树藤(teng)垂下。",
+      "notes": [
+        "short 原文含宏 ['NOR', 'RED', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "大枣树上",
+      "source": "d/jueqing/ontree3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/jueqing/neitang"
+      },
+      "file": "d/jueqing/pianting.c",
+      "id": "d/jueqing/pianting",
+      "line": 5,
+      "long": "绝情谷内堂东侧便是偏厅，这里是谷主招呼朋友谈天喝茶\n的地方。此处甚是清静，偶有一两声鸟叫伴随着淡淡香气，令\n人有一种说不出的舒畅。",
+      "objects": [],
+      "short": "偏厅",
+      "source": "d/jueqing/pianting.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/jueqing/shanyao"
+      },
+      "file": "d/jueqing/qinghuaao.c",
+      "id": "d/jueqing/qinghuaao",
+      "line": 7,
+      "long": "前方是一片径长两丈的园形草地(caodi)，一阵醉人心魄的\n花香扑鼻而来，外边密密层层的围满了情花。不论从那个方位\n出来，都有八九丈地面生满情花。任你武功再强，也决不能一\n跃而出，纵然跃至半路也是难能。\n        ====此处等待补充。。。。。====",
+      "objects": [
+        {
+          "path": "d/jueqing/npc/dizi1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi1\""
+        },
+        {
+          "path": "d/jueqing/npc/dizi2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi2\""
+        }
+      ],
+      "short": "情花坳",
+      "source": "d/jueqing/qinghuaao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/jueqing/shulin1"
+      },
+      "file": "d/jueqing/shanjiao.c",
+      "id": "d/jueqing/shanjiao",
+      "line": 5,
+      "long": "这里是绝情谷山脚下，但见四周溪流飞瀑，树木高耸，两\n边山峰壁立，景色极尽清幽。 ",
+      "objects": [],
+      "short": "绝情谷山脚",
+      "source": "d/jueqing/shanjiao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/shanyao",
+        "northup": "d/jueqing/shanlu2",
+        "west": "d/jueqing/shuitang"
+      },
+      "file": "d/jueqing/shanlu1.c",
+      "id": "d/jueqing/shanlu1",
+      "line": 5,
+      "long": "到得此处，一路上已是风物佳胜。只见路旁仙鹤三二、白\n鹿成群，松鼠小兔，尽是见人不惊。偶尔闻到阵阵的花香，又\n见道旁白兔、小鹿来去奔跃，甚是可爱，令人心旷神怡。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/jueqing/shanlu1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/jueqing/zhulin1",
+        "southdown": "d/jueqing/shanlu1"
+      },
+      "file": "d/jueqing/shanlu2.c",
+      "id": "d/jueqing/shanlu2",
+      "line": 5,
+      "long": "到得此处，一路上已是风物佳胜。只见路旁仙鹤三二、白\n鹿成群，松鼠小兔，尽是见人不惊。偶尔闻到阵阵的花香，又\n见道旁白兔、小鹿来去奔跃，甚是可爱，令人心旷神怡。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/jueqing/shanlu2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/jueqing/houshan",
+        "southeast": "d/jueqing/zhulin2"
+      },
+      "file": "d/jueqing/shanlu3.c",
+      "id": "d/jueqing/shanlu3",
+      "line": 5,
+      "long": "到得此处，一路上已是风物佳胜。只见路旁仙鹤三二、白\n鹿成群，松鼠小兔，尽是见人不惊。偶尔闻到阵阵的花香，又\n见道旁白兔、小鹿来去奔跃，甚是可爱，令人心旷神怡。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/jueqing/shanlu3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/jueqing/shanlu5",
+        "southeast": "d/jueqing/zhulin3"
+      },
+      "file": "d/jueqing/shanlu4.c",
+      "id": "d/jueqing/shanlu4",
+      "line": 5,
+      "long": "到得此处，一路上已是风物佳胜。只见路旁仙鹤三二、白\n鹿成群，松鼠小兔，尽是见人不惊。偶尔闻到阵阵的花香，又\n见道旁白兔、小鹿来去奔跃，甚是可爱，令人心旷神怡。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/jueqing/shanlu4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/jueqing/duanchang",
+        "southeast": "d/jueqing/shanlu4"
+      },
+      "file": "d/jueqing/shanlu5.c",
+      "id": "d/jueqing/shanlu5",
+      "line": 5,
+      "long": "到得此处，一路上已是风物佳胜。只见路旁仙鹤三二、白\n鹿成群，松鼠小兔，尽是见人不惊。偶尔闻到阵阵的花香，又\n见道旁白兔、小鹿来去奔跃，甚是可爱，令人心旷神怡。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/jueqing/shanlu5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/jueqing/ligui",
+        "west": "d/jueqing/shulin3"
+      },
+      "file": "d/jueqing/shanlu6.c",
+      "id": "d/jueqing/shanlu6",
+      "line": 5,
+      "long": "到得此处，一路上已是风物佳胜。只见路旁仙鹤三二、白\n鹿成群，松鼠小兔，尽是见人不惊。偶尔闻到阵阵的花香，又\n见道旁白兔、小鹿来去奔跃，甚是可爱，令人心旷神怡。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/jueqing/shanlu6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/jueqing/shanlu8",
+        "southdown": "d/jueqing/duanchang"
+      },
+      "file": "d/jueqing/shanlu7.c",
+      "id": "d/jueqing/shanlu7",
+      "line": 5,
+      "long": "到得此处，一路上已是风物佳胜。只见路旁仙鹤三二、白\n鹿成群，松鼠小兔，尽是见人不惊。偶尔闻到阵阵的花香，又\n见道旁白兔、小鹿来去奔跃，甚是可爱，令人心旷神怡。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/jueqing/shanlu7.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/jueqing/jueqing",
+        "southeast": "d/jueqing/shanlu7"
+      },
+      "file": "d/jueqing/shanlu8.c",
+      "id": "d/jueqing/shanlu8",
+      "line": 5,
+      "long": "到得此处，一路上已是风物佳胜。只见路旁仙鹤三二、白\n鹿成群，松鼠小兔，尽是见人不惊。偶尔闻到阵阵的花香，又\n见道旁白兔、小鹿来去奔跃，甚是可爱，令人心旷神怡。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/jueqing/shanlu8.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/jueqing/qinghuaao",
+        "west": "d/jueqing/shanlu1"
+      },
+      "file": "d/jueqing/shanyao.c",
+      "id": "d/jueqing/shanyao",
+      "line": 5,
+      "long": "此处阳光照耀，地气和暖，情花开放得早，这时已结了果\n实。但见果子或青或红，有的青红相杂，还生著茸茸细毛。翘\n首远望，但见绝情峰上云雾缭绕，壮观之极。",
+      "objects": [
+        {
+          "path": "d/jueqing/npc/dizi2",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi2\""
+        }
+      ],
+      "short": "山腰",
+      "source": "d/jueqing/shanyao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/jueqing/dating",
+        "south": "d/jueqing/shiban"
+      },
+      "file": "d/jueqing/shanzhuang.c",
+      "id": "d/jueqing/shanzhuang",
+      "line": 7,
+      "long": "此处便是绝情山庄，但见山庄掩映于葱翠的林木之下，四\n处繁花遍布，景致宜人。时有醉人的花香飘过，间杂着清脆的\n百鸟之声，令人不由心旷神怡。",
+      "objects": [
+        {
+          "path": "d/jueqing/npc/dizi1",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/dizi1\""
+        },
+        {
+          "path": "d/jueqing/npc/dizi2",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/dizi2\""
+        },
+        {
+          "path": "kungfu/class/jueqing/fan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"jueqing\") + \"/fan\""
+        }
+      ],
+      "short": "绝情山庄",
+      "source": "d/jueqing/shanzhuang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jueqing/shanzhuang",
+        "south": "d/jueqing/zhulin1"
+      },
+      "file": "d/jueqing/shiban.c",
+      "id": "d/jueqing/shiban",
+      "line": 5,
+      "long": "四周树木丛生，花香宜人，偶闻飞鸟齐鸣，石板蜿蜒曲折，\n遥见不远处山阴遮盖下有座极大石屋。",
+      "objects": [],
+      "short": "青石板路",
+      "source": "d/jueqing/shiban.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/changlang1",
+        "north": "d/jueqing/huohuanshi"
+      },
+      "file": "d/jueqing/shufang.c",
+      "id": "d/jueqing/shufang",
+      "line": 5,
+      "long": "这是绝情谷的书房，但见四周整齐地摆放着各种书籍。书\n房中央有一个雕有花纹的书桌和一张精致的木椅。",
+      "objects": [],
+      "short": "书房",
+      "source": "d/jueqing/shufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/shanlu1",
+        "southdown": "d/jueqing/shulin1"
+      },
+      "file": "d/jueqing/shuitang.c",
+      "id": "d/jueqing/shuitang",
+      "line": 5,
+      "long": "行至此处，突然一阵清香涌至，眼前无边无际的全是水仙\n花。原来地下是浅浅的一片水塘，深不逾尺，种满了水仙。由\n于这绝情谷下生有温泉，以致地气奇暖这花虽是南方之物，也\n会在这里的出现。",
+      "objects": [],
+      "short": "水塘",
+      "source": "d/jueqing/shuitang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/jueqing/shuitang",
+        "southdown": "d/jueqing/shanjiao"
+      },
+      "file": "d/jueqing/shulin1.c",
+      "id": "d/jueqing/shulin1",
+      "line": 5,
+      "long": "这里山青水碧，景色极尽清幽，只是四下寂无声息，隐隐\n透著凶险，偶尔却可隐约听见溪流飞瀑之声回荡于山谷。 ",
+      "objects": [],
+      "short": "树林",
+      "source": "d/jueqing/shulin1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/shulin3",
+        "west": "d/jueqing/duanchang"
+      },
+      "file": "d/jueqing/shulin2.c",
+      "id": "d/jueqing/shulin2",
+      "line": 5,
+      "long": "这里山青水碧，景色极尽清幽，只是四下寂无声息，隐隐\n透著凶险，偶尔却可隐约听见溪流飞瀑之声回荡于山谷。 ",
+      "objects": [],
+      "short": "树林",
+      "source": "d/jueqing/shulin2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/shanlu6",
+        "west": "d/jueqing/shulin2"
+      },
+      "file": "d/jueqing/shulin3.c",
+      "id": "d/jueqing/shulin3",
+      "line": 5,
+      "long": "这里山青水碧，景色极尽清幽，只是四下寂无声息，隐隐\n透著凶险，偶尔却可隐约听见溪流飞瀑之声回荡于山谷。 ",
+      "objects": [],
+      "short": "树林",
+      "source": "d/jueqing/shulin3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/jueqing/hole2"
+      },
+      "file": "d/jueqing/undertan.c",
+      "id": "d/jueqing/undertan",
+      "item_desc": [
+        {
+          "label": "大孔",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_kong :)"
+        },
+        {
+          "label": "枣树",
+          "text": "\u001b[1;36m\n但见枣树参天耸立，竟有百丈之高。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 8,
+      "long": "此处是个天然生成的石窟，深不见尽头，顶上有个圆径丈\n许的大孔(kong)，日光从孔中透射进来，只是那大孔离地一百\n馀丈，石窟深处地底，纵在窟中大声呼叫，上面有人经过也未\n必听见。石窟中日光所及处生了不少大枣树(tree)。",
+      "objects": [
+        {
+          "path": "kungfu/class/jueqing/chi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"jueqing\") + \"/chi\""
+        }
+      ],
+      "short": "潭底石窟",
+      "source": "d/jueqing/undertan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/jueqing/underya.c",
+      "id": "d/jueqing/underya",
+      "item_desc": [
+        {
+          "label": "寒潭",
+          "text": "\u001b[1;36m寒潭看去平静如镜，阵阵寒气从中透出。\n\u001b[2;37;0m"
+        },
+        {
+          "label": "大石",
+          "text": "\u001b[2;37;0m\u001b[37m石头有半人多高，看似非常沉重。\n\u001b[2;37;0m"
+        },
+        {
+          "label": "长藤",
+          "text": "\u001b[2;37;0m\u001b[33m这根树藤看上去很结实，可作攀爬之用。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 9,
+      "long": "这里便是绝情谷底，情景一瞥之间，四下削壁环列， 宛似\n身处一口大井之底， 常言道：“坐井观天”，但坐在此处，望\n上去尽是白云浓雾。不远处是一寒潭(tan)，潭中弥漫着阵阵寒\n气。 寒潭西侧有几块大石(stone)。 四下一望，峭壁上垂一根\n长藤(teng)， 看来可以借这跟树藤攀上悬崖。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "绝情谷底",
+      "source": "d/jueqing/underya.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/jueqing/house"
+      },
+      "file": "d/jueqing/underya2.c",
+      "id": "d/jueqing/underya2",
+      "item_desc": [
+        {
+          "label": "茅屋",
+          "text": "\u001b[2;37;0m\u001b[33m但见茅屋破旧不堪，似乎很久没人来过了。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 7,
+      "long": "这里只觉阳光耀眼，花香扑鼻，竟是别有天地，游目四顾，\n只见繁花青草，便如同一个极大的花园，然花影不动，幽谷无\n人。十余丈外有一间茅屋(house)， 侧耳倾听，四下里静悄悄\n的，绝无人声鸟语，惟有蜜蜂的嗡嗡微响。身后寒潭透着阵阵\n寒气。",
+      "objects": [],
+      "short": "寒潭尽头",
+      "source": "d/jueqing/underya2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/changlang3"
+      },
+      "file": "d/jueqing/xiangfang1.c",
+      "id": "d/jueqing/xiangfang1",
+      "item_desc": [
+        {
+          "label": "花盆",
+          "text": "\u001b[1;36m这个花盆看上去很奇怪，似乎连接着什么机关。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 9,
+      "long": "这是绝情谷主的厢房，平时除了谷主本人外未经允许任何\n人都不能入内。但见厢房布置简陋，但四周陈设整齐，靠床的\n衣柜上摆着一个外形奇怪的花盆(pen)。",
+      "notes": [
+        "存在多个 heredoc long，取第一个",
+        "long 定义了 3 次"
+      ],
+      "objects": [],
+      "short": "厢房",
+      "source": "d/jueqing/xiangfang1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/jueqing/changlang3"
+      },
+      "file": "d/jueqing/xiangfang2.c",
+      "id": "d/jueqing/xiangfang2",
+      "line": 5,
+      "long": "这是绝情谷主之女公孙绿萼的闺房，靠窗一边是个精致的\n梳妆柜，上面放着一面古铜镜和一些胭脂水粉。",
+      "objects": [
+        {
+          "path": "d/jueqing/npc/lve",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lve\""
+        }
+      ],
+      "short": "厢房",
+      "source": "d/jueqing/xiangfang2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/huayuan",
+        "west": "d/jueqing/dating"
+      },
+      "file": "d/jueqing/xiaojing.c",
+      "id": "d/jueqing/xiaojing",
+      "line": 5,
+      "long": "这是绝情谷大厅通往后花园的一条必经之路。道路两旁花\n草丛生，花香宜人。",
+      "objects": [],
+      "short": "小径",
+      "source": "d/jueqing/xiaojing.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/houtang"
+      },
+      "file": "d/jueqing/zhifang.c",
+      "id": "d/jueqing/zhifang",
+      "item_desc": [
+        {
+          "label": "药柜",
+          "text": "\u001b[1;36m这是储藏药物的柜子，想必里面定是藏着许多珍贵的药材。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 7,
+      "long": "这里是绝情谷储藏各类药材的地方，只见墙角放着一个药\n柜(chest)，阵阵药味从中散发出来。\n\n         =====未完待续=====",
+      "objects": [],
+      "short": "芝房",
+      "source": "d/jueqing/zhifang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jueqing/shiban",
+        "southwest": "d/jueqing/shanlu2"
+      },
+      "file": "d/jueqing/zhulin1.c",
+      "id": "d/jueqing/zhulin1",
+      "line": 6,
+      "long": "北方竹子极少，这般大的一片竹林更是罕见。信步穿过竹\n林，闻到一阵阵淡淡花香，登觉烦俗尽消。",
+      "notes": [
+        "short 原文含宏 ['NOR', 'GRN', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/jueqing/zhulin1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/zhulin3",
+        "northwest": "d/jueqing/shanlu3"
+      },
+      "file": "d/jueqing/zhulin2.c",
+      "id": "d/jueqing/zhulin2",
+      "line": 6,
+      "long": "北方竹子极少，这般大的一片竹林更是罕见。信步穿过竹\n林，闻到一阵阵淡淡花香，登觉烦俗尽消。",
+      "notes": [
+        "short 原文含宏 ['NOR', 'GRN', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/jueqing/zhulin2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/danfang",
+        "northwest": "d/jueqing/shanlu4",
+        "west": "d/jueqing/zhulin2"
+      },
+      "file": "d/jueqing/zhulin3.c",
+      "id": "d/jueqing/zhulin3",
+      "line": 6,
+      "long": "北方竹子极少，这般大的一片竹林更是罕见。信步穿过竹\n林，闻到一阵阵淡淡花香，登觉烦俗尽消。",
+      "notes": [
+        "short 原文含宏 ['NOR', 'GRN', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/jueqing/zhulin3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/jingji/enter",
+        "west": "d/jueqing/zizhuxuan"
+      },
+      "file": "d/jueqing/zhulin4.c",
+      "id": "d/jueqing/zhulin4",
+      "line": 6,
+      "long": "北方竹子极少，这般大的一片竹林更是罕见。信步穿过竹\n林，闻到一阵阵淡淡花香，登觉烦俗尽消。",
+      "notes": [
+        "short 原文含宏 ['NOR', 'GRN', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/jueqing/zhulin4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jueqing/zhulin4",
+        "south": "d/jueqing/huayuan"
+      },
+      "file": "d/jueqing/zizhuxuan.c",
+      "id": "d/jueqing/zizhuxuan",
+      "item_desc": [
+        {
+          "label": "亭阁",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_ge :)"
+        }
+      ],
+      "line": 9,
+      "long": "到得此处，阵阵泥土的清香扑面而来，放眼四周只见不远\n处有一露天亭阁(ting ge)掩映于翠竹之下。",
+      "objects": [
+        {
+          "path": "kungfu/class/jueqing/zhi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"jueqing\") + \"/zhi\""
+        }
+      ],
+      "short": "紫竹轩",
+      "source": "d/jueqing/zizhuxuan.c:9",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/jueqing/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 119,
+    "exits_dynamic": 0,
+    "exits_resolved": 119,
+    "exits_static": 119,
+    "exits_unresolved": 0,
+    "object_ref_entries": 14,
+    "rooms": 63,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 10,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 3
+  },
+  "strict_exits": false
+}

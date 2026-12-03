@@ -1,0 +1,214 @@
+{
+  "area": "d/dujie",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/dujie/dujie1"
+      },
+      "file": "d/dujie/dujie.c",
+      "id": "d/dujie/dujie",
+      "line": 9,
+      "long": "前面就是通往渡劫谷的密路了。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "渡劫入口",
+      "source": "d/dujie/dujie.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie2",
+        "south": "d/dujie/dujie"
+      },
+      "file": "d/dujie/dujie1.c",
+      "id": "d/dujie/dujie1",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dujie/dujie9"
+      },
+      "file": "d/dujie/dujie10.c",
+      "id": "d/dujie/dujie10",
+      "item_desc": [
+        {
+          "label": "虚空境",
+          "text": "\u001b[1;33m\t\t\t\t \n            ※※※※※※※※※※※※※※※※※※※※※※\n            ※※※※※※※※※※※※※※※※※※※※※※\n            ※※※※※     虚空境    ※※※※※※\n            ※※※※   里面黑乎乎的   ※※※※\n            ※※※※※※ 世界扭曲着   ※※※※※  \n            ※※※※※※※※※※※※※※※※※※※※※※\n            ※※※※※※※※※※※※※※※※※※※※※※\u001b[2;37;0m\n"
+        }
+      ],
+      "line": 8,
+      "long": "这处神秘无比，四周都是云雾如仙境一般，前面似乎有个镜子?里面好像闪烁着奇光！",
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "渡劫谷",
+      "source": "d/dujie/dujie10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie3",
+        "south": "d/dujie/dujie1"
+      },
+      "file": "d/dujie/dujie2.c",
+      "id": "d/dujie/dujie2",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie4",
+        "south": "d/dujie/dujie2"
+      },
+      "file": "d/dujie/dujie3.c",
+      "id": "d/dujie/dujie3",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie5",
+        "south": "d/dujie/dujie3"
+      },
+      "file": "d/dujie/dujie4.c",
+      "id": "d/dujie/dujie4",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie4.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie6",
+        "south": "d/dujie/dujie4"
+      },
+      "file": "d/dujie/dujie5.c",
+      "id": "d/dujie/dujie5",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie5.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie7",
+        "south": "d/dujie/dujie5"
+      },
+      "file": "d/dujie/dujie6.c",
+      "id": "d/dujie/dujie6",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie6.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie8",
+        "south": "d/dujie/dujie6"
+      },
+      "file": "d/dujie/dujie7.c",
+      "id": "d/dujie/dujie7",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie7.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie9",
+        "south": "d/dujie/dujie7"
+      },
+      "file": "d/dujie/dujie8.c",
+      "id": "d/dujie/dujie8",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie8.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dujie/dujie10",
+        "south": "d/dujie/dujie8"
+      },
+      "file": "d/dujie/dujie9.c",
+      "id": "d/dujie/dujie9",
+      "line": 9,
+      "long": "这是山径了，四周都是大树与小花。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "山径",
+      "source": "d/dujie/dujie9.c:9",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/dujie/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 20,
+    "exits_dynamic": 0,
+    "exits_resolved": 20,
+    "exits_static": 20,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 11,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

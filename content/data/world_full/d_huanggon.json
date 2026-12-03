@@ -1,0 +1,283 @@
+{
+  "area": "d/huanggon",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/huanggon/zoulang1"
+      },
+      "file": "d/huanggon/fang1.c",
+      "id": "d/huanggon/fang1",
+      "line": 6,
+      "long": "这里是一间小屋，一个太监正在休息。",
+      "objects": [
+        {
+          "path": "d/huanggon/npc/taijian",
+          "quantity": 1,
+          "raw": "\"/d/huanggon/npc/taijian\""
+        }
+      ],
+      "short": "房舍",
+      "source": "d/huanggon/fang1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huanggon/zoulang1"
+      },
+      "file": "d/huanggon/fang2.c",
+      "id": "d/huanggon/fang2",
+      "line": 6,
+      "long": "这里是一间小屋，一个太监正在这里休息。",
+      "objects": [
+        {
+          "path": "d/huanggon/npc/taijian",
+          "quantity": 1,
+          "raw": "\"/d/huanggon/npc/taijian\""
+        }
+      ],
+      "short": "房舍",
+      "source": "d/huanggon/fang2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huanggon/qihedian",
+        "west": "d/huanggon/houhuayuan2"
+      },
+      "file": "d/huanggon/houhuayuan.c",
+      "id": "d/huanggon/houhuayuan",
+      "line": 7,
+      "long": "这里是皇上赏花的后花苑.平日里皇上时常会来这儿,和贵妃娘娘\n一起赏花品茗.所以,这儿是平常太监,侍卫不能来的.这里的宫女多是\n心灵手巧,精通花道的.放眼四顾,满目皆是似锦繁花,你仔细分辨,竟\n然品目齐全,大凡你想得的,甚至你想都不敢想的,这里都有了.你不经\n有些妒疾起皇帝老儿来.",
+      "objects": [
+        {
+          "path": "d/huanggon/npc/gonnv",
+          "quantity": 2,
+          "raw": "\"/d/huanggon/npc/gonnv\""
+        }
+      ],
+      "short": "后花苑",
+      "source": "d/huanggon/houhuayuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huanggon/houhuayuan",
+        "west": "d/huanggon/majuan"
+      },
+      "file": "d/huanggon/houhuayuan2.c",
+      "id": "d/huanggon/houhuayuan2",
+      "line": 7,
+      "long": "这里是皇上赏花的后花苑.平日里皇上时常会来这儿,和贵妃娘娘\n一起赏花品茗.所以,这儿是平常太监,侍卫不能来的.这里的宫女多是\n心灵手巧,精通花道的.放眼四顾,满目皆是似锦繁花,你仔细分辨,竟\n然品目齐全,大凡你想得的,甚至你想都不敢想的,这里都有了.你不经\n有些妒疾起皇帝老儿来.",
+      "objects": [
+        {
+          "path": "d/huanggon/npc/gonnv",
+          "quantity": 2,
+          "raw": "\"/d/huanggon/npc/gonnv\""
+        }
+      ],
+      "short": "后花苑",
+      "source": "d/huanggon/houhuayuan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huanggon/zoulang1"
+      },
+      "file": "d/huanggon/houyuan.c",
+      "id": "d/huanggon/houyuan",
+      "line": 5,
+      "long": "这里是清和殿后院。院里种着些青菜。墙角有一口水井(well)。\n站在水井边往下看，只觉深不见底，井壁上满是滑溜溜的青苔。一个\n轱辘吊着一根长绳，绳端系着一个木桶。东边是一条走廊，通往清和\n殿。",
+      "objects": [],
+      "short": "清和殿后院",
+      "source": "d/huanggon/houyuan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/huanggon/inwell.c",
+      "id": "d/huanggon/inwell",
+      "item_desc": [
+        {
+          "label": "【井壁】",
+          "text": "上边满是溜溜的青苔，看起来比较难爬(climb)。\n\u001b009攀爬:climb wall\n"
+        },
+        {
+          "label": "【绳子】",
+          "text": "一个轱辘下吊着的一根长绳，下边吊着一个木桶。\n\u001b009攀爬:climb string\n"
+        },
+        {
+          "label": "【木桶】",
+          "text": "在井底空中悬着的一个木桶。\n\u001b009抓:reach mutong\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一口极深的水井。浮在水面往上看，只觉得圆圆的天空是那么可\n爱。井壁(wall)上满是滑溜溜的青苔。一个轱辘吊着一根长绳(string)，\n绳端系着一个木桶(mutong)。木桶悬在空中，离你很近，只差一点就可\n以够得着。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "井底",
+      "source": "d/huanggon/inwell.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huanggon/houhuayuan2"
+      },
+      "file": "d/huanggon/majuan.c",
+      "id": "d/huanggon/majuan",
+      "line": 7,
+      "long": "皇家马圈，自然是好马云集。一排排齐整的马厩，一匹匹英挺\n高头俊马，让你不由想起大草原上万马奔腾的壮伟景象。",
+      "objects": [],
+      "short": "马圈",
+      "source": "d/huanggon/majuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/city2/zhengmen",
+        "west": "d/huanggon/zoulang1"
+      },
+      "file": "d/huanggon/qihedian.c",
+      "id": "d/huanggon/qihedian",
+      "line": 5,
+      "long": "这里是清和殿。西边是一条长长的走廊，通往后院。走廊上有几间卧房，\n那里是宫中太监的住所。",
+      "objects": [
+        {
+          "path": "d/huanggon/npc/shiwei",
+          "quantity": 1,
+          "raw": "\"/d/huanggon/npc/shiwei\""
+        },
+        {
+          "path": "d/huanggon/npc/taijian",
+          "quantity": 1,
+          "raw": "\"/d/huanggon/npc/taijian\""
+        }
+      ],
+      "short": "清和殿",
+      "source": "d/huanggon/qihedian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/huanggon/shanfang.c",
+      "id": "d/huanggon/shanfang",
+      "line": 9,
+      "long": "皇宫里的膳食与平常民间的自然不同,这里就是负责皇上用膳的御\n膳房.你不禁想把这里的美味都尝一遍,可别忘了这可是皇宫啊.",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/huanggon/obj/yuchi",
+          "quantity": 2,
+          "raw": "\"/d/huanggon/obj/yuchi\""
+        },
+        {
+          "path": "d/huanggon/obj/nverhong",
+          "quantity": 1,
+          "raw": "\"/d/huanggon/obj/nverhong\""
+        }
+      ],
+      "short": "御膳房",
+      "source": "d/huanggon/shanfang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huanggon/tinglang1"
+      },
+      "file": "d/huanggon/shufang.c",
+      "id": "d/huanggon/shufang",
+      "item_desc": [
+        {
+          "label": "desk",
+          "text": "一张制作精良的檀香木书桌.\n"
+        }
+      ],
+      "line": 11,
+      "long": "皇上用功读书的御书房.四下齐整地排着几排书架,看来都是些名典\n巨著,你暗自道,原来皇上也读这么多书啊.书房正中有张精雕的檀香木\n桌(desk),桌上摆着几本封面精美的帛书.",
+      "objects": [],
+      "short": "御书房",
+      "source": "d/huanggon/shufang.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huanggon/shufang",
+        "south": "d/huanggon/tinglang2"
+      },
+      "file": "d/huanggon/tinglang1.c",
+      "id": "d/huanggon/tinglang1",
+      "line": 7,
+      "long": "飞檐雕栏的厅廊.两边是喜人的花草,站在这儿,隐约听得到后宫里\n嫔妃宫女们嬉笑的声音,宫里的人来来往往的,显得井井有条,看来宫里\n的规矩挺严的.有几个官员神情紧张地站在这儿,等着皇上召见.",
+      "objects": [],
+      "short": "厅廊",
+      "source": "d/huanggon/tinglang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huanggon/tinglang1",
+        "south": "d/huanggon/taihedai",
+        "west": "d/huanggon/tinglang3"
+      },
+      "file": "d/huanggon/tinglang2.c",
+      "id": "d/huanggon/tinglang2",
+      "line": 7,
+      "long": "飞檐雕栏的厅廊.两边是喜人的花草,站在这儿,隐约听得到后宫里\n嫔妃宫女们嬉笑的声音,宫里的人来来往往的,显得井井有条,看来宫里\n的规矩挺严的.",
+      "objects": [],
+      "short": "厅廊",
+      "source": "d/huanggon/tinglang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "include/net/kunning",
+        "north": "d/huanggon/qihedian"
+      },
+      "file": "d/huanggon/tinglang3.c",
+      "id": "d/huanggon/tinglang3",
+      "line": 7,
+      "long": "飞檐雕栏的厅廊.两边是喜人的花草,站在这儿,隐约听得到后宫里\n嫔妃宫女们嬉笑的声音,宫里的人来来往往的,显得井井有条,看来宫里\n的规矩挺严的.",
+      "objects": [],
+      "short": "厅廊",
+      "source": "d/huanggon/tinglang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huanggon/qihedian",
+        "north": "d/huanggon/fang2",
+        "south": "d/huanggon/fang1",
+        "west": "d/huanggon/houyuan"
+      },
+      "file": "d/huanggon/zoulang1.c",
+      "id": "d/huanggon/zoulang1",
+      "line": 8,
+      "long": "这是一条走廊。房顶一侧支在西面的高墙上，另一侧则与东\n侧的清和殿屋顶相连。彩梁画栋，连顶棚也用彩漆绘满了各种飞\n天的图形，每幅精美的雕画似乎都在诉说一个娓娓动人的故事。\n往西通往后院，南北都有房间。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/huanggon/zoulang1.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/huanggon/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 22,
+    "exits_dynamic": 0,
+    "exits_resolved": 22,
+    "exits_static": 22,
+    "exits_unresolved": 0,
+    "object_ref_entries": 8,
+    "rooms": 14,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 6,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 2
+  },
+  "strict_exits": false
+}

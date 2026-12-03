@@ -1,0 +1,53 @@
+{
+  "area": "d/lunjians",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "west": "d/fuben/qianchipu/qianchipu"
+      },
+      "file": "d/lunjians/enter.c",
+      "id": "d/lunjians/enter",
+      "line": 27,
+      "long": "这里是武林大会比武现场，谁是武林第一人呢。",
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "出口 west 经静态展开解析为 d/fuben/qianchipu/qianchipu（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "武林大会",
+      "source": "d/lunjians/enter.c:27",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/lunjians/enter"
+      },
+      "file": "d/lunjians/jingji.c",
+      "id": "d/lunjians/jingji",
+      "line": 6,
+      "long": "这里是华山论剑的比武竞技场。",
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/lunjians/jingji.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/lunjians/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 2,
+    "exits_dynamic": 0,
+    "exits_resolved": 2,
+    "exits_static": 2,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 2,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

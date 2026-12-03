@@ -1,0 +1,12 @@
+{
+  "name": "move",
+  "description": "移动：方向格发裸方向（north/east/west/south，非 go north），每步断言 002 标题→004 长描述→003 出口 的通道顺序与目标房间名。",
+  "account": {"id_prefix": "proto_move", "password": "pass123", "email": "proto_move@example.com"},
+  "create": {"gender": "男性", "avatar": "", "nickname": "糖果"},
+  "steps": [
+    {"name": "north", "send": "north", "timeout": 2.0},
+    {"name": "east", "send": "east", "timeout": 2.0},
+    {"name": "west", "send": "west", "timeout": 2.0},
+    {"name": "south", "send": "south", "timeout": 2.0}
+  ]
+}

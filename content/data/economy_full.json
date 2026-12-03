@@ -1,0 +1,4894 @@
+{
+  "auction": {
+    "entity": "cmds/usr/auction.c -> adm/daemons/auctiond.c",
+    "operations": [
+      {
+        "command": "auction <物品> for <价格>",
+        "effects": [
+          "auction_info[id] = {goods,time,value,lot,state=1}"
+        ],
+        "evidence": [
+          "auction.add",
+          "auction.addfn",
+          "auction.add.fee",
+          "auction.add.state",
+          "auction.percent"
+        ],
+        "handler": "adm/daemons/auctiond.c add_auction()",
+        "id": "add",
+        "limits": {
+          "fee_percent": 4,
+          "one_lot_per_player": true
+        },
+        "requirements": [
+          "物品在身上",
+          "物品有 value/base_value",
+          "非 no_sell/no_drop",
+          "非角色/非钱/非食物",
+          "付得起佣金"
+        ],
+        "source": "adm/daemons/auctiond.c:145",
+        "summary": "把身上一件物品挂牌；同一玩家同时只能挂一件。"
+      },
+      {
+        "command": "auction <价格> to <玩家>",
+        "effects": [
+          "auction_info[name].now = me",
+          "value = money",
+          "state = 1"
+        ],
+        "evidence": [
+          "auction.join",
+          "auction.joinfn",
+          "auction.join.higher",
+          "auction.tomoney.gold"
+        ],
+        "handler": "adm/daemons/auctiond.c join_auction()",
+        "id": "join",
+        "limits": {
+          "must_exceed_current_price": true
+        },
+        "requirements": [
+          "目标玩家在线且仍有该物",
+          "出价 > 当前价",
+          "不能连续自己出价"
+        ],
+        "source": "adm/daemons/auctiond.c:286",
+        "summary": "竞价必须严格高于当前价；更新 now/value/time/lot/state=1。"
+      },
+      {
+        "command": "auction cancel",
+        "effects": [
+          "map_delete(auction_info, id)"
+        ],
+        "evidence": [
+          "auction.cancel",
+          "auction.cancelfn"
+        ],
+        "handler": "adm/daemons/auctiond.c cancel_auction()",
+        "id": "cancel",
+        "limits": {},
+        "requirements": [
+          "有挂单"
+        ],
+        "source": "adm/daemons/auctiond.c:202",
+        "summary": "撤销自己的挂单；物品在成交前一直在卖家身上，因此撤销不涉及搬运。"
+      },
+      {
+        "command": "auction check",
+        "effects": [],
+        "evidence": [
+          "auction.check",
+          "auction.checkfn"
+        ],
+        "handler": "adm/daemons/auctiond.c check_auction_info()",
+        "id": "check",
+        "limits": {},
+        "requirements": [],
+        "source": "adm/daemons/auctiond.c:230",
+        "summary": "列出所有挂单：玩家/物品/竞价者/价格。"
+      },
+      {
+        "command": "(心跳自动)",
+        "effects": [
+          "买家 player_pay(value)",
+          "卖家 player_pay(value*4/100)",
+          "卖家 pay_player(value)",
+          "goods.move(buyer)"
+        ],
+        "evidence": [
+          "auction.settle.pay",
+          "auction.settle.commission",
+          "auction.settle.payout",
+          "auction.settle.move",
+          "auction.state3",
+          "misc.auction.atomic"
+        ],
+        "handler": "adm/daemons/auctiond.c heart_beat()",
+        "id": "settle",
+        "limits": {
+          "fee_percent": 4,
+          "settle_after_bids": 3
+        },
+        "messages": [
+          {
+            "evidence": "auction.settle.pay",
+            "text": "但是<买家>付不起钱，只好作罢。"
+          },
+          {
+            "evidence": "auction.settle.commission",
+            "text": "但是<卖家>付不起佣金，只好作罢。"
+          }
+        ],
+        "requirements": [
+          "买家在线且付得起",
+          "卖家付得起佣金"
+        ],
+        "source": "adm/daemons/auctiond.c:91",
+        "summary": "第 3 次报价后结算：买家付成交价 → 卖家另付 4% 佣金 → 卖家收成交价 → 物品移动。"
+      },
+      {
+        "command": "(心跳自动)",
+        "effects": [
+          "state += 1",
+          "time = time()"
+        ],
+        "evidence": [
+          "auction.heartbeat",
+          "auction.tick"
+        ],
+        "handler": "adm/daemons/auctiond.c heart_beat()",
+        "id": "heartbeat",
+        "limits": {
+          "tick_seconds": 10
+        },
+        "requirements": [],
+        "source": "adm/daemons/auctiond.c:37",
+        "summary": "每 10 秒推进一次；state>=3 时成交或流拍，否则 state+1 并公告。"
+      }
+    ],
+    "rules": {
+      "fee_formula": "money * 4 / 100",
+      "fee_macro_source": "adm/daemons/auctiond.c:15",
+      "fee_percent": 4,
+      "price_parse_copper": {
+        "coin": 1,
+        "gold": 10000,
+        "silver": 100
+      },
+      "settle_after_bids": 3,
+      "tick_seconds": 10
+    }
+  },
+  "bank": {
+    "balance_unit": "copper",
+    "entity": "d/city/npc/qian.c（钱眼开，inherit F_BANKER；注册 check/duihuan/cun/qu）",
+    "messages": [
+      {
+        "evidence": "bank.no_interest",
+        "text": "在本店存钱无利息，取钱也不收手续费（NPC 台词）"
+      }
+    ],
+    "operations": [
+      {
+        "command": "check",
+        "effects": [],
+        "evidence": [
+          "bank.check",
+          "bank.check.empty",
+          "bank.check.info",
+          "bank.reg.check"
+        ],
+        "handler": "feature/banker.c do_check()",
+        "id": "check",
+        "limits": {},
+        "messages": [
+          {
+            "evidence": "bank.check.empty",
+            "text": "您在敝商号没有存钱。"
+          },
+          {
+            "evidence": "bank.check.info",
+            "text": "X悄悄告诉你：您在弊商号共存有<money>。（原文「弊」）"
+          }
+        ],
+        "requirements": [],
+        "source": "feature/banker.c:6",
+        "summary": "查询 balance（铜值），无存款时清零并提示。"
+      },
+      {
+        "command": "duihuan",
+        "effects": [
+          "from 面额 -amount",
+          "to 面额 +amount*bv1/bv2"
+        ],
+        "evidence": [
+          "bank.convert",
+          "bank.convert.format",
+          "bank.convert.small",
+          "bank.convert.limit",
+          "bank.convert.dynamic",
+          "bank.reg.convert"
+        ],
+        "handler": "feature/banker.c do_convert()",
+        "id": "convert",
+        "limits": {
+          "format": "duihuan <数量> <货币单位> to <新货币单位>",
+          "large_to_small_max_output": 10000,
+          "small_to_large_rounds_down": true
+        },
+        "messages": [
+          {
+            "evidence": "bank.convert.format",
+            "text": "命令格式：convert|duihuan <数量> <货币单位> to <新货币单位>"
+          },
+          {
+            "evidence": "bank.convert",
+            "text": "你想兑换成什么？"
+          },
+          {
+            "evidence": "bank.convert",
+            "text": "你身上没有带这种钱。"
+          },
+          {
+            "evidence": "bank.convert",
+            "text": "你有毛病啊？"
+          },
+          {
+            "evidence": "bank.convert",
+            "text": "你想白赚啊？"
+          },
+          {
+            "evidence": "bank.convert",
+            "text": "你带的<钱>不够。"
+          },
+          {
+            "evidence": "bank.convert",
+            "text": "这样东西不值钱。"
+          },
+          {
+            "evidence": "bank.convert",
+            "text": "这些<钱>不够换。"
+          },
+          {
+            "evidence": "bank.convert.limit",
+            "text": "哦呦...我这一下子还拿不出这么多散钱..."
+          }
+        ],
+        "requirements": [
+          "不忙",
+          "NPC 不在战斗"
+        ],
+        "source": "feature/banker.c:20",
+        "summary": "在四种实物面额之间按 base_value 整数换算。"
+      },
+      {
+        "command": "cun",
+        "effects": [
+          "balance += base_value*amount",
+          "所持货币 -amount"
+        ],
+        "evidence": [
+          "bank.deposit",
+          "bank.deposit.cap",
+          "bank.deposit.add",
+          "bank.reg.deposit"
+        ],
+        "handler": "feature/banker.c do_deposit()",
+        "id": "deposit",
+        "limits": {
+          "balance_cap": 10000000000,
+          "fee_percent": 0,
+          "interest_percent": 0
+        },
+        "messages": [
+          {
+            "evidence": "bank.deposit",
+            "text": "你身上没什么钱，你要存什么？"
+          },
+          {
+            "evidence": "bank.deposit",
+            "text": "你身上没有带这种钱。"
+          },
+          {
+            "evidence": "bank.deposit",
+            "text": "你想存多少<钱>？"
+          },
+          {
+            "evidence": "bank.deposit",
+            "text": "你带的<钱>不够。"
+          },
+          {
+            "evidence": "bank.deposit.cap",
+            "text": "你的存款已达上限。"
+          }
+        ],
+        "requirements": [
+          "不忙",
+          "NPC 不在战斗",
+          "身上有该面额"
+        ],
+        "source": "feature/banker.c:96",
+        "summary": "把实物钱按 base_value 折铜存进 balance。"
+      },
+      {
+        "command": "qu",
+        "effects": [
+          "balance -= amount*base_value",
+          "生成实物钱"
+        ],
+        "evidence": [
+          "bank.withdraw",
+          "bank.withdraw.limit",
+          "bank.withdraw.check",
+          "bank.withdraw.menu",
+          "bank.reg.withdraw"
+        ],
+        "handler": "feature/banker.c do_withdraw()",
+        "id": "withdraw",
+        "limits": {
+          "single_request_denomination_max": 10000
+        },
+        "messages": [
+          {
+            "evidence": "bank.withdraw",
+            "text": "你在本店没存款吧？"
+          },
+          {
+            "evidence": "bank.withdraw",
+            "text": "你在本店的存款不足一张千两银票，不能支取！"
+          },
+          {
+            "evidence": "bank.withdraw",
+            "text": "你在本店的存款不足一两黄金，不能取出黄金！"
+          },
+          {
+            "evidence": "bank.withdraw",
+            "text": "你在本店的存款不足一两白银，不能支取！"
+          },
+          {
+            "evidence": "bank.withdraw",
+            "text": "你在本店的存款不足一枚铜板，不能支取！"
+          },
+          {
+            "evidence": "bank.withdraw.limit",
+            "text": "这么大的数目。本店没这么多零散现金。"
+          },
+          {
+            "evidence": "bank.withdraw.check",
+            "text": "你存的钱不够取。"
+          },
+          {
+            "evidence": "bank.withdraw",
+            "text": "取钱失败。"
+          }
+        ],
+        "requirements": [
+          "不忙",
+          "NPC 不在战斗",
+          "有存款"
+        ],
+        "source": "feature/banker.c:170",
+        "summary": "把 balance 按面额取成实物钱；单次数量硬上限 10000。"
+      },
+      {
+        "command": "yinhang",
+        "effects": [
+          "potential bank amount ±num",
+          "potential ±num",
+          "现金 -1000 铜"
+        ],
+        "evidence": [
+          "bank.potential.menu",
+          "bank.potential.fee",
+          "bank.potential.add",
+          "bank.potential.sub"
+        ],
+        "handler": "cmds/usr/yinhang.c",
+        "id": "potential_bank",
+        "limits": {
+          "fee_copper_per_operation": 1000
+        },
+        "messages": [
+          {
+            "evidence": "bank.potential.add",
+            "text": "你存入了<num>潜能，花费10两白银。"
+          },
+          {
+            "evidence": "bank.potential.sub",
+            "text": "你取出了<num>潜能，花费10两白银。"
+          }
+        ],
+        "requirements": [
+          "不忙（由命令自身实现约束）"
+        ],
+        "source": "cmds/usr/yinhang.c:17",
+        "summary": "潜能银行：存取潜能，每次各收 1000 铜（10 两白银）。"
+      }
+    ],
+    "rules": {
+      "balance_cap": 10000000000,
+      "convert_large_to_small_max_output": 10000,
+      "convert_small_to_large_rounds_down": true,
+      "denominations_copper": {
+        "cash": 100000,
+        "coin": 1,
+        "gold": 10000,
+        "silver": 100
+      },
+      "fee_percent": 0,
+      "interest_percent": 0,
+      "withdraw_single_denomination_max": 10000
+    }
+  },
+  "citations": [
+    {
+      "claim": "挂牌调用",
+      "id": "auction.add",
+      "marker": "AUCTION_D->add_auction(me, ob, money);",
+      "source": "cmds/usr/auction.c:47"
+    },
+    {
+      "claim": "挂牌时先检查付得起佣金",
+      "id": "auction.add.fee",
+      "marker": "if (! me->can_afford(money * lot_percent))",
+      "source": "adm/daemons/auctiond.c:156"
+    },
+    {
+      "claim": "新挂单从第 1 次开始",
+      "id": "auction.add.state",
+      "marker": "\"state\" : 1,",
+      "source": "adm/daemons/auctiond.c:166"
+    },
+    {
+      "claim": "add_auction 实现：同一玩家只能挂一件",
+      "id": "auction.addfn",
+      "marker": "if (mapp(auction_info[id]))",
+      "source": "adm/daemons/auctiond.c:145"
+    },
+    {
+      "claim": "撤销分支",
+      "id": "auction.cancel",
+      "marker": "if (arg == \"cancel\")",
+      "source": "cmds/usr/auction.c:23"
+    },
+    {
+      "claim": "cancel_auction 实现",
+      "id": "auction.cancelfn",
+      "marker": "public void cancel_auction(object me)",
+      "source": "adm/daemons/auctiond.c:202"
+    },
+    {
+      "claim": "查询分支",
+      "id": "auction.check",
+      "marker": "if (arg == \"check\")",
+      "source": "cmds/usr/auction.c:29"
+    },
+    {
+      "claim": "check_auction_info 实现",
+      "id": "auction.checkfn",
+      "marker": "public string check_auction_info()",
+      "source": "adm/daemons/auctiond.c:230"
+    },
+    {
+      "claim": "心跳推进",
+      "id": "auction.heartbeat",
+      "marker": "void heart_beat()",
+      "source": "adm/daemons/auctiond.c:37"
+    },
+    {
+      "claim": "竞价调用",
+      "id": "auction.join",
+      "marker": "AUCTION_D->join_auction(me, name, money);",
+      "source": "cmds/usr/auction.c:59"
+    },
+    {
+      "claim": "竞价必须高于当前价",
+      "id": "auction.join.higher",
+      "marker": "if (money <= auction_info[name][\"value\"])",
+      "source": "adm/daemons/auctiond.c:311"
+    },
+    {
+      "claim": "join_auction 实现",
+      "id": "auction.joinfn",
+      "marker": "public void join_auction(object me, string name, int money)",
+      "source": "adm/daemons/auctiond.c:286"
+    },
+    {
+      "claim": "拍卖命令入口",
+      "id": "auction.main",
+      "marker": "int main(object me, string arg)",
+      "source": "cmds/usr/auction.c:14"
+    },
+    {
+      "claim": "佣金宏：money * 4 / 100",
+      "id": "auction.percent",
+      "marker": "#define lot_percent     4 / 100",
+      "source": "adm/daemons/auctiond.c:15"
+    },
+    {
+      "claim": "卖家另付 4% 佣金",
+      "id": "auction.settle.commission",
+      "marker": "switch (MONEY_D->player_pay(me, money * lot_percent))",
+      "source": "adm/daemons/auctiond.c:101"
+    },
+    {
+      "claim": "物品交给买家",
+      "id": "auction.settle.move",
+      "marker": "obj->move(ob);",
+      "source": "adm/daemons/auctiond.c:118"
+    },
+    {
+      "claim": "成交时先由买家付款",
+      "id": "auction.settle.pay",
+      "marker": "switch (MONEY_D->player_pay(ob, money))",
+      "source": "adm/daemons/auctiond.c:91"
+    },
+    {
+      "claim": "卖家收到成交价（佣金已另扣）",
+      "id": "auction.settle.payout",
+      "marker": "MONEY_D->pay_player(me, money);",
+      "source": "adm/daemons/auctiond.c:116"
+    },
+    {
+      "claim": "第 3 次报价后结算/流拍",
+      "id": "auction.state3",
+      "marker": "if (auction_info[id[i]][\"state\"] >= 3)",
+      "source": "adm/daemons/auctiond.c:73"
+    },
+    {
+      "claim": "每 10 秒推进一次",
+      "id": "auction.tick",
+      "marker": "if (time() - auction_info[id[i]][\"time\"] >= 10)",
+      "source": "adm/daemons/auctiond.c:71"
+    },
+    {
+      "claim": "价格解析",
+      "id": "auction.tomoney",
+      "marker": "int to_money(string str)",
+      "source": "cmds/usr/auction.c:12"
+    },
+    {
+      "claim": "金/银/铜价格换算为铜值",
+      "id": "auction.tomoney.gold",
+      "marker": "money = gold * 10000 + silver * 100 + coin;",
+      "source": "cmds/usr/auction.c:73"
+    },
+    {
+      "claim": "查询存款",
+      "id": "bank.check",
+      "marker": "int do_check()",
+      "source": "feature/banker.c:6"
+    },
+    {
+      "claim": "无存款文案",
+      "id": "bank.check.empty",
+      "marker": "您在敝商号没有存钱。",
+      "source": "feature/banker.c:13"
+    },
+    {
+      "claim": "存款查询文案（原文「弊」）",
+      "id": "bank.check.info",
+      "marker": "悄悄告诉你：您在弊商号共存有",
+      "source": "feature/banker.c:16"
+    },
+    {
+      "claim": "面额兑换",
+      "id": "bank.convert",
+      "marker": "int do_convert(string arg)",
+      "source": "feature/banker.c:20"
+    },
+    {
+      "claim": "目标面额运行时查询",
+      "id": "bank.convert.dynamic",
+      "marker": "call_other(\"/clone/money/\" + to, \"query\", \"base_value\");",
+      "source": "feature/banker.c:63"
+    },
+    {
+      "claim": "兑换命令格式",
+      "id": "bank.convert.format",
+      "marker": "命令格式：convert|duihuan <数量> <货币单位> to <新货币单位>",
+      "source": "feature/banker.c:37"
+    },
+    {
+      "claim": "大额拆零超过 10000 份拒绝",
+      "id": "bank.convert.limit",
+      "marker": "if (bv1 > bv2 && bv1 / bv2 * amount > 10000)",
+      "source": "feature/banker.c:68"
+    },
+    {
+      "claim": "小额换大额时向下取整、不足一份的部分不退",
+      "id": "bank.convert.small",
+      "marker": "if (bv1 < bv2)  amount -= amount % (bv2 / bv1);",
+      "source": "feature/banker.c:64"
+    },
+    {
+      "claim": "存入",
+      "id": "bank.deposit",
+      "marker": "int do_deposit(string arg)",
+      "source": "feature/banker.c:96"
+    },
+    {
+      "claim": "按 base_value 折铜入账",
+      "id": "bank.deposit.add",
+      "marker": "me->add(\"balance\", what_ob->query(\"base_value\") * amount);",
+      "source": "feature/banker.c:164"
+    },
+    {
+      "claim": "存款余额上限 10000000000 铜",
+      "id": "bank.deposit.cap",
+      "marker": "if (me->query(\"balance\") >= 10000000000)",
+      "source": "feature/banker.c:156"
+    },
+    {
+      "claim": "存款无利息、存取无手续费（NPC 台词）",
+      "id": "bank.no_interest",
+      "marker": "在本店存钱无利息，取钱也不收手续费",
+      "source": "d/city/npc/qian.c:31"
+    },
+    {
+      "claim": "存入潜能",
+      "id": "bank.potential.add",
+      "marker": "who->add(\"yinhang/amount\", num);",
+      "source": "cmds/usr/yinhang.c:47"
+    },
+    {
+      "claim": "潜能存取各收 1000 铜（10 两白银）",
+      "id": "bank.potential.fee",
+      "marker": "if (!MONEY_D->player_pay(who, 1000))",
+      "source": "cmds/usr/yinhang.c:45"
+    },
+    {
+      "claim": "潜能银行命令入口",
+      "id": "bank.potential.menu",
+      "marker": "存潜能:yinhang cun",
+      "source": "cmds/usr/yinhang.c:17"
+    },
+    {
+      "claim": "取出潜能",
+      "id": "bank.potential.sub",
+      "marker": "who->add(\"yinhang/amount\", -num);",
+      "source": "cmds/usr/yinhang.c:58"
+    },
+    {
+      "claim": "钱庄老板注册 check",
+      "id": "bank.reg.check",
+      "marker": "add_action(\"do_check\", \"check\");",
+      "source": "d/city/npc/qian.c:43"
+    },
+    {
+      "claim": "注册 duihuan",
+      "id": "bank.reg.convert",
+      "marker": "add_action(\"do_convert\", \"duihuan\");",
+      "source": "d/city/npc/qian.c:44"
+    },
+    {
+      "claim": "注册 cun",
+      "id": "bank.reg.deposit",
+      "marker": "add_action(\"do_deposit\", \"cun\");",
+      "source": "d/city/npc/qian.c:45"
+    },
+    {
+      "claim": "注册 qu",
+      "id": "bank.reg.withdraw",
+      "marker": "add_action(\"do_withdraw\", \"qu\");",
+      "source": "d/city/npc/qian.c:46"
+    },
+    {
+      "claim": "取出",
+      "id": "bank.withdraw",
+      "marker": "int do_withdraw(string arg)",
+      "source": "feature/banker.c:170"
+    },
+    {
+      "claim": "按 base_value 校验余额",
+      "id": "bank.withdraw.check",
+      "marker": "if ((v = amount * what->query(\"base_value\")) > me->query(\"balance\") || v <= 0)",
+      "source": "feature/banker.c:234"
+    },
+    {
+      "claim": "单次取现数量上限 10000（张/两/枚）",
+      "id": "bank.withdraw.limit",
+      "marker": "if(amount >= 10000)",
+      "source": "feature/banker.c:227"
+    },
+    {
+      "claim": "取现面额入口 gold/cash/silver/coin",
+      "id": "bank.withdraw.menu",
+      "marker": "黄金:qu gold",
+      "source": "feature/banker.c:190"
+    },
+    {
+      "claim": "购买寄售品",
+      "id": "consign.buy",
+      "marker": "public string do_buy(object me, string arg)",
+      "source": "adm/daemons/saled.c:363"
+    },
+    {
+      "claim": "卖家应得 90%（该局部变量未被使用，见 unresolved）",
+      "id": "consign.buy.fees",
+      "marker": "fees = value - value * TAX / 100;",
+      "source": "adm/daemons/saled.c:386"
+    },
+    {
+      "claim": "金币标价按 value 两黄金折铜扣款",
+      "id": "consign.buy.gold",
+      "marker": "if( !MONEY_D->player_pay(me,value*10000) )",
+      "source": "adm/daemons/saled.c:396"
+    },
+    {
+      "claim": "元宝标价扣元宝",
+      "id": "consign.buy.yuanbao",
+      "marker": "me->add(\"yuanbao\",-value);",
+      "source": "adm/daemons/saled.c:413"
+    },
+    {
+      "claim": "查看单件",
+      "id": "consign.cha",
+      "marker": "public string do_cha(object me, string arg)",
+      "source": "adm/daemons/saled.c:223"
+    },
+    {
+      "claim": "回收价为标价 1/5",
+      "id": "consign.huishou.formula",
+      "marker": "return ob->query(\"yuanbao\")/5;",
+      "source": "d/city/heishi.c:72"
+    },
+    {
+      "claim": "huishou 注册被注释，回收未启用",
+      "id": "consign.huishou.reg",
+      "marker": "add_action(\"do_huishou\", \"huishou\");",
+      "source": "d/city/heishi.c:36"
+    },
+    {
+      "claim": "寄售列表",
+      "id": "consign.list",
+      "marker": "public string do_list(object me, string arg)",
+      "source": "adm/daemons/saled.c:313"
+    },
+    {
+      "claim": "每人最多寄售 100 件",
+      "id": "consign.max_obs",
+      "marker": "#define MAX_OBS    100",
+      "source": "adm/daemons/saled.c:9"
+    },
+    {
+      "claim": "注册购买",
+      "id": "consign.reg.buy",
+      "marker": "add_action(\"do_buy\", \"jybuy\");",
+      "source": "d/city/heishi.c:32"
+    },
+    {
+      "claim": "注册查看",
+      "id": "consign.reg.cha",
+      "marker": "add_action(\"do_cha\", \"jychakan\");",
+      "source": "d/city/heishi.c:34"
+    },
+    {
+      "claim": "注册列表",
+      "id": "consign.reg.list",
+      "marker": "add_action(\"do_list\", \"jylist\");",
+      "source": "d/city/heishi.c:33"
+    },
+    {
+      "claim": "黑市注册寄售",
+      "id": "consign.reg.stock",
+      "marker": "add_action(\"do_stock\", \"jishou\");",
+      "source": "d/city/heishi.c:31"
+    },
+    {
+      "claim": "注册撤单",
+      "id": "consign.reg.unstock",
+      "marker": "add_action(\"do_unstock\", \"quhui\");",
+      "source": "d/city/heishi.c:35"
+    },
+    {
+      "claim": "寄售数据保存文件",
+      "id": "consign.save",
+      "marker": "public string query_save_file() { return DATA_DIR \"saled\"; }",
+      "source": "adm/daemons/saled.c:37"
+    },
+    {
+      "claim": "卖家结算金币：value 两黄金的 90% 折铜入 balance",
+      "id": "consign.settle.gold",
+      "marker": "obj->add(\"balance\",value*100*(100-TAX));",
+      "source": "adm/daemons/saled.c:432"
+    },
+    {
+      "claim": "卖家结算元宝 90%",
+      "id": "consign.settle.yuanbao",
+      "marker": "obj->add(\"yuanbao\",value*(100-TAX)/100);",
+      "source": "adm/daemons/saled.c:430"
+    },
+    {
+      "claim": "寄售挂牌",
+      "id": "consign.stock",
+      "marker": "public string do_stock(object me, string arg)",
+      "source": "adm/daemons/saled.c:39"
+    },
+    {
+      "claim": "挂牌先付 1 两黄金（10000 铜）托管费",
+      "id": "consign.stock.fee",
+      "marker": "if( !MONEY_D->player_pay(me,10000) )",
+      "source": "adm/daemons/saled.c:132"
+    },
+    {
+      "claim": "最高标价 9999",
+      "id": "consign.stock.max",
+      "marker": "if( value > 9999 )",
+      "source": "adm/daemons/saled.c:104"
+    },
+    {
+      "claim": "最低标价 2",
+      "id": "consign.stock.min",
+      "marker": "if( value < 2 )",
+      "source": "adm/daemons/saled.c:101"
+    },
+    {
+      "claim": "只接受金币/元宝标价",
+      "id": "consign.stock.money",
+      "marker": "只能标价为金币或元宝。",
+      "source": "adm/daemons/saled.c:90"
+    },
+    {
+      "claim": "手续费 10%",
+      "id": "consign.tax",
+      "marker": "#define TAX",
+      "source": "adm/daemons/saled.c:10"
+    },
+    {
+      "claim": "24 小时超时返还",
+      "id": "consign.timeout",
+      "marker": "if((time()-stime)>86400)",
+      "source": "adm/daemons/saled.c:283"
+    },
+    {
+      "claim": "撤单取回",
+      "id": "consign.unstock",
+      "marker": "public string do_unstock(object me, string arg)",
+      "source": "adm/daemons/saled.c:174"
+    },
+    {
+      "claim": "充值给累计支持点",
+      "id": "cur.allpay.gain.paym",
+      "marker": "ob->add(\"zjvip/all_pay\",rmb);",
+      "source": "cmds/adm/paym.c:17"
+    },
+    {
+      "claim": "签到给 3 累计支持点",
+      "id": "cur.allpay.gain.sign",
+      "marker": "me->add(\"zjvip/all_pay\",3);",
+      "source": "cmds/usr/getreward.c:70"
+    },
+    {
+      "claim": "残章物品使用增加",
+      "id": "cur.canzhang.gain.item",
+      "marker": "me->add(\"canzhang\",shuliang);",
+      "source": "clone/shizhe/wxcanye.c:44"
+    },
+    {
+      "claim": "残章物品另给 100",
+      "id": "cur.canzhang.gain.item2",
+      "marker": "me->add(\"canzhang\",100);",
+      "source": "clone/shizhe/wxcanye.c:49"
+    },
+    {
+      "claim": "残章商城扣残章",
+      "id": "cur.canzhang.spend.shop",
+      "marker": "me->add(\"canzhang\",-canzhang*amount);",
+      "source": "cmds/usr/myshop3.c:159"
+    },
+    {
+      "claim": "代币券物品给 2000 代币",
+      "id": "cur.daibi.gain.item",
+      "marker": "me->add(\"daibi\",2000);",
+      "source": "clone/vip/adaibi2000.c:45"
+    },
+    {
+      "claim": "理财/投资发放代币",
+      "id": "cur.daibi.gain.licai",
+      "marker": "me->add(\"daibi\", 1272);",
+      "source": "adm/npc/licai.c:210"
+    },
+    {
+      "claim": "神秘商人扣代币",
+      "id": "cur.daibi.spend.npc",
+      "marker": "me->add(\"daibi\",-daibi*amount);",
+      "source": "adm/npc/shangren.c:137"
+    },
+    {
+      "claim": "代币商城扣代币",
+      "id": "cur.daibi.spend.shop",
+      "marker": "me->add(\"daibi\",-daibi*amount);",
+      "source": "cmds/usr/myshop5.c:159"
+    },
+    {
+      "claim": "答题给 1 积分",
+      "id": "cur.datijifen.gain.answer",
+      "marker": "me->add(\"datijifen\",1);",
+      "source": "cmds/usr/huida.c:1098"
+    },
+    {
+      "claim": "前台领取 18 积分",
+      "id": "cur.datijifen.gain.front",
+      "marker": "who->add(\"datijifen\",18);",
+      "source": "d/city/npc/qiantaiyuan.c:79"
+    },
+    {
+      "claim": "答题积分商城扣积分",
+      "id": "cur.datijifen.spend.shop",
+      "marker": "me->add(\"datijifen\",-datijifen*amount);",
+      "source": "cmds/usr/myshop4.c:159"
+    },
+    {
+      "claim": "任务给 5 贡献",
+      "id": "cur.gongxian.gain.quest",
+      "marker": "who->add(\"gongxian\",5);",
+      "source": "adm/daemons/questd.c:325"
+    },
+    {
+      "claim": "任务扣 10 贡献",
+      "id": "cur.gongxian.spend.quest",
+      "marker": "who->add(\"gongxian\",-10);",
+      "source": "adm/daemons/questd.c:1202"
+    },
+    {
+      "claim": "贡献商城扣贡献",
+      "id": "cur.gongxian.spend.shop",
+      "marker": "me->add(\"gongxian\",-gongxian*amount);",
+      "source": "cmds/usr/myshop2.c:159"
+    },
+    {
+      "claim": "回收套装/书籍的发放语句被注释（jihaolan.c 同）",
+      "id": "cur.suit.gain.comment",
+      "marker": "who->add(\"suit_point\",suit_point);",
+      "source": "d/city/npc/angelus.c:72"
+    },
+    {
+      "claim": "兑换点换物",
+      "id": "cur.suit.spend.dealer",
+      "marker": "me->add(\"suit_point\",-value);",
+      "source": "feature/dealer.c:672"
+    },
+    {
+      "claim": "武塔每层 +1",
+      "id": "cur.wuta.gain",
+      "marker": "ob->add(\"wuta\",1);",
+      "source": "d/fuben_wutad/npc/wmxke.c:86"
+    },
+    {
+      "claim": "武塔 100 层送出",
+      "id": "cur.wuta.gate",
+      "marker": "if (ob->query(\"wuta\")>=100)",
+      "source": "d/fuben_wutad/npc/wmxke.c:90"
+    },
+    {
+      "claim": "签到把武塔计数清零",
+      "id": "cur.wuta.reset",
+      "marker": "me->set(\"wuta\",0);",
+      "source": "cmds/usr/getreward.c:72"
+    },
+    {
+      "claim": "充值发放元宝",
+      "id": "cur.yuanbao.gain.paym",
+      "marker": "ob->add(\"yuanbao\",100*rmb);",
+      "source": "cmds/adm/paym.c:16"
+    },
+    {
+      "claim": "任务发放元宝",
+      "id": "cur.yuanbao.gain.quest",
+      "marker": "who->add(\"yuanbao\", yuanbao);",
+      "source": "adm/daemons/questd.c:319"
+    },
+    {
+      "claim": "黑市买元宝标价品",
+      "id": "cur.yuanbao.spend.consign",
+      "marker": "me->add(\"yuanbao\",-value);",
+      "source": "adm/daemons/saled.c:413"
+    },
+    {
+      "claim": "NPC 商店扣元宝",
+      "id": "cur.yuanbao.spend.dealer",
+      "marker": "me->add(\"yuanbao\",-amount*yuanbao);",
+      "source": "feature/dealer.c:370"
+    },
+    {
+      "claim": "随身商城扣元宝",
+      "id": "cur.yuanbao.spend.shop",
+      "marker": "me->add(\"yuanbao\",-yuanbao*amount);",
+      "source": "cmds/usr/myshop.c:159"
+    },
+    {
+      "claim": "新手/事件发放 300 元宝票",
+      "id": "cur.yuanbaos.gain.char",
+      "marker": "me->add(\"yuanbaos\",300);",
+      "source": "inherit/char/char.c:302"
+    },
+    {
+      "claim": "任务发放元宝票",
+      "id": "cur.yuanbaos.gain.quest",
+      "marker": "who->add(\"yuanbaos\", yuanbaos);",
+      "source": "adm/daemons/questd.c:320"
+    },
+    {
+      "claim": "元宝票商城扣元宝票",
+      "id": "cur.yuanbaos.spend.shop",
+      "marker": "me->add(\"yuanbaos\",-yuanbaos*amount);",
+      "source": "cmds/usr/myshop1.c:159"
+    },
+    {
+      "claim": "充值给可用支持点",
+      "id": "cur.zhichi.gain.paym",
+      "marker": "ob->add(\"zjvip/zhichi\",rmb);",
+      "source": "cmds/adm/paym.c:18"
+    },
+    {
+      "claim": "签到给支持点",
+      "id": "cur.zhichi.gain.sign",
+      "marker": "me->add(\"zjvip/zhichi\",me->query(\"zjvip/level\"));",
+      "source": "cmds/usr/getreward.c:71"
+    },
+    {
+      "claim": "支持点换元宝",
+      "id": "cur.zhichi.spend.exch",
+      "marker": "me->add(\"zjvip/zhichi\", -ats);",
+      "source": "cmds/usr/huanhuangjin.c:14"
+    },
+    {
+      "claim": "100 元宝换 1 累计支持点",
+      "id": "exch.allpay.add",
+      "marker": "me->add(\"zjvip/all_pay\", atsz/100);",
+      "source": "cmds/usr/huanzhichi.c:17"
+    },
+    {
+      "claim": "需 VIP 9",
+      "id": "exch.allpay.level",
+      "marker": "if( me->query(\"zjvip/level\") < 9 )",
+      "source": "cmds/usr/huanzhichi.c:14"
+    },
+    {
+      "claim": "元宝→累计支持点 1:100 单向",
+      "id": "exch.allpay.rate",
+      "marker": "比例为1:100",
+      "source": "cmds/usr/huanzhichi.c:11"
+    },
+    {
+      "claim": "计数自增被注释，实际上限不生效",
+      "id": "exch.duihuanma.bug",
+      "marker": "//me->add(\"duihuanma/libao\", 1);",
+      "source": "cmds/usr/duihuanma.c:21"
+    },
+    {
+      "claim": "唯一礼包码 666",
+      "id": "exch.duihuanma.code",
+      "marker": "if (dhm != 666)",
+      "source": "cmds/usr/duihuanma.c:12"
+    },
+    {
+      "claim": "礼包码给 50000 代币",
+      "id": "exch.duihuanma.daibi",
+      "marker": "me->add(\"daibi\", 50000);",
+      "source": "cmds/usr/duihuanma.c:16"
+    },
+    {
+      "claim": "次数上限判断",
+      "id": "exch.duihuanma.limit",
+      "marker": "if (me->query(\"duihuanma/libao\") >= 16)",
+      "source": "cmds/usr/duihuanma.c:14"
+    },
+    {
+      "claim": "礼包码给 50000 元宝",
+      "id": "exch.duihuanma.yuanbao",
+      "marker": "me->add(\"yuanbao\", 50000);",
+      "source": "cmds/usr/duihuanma.c:17"
+    },
+    {
+      "claim": "兑换后销毁",
+      "id": "exch.jinpiao.destroy",
+      "marker": "destruct(this_object());",
+      "source": "clone/vip/jinpiao.c:34"
+    },
+    {
+      "claim": "金票兑换 1000 黄金",
+      "id": "exch.jinpiao.gold",
+      "marker": "a->set_amount(1000);",
+      "source": "clone/vip/jinpiao.c:31"
+    },
+    {
+      "claim": "金票价值 1000 两黄金",
+      "id": "exch.jinpiao.value",
+      "marker": "set(\"value\", 10000000);",
+      "source": "clone/vip/jinpiao.c:10"
+    },
+    {
+      "claim": "10 经验换 1 潜能",
+      "id": "exch.qianneng.add",
+      "marker": "me->add(\"potential\", ptsq/10);",
+      "source": "cmds/usr/huanqianneng.c:14"
+    },
+    {
+      "claim": "经验→潜能 10:1 单向",
+      "id": "exch.qianneng.rate",
+      "marker": "比例为10:1",
+      "source": "cmds/usr/huanqianneng.c:10"
+    },
+    {
+      "claim": "1 元宝换 2 元宝票",
+      "id": "exch.yuanbao.add",
+      "marker": "me->add(\"yuanbaos\", pts*2);",
+      "source": "cmds/usr/huanyuanbao.c:14"
+    },
+    {
+      "claim": "元宝→元宝票 1:2 单向",
+      "id": "exch.yuanbao.rate",
+      "marker": "比例为1:2",
+      "source": "cmds/usr/huanyuanbao.c:10"
+    },
+    {
+      "claim": "元宝票物品使用 +10 元宝票",
+      "id": "exch.yuanbaoitem",
+      "marker": "me->add(\"yuanbaos\",10);",
+      "source": "clone/money/yuanbao.c:49"
+    },
+    {
+      "claim": "1 支持点换 100 元宝",
+      "id": "exch.zhichi.add",
+      "marker": "me->add(\"yuanbao\", ats*100);",
+      "source": "cmds/usr/huanhuangjin.c:15"
+    },
+    {
+      "claim": "支持点→元宝 1:100 单向",
+      "id": "exch.zhichi.rate",
+      "marker": "比例为1:100",
+      "source": "cmds/usr/huanhuangjin.c:11"
+    },
+    {
+      "claim": "忙碌禁止",
+      "id": "make.busy",
+      "marker": "还是先把手头的事情忙完吧。",
+      "source": "cmds/std/make.c:75"
+    },
+    {
+      "claim": "开始 busy 前先扣料",
+      "id": "make.deduct",
+      "marker": "hlist[i]->add_amount(-herb[ks[i]]);",
+      "source": "cmds/std/make.c:131"
+    },
+    {
+      "claim": "研钵必须为空",
+      "id": "make.empty",
+      "marker": "里面的东西拿出来再说",
+      "source": "cmds/std/make.c:88"
+    },
+    {
+      "claim": "失败文案",
+      "id": "make.fail",
+      "marker": "真令人沮丧！居然失败了，真是可惜了。",
+      "source": "cmds/std/make.c:266"
+    },
+    {
+      "claim": "战斗中禁止",
+      "id": "make.fight",
+      "marker": "打架的时候你还有闲工夫配药？",
+      "source": "cmds/std/make.c:72"
+    },
+    {
+      "claim": "中止回调",
+      "id": "make.halt",
+      "marker": "int halt_make(object me)",
+      "source": "cmds/std/make.c:291"
+    },
+    {
+      "claim": "中止文案",
+      "id": "make.halt.msg",
+      "marker": "东西全都倒了出来",
+      "source": "cmds/std/make.c:293"
+    },
+    {
+      "claim": "必须手持研钵",
+      "id": "make.hand",
+      "marker": "你的先把能够磨药的研钵拿(hand)在手上才行。",
+      "source": "cmds/std/make.c:82"
+    },
+    {
+      "claim": "读取原料",
+      "id": "make.herb",
+      "marker": "if (! mapp(herb = req[\"herb\"]))",
+      "source": "cmds/std/make.c:55"
+    },
+    {
+      "claim": "原料数量检查",
+      "id": "make.herbcheck",
+      "marker": "if (! hob || hob->query_amount() < herb[ks[i]])",
+      "source": "cmds/std/make.c:108"
+    },
+    {
+      "claim": "精至少为上限 70%",
+      "id": "make.jing70",
+      "marker": "if (me->query(\"jing\") < me->query(\"max_jing\") * 7 / 10)",
+      "source": "cmds/std/make.c:90"
+    },
+    {
+      "claim": "无配方文案",
+      "id": "make.list",
+      "marker": "你现在不会制任何药物。",
+      "source": "cmds/std/make.c:28"
+    },
+    {
+      "claim": "失败后 lucky 可额外挽救",
+      "id": "make.lucky",
+      "marker": "} else if(!me->query(\"special_skill/lucky\") || random(2) == 0)",
+      "source": "cmds/std/make.c:264"
+    },
+    {
+      "claim": "制药命令入口",
+      "id": "make.main",
+      "marker": "int main(object me, string arg)",
+      "source": "cmds/std/make.c:10"
+    },
+    {
+      "claim": "读取配方",
+      "id": "make.mixture",
+      "marker": "if (! mapp(req = med->query(\"mixture\")))",
+      "source": "cmds/std/make.c:52"
+    },
+    {
+      "claim": "研钵必须可制药",
+      "id": "make.mortar",
+      "marker": "if (! qm->can_make_medicine())",
+      "source": "cmds/std/make.c:84"
+    },
+    {
+      "claim": "安全区限制恒假（&& 0）",
+      "id": "make.nofight",
+      "marker": "if (environment(me)->query(\"no_fight\") && 0)",
+      "source": "cmds/std/make.c:77"
+    },
+    {
+      "claim": "第 9 阶段判定",
+      "id": "make.roll",
+      "marker": "if (random(me->query_skill(\"medical\", 1) +",
+      "source": "cmds/std/make.c:257"
+    },
+    {
+      "claim": "显示药材",
+      "id": "make.show",
+      "marker": "write(\"炼制\" + arg + \"需要以下这些药材：",
+      "source": "cmds/std/make.c:61"
+    },
+    {
+      "claim": "技能门槛检查",
+      "id": "make.skills",
+      "marker": "if (me->query_skill(ks[i], 1) < req[ks[i]])",
+      "source": "cmds/std/make.c:97"
+    },
+    {
+      "claim": "第 6 阶段扣精/内力/精力",
+      "id": "make.stage6.consume",
+      "marker": "me->receive_damage(\"jing\", req[\"jing\"]);",
+      "source": "cmds/std/make.c:227"
+    },
+    {
+      "claim": "第 6 阶段检查精",
+      "id": "make.stage6.jing",
+      "marker": "if (me->query(\"jing\") < req[\"jing\"])",
+      "source": "cmds/std/make.c:205"
+    },
+    {
+      "claim": "第 6 阶段检查精力",
+      "id": "make.stage6.jingli",
+      "marker": "if (me->query(\"jingli\") < req[\"jingli\"])",
+      "source": "cmds/std/make.c:220"
+    },
+    {
+      "claim": "第 6 阶段检查内力",
+      "id": "make.stage6.neili",
+      "marker": "if (me->query(\"neili\") < req[\"neili\"])",
+      "source": "cmds/std/make.c:213"
+    },
+    {
+      "claim": "start_busy 在扣料之后",
+      "id": "make.startbusy",
+      "marker": "me->start_busy(bind((:call_other, __FILE__, \"making\" :), me),",
+      "source": "cmds/std/make.c:138"
+    },
+    {
+      "claim": "成品放进研钵",
+      "id": "make.success",
+      "marker": "ob->move(qm, 1);",
+      "source": "cmds/std/make.c:261"
+    },
+    {
+      "claim": "按 time 重复第 6 阶段",
+      "id": "make.time",
+      "marker": "if (me->add_temp(\"making/time\", -1) > 0)",
+      "source": "cmds/std/make.c:231"
+    },
+    {
+      "claim": "成交最后一步移动物品",
+      "id": "misc.auction.atomic",
+      "marker": "obj->move(ob);",
+      "source": "adm/daemons/auctiond.c:118"
+    },
+    {
+      "claim": "auction 是全局命令文件",
+      "id": "misc.command.auction",
+      "marker": "inherit F_CLEAN_UP;",
+      "source": "cmds/usr/auction.c:9"
+    },
+    {
+      "claim": "maket 是全局命令文件",
+      "id": "misc.command.make",
+      "marker": "inherit F_CLEAN_UP;",
+      "source": "cmds/std/make.c:6"
+    },
+    {
+      "claim": "旧拍卖实现",
+      "id": "misc.command.paimai",
+      "marker": "mapping auction = ([]);",
+      "source": "cmds/usr/paimai.c:24"
+    },
+    {
+      "claim": "repairv 是全局命令文件",
+      "id": "misc.command.repairv",
+      "marker": "inherit F_CLEAN_UP;",
+      "source": "cmds/usr/repairv.c:3"
+    },
+    {
+      "claim": "购买后移动物品",
+      "id": "misc.consign.atomic",
+      "marker": "ob->move(me,1);",
+      "source": "adm/daemons/saled.c:414"
+    },
+    {
+      "claim": "回收注册被注释",
+      "id": "misc.huishou.reg",
+      "marker": "add_action(\"do_huishou\", \"huishou\");",
+      "source": "d/city/heishi.c:36"
+    },
+    {
+      "claim": "千两银票面额 100000 铜",
+      "id": "money.cash",
+      "marker": "set(\"base_value\", 100000)",
+      "source": "clone/money/cash.c:14"
+    },
+    {
+      "claim": "铜钱面额 1 铜",
+      "id": "money.coin",
+      "marker": "set(\"base_value\", 1)",
+      "source": "clone/money/coin.c:14"
+    },
+    {
+      "claim": "黄金面额 10000 铜",
+      "id": "money.gold",
+      "marker": "set(\"base_value\", 10000 )",
+      "source": "clone/money/gold.c:14"
+    },
+    {
+      "claim": "金额显示：N金/N银/N铜",
+      "id": "money.money_str",
+      "marker": "string money_str(int amount)",
+      "source": "adm/daemons/moneyd.c:6"
+    },
+    {
+      "claim": "按面额发放实物钱",
+      "id": "money.pay_player",
+      "marker": "void pay_player(object who, int amount)",
+      "source": "adm/daemons/moneyd.c:53"
+    },
+    {
+      "claim": "负重/资产展示用的铜值折算",
+      "id": "money.player_carry",
+      "marker": "int player_carry(object ob)",
+      "source": "adm/daemons/moneyd.c:168"
+    },
+    {
+      "claim": "按面额扣款并找零",
+      "id": "money.player_pay",
+      "marker": "int player_pay(object who, int amount)",
+      "source": "adm/daemons/moneyd.c:90"
+    },
+    {
+      "claim": "白银面额 100 铜",
+      "id": "money.silver",
+      "marker": "set(\"base_value\", 100)",
+      "source": "clone/money/silver.c:14"
+    },
+    {
+      "claim": "千两金票面额 10000000 铜",
+      "id": "money.thousand-gold",
+      "marker": "set(\"base_value\", 10000000)",
+      "source": "clone/money/thousand-gold.c:16"
+    },
+    {
+      "claim": "金票的 money_id 与千两银票同名 thousand-cash（重复标识，见 unresolved）",
+      "id": "money.thousand-gold.id",
+      "marker": "set(\"money_id\", \"thousand-cash\")",
+      "source": "clone/money/thousand-gold.c:13"
+    },
+    {
+      "claim": "四种实物钱统一按铜值合计",
+      "id": "money.total",
+      "marker": "v = cc + sc * 100 + gc * 10000 + tc * 100000;",
+      "source": "adm/daemons/moneyd.c:118"
+    },
+    {
+      "claim": "典当查询桩",
+      "id": "pawn.do_check",
+      "marker": "int do_check(string arg)",
+      "source": "feature/dealer.c:77"
+    },
+    {
+      "claim": "典当动作桩",
+      "id": "pawn.do_pawn",
+      "marker": "int do_pawn(string arg)",
+      "source": "feature/dealer.c:73"
+    },
+    {
+      "claim": "典当仅提示，无实现",
+      "id": "pawn.do_pawn.msg",
+      "marker": "你要典当什麽物品？",
+      "source": "feature/dealer.c:75"
+    },
+    {
+      "claim": "赎当桩",
+      "id": "pawn.do_redeem",
+      "marker": "int do_redeem(string arg)",
+      "source": "feature/dealer.c:81"
+    },
+    {
+      "claim": "估价桩",
+      "id": "pawn.do_value",
+      "marker": "int do_value(string arg)",
+      "source": "feature/dealer.c:85"
+    },
+    {
+      "claim": "估价仅提示",
+      "id": "pawn.do_value.msg",
+      "marker": "你要拿什麽物品给当铺估价？",
+      "source": "feature/dealer.c:87"
+    },
+    {
+      "claim": "查询/赎当统一未实现文案",
+      "id": "pawn.stub.msg",
+      "marker": "客官并未在本店典当过任何物品。",
+      "source": "feature/dealer.c:79"
+    },
+    {
+      "claim": "忙碌禁止",
+      "id": "repairv.busy",
+      "marker": "你现在正忙着呢！",
+      "source": "cmds/usr/repairv.c:16"
+    },
+    {
+      "claim": "成功 busy 1",
+      "id": "repairv.busy1",
+      "marker": "me->start_busy(1);",
+      "source": "cmds/usr/repairv.c:48"
+    },
+    {
+      "claim": "必须带耐久字段",
+      "id": "repairv.consist",
+      "marker": "if (undefinedp(consistence = ob->query(\"consistence\")))",
+      "source": "cmds/usr/repairv.c:24"
+    },
+    {
+      "claim": "费用基数",
+      "id": "repairv.formula",
+      "marker": "cost = ob->query(\"magic/power\")+ob->query(\"point\")+ob->level_now(1)*30;",
+      "source": "cmds/usr/repairv.c:39"
+    },
+    {
+      "claim": "满耐久不修",
+      "id": "repairv.full",
+      "marker": "if (consistence >= 100)",
+      "source": "cmds/usr/repairv.c:27"
+    },
+    {
+      "claim": "随身修理入口",
+      "id": "repairv.main",
+      "marker": "int main(object me, string arg)",
+      "source": "cmds/usr/repairv.c:5"
+    },
+    {
+      "claim": "费用下限 80",
+      "id": "repairv.min",
+      "marker": "if(cost<80) cost = 80;",
+      "source": "cmds/usr/repairv.c:40"
+    },
+    {
+      "claim": "钱不足文案",
+      "id": "repairv.msg",
+      "marker": "来修理这件装备。",
+      "source": "cmds/usr/repairv.c:45"
+    },
+    {
+      "claim": "no_repair 拒绝",
+      "id": "repairv.norepair",
+      "marker": "if (! undefinedp(msg = ob->query(\"no_repair\")))",
+      "source": "cmds/usr/repairv.c:30"
+    },
+    {
+      "claim": "付款",
+      "id": "repairv.pay",
+      "marker": "if (MONEY_D->player_pay(me, cost) != 1)",
+      "source": "cmds/usr/repairv.c:44"
+    },
+    {
+      "claim": "乘以 1000",
+      "id": "repairv.scale",
+      "marker": "cost *= 1000;",
+      "source": "cmds/usr/repairv.c:41"
+    },
+    {
+      "claim": "修满",
+      "id": "repairv.set",
+      "marker": "ob->set(\"consistence\", 100);",
+      "source": "cmds/usr/repairv.c:47"
+    },
+    {
+      "claim": "仅会员可随身修",
+      "id": "repairv.vip",
+      "marker": "if (!me->query(\"zjvip/times\"))",
+      "source": "cmds/usr/repairv.c:18"
+    },
+    {
+      "claim": "非会员文案",
+      "id": "repairv.vip.msg",
+      "marker": "非会员不能随身修理装备！",
+      "source": "cmds/usr/repairv.c:19"
+    },
+    {
+      "claim": "按缺失耐久比例",
+      "id": "repairv.wear",
+      "marker": "cost = (100 - consistence)*cost/100;",
+      "source": "cmds/usr/repairv.c:42"
+    },
+    {
+      "claim": "成功 busy 1+random(缺口)/10",
+      "id": "smith.busy",
+      "marker": "me->start_busy(1 + random(100 - consistence) / 10);",
+      "source": "inherit/char/smith.c:240"
+    },
+    {
+      "claim": "首次只报价",
+      "id": "smith.confirm",
+      "marker": "me->set_temp(\"pending/repair/item\", ob);",
+      "source": "inherit/char/smith.c:253"
+    },
+    {
+      "claim": "与随身修理同公式",
+      "id": "smith.formula",
+      "marker": "cost = ob->query(\"magic/power\")+ob->query(\"point\")+ob->level_now(1)*30;",
+      "source": "inherit/char/smith.c:245"
+    },
+    {
+      "claim": "费用下限 80",
+      "id": "smith.min",
+      "marker": "if(cost<80) cost = 80;",
+      "source": "inherit/char/smith.c:246"
+    },
+    {
+      "claim": "报价文案",
+      "id": "smith.msg",
+      "marker": "要修好它得要",
+      "source": "inherit/char/smith.c:250"
+    },
+    {
+      "claim": "二次确认后付款",
+      "id": "smith.pending",
+      "marker": "if (mapp(repair = me->query_temp(\"pending/repair\")) && repair[\"item\"] == ob)",
+      "source": "inherit/char/smith.c:228"
+    },
+    {
+      "claim": "铁匠注册 repair",
+      "id": "smith.reg.repair",
+      "marker": "add_action(\"do_repair\", \"repair\");",
+      "source": "inherit/char/smith.c:24"
+    },
+    {
+      "claim": "铁匠注册 xiuli",
+      "id": "smith.reg.xiuli",
+      "marker": "add_action(\"do_repair\", \"xiuli\");",
+      "source": "inherit/char/smith.c:25"
+    },
+    {
+      "claim": "按缺失耐久比例",
+      "id": "smith.wear",
+      "marker": "cost = (100 - consistence)*cost/100;",
+      "source": "inherit/char/smith.c:248"
+    }
+  ],
+  "currencies": [
+    {
+      "base_unit": "文",
+      "base_value": 1,
+      "base_weight": 1,
+      "copper_value": 1,
+      "evidence": [
+        "money.coin"
+      ],
+      "id": "coin",
+      "ids": [
+        "coin",
+        "coins",
+        "coin_money"
+      ],
+      "kind": "item",
+      "money_id": "coin",
+      "name": "铜钱",
+      "notes": [],
+      "path": "clone/money/coin",
+      "raw_name": "\u001b[1;33m铜钱\u001b[2;37;0m",
+      "source": "clone/money/coin.c:14",
+      "sources": {
+        "base_unit": "clone/money/coin.c:15",
+        "base_value": "clone/money/coin.c:14",
+        "base_weight": "clone/money/coin.c:16",
+        "money_id": "clone/money/coin.c:11",
+        "name": "clone/money/coin.c:7",
+        "unit": "clone/money/coin.c:13"
+      },
+      "unit": "枚"
+    },
+    {
+      "base_unit": "两",
+      "base_value": 100,
+      "base_weight": 1,
+      "copper_value": 100,
+      "evidence": [
+        "money.silver"
+      ],
+      "id": "silver",
+      "ids": [
+        "silver",
+        "ingot",
+        "silver_money"
+      ],
+      "kind": "item",
+      "money_id": "silver",
+      "name": "白银",
+      "notes": [],
+      "path": "clone/money/silver",
+      "raw_name": "\u001b[1;37m白银\u001b[2;37;0m",
+      "source": "clone/money/silver.c:14",
+      "sources": {
+        "base_unit": "clone/money/silver.c:15",
+        "base_value": "clone/money/silver.c:14",
+        "base_weight": "clone/money/silver.c:16",
+        "money_id": "clone/money/silver.c:11",
+        "name": "clone/money/silver.c:7",
+        "unit": "clone/money/silver.c:13"
+      },
+      "unit": "两"
+    },
+    {
+      "base_unit": "两",
+      "base_value": 10000,
+      "base_weight": 1,
+      "copper_value": 10000,
+      "evidence": [
+        "money.gold"
+      ],
+      "id": "gold",
+      "ids": [
+        "gold",
+        "ingot",
+        "gold_money"
+      ],
+      "kind": "item",
+      "money_id": "gold",
+      "name": "黄金",
+      "notes": [],
+      "path": "clone/money/gold",
+      "raw_name": "\u001b[33m黄金\u001b[2;37;0m",
+      "source": "clone/money/gold.c:14",
+      "sources": {
+        "base_unit": "clone/money/gold.c:15",
+        "base_value": "clone/money/gold.c:14",
+        "base_weight": "clone/money/gold.c:16",
+        "money_id": "clone/money/gold.c:11",
+        "name": "clone/money/gold.c:7",
+        "unit": "clone/money/gold.c:13"
+      },
+      "unit": "两"
+    },
+    {
+      "base_unit": "张",
+      "base_value": 100000,
+      "base_weight": 3,
+      "copper_value": 100000,
+      "evidence": [
+        "money.cash"
+      ],
+      "id": "cash",
+      "ids": [
+        "cash",
+        "thousand-cash",
+        "cash_money"
+      ],
+      "kind": "item",
+      "money_id": "cash",
+      "name": "一千两银票",
+      "notes": [],
+      "path": "clone/money/cash",
+      "raw_name": "一千两银票",
+      "source": "clone/money/cash.c:14",
+      "sources": {
+        "base_unit": "clone/money/cash.c:15",
+        "base_value": "clone/money/cash.c:14",
+        "base_weight": "clone/money/cash.c:16",
+        "money_id": "clone/money/cash.c:11",
+        "name": "clone/money/cash.c:7",
+        "unit": "clone/money/cash.c:13"
+      },
+      "unit": "叠"
+    },
+    {
+      "base_unit": "张",
+      "base_value": 10000000,
+      "base_weight": 5,
+      "copper_value": 10000000,
+      "evidence": [
+        "money.thousand-gold"
+      ],
+      "id": "thousand-gold",
+      "ids": [
+        "thousand-gold"
+      ],
+      "kind": "item",
+      "money_id": "thousand-cash",
+      "name": "壹仟两金票",
+      "notes": [
+        "money_id 为 thousand-cash，与千两银票重名；见 unresolved.money.thousand_gold_id"
+      ],
+      "path": "clone/money/thousand-gold",
+      "raw_name": "\u001b[1;33m壹仟两金票\u001b[2;37;0m",
+      "source": "clone/money/thousand-gold.c:16",
+      "sources": {
+        "base_unit": "clone/money/thousand-gold.c:17",
+        "base_value": "clone/money/thousand-gold.c:16",
+        "base_weight": "clone/money/thousand-gold.c:18",
+        "money_id": "clone/money/thousand-gold.c:13",
+        "name": "clone/money/thousand-gold.c:9",
+        "unit": "clone/money/thousand-gold.c:15"
+      },
+      "unit": "叠"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.yuanbao.gain.quest",
+          "source": "adm/daemons/questd.c:319"
+        },
+        {
+          "evidence": "cur.yuanbao.gain.paym",
+          "source": "cmds/adm/paym.c:16"
+        },
+        {
+          "evidence": "exch.duihuanma.yuanbao",
+          "source": "cmds/usr/duihuanma.c:17"
+        },
+        {
+          "evidence": "exch.zhichi.add",
+          "source": "cmds/usr/huanhuangjin.c:15"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [
+        {
+          "evidence": "cur.yuanbao.spend.shop",
+          "source": "cmds/usr/myshop.c:159"
+        },
+        {
+          "evidence": "cur.yuanbao.spend.dealer",
+          "source": "feature/dealer.c:370"
+        },
+        {
+          "evidence": "cur.yuanbao.spend.consign",
+          "source": "adm/daemons/saled.c:413"
+        },
+        {
+          "evidence": "exch.yuanbao.add",
+          "source": "cmds/usr/huanyuanbao.c:14"
+        },
+        {
+          "evidence": "exch.allpay.add",
+          "source": "cmds/usr/huanzhichi.c:17"
+        }
+      ],
+      "copper_value": null,
+      "evidence": [
+        "cur.yuanbao.gain.quest",
+        "cur.yuanbao.gain.paym",
+        "exch.duihuanma.yuanbao",
+        "exch.zhichi.add",
+        "cur.yuanbao.spend.shop",
+        "cur.yuanbao.spend.dealer",
+        "cur.yuanbao.spend.consign",
+        "exch.yuanbao.add",
+        "exch.allpay.add"
+      ],
+      "exchange": [],
+      "id": "yuanbao",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "元宝",
+      "notes": [
+        "玩家整数字段；商品上的同名 yuanbao 是价格字段，不是余额。"
+      ],
+      "path": null,
+      "player_field": "yuanbao",
+      "source": "adm/daemons/questd.c:319",
+      "sources": {
+        "acquire": [
+          "adm/daemons/questd.c:319",
+          "cmds/adm/paym.c:16",
+          "cmds/usr/duihuanma.c:17",
+          "cmds/usr/huanhuangjin.c:15"
+        ],
+        "consume": [
+          "cmds/usr/myshop.c:159",
+          "feature/dealer.c:370",
+          "adm/daemons/saled.c:413",
+          "cmds/usr/huanyuanbao.c:14",
+          "cmds/usr/huanzhichi.c:17"
+        ],
+        "exchange": []
+      },
+      "unit": "个"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.yuanbaos.gain.quest",
+          "source": "adm/daemons/questd.c:320"
+        },
+        {
+          "evidence": "cur.yuanbaos.gain.char",
+          "source": "inherit/char/char.c:302"
+        },
+        {
+          "evidence": "exch.yuanbao.add",
+          "source": "cmds/usr/huanyuanbao.c:14"
+        },
+        {
+          "evidence": "exch.yuanbaoitem",
+          "source": "clone/money/yuanbao.c:49"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [
+        {
+          "evidence": "cur.yuanbaos.spend.shop",
+          "source": "cmds/usr/myshop1.c:159"
+        }
+      ],
+      "copper_value": null,
+      "evidence": [
+        "cur.yuanbaos.gain.quest",
+        "cur.yuanbaos.gain.char",
+        "exch.yuanbao.add",
+        "exch.yuanbaoitem",
+        "cur.yuanbaos.spend.shop"
+      ],
+      "exchange": [],
+      "id": "yuanbaos",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "元宝票",
+      "notes": [
+        "clone/money/yuanbao.c 是可使用物品，每次 +10 元宝票。"
+      ],
+      "path": null,
+      "player_field": "yuanbaos",
+      "source": "adm/daemons/questd.c:320",
+      "sources": {
+        "acquire": [
+          "adm/daemons/questd.c:320",
+          "inherit/char/char.c:302",
+          "cmds/usr/huanyuanbao.c:14",
+          "clone/money/yuanbao.c:49"
+        ],
+        "consume": [
+          "cmds/usr/myshop1.c:159"
+        ],
+        "exchange": []
+      },
+      "unit": "个"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.gongxian.gain.quest",
+          "source": "adm/daemons/questd.c:325"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [
+        {
+          "evidence": "cur.gongxian.spend.shop",
+          "source": "cmds/usr/myshop2.c:159"
+        },
+        {
+          "evidence": "cur.gongxian.spend.quest",
+          "source": "adm/daemons/questd.c:1202"
+        }
+      ],
+      "copper_value": null,
+      "evidence": [
+        "cur.gongxian.gain.quest",
+        "cur.gongxian.spend.shop",
+        "cur.gongxian.spend.quest"
+      ],
+      "exchange": [],
+      "id": "gongxian",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "贡献",
+      "notes": [
+        "新内核落在 growth.gongxian（shop.py:267-285）。"
+      ],
+      "path": null,
+      "player_field": "gongxian",
+      "source": "adm/daemons/questd.c:325",
+      "sources": {
+        "acquire": [
+          "adm/daemons/questd.c:325"
+        ],
+        "consume": [
+          "cmds/usr/myshop2.c:159",
+          "adm/daemons/questd.c:1202"
+        ],
+        "exchange": []
+      },
+      "unit": "点"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.canzhang.gain.item",
+          "source": "clone/shizhe/wxcanye.c:44"
+        },
+        {
+          "evidence": "cur.canzhang.gain.item2",
+          "source": "clone/shizhe/wxcanye.c:49"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [
+        {
+          "evidence": "cur.canzhang.spend.shop",
+          "source": "cmds/usr/myshop3.c:159"
+        }
+      ],
+      "copper_value": null,
+      "evidence": [
+        "cur.canzhang.gain.item",
+        "cur.canzhang.gain.item2",
+        "cur.canzhang.spend.shop"
+      ],
+      "exchange": [],
+      "id": "canzhang",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "武学残章",
+      "notes": [],
+      "path": null,
+      "player_field": "canzhang",
+      "source": "clone/shizhe/wxcanye.c:44",
+      "sources": {
+        "acquire": [
+          "clone/shizhe/wxcanye.c:44",
+          "clone/shizhe/wxcanye.c:49"
+        ],
+        "consume": [
+          "cmds/usr/myshop3.c:159"
+        ],
+        "exchange": []
+      },
+      "unit": "页"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.datijifen.gain.answer",
+          "source": "cmds/usr/huida.c:1098"
+        },
+        {
+          "evidence": "cur.datijifen.gain.front",
+          "source": "d/city/npc/qiantaiyuan.c:79"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [
+        {
+          "evidence": "cur.datijifen.spend.shop",
+          "source": "cmds/usr/myshop4.c:159"
+        }
+      ],
+      "copper_value": null,
+      "evidence": [
+        "cur.datijifen.gain.answer",
+        "cur.datijifen.gain.front",
+        "cur.datijifen.spend.shop"
+      ],
+      "exchange": [],
+      "id": "datijifen",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "答题积分",
+      "notes": [],
+      "path": null,
+      "player_field": "datijifen",
+      "source": "cmds/usr/huida.c:1098",
+      "sources": {
+        "acquire": [
+          "cmds/usr/huida.c:1098",
+          "d/city/npc/qiantaiyuan.c:79"
+        ],
+        "consume": [
+          "cmds/usr/myshop4.c:159"
+        ],
+        "exchange": []
+      },
+      "unit": "点"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.daibi.gain.licai",
+          "source": "adm/npc/licai.c:210"
+        },
+        {
+          "evidence": "cur.daibi.gain.item",
+          "source": "clone/vip/adaibi2000.c:45"
+        },
+        {
+          "evidence": "exch.duihuanma.daibi",
+          "source": "cmds/usr/duihuanma.c:16"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [
+        {
+          "evidence": "cur.daibi.spend.shop",
+          "source": "cmds/usr/myshop5.c:159"
+        },
+        {
+          "evidence": "cur.daibi.spend.npc",
+          "source": "adm/npc/shangren.c:137"
+        }
+      ],
+      "copper_value": null,
+      "evidence": [
+        "cur.daibi.gain.licai",
+        "cur.daibi.gain.item",
+        "exch.duihuanma.daibi",
+        "cur.daibi.spend.shop",
+        "cur.daibi.spend.npc"
+      ],
+      "exchange": [],
+      "id": "daibi",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "代币",
+      "notes": [
+        "投资/理财收益不是固定汇率，licai.c 里是写死的多档常量。"
+      ],
+      "path": null,
+      "player_field": "daibi",
+      "source": "adm/npc/licai.c:210",
+      "sources": {
+        "acquire": [
+          "adm/npc/licai.c:210",
+          "clone/vip/adaibi2000.c:45",
+          "cmds/usr/duihuanma.c:16"
+        ],
+        "consume": [
+          "cmds/usr/myshop5.c:159",
+          "adm/npc/shangren.c:137"
+        ],
+        "exchange": []
+      },
+      "unit": "个"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.suit.gain.comment",
+          "source": "d/city/npc/angelus.c:72"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [
+        {
+          "evidence": "cur.suit.spend.dealer",
+          "source": "feature/dealer.c:672"
+        }
+      ],
+      "copper_value": null,
+      "evidence": [
+        "cur.suit.gain.comment",
+        "cur.suit.spend.dealer"
+      ],
+      "exchange": [],
+      "id": "suit_point",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "兑换点",
+      "notes": [
+        "发放语句在 angelus.c / jihaolan.c 被注释；有消费入口、无静态可证获取路径，见 unresolved.suit_point.grant。"
+      ],
+      "path": null,
+      "player_field": "suit_point",
+      "source": "d/city/npc/angelus.c:72",
+      "sources": {
+        "acquire": [
+          "d/city/npc/angelus.c:72"
+        ],
+        "consume": [
+          "feature/dealer.c:672"
+        ],
+        "exchange": []
+      },
+      "unit": "点"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.zhichi.gain.paym",
+          "source": "cmds/adm/paym.c:18"
+        },
+        {
+          "evidence": "cur.zhichi.gain.sign",
+          "source": "cmds/usr/getreward.c:71"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [
+        {
+          "evidence": "cur.zhichi.spend.exch",
+          "source": "cmds/usr/huanhuangjin.c:14"
+        }
+      ],
+      "copper_value": null,
+      "evidence": [
+        "cur.zhichi.gain.paym",
+        "cur.zhichi.gain.sign",
+        "cur.zhichi.spend.exch"
+      ],
+      "exchange": [],
+      "id": "zhichi",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "可用支持点",
+      "notes": [
+        "按 dbase 路径 zjvip/zhichi 存储。"
+      ],
+      "path": null,
+      "player_field": "zjvip/zhichi",
+      "source": "cmds/adm/paym.c:18",
+      "sources": {
+        "acquire": [
+          "cmds/adm/paym.c:18",
+          "cmds/usr/getreward.c:71"
+        ],
+        "consume": [
+          "cmds/usr/huanhuangjin.c:14"
+        ],
+        "exchange": []
+      },
+      "unit": "点"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.allpay.gain.paym",
+          "source": "cmds/adm/paym.c:17"
+        },
+        {
+          "evidence": "cur.allpay.gain.sign",
+          "source": "cmds/usr/getreward.c:70"
+        },
+        {
+          "evidence": "exch.allpay.add",
+          "source": "cmds/usr/huanzhichi.c:17"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [],
+      "copper_value": null,
+      "evidence": [
+        "cur.allpay.gain.paym",
+        "cur.allpay.gain.sign",
+        "exch.allpay.add"
+      ],
+      "exchange": [],
+      "id": "all_pay",
+      "ids": [],
+      "kind": "field",
+      "money_id": null,
+      "name": "累计支持点",
+      "notes": [
+        "主要用作 VIP/巫师商店门槛；未发现消费扣减点，见 unresolved.all_pay.acquisition。"
+      ],
+      "path": null,
+      "player_field": "zjvip/all_pay",
+      "source": "cmds/adm/paym.c:17",
+      "sources": {
+        "acquire": [
+          "cmds/adm/paym.c:17",
+          "cmds/usr/getreward.c:70",
+          "cmds/usr/huanzhichi.c:17"
+        ],
+        "consume": [],
+        "exchange": []
+      },
+      "unit": "点"
+    },
+    {
+      "acquire": [
+        {
+          "evidence": "cur.wuta.gain",
+          "source": "d/fuben_wutad/npc/wmxke.c:86"
+        }
+      ],
+      "base_unit": null,
+      "base_value": null,
+      "base_weight": null,
+      "consume": [],
+      "copper_value": null,
+      "evidence": [
+        "cur.wuta.gain"
+      ],
+      "exchange": [],
+      "id": "wuta",
+      "ids": [],
+      "kind": "counter",
+      "money_id": null,
+      "name": "武塔层数",
+      "notes": [
+        "只是当日武塔进度计数，用于 100 层送出与重置；没有兑换/消费点，不能当可花费积分，见 unresolved.wuta.no_spend。"
+      ],
+      "path": null,
+      "player_field": "wuta",
+      "source": "d/fuben_wutad/npc/wmxke.c:86",
+      "sources": {
+        "acquire": [
+          "d/fuben_wutad/npc/wmxke.c:86"
+        ],
+        "consume": [],
+        "exchange": []
+      },
+      "unit": "层"
+    }
+  ],
+  "exchange": [
+    {
+      "command": "huanyuanbao",
+      "direction": "one-way",
+      "evidence": [
+        "exch.yuanbao.rate",
+        "exch.yuanbao.add"
+      ],
+      "from": "yuanbao",
+      "id": "yuanbao_to_yuanbaos",
+      "notes": [
+        "元宝 → 元宝票；一旦转换不可撤回。"
+      ],
+      "rate": "1:2",
+      "source": "cmds/usr/huanyuanbao.c:10",
+      "to": "yuanbaos"
+    },
+    {
+      "command": "huanhuangjin",
+      "direction": "one-way",
+      "evidence": [
+        "exch.zhichi.rate",
+        "exch.zhichi.add"
+      ],
+      "from": "zjvip/zhichi",
+      "id": "zhichi_to_yuanbao",
+      "notes": [],
+      "rate": "1:100",
+      "source": "cmds/usr/huanhuangjin.c:11",
+      "to": "yuanbao"
+    },
+    {
+      "command": "huanqianneng",
+      "direction": "one-way",
+      "evidence": [
+        "exch.qianneng.rate",
+        "exch.qianneng.add"
+      ],
+      "from": "combat_exp",
+      "id": "combat_exp_to_potential",
+      "notes": [
+        "最少 10 经验；不足 10 的余数不换。"
+      ],
+      "rate": "10:1",
+      "source": "cmds/usr/huanqianneng.c:10",
+      "to": "potential"
+    },
+    {
+      "command": "huanzhichi",
+      "direction": "one-way",
+      "evidence": [
+        "exch.allpay.rate",
+        "exch.allpay.add",
+        "exch.allpay.level"
+      ],
+      "from": "yuanbao",
+      "id": "yuanbao_to_all_pay",
+      "notes": [
+        "元宝→累计支持点；要求 zjvip/level >= 9，且至少 100 元宝。"
+      ],
+      "rate": "1:100",
+      "source": "cmds/usr/huanzhichi.c:11",
+      "to": "zjvip/all_pay"
+    },
+    {
+      "command": "duihuanma",
+      "direction": "one-way",
+      "evidence": [
+        "exch.duihuanma.code",
+        "exch.duihuanma.daibi",
+        "exch.duihuanma.yuanbao",
+        "exch.duihuanma.limit",
+        "exch.duihuanma.bug"
+      ],
+      "from": "gift_code",
+      "id": "gift_code_to_daibi_yuanbao",
+      "notes": [
+        "次数上限判断存在，但计数自增被注释，实际可重复领取（见 unresolved）。"
+      ],
+      "rate": "666 => 50000 daibi + 50000 yuanbao",
+      "source": "cmds/usr/duihuanma.c:12",
+      "to": "daibi+yuanbao"
+    },
+    {
+      "command": "duihuan jin piao（物品动作）",
+      "direction": "one-way",
+      "evidence": [
+        "exch.jinpiao.value",
+        "exch.jinpiao.gold",
+        "exch.jinpiao.destroy"
+      ],
+      "from": "jinpiao(item)",
+      "id": "jinpiao_to_gold",
+      "notes": [
+        "金票 set(value=10000000, yuanbao=300)，兑换后销毁。"
+      ],
+      "rate": "1 张金票 => 1000 两黄金",
+      "source": "clone/vip/jinpiao.c:31",
+      "to": "gold"
+    },
+    {
+      "command": "duihuan（银行）",
+      "direction": "both",
+      "evidence": [
+        "bank.convert",
+        "bank.convert.small",
+        "bank.convert.limit",
+        "money.silver",
+        "money.gold",
+        "money.cash"
+      ],
+      "from": "coin/silver/gold/cash",
+      "id": "money_denomination_convert",
+      "notes": [
+        "小额换大额向下取整；大额拆零超过 10000 份拒绝。"
+      ],
+      "rate": "按 base_value：coin=1, silver=100, gold=10000, cash=100000",
+      "source": "feature/banker.c:20",
+      "to": "coin/silver/gold/cash"
+    },
+    {
+      "command": "使用元宝票物品",
+      "direction": "one-way",
+      "evidence": [
+        "exch.yuanbaoitem"
+      ],
+      "from": "clone/money/yuanbao",
+      "id": "yuanbao_item_to_yuanbaos",
+      "notes": [
+        "物品同时标 base_value=10、yuanbao=10、only_do_effect=1。"
+      ],
+      "rate": "1 个物品 => 10 元宝票",
+      "source": "clone/money/yuanbao.c:49",
+      "to": "yuanbaos"
+    }
+  ],
+  "make": {
+    "entity": "cmds/std/make.c + clone/medicine/*.c mixture",
+    "flow": {
+      "busy_callback": "making()",
+      "container": "手持研钵（can_make_medicine）且研钵为空",
+      "evidence": [
+        "make.main",
+        "make.mixture",
+        "make.herb",
+        "make.hand",
+        "make.mortar",
+        "make.empty",
+        "make.jing70",
+        "make.skills",
+        "make.herbcheck",
+        "make.deduct",
+        "make.startbusy",
+        "make.stage6.jing",
+        "make.stage6.neili",
+        "make.stage6.jingli",
+        "make.stage6.consume",
+        "make.time",
+        "make.roll",
+        "make.success",
+        "make.lucky",
+        "make.fail",
+        "make.halt",
+        "make.nofight"
+      ],
+      "interrupt": "halt_make 只中止流程，静态代码里看不到材料退还",
+      "material_deduction": "start_busy 之前一次性扣完（make.deduct 早于 make.startbusy）",
+      "output": "成品放入研钵，不直接进背包",
+      "sources": {
+        "busy_start": "cmds/std/make.c:138",
+        "interrupt": "cmds/std/make.c:291",
+        "material_deduction": "cmds/std/make.c:131",
+        "output": "cmds/std/make.c:261",
+        "stage6": "cmds/std/make.c:227",
+        "stage9": "cmds/std/make.c:257",
+        "stages": "cmds/std/make.c:10"
+      },
+      "stage6": "每次检查并扣 jing/neili/jingli；按 time 重复",
+      "stage9": "random(medical + 研钵 medical 加成) >= min_level 成功，否则 lucky 可额外挽救",
+      "stages": 10
+    },
+    "messages": [
+      {
+        "evidence": "make.list",
+        "text": "你现在不会制任何药物。"
+      },
+      {
+        "evidence": "make.fight",
+        "text": "打架的时候你还有闲工夫配药？"
+      },
+      {
+        "evidence": "make.busy",
+        "text": "还是先把手头的事情忙完吧。"
+      },
+      {
+        "evidence": "make.hand",
+        "text": "你的先把能够磨药的研钵拿(hand)在手上才行。"
+      },
+      {
+        "evidence": "make.empty",
+        "text": "你还是先把<研钵>里面的东西拿出来再说。"
+      },
+      {
+        "evidence": "make.jing70",
+        "text": "你现在精神难以集中，无法配药。"
+      },
+      {
+        "evidence": "make.herbcheck",
+        "text": "你点了点药材，发现<药材>的分量还不够。"
+      },
+      {
+        "evidence": "make.fail",
+        "text": "真令人沮丧！居然失败了，真是可惜了。"
+      }
+    ],
+    "recipes": [
+      {
+        "base_unit": "颗",
+        "base_value": 80000,
+        "base_weight": 80,
+        "file": "clone/medicine/baihu.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "tianqi",
+            "path": "clone/herb/tianqi",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "juhua",
+            "path": "clone/herb/juhua",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "zihua",
+            "path": "clone/herb/zihua",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "lanhua",
+            "path": "clone/herb/lanhua",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "niuxi",
+            "path": "clone/herb/niuxi",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "xiefen",
+            "path": "clone/herb/xiefen",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "shengdi",
+            "path": "clone/herb/shengdi",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "guiwei",
+            "path": "clone/herb/guiwei",
+            "source": "clone/medicine/baihu.c:16"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/baihu.c:16"
+          }
+        ],
+        "id": "baihu",
+        "ids": [
+          "duoming dan",
+          "dan"
+        ],
+        "name": "白虎夺命丹",
+        "no_sell": true,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/baihu.c:16"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/baihu",
+        "raw_name": "\u001b[1;37m白虎夺命丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 50,
+          "jingli": 0,
+          "min_level": 140,
+          "neili": 300,
+          "time": 7
+        },
+        "skills": {
+          "liandan-shu": 180
+        },
+        "source": "clone/medicine/baihu.c:16",
+        "sources": {
+          "base_unit": "clone/medicine/baihu.c:11",
+          "base_value": "clone/medicine/baihu.c:12",
+          "base_weight": "clone/medicine/baihu.c:14",
+          "mixture": "clone/medicine/baihu.c:16",
+          "name": "clone/medicine/baihu.c:6"
+        }
+      },
+      {
+        "base_unit": "粒",
+        "base_value": 100000,
+        "base_weight": 55,
+        "file": "clone/medicine/baola.c",
+        "herbs": [
+          {
+            "count": 2,
+            "id": "tenghuang",
+            "path": "clone/herb/tenghuang",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 2,
+            "id": "mahuang",
+            "path": "clone/herb/mahuang",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 2,
+            "id": "xionghuang",
+            "path": "clone/herb/xionghuang",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 1,
+            "id": "duhuo",
+            "path": "clone/herb/duhuo",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 1,
+            "id": "yanwo",
+            "path": "clone/herb/yanwo",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 1,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 1,
+            "id": "lurong",
+            "path": "clone/herb/lurong",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 1,
+            "id": "shancha",
+            "path": "clone/herb/shancha",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 1,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 1,
+            "id": "xuelian",
+            "path": "clone/herb/xuelian",
+            "source": "clone/medicine/baola.c:16"
+          },
+          {
+            "count": 1,
+            "id": "lingzhi",
+            "path": "clone/herb/lingzhi",
+            "source": "clone/medicine/baola.c:16"
+          }
+        ],
+        "id": "baola",
+        "ids": [
+          "baola dan",
+          "dan"
+        ],
+        "name": "三黄宝腊丹",
+        "no_sell": true,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/baola.c:16"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/baola",
+        "raw_name": "\u001b[1;33m三黄宝腊丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 60,
+          "jingli": 0,
+          "min_level": 150,
+          "neili": 400,
+          "time": 8
+        },
+        "skills": {
+          "liandan-shu": 220
+        },
+        "source": "clone/medicine/baola.c:16",
+        "sources": {
+          "base_unit": "clone/medicine/baola.c:11",
+          "base_value": "clone/medicine/baola.c:12",
+          "base_weight": "clone/medicine/baola.c:14",
+          "mixture": "clone/medicine/baola.c:16",
+          "name": "clone/medicine/baola.c:6"
+        }
+      },
+      {
+        "base_unit": "颗",
+        "base_value": 100000,
+        "base_weight": 80,
+        "file": "clone/medicine/baoming.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "tianqi",
+            "path": "clone/herb/tianqi",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xuejie",
+            "path": "clone/herb/xuejie",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xuelian",
+            "path": "clone/herb/xuelian",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "lurong",
+            "path": "clone/herb/lurong",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xiefen",
+            "path": "clone/herb/xiefen",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "zzfen",
+            "path": "clone/herb/zzfen",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/baoming.c:18"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/baoming.c:18"
+          }
+        ],
+        "id": "baoming",
+        "ids": [
+          "baoming dan",
+          "dan"
+        ],
+        "name": "天王保命丹",
+        "no_sell": true,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/baoming.c:18"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/baoming",
+        "raw_name": "\u001b[1;32m天王保命丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 50,
+          "jingli": 0,
+          "min_level": 140,
+          "neili": 300,
+          "time": 5
+        },
+        "skills": {
+          "shenlong-mixin": 200
+        },
+        "source": "clone/medicine/baoming.c:18",
+        "sources": {
+          "base_unit": "clone/medicine/baoming.c:13",
+          "base_value": "clone/medicine/baoming.c:14",
+          "base_weight": "clone/medicine/baoming.c:16",
+          "mixture": "clone/medicine/baoming.c:18",
+          "name": "clone/medicine/baoming.c:8"
+        }
+      },
+      {
+        "base_unit": "粒",
+        "base_value": 1500,
+        "base_weight": 60,
+        "file": "clone/medicine/dahuan.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/dahuan.c:18"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/dahuan.c:18"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/dahuan.c:18"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/dahuan.c:18"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/dahuan.c:18"
+          },
+          {
+            "count": 1,
+            "id": "shengdi",
+            "path": "clone/herb/shengdi",
+            "source": "clone/medicine/dahuan.c:18"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/dahuan.c:18"
+          },
+          {
+            "count": 1,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/dahuan.c:18"
+          }
+        ],
+        "id": "dahuan",
+        "ids": [
+          "dahuan dan",
+          "dan"
+        ],
+        "name": "大还丹",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/dahuan.c:18"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/dahuan",
+        "raw_name": "\u001b[36m大还丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 30,
+          "jingli": 0,
+          "min_level": 80,
+          "neili": 80,
+          "time": 3
+        },
+        "skills": {
+          "medical": 100
+        },
+        "source": "clone/medicine/dahuan.c:18",
+        "sources": {
+          "base_unit": "clone/medicine/dahuan.c:14",
+          "base_value": "clone/medicine/dahuan.c:15",
+          "base_weight": "clone/medicine/dahuan.c:16",
+          "mixture": "clone/medicine/dahuan.c:18",
+          "name": "clone/medicine/dahuan.c:9"
+        }
+      },
+      {
+        "base_unit": "包",
+        "base_value": 1200,
+        "base_weight": 50,
+        "file": "clone/medicine/dieda.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/dieda.c:17"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/dieda.c:17"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/dieda.c:17"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/dieda.c:17"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/dieda.c:17"
+          },
+          {
+            "count": 1,
+            "id": "shengdi",
+            "path": "clone/herb/shengdi",
+            "source": "clone/medicine/dieda.c:17"
+          }
+        ],
+        "id": "dieda",
+        "ids": [
+          "dieda gao",
+          "gao"
+        ],
+        "name": "跌打伤愈膏",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/dieda.c:17"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/dieda",
+        "raw_name": "\u001b[36m跌打伤愈膏\u001b[2;37;0m",
+        "requires": {
+          "jing": 25,
+          "jingli": 0,
+          "min_level": 50,
+          "neili": 70,
+          "time": 1
+        },
+        "skills": {
+          "medical": 80
+        },
+        "source": "clone/medicine/dieda.c:17",
+        "sources": {
+          "base_unit": "clone/medicine/dieda.c:13",
+          "base_value": "clone/medicine/dieda.c:14",
+          "base_weight": "clone/medicine/dieda.c:15",
+          "mixture": "clone/medicine/dieda.c:17",
+          "name": "clone/medicine/dieda.c:8"
+        }
+      },
+      {
+        "base_unit": "颗",
+        "base_value": 80000,
+        "base_weight": 80,
+        "file": "clone/medicine/heishi.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "tianqi",
+            "path": "clone/herb/tianqi",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "duhuo",
+            "path": "clone/herb/duhuo",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "hafen",
+            "path": "clone/herb/hafen",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 2,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 2,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "zzfen",
+            "path": "clone/herb/zzfen",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "xuelian",
+            "path": "clone/herb/xuelian",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "xuejie",
+            "path": "clone/herb/xuejie",
+            "source": "clone/medicine/heishi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "guiwei",
+            "path": "clone/herb/guiwei",
+            "source": "clone/medicine/heishi.c:19"
+          }
+        ],
+        "id": "heishi",
+        "ids": [
+          "heishi dan",
+          "dan"
+        ],
+        "name": "玉洞黑石丹",
+        "no_sell": true,
+        "notes": [
+          {
+            "detail": "同一 mapping 字面量里重复键；LPC 后者覆盖前者",
+            "key": "renshen",
+            "kind": "duplicate-key",
+            "source": "clone/medicine/heishi.c:29"
+          },
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/heishi.c:19"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/heishi",
+        "raw_name": "\u001b[37m玉洞黑石丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 60,
+          "jingli": 0,
+          "min_level": 150,
+          "neili": 400,
+          "time": 8
+        },
+        "skills": {
+          "xiaoyao-qixue": 200
+        },
+        "source": "clone/medicine/heishi.c:19",
+        "sources": {
+          "base_unit": "clone/medicine/heishi.c:14",
+          "base_value": "clone/medicine/heishi.c:15",
+          "base_weight": "clone/medicine/heishi.c:17",
+          "mixture": "clone/medicine/heishi.c:19",
+          "name": "clone/medicine/heishi.c:8"
+        }
+      },
+      {
+        "base_unit": "粒",
+        "base_value": 1700,
+        "base_weight": 60,
+        "file": "clone/medicine/huojin.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/huojin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/huojin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/huojin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/huojin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/huojin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "shengdi",
+            "path": "clone/herb/shengdi",
+            "source": "clone/medicine/huojin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/huojin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/huojin.c:17"
+          }
+        ],
+        "id": "huojin",
+        "ids": [
+          "huojin wan",
+          "wan"
+        ],
+        "name": "活筋舒血丸",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/huojin.c:17"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/huojin",
+        "raw_name": "\u001b[35m活筋舒血丸\u001b[2;37;0m",
+        "requires": {
+          "jing": 30,
+          "jingli": 0,
+          "min_level": 80,
+          "neili": 80,
+          "time": 3
+        },
+        "skills": {
+          "medical": 100
+        },
+        "source": "clone/medicine/huojin.c:17",
+        "sources": {
+          "base_unit": "clone/medicine/huojin.c:13",
+          "base_value": "clone/medicine/huojin.c:14",
+          "base_weight": "clone/medicine/huojin.c:15",
+          "mixture": "clone/medicine/huojin.c:17",
+          "name": "clone/medicine/huojin.c:8"
+        }
+      },
+      {
+        "base_unit": "粒",
+        "base_value": 1400,
+        "base_weight": 55,
+        "file": "clone/medicine/jiedu.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/jiedu.c:17"
+          },
+          {
+            "count": 1,
+            "id": "juhua",
+            "path": "clone/herb/juhua",
+            "source": "clone/medicine/jiedu.c:17"
+          },
+          {
+            "count": 1,
+            "id": "xuejie",
+            "path": "clone/herb/xuejie",
+            "source": "clone/medicine/jiedu.c:17"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/jiedu.c:17"
+          },
+          {
+            "count": 1,
+            "id": "xiefen",
+            "path": "clone/herb/xiefen",
+            "source": "clone/medicine/jiedu.c:17"
+          },
+          {
+            "count": 1,
+            "id": "shengdi",
+            "path": "clone/herb/shengdi",
+            "source": "clone/medicine/jiedu.c:17"
+          },
+          {
+            "count": 1,
+            "id": "lanhua",
+            "path": "clone/herb/lanhua",
+            "source": "clone/medicine/jiedu.c:17"
+          },
+          {
+            "count": 1,
+            "id": "gsliu",
+            "path": "clone/herb/gsliu",
+            "source": "clone/medicine/jiedu.c:17"
+          }
+        ],
+        "id": "jiedu",
+        "ids": [
+          "jiedu wan",
+          "wan"
+        ],
+        "name": "牛黄解毒丸",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/jiedu.c:17"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/jiedu",
+        "raw_name": "\u001b[1;33m牛黄解毒丸\u001b[2;37;0m",
+        "requires": {
+          "jing": 30,
+          "jingli": 0,
+          "min_level": 80,
+          "neili": 80,
+          "time": 3
+        },
+        "skills": {
+          "medical": 100
+        },
+        "source": "clone/medicine/jiedu.c:17",
+        "sources": {
+          "base_unit": "clone/medicine/jiedu.c:13",
+          "base_value": "clone/medicine/jiedu.c:14",
+          "base_weight": "clone/medicine/jiedu.c:15",
+          "mixture": "clone/medicine/jiedu.c:17",
+          "name": "clone/medicine/jiedu.c:8"
+        }
+      },
+      {
+        "base_unit": "粒",
+        "base_value": 1000,
+        "base_weight": 70,
+        "file": "clone/medicine/jingqi.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/jingqi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/jingqi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/jingqi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/jingqi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/jingqi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "shengdi",
+            "path": "clone/herb/shengdi",
+            "source": "clone/medicine/jingqi.c:19"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/jingqi.c:19"
+          }
+        ],
+        "id": "jingqi",
+        "ids": [
+          "jingqi wan",
+          "wan"
+        ],
+        "name": "精气丸",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/jingqi.c:19"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/jingqi",
+        "raw_name": "\u001b[37m精气丸\u001b[2;37;0m",
+        "requires": {
+          "jing": 40,
+          "jingli": 0,
+          "min_level": 40,
+          "neili": 150,
+          "time": 5
+        },
+        "skills": {
+          "medical": 100
+        },
+        "source": "clone/medicine/jingqi.c:19",
+        "sources": {
+          "base_unit": "clone/medicine/jingqi.c:15",
+          "base_value": "clone/medicine/jingqi.c:16",
+          "base_weight": "clone/medicine/jingqi.c:17",
+          "mixture": "clone/medicine/jingqi.c:19",
+          "name": "clone/medicine/jingqi.c:9"
+        }
+      },
+      {
+        "base_unit": "颗",
+        "base_value": 100000,
+        "base_weight": 80,
+        "file": "clone/medicine/jiuhua.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "tianqi",
+            "path": "clone/herb/tianqi",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "juhua",
+            "path": "clone/herb/juhua",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "zihua",
+            "path": "clone/herb/zihua",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "lanhua",
+            "path": "clone/herb/lanhua",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/jiuhua.c:18"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/jiuhua.c:18"
+          }
+        ],
+        "id": "jiuhua",
+        "ids": [
+          "jiuhua wan",
+          "wan"
+        ],
+        "name": "九花玉露丸",
+        "no_sell": true,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/jiuhua.c:18"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/jiuhua",
+        "raw_name": "\u001b[1;32m九花玉露丸\u001b[2;37;0m",
+        "requires": {
+          "jing": 50,
+          "jingli": 0,
+          "min_level": 140,
+          "neili": 300,
+          "time": 7
+        },
+        "skills": {
+          "taohua-yaoli": 200
+        },
+        "source": "clone/medicine/jiuhua.c:18",
+        "sources": {
+          "base_unit": "clone/medicine/jiuhua.c:13",
+          "base_value": "clone/medicine/jiuhua.c:14",
+          "base_weight": "clone/medicine/jiuhua.c:16",
+          "mixture": "clone/medicine/jiuhua.c:18",
+          "name": "clone/medicine/jiuhua.c:8"
+        }
+      },
+      {
+        "base_unit": "包",
+        "base_value": 1000,
+        "base_weight": 40,
+        "file": "clone/medicine/liuhe.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/liuhe.c:17"
+          },
+          {
+            "count": 1,
+            "id": "xuejie",
+            "path": "clone/herb/xuejie",
+            "source": "clone/medicine/liuhe.c:17"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/liuhe.c:17"
+          },
+          {
+            "count": 1,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/liuhe.c:17"
+          },
+          {
+            "count": 1,
+            "id": "shancha",
+            "path": "clone/herb/shancha",
+            "source": "clone/medicine/liuhe.c:17"
+          },
+          {
+            "count": 1,
+            "id": "gsliu",
+            "path": "clone/herb/gsliu",
+            "source": "clone/medicine/liuhe.c:17"
+          }
+        ],
+        "id": "liuhe",
+        "ids": [
+          "liuhe san",
+          "san"
+        ],
+        "name": "六合返精散",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/liuhe.c:17"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/liuhe",
+        "raw_name": "\u001b[1;37m六合返精散\u001b[2;37;0m",
+        "requires": {
+          "jing": 35,
+          "jingli": 0,
+          "min_level": 50,
+          "neili": 80,
+          "time": 1
+        },
+        "skills": {
+          "medical": 80
+        },
+        "source": "clone/medicine/liuhe.c:17",
+        "sources": {
+          "base_unit": "clone/medicine/liuhe.c:13",
+          "base_value": "clone/medicine/liuhe.c:14",
+          "base_weight": "clone/medicine/liuhe.c:15",
+          "mixture": "clone/medicine/liuhe.c:17",
+          "name": "clone/medicine/liuhe.c:8"
+        }
+      },
+      {
+        "base_unit": "包",
+        "base_value": 1500,
+        "base_weight": 60,
+        "file": "clone/medicine/qingxin.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/qingxin.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xuejie",
+            "path": "clone/herb/xuejie",
+            "source": "clone/medicine/qingxin.c:18"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/qingxin.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/qingxin.c:18"
+          },
+          {
+            "count": 1,
+            "id": "shancha",
+            "path": "clone/herb/shancha",
+            "source": "clone/medicine/qingxin.c:18"
+          },
+          {
+            "count": 1,
+            "id": "gsliu",
+            "path": "clone/herb/gsliu",
+            "source": "clone/medicine/qingxin.c:18"
+          },
+          {
+            "count": 1,
+            "id": "zzfen",
+            "path": "clone/herb/zzfen",
+            "source": "clone/medicine/qingxin.c:18"
+          }
+        ],
+        "id": "qingxin",
+        "ids": [
+          "qingxin san",
+          "san"
+        ],
+        "name": "清心定神散",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/qingxin.c:18"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/qingxin",
+        "raw_name": "\u001b[1;32m清心定神散\u001b[2;37;0m",
+        "requires": {
+          "jing": 50,
+          "jingli": 0,
+          "min_level": 80,
+          "neili": 100,
+          "time": 3
+        },
+        "skills": {
+          "medical": 100
+        },
+        "source": "clone/medicine/qingxin.c:18",
+        "sources": {
+          "base_unit": "clone/medicine/qingxin.c:14",
+          "base_value": "clone/medicine/qingxin.c:15",
+          "base_weight": "clone/medicine/qingxin.c:16",
+          "mixture": "clone/medicine/qingxin.c:18",
+          "name": "clone/medicine/qingxin.c:8"
+        }
+      },
+      {
+        "base_unit": "颗",
+        "base_value": 100000,
+        "base_weight": 80,
+        "file": "clone/medicine/shengsheng.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "tianqi",
+            "path": "clone/herb/tianqi",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "gsliu",
+            "path": "clone/herb/gsliu",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "duhuo",
+            "path": "clone/herb/duhuo",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "lurong",
+            "path": "clone/herb/lurong",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "juhua",
+            "path": "clone/herb/juhua",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "hafen",
+            "path": "clone/herb/hafen",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/shengsheng.c:18"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/shengsheng.c:18"
+          }
+        ],
+        "id": "shengsheng",
+        "ids": [
+          "shengsheng dan",
+          "dan"
+        ],
+        "name": "生生造化丹",
+        "no_sell": true,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/shengsheng.c:18"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/shengsheng",
+        "raw_name": "\u001b[1;31m生生造化丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 50,
+          "jingli": 0,
+          "min_level": 140,
+          "neili": 300,
+          "time": 7
+        },
+        "skills": {
+          "yaowang-miaoshu": 220
+        },
+        "source": "clone/medicine/shengsheng.c:18",
+        "sources": {
+          "base_unit": "clone/medicine/shengsheng.c:13",
+          "base_value": "clone/medicine/shengsheng.c:14",
+          "base_weight": "clone/medicine/shengsheng.c:16",
+          "mixture": "clone/medicine/shengsheng.c:18",
+          "name": "clone/medicine/shengsheng.c:8"
+        }
+      },
+      {
+        "base_unit": "粒",
+        "base_value": 1700,
+        "base_weight": 50,
+        "file": "clone/medicine/tianxin.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/tianxin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "duhuo",
+            "path": "clone/herb/duhuo",
+            "source": "clone/medicine/tianxin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/tianxin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/tianxin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "fuzi",
+            "path": "clone/herb/fuzi",
+            "source": "clone/medicine/tianxin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "shengdi",
+            "path": "clone/herb/shengdi",
+            "source": "clone/medicine/tianxin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/tianxin.c:17"
+          },
+          {
+            "count": 1,
+            "id": "gsliu",
+            "path": "clone/herb/gsliu",
+            "source": "clone/medicine/tianxin.c:17"
+          }
+        ],
+        "id": "tianxin",
+        "ids": [
+          "tianxin dan",
+          "dan"
+        ],
+        "name": "天心解毒丹",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/tianxin.c:17"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/tianxin",
+        "raw_name": "\u001b[1;37m天心解毒丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 35,
+          "jingli": 0,
+          "min_level": 120,
+          "neili": 100,
+          "time": 3
+        },
+        "skills": {
+          "yaowang-miaoshu": 120
+        },
+        "source": "clone/medicine/tianxin.c:17",
+        "sources": {
+          "base_unit": "clone/medicine/tianxin.c:13",
+          "base_value": "clone/medicine/tianxin.c:14",
+          "base_weight": "clone/medicine/tianxin.c:15",
+          "mixture": "clone/medicine/tianxin.c:17",
+          "name": "clone/medicine/tianxin.c:8"
+        }
+      },
+      {
+        "base_unit": "粒",
+        "base_value": 1800,
+        "base_weight": 85,
+        "file": "clone/medicine/tongmai.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "chenpi",
+            "path": "clone/herb/chenpi",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "shengdi",
+            "path": "clone/herb/shengdi",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/tongmai.c:19"
+          },
+          {
+            "count": 1,
+            "id": "lurong",
+            "path": "clone/herb/lurong",
+            "source": "clone/medicine/tongmai.c:19"
+          }
+        ],
+        "id": "tongmai",
+        "ids": [
+          "tongmai dan",
+          "dan"
+        ],
+        "name": "贯气通脉丹",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/tongmai.c:19"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/tongmai",
+        "raw_name": "\u001b[37m贯气通脉丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 40,
+          "jingli": 0,
+          "min_level": 120,
+          "neili": 150,
+          "time": 5
+        },
+        "skills": {
+          "medical": 150
+        },
+        "source": "clone/medicine/tongmai.c:19",
+        "sources": {
+          "base_unit": "clone/medicine/tongmai.c:15",
+          "base_value": "clone/medicine/tongmai.c:16",
+          "base_weight": "clone/medicine/tongmai.c:17",
+          "mixture": "clone/medicine/tongmai.c:19",
+          "name": "clone/medicine/tongmai.c:8"
+        }
+      },
+      {
+        "base_unit": "颗",
+        "base_value": 80000,
+        "base_weight": 70,
+        "file": "clone/medicine/wuchang.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "tianqi",
+            "path": "clone/herb/tianqi",
+            "source": "clone/medicine/wuchang.c:19"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/wuchang.c:19"
+          },
+          {
+            "count": 1,
+            "id": "moyao",
+            "path": "clone/herb/moyao",
+            "source": "clone/medicine/wuchang.c:19"
+          },
+          {
+            "count": 1,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/wuchang.c:19"
+          },
+          {
+            "count": 2,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/wuchang.c:19"
+          },
+          {
+            "count": 1,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/wuchang.c:19"
+          },
+          {
+            "count": 1,
+            "id": "zzfen",
+            "path": "clone/herb/zzfen",
+            "source": "clone/medicine/wuchang.c:19"
+          },
+          {
+            "count": 1,
+            "id": "xuelian",
+            "path": "clone/herb/xuelian",
+            "source": "clone/medicine/wuchang.c:19"
+          },
+          {
+            "count": 1,
+            "id": "xuejie",
+            "path": "clone/herb/xuejie",
+            "source": "clone/medicine/wuchang.c:19"
+          }
+        ],
+        "id": "wuchang",
+        "ids": [
+          "wuchang dan",
+          "dan"
+        ],
+        "name": "无常丹",
+        "no_sell": true,
+        "notes": [
+          {
+            "detail": "同一 mapping 字面量里重复键；LPC 后者覆盖前者",
+            "key": "renshen",
+            "kind": "duplicate-key",
+            "source": "clone/medicine/wuchang.c:29"
+          },
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/wuchang.c:19"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/wuchang",
+        "raw_name": "\u001b[1;31m无常丹\u001b[2;37;0m",
+        "requires": {
+          "jing": 60,
+          "jingli": 0,
+          "min_level": 150,
+          "neili": 400,
+          "time": 8
+        },
+        "skills": {
+          "taohua-yaoli": 250
+        },
+        "source": "clone/medicine/wuchang.c:19",
+        "sources": {
+          "base_unit": "clone/medicine/wuchang.c:14",
+          "base_value": "clone/medicine/wuchang.c:15",
+          "base_weight": "clone/medicine/wuchang.c:17",
+          "mixture": "clone/medicine/wuchang.c:19",
+          "name": "clone/medicine/wuchang.c:8"
+        }
+      },
+      {
+        "base_unit": "颗",
+        "base_value": 100000,
+        "base_weight": 100,
+        "file": "clone/medicine/xiongshe.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "tianqi",
+            "path": "clone/herb/tianqi",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 1,
+            "id": "xuelian",
+            "path": "clone/herb/xuelian",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 1,
+            "id": "lurong",
+            "path": "clone/herb/lurong",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 1,
+            "id": "honghua",
+            "path": "clone/herb/honghua",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 1,
+            "id": "zzfen",
+            "path": "clone/herb/zzfen",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 1,
+            "id": "heshouwu",
+            "path": "clone/herb/heshouwu",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 1,
+            "id": "renshen",
+            "path": "clone/herb/renshen",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 1,
+            "id": "dangui",
+            "path": "clone/herb/dangui",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 3,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/xiongshe.c:19"
+          },
+          {
+            "count": 2,
+            "id": "shedan",
+            "path": "clone/herb/shedan",
+            "source": "clone/medicine/xiongshe.c:19"
+          }
+        ],
+        "id": "xiongshe",
+        "ids": [
+          "xiongshe wan",
+          "wan"
+        ],
+        "name": "九转熊蛇丸",
+        "no_sell": true,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/xiongshe.c:19"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/xiongshe",
+        "raw_name": "\u001b[1;32m九转熊蛇丸\u001b[2;37;0m",
+        "requires": {
+          "jing": 50,
+          "jingli": 0,
+          "min_level": 150,
+          "neili": 300,
+          "time": 5
+        },
+        "skills": {
+          "xiaoyao-qixue": 250
+        },
+        "source": "clone/medicine/xiongshe.c:19",
+        "sources": {
+          "base_unit": "clone/medicine/xiongshe.c:14",
+          "base_value": "clone/medicine/xiongshe.c:15",
+          "base_weight": "clone/medicine/xiongshe.c:17",
+          "mixture": "clone/medicine/xiongshe.c:19",
+          "name": "clone/medicine/xiongshe.c:9"
+        }
+      },
+      {
+        "base_unit": "包",
+        "base_value": 1900,
+        "base_weight": 60,
+        "file": "clone/medicine/zhending.c",
+        "herbs": [
+          {
+            "count": 1,
+            "id": "chuanwu",
+            "path": "clone/herb/chuanwu",
+            "source": "clone/medicine/zhending.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xuejie",
+            "path": "clone/herb/xuejie",
+            "source": "clone/medicine/zhending.c:18"
+          },
+          {
+            "count": 1,
+            "id": "yjhua",
+            "path": "clone/herb/yjhua",
+            "source": "clone/medicine/zhending.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xiongdan",
+            "path": "clone/herb/xiongdan",
+            "source": "clone/medicine/zhending.c:18"
+          },
+          {
+            "count": 1,
+            "id": "shancha",
+            "path": "clone/herb/shancha",
+            "source": "clone/medicine/zhending.c:18"
+          },
+          {
+            "count": 1,
+            "id": "gsliu",
+            "path": "clone/herb/gsliu",
+            "source": "clone/medicine/zhending.c:18"
+          },
+          {
+            "count": 1,
+            "id": "zzfen",
+            "path": "clone/herb/zzfen",
+            "source": "clone/medicine/zhending.c:18"
+          },
+          {
+            "count": 1,
+            "id": "xuelian",
+            "path": "clone/herb/xuelian",
+            "source": "clone/medicine/zhending.c:18"
+          },
+          {
+            "count": 1,
+            "id": "lurong",
+            "path": "clone/herb/lurong",
+            "source": "clone/medicine/zhending.c:18"
+          }
+        ],
+        "id": "zhending",
+        "ids": [
+          "zhending san",
+          "san"
+        ],
+        "name": "固元镇定散",
+        "no_sell": false,
+        "notes": [
+          {
+            "detail": "配方未写 jingli；make.c 查询缺失 mapping 键按 0 处理",
+            "key": "jingli",
+            "kind": "implicit-zero",
+            "source": "clone/medicine/zhending.c:18"
+          }
+        ],
+        "only_do_effect": true,
+        "path": "clone/medicine/zhending",
+        "raw_name": "\u001b[33m固元镇定散\u001b[2;37;0m",
+        "requires": {
+          "jing": 60,
+          "jingli": 0,
+          "min_level": 120,
+          "neili": 150,
+          "time": 5
+        },
+        "skills": {
+          "medical": 150
+        },
+        "source": "clone/medicine/zhending.c:18",
+        "sources": {
+          "base_unit": "clone/medicine/zhending.c:14",
+          "base_value": "clone/medicine/zhending.c:15",
+          "base_weight": "clone/medicine/zhending.c:16",
+          "mixture": "clone/medicine/zhending.c:18",
+          "name": "clone/medicine/zhending.c:8"
+        }
+      }
+    ],
+    "reserved_keys": [
+      "herb",
+      "neili",
+      "jing",
+      "jingli",
+      "min_level",
+      "time"
+    ]
+  },
+  "pawn": {
+    "consignment": {
+      "entity": "adm/daemons/saled.c + d/city/heishi.c（黑市）",
+      "notes": [
+        "huishou（回收）注册被注释，不能当可用入口。"
+      ],
+      "operations": [
+        {
+          "command": "jishou",
+          "effects": [
+            "物品 destruct",
+            "data/<name>-<time> = {file,name,id,num,seller,type,value,money,dbase}"
+          ],
+          "evidence": [
+            "consign.stock",
+            "consign.stock.fee",
+            "consign.stock.min",
+            "consign.stock.max",
+            "consign.stock.money",
+            "consign.reg.stock",
+            "consign.max_obs"
+          ],
+          "handler": "adm/daemons/saled.c do_stock()",
+          "id": "stock",
+          "limits": {
+            "deposit_fee_copper": 10000,
+            "max_per_player": 100,
+            "max_value": 9999,
+            "min_value": 2,
+            "pay_types": [
+              "金币",
+              "元宝"
+            ]
+          },
+          "messages": [
+            {
+              "evidence": "consign.stock",
+              "text": "如果售出成功，市场将收取您一成手续费。"
+            },
+            {
+              "evidence": "consign.stock.money",
+              "text": "只能标价为金币或元宝。"
+            },
+            {
+              "evidence": "consign.stock.min",
+              "text": "最少标价为2 ！！！"
+            },
+            {
+              "evidence": "consign.stock.max",
+              "text": "最多标价9999。"
+            },
+            {
+              "evidence": "consign.stock.fee",
+              "text": "寄售物品需要一两黄金托管费。"
+            },
+            {
+              "evidence": "consign.max_obs",
+              "text": "对不起，你不能再寄售更多的东西了。"
+            }
+          ],
+          "requirements": [
+            "物品在身上",
+            "非绑定/no_sell/no_give/unique/角色/钱",
+            "每人 <= 100 件",
+            "付得起 10000 铜托管费"
+          ],
+          "source": "adm/daemons/saled.c:39",
+          "summary": "寄售挂牌：扣 1 两黄金托管费，标价 2–9999，金币或元宝；存档后销毁物品。"
+        },
+        {
+          "command": "jybuy",
+          "effects": [
+            "买家 -value（元宝或金币折铜）",
+            "物主 +value*90%",
+            "物品 move 买家"
+          ],
+          "evidence": [
+            "consign.buy",
+            "consign.buy.yuanbao",
+            "consign.buy.gold",
+            "consign.settle.yuanbao",
+            "consign.settle.gold",
+            "consign.tax",
+            "consign.reg.buy"
+          ],
+          "handler": "adm/daemons/saled.c do_buy()",
+          "id": "buy",
+          "limits": {
+            "tax_percent": 10
+          },
+          "messages": [
+            {
+              "evidence": "consign.buy.yuanbao",
+              "text": "你没那么多元宝！"
+            },
+            {
+              "evidence": "consign.buy.gold",
+              "text": "你没那么多现金和和银票！"
+            },
+            {
+              "evidence": "consign.settle.yuanbao",
+              "text": "你在黑市寄售的<物品>已成功售出，收入<90%>。"
+            }
+          ],
+          "requirements": [
+            "不忙",
+            "付得起标价"
+          ],
+          "source": "adm/daemons/saled.c:363",
+          "summary": "买家按标价付款，物品移动给买家；卖家拿 90%（元宝或 balance）。"
+        },
+        {
+          "command": "jylist",
+          "effects": [],
+          "evidence": [
+            "consign.list",
+            "consign.reg.list"
+          ],
+          "handler": "adm/daemons/saled.c do_list()",
+          "id": "list",
+          "limits": {
+            "page_size": 10
+          },
+          "requirements": [],
+          "source": "adm/daemons/saled.c:313",
+          "summary": "按类型/名称/自己的分页列出，每页 10 条。"
+        },
+        {
+          "command": "jychakan",
+          "effects": [],
+          "evidence": [
+            "consign.cha",
+            "consign.reg.cha"
+          ],
+          "handler": "adm/daemons/saled.c do_cha()",
+          "id": "inspect",
+          "limits": {},
+          "requirements": [],
+          "source": "adm/daemons/saled.c:223",
+          "summary": "查看单件并给出「购买/撤销」按钮。"
+        },
+        {
+          "command": "quhui",
+          "effects": [
+            "delete data/<key>",
+            "物品 move 回卖家"
+          ],
+          "evidence": [
+            "consign.unstock",
+            "consign.reg.unstock"
+          ],
+          "handler": "adm/daemons/saled.c do_unstock()",
+          "id": "unstock",
+          "limits": {},
+          "requirements": [
+            "是本人寄售"
+          ],
+          "source": "adm/daemons/saled.c:174",
+          "summary": "卖家撤单取回；按 name-时间 键校验归属。"
+        },
+        {
+          "command": "(心跳自动)",
+          "effects": [
+            "物品 move 卖家",
+            "delete data"
+          ],
+          "evidence": [
+            "consign.timeout",
+            "consign.tax"
+          ],
+          "handler": "adm/daemons/saled.c heart_beat()",
+          "id": "expire",
+          "limits": {
+            "timeout_seconds": 86400
+          },
+          "requirements": [
+            "卖家在线"
+          ],
+          "source": "adm/daemons/saled.c:283",
+          "summary": "超过 24 小时且卖家在线时返还背包；卖家离线则跳过。"
+        }
+      ],
+      "rules": {
+        "deposit_fee_copper": 10000,
+        "max_per_player": 100,
+        "max_value": 9999,
+        "min_value": 2,
+        "pay_types": [
+          "金币",
+          "元宝"
+        ],
+        "save_file": "data/saled",
+        "tax_percent": 10,
+        "timeout_seconds": 86400
+      }
+    },
+    "stub": {
+      "entity": "feature/dealer.c（当铺动作）",
+      "implemented": false,
+      "notes": [
+        "原服只有 notify_fail 桩，没有真实典当/赎当/估价逻辑；二手交易要看 consignment（黑市寄售）。"
+      ],
+      "operations": [
+        {
+          "command": "pawn/dang",
+          "evidence": [
+            "pawn.do_pawn",
+            "pawn.do_pawn.msg"
+          ],
+          "handler": "feature/dealer.c do_pawn()",
+          "id": "pawn",
+          "implemented": false,
+          "messages": [
+            {
+              "evidence": "pawn.do_pawn.msg",
+              "text": "你要典当什麽物品？"
+            }
+          ],
+          "source": "feature/dealer.c:73",
+          "summary": "只返回 notify_fail；没有真正的典当实现。"
+        },
+        {
+          "command": "check",
+          "evidence": [
+            "pawn.do_check",
+            "pawn.stub.msg"
+          ],
+          "handler": "feature/dealer.c do_check()",
+          "id": "check",
+          "implemented": false,
+          "messages": [
+            {
+              "evidence": "pawn.stub.msg",
+              "text": "客官并未在本店典当过任何物品。"
+            }
+          ],
+          "source": "feature/dealer.c:77",
+          "summary": "未实现；固定提示没典当过任何物品。"
+        },
+        {
+          "command": "redeem",
+          "evidence": [
+            "pawn.do_redeem",
+            "pawn.stub.msg"
+          ],
+          "handler": "feature/dealer.c do_redeem()",
+          "id": "redeem",
+          "implemented": false,
+          "messages": [
+            {
+              "evidence": "pawn.stub.msg",
+              "text": "客官并未在本店典当过任何物品。"
+            }
+          ],
+          "source": "feature/dealer.c:81",
+          "summary": "未实现；固定提示没典当过任何物品。"
+        },
+        {
+          "command": "value",
+          "evidence": [
+            "pawn.do_value",
+            "pawn.do_value.msg"
+          ],
+          "handler": "feature/dealer.c do_value()",
+          "id": "value",
+          "implemented": false,
+          "messages": [
+            {
+              "evidence": "pawn.do_value.msg",
+              "text": "你要拿什麽物品给当铺估价？"
+            }
+          ],
+          "source": "feature/dealer.c:85",
+          "summary": "未实现；只提示要拿什么物品估价。"
+        }
+      ]
+    }
+  },
+  "repair": {
+    "cost_formula": {
+      "base": "magic/power + point + level_now(1)*30",
+      "integer_math": true,
+      "min_base": 80,
+      "scale": 1000,
+      "source": "cmds/usr/repairv.c:39",
+      "wear_factor": "(100 - consistence) / 100"
+    },
+    "durability": {
+      "field": "consistence",
+      "full": 100,
+      "repair_sets": 100
+    },
+    "entity": "随身修理 + 铁匠修理",
+    "operations": [
+      {
+        "busy": 1,
+        "command": "repairv",
+        "effect": {
+          "consistence": 100
+        },
+        "evidence": [
+          "repairv.main",
+          "repairv.busy",
+          "repairv.vip",
+          "repairv.vip.msg",
+          "repairv.consist",
+          "repairv.full",
+          "repairv.norepair",
+          "repairv.formula",
+          "repairv.min",
+          "repairv.scale",
+          "repairv.wear",
+          "repairv.pay",
+          "repairv.msg",
+          "repairv.set",
+          "repairv.busy1"
+        ],
+        "formula": "max(80, magic/power + point + level_now(1)*30) * 1000 * (100 - consistence) / 100",
+        "formula_note": "整数运算；缺口越大越贵。",
+        "handler": "cmds/usr/repairv.c main()",
+        "id": "repairv",
+        "kind": "carried",
+        "messages": [
+          {
+            "evidence": "repairv.main",
+            "text": "你要修理什么东西？"
+          },
+          {
+            "evidence": "repairv.busy",
+            "text": "你现在正忙着呢！"
+          },
+          {
+            "evidence": "repairv.vip.msg",
+            "text": "非会员不能随身修理装备！"
+          },
+          {
+            "evidence": "repairv.consist",
+            "text": "<物品>似乎不需要在这里修理吧？"
+          },
+          {
+            "evidence": "repairv.full",
+            "text": "<物品>现在完好无损，修理做什么？"
+          },
+          {
+            "evidence": "repairv.msg",
+            "text": "你身上的钱不足<价格>来修理这件装备。"
+          }
+        ],
+        "requirements": [
+          "身上有该物品",
+          "有 consistence 字段",
+          "consistence < 100",
+          "无 no_repair",
+          "zjvip/times 非零（会员）",
+          "不忙"
+        ],
+        "source": "cmds/usr/repairv.c:5"
+      },
+      {
+        "busy": "1 + random(100 - consistence) / 10",
+        "command": "repair / xiuli",
+        "effect": {
+          "consistence": 100
+        },
+        "evidence": [
+          "smith.reg.repair",
+          "smith.reg.xiuli",
+          "smith.pending",
+          "smith.confirm",
+          "smith.formula",
+          "smith.min",
+          "smith.wear",
+          "smith.busy",
+          "smith.msg"
+        ],
+        "formula": "max(80, magic/power + point + level_now(1)*30) * 1000 * (100 - consistence) / 100",
+        "formula_note": "与随身修理同公式；成功 busy 1+random(缺口)/10。",
+        "handler": "inherit/char/smith.c do_repair()",
+        "id": "smith",
+        "kind": "npc",
+        "messages": [
+          {
+            "evidence": "smith.pending",
+            "text": "你身上好像没有这样东西。"
+          },
+          {
+            "evidence": "smith.pending",
+            "text": "<物品>似乎不需要在这里修理吧？"
+          },
+          {
+            "evidence": "smith.pending",
+            "text": "<物品>现在完好无损，修理做什么？"
+          },
+          {
+            "evidence": "smith.pending",
+            "text": "你先带够了钱再说。"
+          },
+          {
+            "evidence": "smith.msg",
+            "text": "要修好它得要<价格>才行。"
+          }
+        ],
+        "requirements": [
+          "身上有该物品",
+          "有 consistence 字段",
+          "consistence < 100",
+          "无 no_repair",
+          "第一次只报价，确认后再付"
+        ],
+        "source": "inherit/char/smith.c:228"
+      }
+    ]
+  },
+  "schema": "zfxx-next-economy/1",
+  "source_root": "ZFXX/zfxx",
+  "stats": {
+    "auction_operations": 6,
+    "bank_operations": 5,
+    "citations": 196,
+    "consignment_operations": 6,
+    "currencies": 15,
+    "exchanges": 8,
+    "pawn_operations": 4,
+    "recipes": 18,
+    "repair_operations": 2,
+    "unresolved": 15
+  },
+  "unresolved": [
+    {
+      "detail": "兑换点获取语句 who->add(\"suit_point\", ...) 在 angelus.c:72 与 jihaolan.c:71 被注释；dealer.c 的 huan 消费入口仍在。有消费、无静态可证获取。",
+      "evidence": [
+        "cur.suit.gain.comment",
+        "cur.suit.spend.dealer"
+      ],
+      "id": "unresolved.suit_point.grant",
+      "kind": "commented-out-grant",
+      "source": "d/city/npc/angelus.c:72"
+    },
+    {
+      "detail": "黑市 huishou（回收）add_action 被注释，回收公式不能当已启用入口。",
+      "evidence": [
+        "consign.huishou.reg",
+        "consign.huishou.formula"
+      ],
+      "id": "unresolved.huishou.registration",
+      "kind": "commented-out-action",
+      "source": "d/city/heishi.c:36"
+    },
+    {
+      "detail": "do_buy 里 fees = value - value*TAX/100 计算后未使用；实际结算另写 value*(100-TAX)/100，结果一致但该变量是死代码。",
+      "evidence": [
+        "consign.buy.fees",
+        "consign.settle.yuanbao"
+      ],
+      "id": "unresolved.consign.fees_unused",
+      "kind": "dead-local",
+      "source": "adm/daemons/saled.c:386"
+    },
+    {
+      "detail": "安全区限制写成 query(\"no_fight\") && 0，恒假；不能在数据层声称安全区禁制药。",
+      "evidence": [
+        "make.nofight"
+      ],
+      "id": "unresolved.make.nofight_condition",
+      "kind": "always-false-branch",
+      "source": "cmds/std/make.c:77"
+    },
+    {
+      "detail": "make/auction/repairv 是 F_CLEAN_UP 全局命令文件；静态未证明命令搜索路径真的装入。存在不等于玩家可用。",
+      "evidence": [
+        "misc.command.make",
+        "misc.command.auction",
+        "misc.command.repairv"
+      ],
+      "id": "unresolved.command.registration",
+      "kind": "unproven-registration",
+      "source": "cmds/std/make.c:6"
+    },
+    {
+      "detail": "cmds/usr/paimai.c 是旧版拍卖实现（自带 mapping auction、F_DBASE），未发现 add_action 注册；不要与 auctiond 混用。",
+      "evidence": [
+        "misc.command.paimai"
+      ],
+      "id": "unresolved.paimai.legacy",
+      "kind": "legacy-unregistered",
+      "source": "cmds/usr/paimai.c:24"
+    },
+    {
+      "detail": "wuta 只是武塔层数计数：每层 +1，100 层送出，签到清零；没有消费/兑换点。任务里说的「武塔积分」在本源码中没有独立积分字段，不能按可花费货币接线。",
+      "evidence": [
+        "cur.wuta.gain",
+        "cur.wuta.gate",
+        "cur.wuta.reset"
+      ],
+      "id": "unresolved.wuta.no_spend",
+      "kind": "non-currency-counter",
+      "source": "d/fuben_wutad/npc/wmxke.c:86"
+    },
+    {
+      "detail": "累计支持点主要来自充值/管理命令与签到，没有普通游戏内获取路径；也没有消费扣减点，只能当 VIP 门槛。",
+      "evidence": [
+        "cur.allpay.gain.paym",
+        "cur.allpay.gain.sign",
+        "exch.allpay.add"
+      ],
+      "id": "unresolved.all_pay.acquisition",
+      "kind": "external-acquisition",
+      "source": "cmds/adm/paym.c:17"
+    },
+    {
+      "detail": "千两金票的 money_id 也是 thousand-cash，与千两银票同名；按 present(\"thousand-cash_money\") 取钱时可能撞车，接线前需消歧。",
+      "evidence": [
+        "money.thousand-gold.id",
+        "money.cash"
+      ],
+      "id": "unresolved.money.thousand_gold_id",
+      "kind": "duplicate-money-id",
+      "source": "clone/money/thousand-gold.c:13"
+    },
+    {
+      "detail": "duihuanma 的计数自增被注释，libao>=16 的上限判断永远不成立，礼包码 666 实际可重复领取。",
+      "evidence": [
+        "exch.duihuanma.bug",
+        "exch.duihuanma.limit"
+      ],
+      "id": "unresolved.duihuanma.repeat",
+      "kind": "disabled-counter",
+      "source": "cmds/usr/duihuanma.c:21"
+    },
+    {
+      "detail": "目标面额 base_value 走 call_other(\"/clone/money/\"+to, ...)，静态列不全任意 to；本数据只登记 coin/silver/gold/cash/thousand-gold。",
+      "evidence": [
+        "bank.convert.dynamic"
+      ],
+      "id": "unresolved.bank.convert.dynamic",
+      "kind": "dynamic-lookup",
+      "source": "feature/banker.c:63"
+    },
+    {
+      "detail": "单次取现数量 >=10000 直接拒绝；大额需拆多次，接线时不能当成余额上限。",
+      "evidence": [
+        "bank.withdraw.limit"
+      ],
+      "id": "unresolved.withdraw.single_cap",
+      "kind": "hard-cap",
+      "source": "feature/banker.c:227"
+    },
+    {
+      "detail": "成交顺序是买家付款→卖家付佣金→卖家收款→物品移动；中途失败的回滚、离线卖家、并发竞价未做运行时取证。",
+      "evidence": [
+        "misc.auction.atomic",
+        "auction.settle.pay",
+        "auction.settle.commission"
+      ],
+      "id": "unresolved.auction.atomicity",
+      "kind": "unverified-runtime",
+      "source": "adm/daemons/auctiond.c:118"
+    },
+    {
+      "detail": "寄售购买先扣款/移动物品再结算卖家；卖家离线时通过 LOGIN_OB 重建，重建失败与重启持久化一致性未取证。",
+      "evidence": [
+        "misc.consign.atomic",
+        "consign.settle.gold"
+      ],
+      "id": "unresolved.consign.atomicity",
+      "kind": "unverified-runtime",
+      "source": "adm/daemons/saled.c:414"
+    },
+    {
+      "detail": "元宝↔元宝票、支持点→元宝、经验→潜能、元宝→累计支持点都只写了单向；没有反向兑换入口，不能假设可逆。",
+      "evidence": [
+        "exch.yuanbao.rate",
+        "exch.zhichi.rate",
+        "exch.qianneng.rate",
+        "exch.allpay.rate"
+      ],
+      "id": "unresolved.exchange.no_reverse",
+      "kind": "one-way-only",
+      "source": "cmds/usr/huanyuanbao.c:10"
+    }
+  ]
+}

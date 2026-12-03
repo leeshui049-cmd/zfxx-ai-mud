@@ -1,0 +1,12 @@
+{
+  "name": "look_npc",
+  "description": "看 NPC：对宝昌客栈商人「游讯」发 look youxun（两侧都按 id 命中），两侧都会打开 007 长面板 → 009 动作菜单。比较口径为每帧首段：007 首段是 NPC 身份行（「滑不留手」游讯(you xun)）、009 首段是首个动作（$3,4,10,32#购物:list）。完整面板的其余文案存在已知迁移差异（原服多出手/武功/体质/内力/装备行，009 多禁言/组队等），作为信息性 payload 差异记录在 diff.json，不计入本场景等价断言。",
+  "expect_equivalent": true,
+  "compare": {
+    "channels": [7, 9],
+    "first_segment": true
+  },
+  "steps": [
+    {"send": "look youxun"}
+  ]
+}

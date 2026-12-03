@@ -1,0 +1,2413 @@
+{
+  "schema_version": 1,
+  "tool": "tools/interp_plan/plan.py",
+  "source_root": "ZFXX/zfxx",
+  "inputs": {
+    "e6_effect_families": "content/data/e6_effect_families.json",
+    "damage_hooks_static": "content/data/damage_hooks_static.json",
+    "damage_hook_policy": "content/data/damage_hook_policy.json",
+    "lpc_index": "tools/lpc_index/_out/zfxx/index.sqlite3",
+    "plan_baseline": "kernel/evidence/tooling_interp_plan/plan_baseline.json",
+    "sha256": {
+      "damage_hook_policy.json": "fd963f7b0a7c5e42bc5a10c13ed0c296d0c050caeb157db4775729b813ce10ef",
+      "damage_hooks_static.json": "b8daf7aa5cfea4240276dd5fccbf2ed2c8d80269fbbe2eb0a297dbfb4140f5e1",
+      "e6_effect_families.json": "7648fe0c3cfee5c7dd37ad244a38ae0f26dd9c7405ceae742f3c7ca08a3399c3",
+      "plan_baseline.json": "d33693e9e87b83b4da6a79127405bc5bcc683fdc572af3c1c8e78da9393a1ecb"
+    }
+  },
+  "index_evidence": {
+    "available": true,
+    "records_with_function": 51
+  },
+  "model": {
+    "kernel_model_loaded": true,
+    "query_keys": 30,
+    "query_temp_keys": [
+      "action_flag",
+      "daojian-guizhen/max_pfm",
+      "hmg_dzjm",
+      "is_attacking",
+      "kongming",
+      "lianhuan",
+      "lianzhao",
+      "ly_hebi",
+      "mingyu_pfm/qiong",
+      "noauto",
+      "rock_yihua",
+      "secondary_weapon",
+      "shenghuo-ling/hit",
+      "ss_feiwu",
+      "tzzf",
+      "weapon"
+    ],
+    "weapon_fields": [
+      "id",
+      "skill_type"
+    ],
+    "add_fields": [
+      "eff_jing",
+      "eff_qi",
+      "jing",
+      "jingli",
+      "neili",
+      "qi"
+    ],
+    "conditions": 39,
+    "affects": 8
+  },
+  "blocked_audit": {
+    "family_count_minus_executable": 61,
+    "explicit_blocked_records": 51,
+    "unattributed_blocked_records": 10,
+    "unattributed_by_reason": {
+      "direct-damage": 10
+    },
+    "unattributed_records": [
+      {
+        "name": "dragon-strike",
+        "source": "kungfu/skill/dragon-strike.c:290",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "jiuqu-zhegufa",
+        "source": "kungfu/skill/jiuqu-zhegufa.c:142",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "jiuyin-baiguzhua",
+        "source": "kungfu/skill/jiuyin-baiguzhua.c:152",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "jiuyin-shenzhua",
+        "source": "kungfu/skill/jiuyin-shenzhua.c:161",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "lonely-sword",
+        "source": "kungfu/skill/lonely-sword.c:314",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "lxhd-sword",
+        "source": "kungfu/skill/lxhd-sword.c:303",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "pixie-jian",
+        "source": "kungfu/skill/pixie-jian.c:465",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "qingmang-jian",
+        "source": "kungfu/skill/qingmang-jian.c:160",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "six-finger",
+        "source": "kungfu/skill/six-finger.c:192",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      },
+      {
+        "name": "test",
+        "source": "kungfu/skill/test.c:457",
+        "reason": "direct-damage",
+        "detail": "side-effect:receive_wound"
+      }
+    ],
+    "excluded_reasons": {
+      "busy-or-temp": 12,
+      "direct-damage": 46,
+      "object-lifecycle": 1,
+      "parent-call": 3,
+      "resource-drain": 1,
+      "resource-gain": 1,
+      "status-affect": 5
+    },
+    "counts": {
+      "valid_damage": 29,
+      "hit_ob": 131,
+      "force_hit_ob": 0,
+      "total": 160
+    },
+    "out_of_scope": [
+      {
+        "skill": "kungfu/skill/douzhuan-xingyi",
+        "hook": "valid_damage",
+        "source": "kungfu/skill/douzhuan-xingyi.c:62"
+      },
+      {
+        "skill": "kungfu/skill/dugu-jiujian",
+        "hook": "valid_damage",
+        "source": "kungfu/skill/dugu-jiujian.c:292"
+      },
+      {
+        "skill": "kungfu/skill/freezing-force",
+        "hook": "force_hit_ob",
+        "source": "kungfu/skill/freezing-force.c:46"
+      },
+      {
+        "skill": "kungfu/skill/hamagong",
+        "hook": "valid_damage",
+        "source": "kungfu/skill/hamagong.c:80"
+      },
+      {
+        "skill": "kungfu/skill/lingbo-weibu",
+        "hook": "valid_damage",
+        "source": "kungfu/skill/lingbo-weibu.c:40"
+      },
+      {
+        "skill": "kungfu/skill/nine-moon-force",
+        "hook": "force_hit_ob",
+        "source": "kungfu/skill/nine-moon-force.c:28"
+      },
+      {
+        "skill": "kungfu/skill/qiankun-danuoyi",
+        "hook": "valid_damage",
+        "source": "kungfu/skill/qiankun-danuoyi.c:92"
+      },
+      {
+        "skill": "kungfu/skill/yiqiforce",
+        "hook": "force_hit_ob",
+        "source": "kungfu/skill/yiqiforce.c:25"
+      }
+    ],
+    "checks": {
+      "family_count_minus_executable": 61,
+      "static_excluded_hit_ob": 61,
+      "family_need_equals_static_hit_ob": true,
+      "explicit_blocked_records": 51,
+      "unattributed_blocked_records": 10,
+      "attributed_plus_unattributed_equals_family_need": true,
+      "static_excluded_total": 69,
+      "excluded_total_equals_components": true,
+      "excluded_out_of_scope_records": 8,
+      "excluded_total_equals_out_of_scope_plus_hit_ob": true,
+      "explicit_blocked_all_present_in_excluded_records": true,
+      "static_count_total": 160,
+      "policy_dynamic_total": 229
+    }
+  },
+  "primitives": [
+    {
+      "primitive": "affect:qzhu_poison",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 1,
+      "records": [
+        {
+          "name": "qianzhu-wandushou",
+          "family": "affect_by",
+          "source": "kungfu/skill/qianzhu-wandushou.c:69",
+          "line": 69,
+          "function": "hit_ob",
+          "reason": "affect is not modeled: 'qzhu_poison'",
+          "other_constructs": [],
+          "index_calls": [
+            "affect_by",
+            "query",
+            "query_skill",
+            "random"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/qianzhu-wandushou.c",
+          "line": 69,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "affect_by"
+      ],
+      "representative": "kungfu/skill/qianzhu-wandushou.c:69",
+      "roi_rank": 1
+    },
+    {
+      "primitive": "affect:xuanming_poison",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 1,
+      "records": [
+        {
+          "name": "xuanming-zhang",
+          "family": "affect_by",
+          "source": "kungfu/skill/xuanming-zhang.c:161",
+          "line": 161,
+          "function": "hit_ob",
+          "reason": "affect is not modeled: 'xuanming_poison'",
+          "other_constructs": [],
+          "index_calls": [
+            "affect_by",
+            "query",
+            "query_skill",
+            "random"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/xuanming-zhang.c",
+          "line": 161,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "affect_by"
+      ],
+      "representative": "kungfu/skill/xuanming-zhang.c:161",
+      "roi_rank": 2
+    },
+    {
+      "primitive": "condition:wudu_poison",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 1,
+      "records": [
+        {
+          "name": "wudu-zhang",
+          "family": "apply_condition",
+          "source": "kungfu/skill/wudu-zhang.c:98",
+          "line": 98,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'wudu_poison'",
+          "other_constructs": [],
+          "index_calls": [
+            "apply_condition",
+            "query_condition",
+            "query_skill",
+            "random"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/wudu-zhang.c",
+          "line": 98,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/wudu-zhang.c:98",
+      "roi_rank": 3
+    },
+    {
+      "primitive": "condition:wuduz_poison",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 1,
+      "records": [
+        {
+          "name": "wudu-shenzhang",
+          "family": "apply_condition",
+          "source": "kungfu/skill/wudu-shenzhang.c:70",
+          "line": 70,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'wuduz_poison'",
+          "other_constructs": [],
+          "index_calls": [
+            "apply_condition",
+            "name",
+            "query_condition",
+            "query_skill",
+            "query_str",
+            "random",
+            "receive_wound"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/wudu-shenzhang.c",
+          "line": 70,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/wudu-shenzhang.c:70",
+      "roi_rank": 4
+    },
+    {
+      "primitive": "temp_write",
+      "kind": "primitive_missing",
+      "effort": "medium",
+      "blocked_count": 4,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "jingang-chu",
+          "family": "temp_flag",
+          "source": "kungfu/skill/jingang-chu.c:107",
+          "line": 107,
+          "function": "hit_ob",
+          "reason": "unsupported method: set_temp",
+          "other_constructs": [
+            "channel:receive_wound"
+          ],
+          "index_calls": [
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "random",
+            "receive_wound",
+            "set_temp"
+          ]
+        },
+        {
+          "name": "kuihua-shengong",
+          "family": "temp_flag",
+          "source": "kungfu/skill/kuihua-shengong.c:344",
+          "line": 344,
+          "function": "hit_ob",
+          "reason": "assignment target must be a local or hit_ob parameter",
+          "other_constructs": [
+            "global:to_int",
+            "method:select_opponent",
+            "object:COMBAT_D",
+            "query_temp",
+            "statement_loop",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add_temp",
+            "delete_temp",
+            "do_attack",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "select_opponent",
+            "set_temp",
+            "this_player",
+            "to_int"
+          ]
+        },
+        {
+          "name": "xuedao-dafa",
+          "family": "temp_flag",
+          "source": "kungfu/skill/xuedao-dafa.c:163",
+          "line": 163,
+          "function": "hit_ob",
+          "reason": "unsupported method: add_temp",
+          "other_constructs": [
+            "object:COMBAT_D"
+          ],
+          "index_calls": [
+            "add_temp",
+            "delete_temp",
+            "do_attack",
+            "message_vision",
+            "query",
+            "query_skill",
+            "query_temp",
+            "random",
+            "set_temp"
+          ]
+        },
+        {
+          "name": "xuekui",
+          "family": "temp_flag",
+          "source": "kungfu/skill/xuekui.c:317",
+          "line": 317,
+          "function": "hit_ob",
+          "reason": "assignment target must be a local or hit_ob parameter",
+          "other_constructs": [
+            "global:to_int",
+            "method:select_opponent",
+            "object:COMBAT_D",
+            "query_temp",
+            "statement_loop",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add_temp",
+            "delete_temp",
+            "do_attack",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "select_opponent",
+            "set_temp",
+            "this_player",
+            "to_int"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/jingang-chu.c",
+          "line": 107,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/kuihua-shengong.c",
+          "line": 344,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/xuedao-dafa.c",
+          "line": 163,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/xuekui.c",
+          "line": 317,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "temp_flag"
+      ],
+      "representative": "kungfu/skill/jingang-chu.c:107",
+      "roi_rank": 5
+    },
+    {
+      "primitive": "temp_key:lianhuan_hit",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 3,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "murong-daofa",
+          "family": "start_busy",
+          "source": "kungfu/skill/murong-daofa.c:114",
+          "line": 114,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'lianhuan_hit'",
+          "other_constructs": [
+            "channel:add",
+            "object:COMBAT_D",
+            "query_temp",
+            "temp_write",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "add_temp",
+            "delete_temp",
+            "do_attack",
+            "objectp",
+            "query_skill_mapped",
+            "query_skill_prepared",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "set_temp",
+            "start_busy",
+            "unequip",
+            "wield"
+          ]
+        },
+        {
+          "name": "murong-jianfa",
+          "family": "start_busy",
+          "source": "kungfu/skill/murong-jianfa.c:113",
+          "line": 113,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'lianhuan_hit'",
+          "other_constructs": [
+            "channel:add",
+            "object:COMBAT_D",
+            "query_temp",
+            "temp_write",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "add_temp",
+            "delete_temp",
+            "do_attack",
+            "objectp",
+            "query_skill_mapped",
+            "query_skill_prepared",
+            "query_temp",
+            "random",
+            "set_temp",
+            "start_busy",
+            "unequip",
+            "wield"
+          ]
+        },
+        {
+          "name": "six-sword",
+          "family": "start_busy",
+          "source": "kungfu/skill/six-sword.c:279",
+          "line": 279,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'lianhuan_hit'",
+          "other_constructs": [
+            "array_index",
+            "channel:add",
+            "object:COMBAT_D",
+            "query_temp",
+            "temp_write",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "add_temp",
+            "delete_temp",
+            "do_attack",
+            "objectp",
+            "query",
+            "query_skill_mapped",
+            "query_skill_prepared",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "set_temp",
+            "start_busy",
+            "unequip",
+            "wield"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/murong-daofa.c",
+          "line": 114,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/murong-jianfa.c",
+          "line": 113,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/six-sword.c",
+          "line": 279,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/murong-daofa.c:114",
+      "roi_rank": 6
+    },
+    {
+      "primitive": "condition:ill_fashao",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 2,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "diwangquan",
+          "family": "apply_condition",
+          "source": "kungfu/skill/diwangquan.c:183",
+          "line": 183,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'ill_fashao'",
+          "other_constructs": [
+            "array_index",
+            "channel:add",
+            "condition:ill_dongshang",
+            "condition:ill_kesou",
+            "condition:ill_shanghan",
+            "condition:ill_zhongshu",
+            "statement_switch"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "is_busy",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_str",
+            "random",
+            "receive_wound",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "qingshe-sword",
+          "family": "apply_condition",
+          "source": "kungfu/skill/qingshe-sword.c:210",
+          "line": 210,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'ill_fashao'",
+          "other_constructs": [
+            "channel:add",
+            "condition:ill_dongshang",
+            "condition:ill_kesou",
+            "condition:ill_shanghan",
+            "condition:ill_zhongshu",
+            "statement_switch"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "is_busy",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_str",
+            "random",
+            "receive_wound",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/diwangquan.c",
+          "line": 183,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/qingshe-sword.c",
+          "line": 210,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/diwangquan.c:183",
+      "roi_rank": 7
+    },
+    {
+      "primitive": "condition:xx_poison",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 2,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "bingpo-blade",
+          "family": "apply_condition",
+          "source": "kungfu/skill/bingpo-blade.c:96",
+          "line": 96,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'xx_poison'",
+          "other_constructs": [
+            "channel:add",
+            "channel:receive_damage",
+            "condition:x2_sandu",
+            "statement_switch"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "message_combatd",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "receive_wound"
+          ]
+        },
+        {
+          "name": "xuantian-strike",
+          "family": "apply_condition",
+          "source": "kungfu/skill/xuantian-strike.c:131",
+          "line": 131,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'xx_poison'",
+          "other_constructs": [
+            "channel:add",
+            "condition:x2_sandu"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_wound"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/bingpo-blade.c",
+          "line": 96,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/xuantian-strike.c",
+          "line": 131,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/bingpo-blade.c:96",
+      "roi_rank": 8
+    },
+    {
+      "primitive": "condition:cuixin_zhang",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "huixin-strike",
+          "family": "apply_condition",
+          "source": "kungfu/skill/huixin-strike.c:148",
+          "line": 148,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'cuixin_zhang'",
+          "other_constructs": [
+            "channel:receive_damage"
+          ],
+          "index_calls": [
+            "apply_condition",
+            "query",
+            "query_skill",
+            "random",
+            "receive_damage",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/huixin-strike.c",
+          "line": 148,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/huixin-strike.c:148",
+      "roi_rank": 9
+    },
+    {
+      "primitive": "condition:ill_shanghan",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "xueshan-sword",
+          "family": "apply_condition",
+          "source": "kungfu/skill/xueshan-sword.c:232",
+          "line": 232,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'ill_shanghan'",
+          "other_constructs": [
+            "condition:iceshock",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "apply_condition",
+            "name",
+            "query",
+            "query_condition",
+            "query_skill",
+            "query_temp",
+            "random",
+            "receive_wound"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/xueshan-sword.c",
+          "line": 232,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/xueshan-sword.c:232",
+      "roi_rank": 10
+    },
+    {
+      "primitive": "condition:shenzhao",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "shenzhao-jing",
+          "family": "apply_condition",
+          "source": "kungfu/skill/shenzhao-jing.c:95",
+          "line": 95,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'shenzhao'",
+          "other_constructs": [
+            "channel:receive_damage"
+          ],
+          "index_calls": [
+            "apply_condition",
+            "query",
+            "query_con",
+            "query_skill",
+            "query_skill_mapped",
+            "query_skill_prepared",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "receive_wound"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/shenzhao-jing.c",
+          "line": 95,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/shenzhao-jing.c:95",
+      "roi_rank": 11
+    },
+    {
+      "primitive": "condition:yyz_damage",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "yiyang-zhi",
+          "family": "apply_condition",
+          "source": "kungfu/skill/yiyang-zhi.c:292",
+          "line": 292,
+          "function": "hit_ob",
+          "reason": "condition is not modeled: 'yyz_damage'",
+          "other_constructs": [
+            "array_index",
+            "channel:add",
+            "channel:receive_damage",
+            "method:set"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "is_busy",
+            "objectp",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "receive_wound",
+            "set",
+            "sizeof",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/yiyang-zhi.c",
+          "line": 292,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/yiyang-zhi.c:292",
+      "roi_rank": 12
+    },
+    {
+      "primitive": "temp_key:hebi_hit",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "liangyi-jian.bak",
+          "family": "temp_flag",
+          "source": "kungfu/skill/liangyi-jian.bak.c:326",
+          "line": 326,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'hebi_hit'",
+          "other_constructs": [
+            "object:COMBAT_D",
+            "query_temp",
+            "temp_write"
+          ],
+          "index_calls": [
+            "add_temp",
+            "delete_temp",
+            "do_attack",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "set_temp"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/liangyi-jian.bak.c",
+          "line": 326,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "temp_flag"
+      ],
+      "representative": "kungfu/skill/liangyi-jian.bak.c:326",
+      "roi_rank": 13
+    },
+    {
+      "primitive": "temp_key:jwauto",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "jinwu-blade",
+          "family": "start_busy",
+          "source": "kungfu/skill/jinwu-blade.c:107",
+          "line": 107,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'jwauto'",
+          "other_constructs": [
+            "object:COMBAT_D",
+            "query_temp",
+            "temp_write",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "delete_temp",
+            "do_attack",
+            "is_busy",
+            "message_vision",
+            "name",
+            "query",
+            "query_skill",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "set_temp",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/jinwu-blade.c",
+          "line": 107,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/jinwu-blade.c:107",
+      "roi_rank": 14
+    },
+    {
+      "primitive": "temp_key:kuihua-mogong/hit_msg",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "kuihua-dafa",
+          "family": "start_busy",
+          "source": "kungfu/skill/kuihua-dafa.c:151",
+          "line": 151,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'kuihua-mogong/hit_msg'",
+          "other_constructs": [
+            "object:COMBAT_D",
+            "query_temp",
+            "statement_loop",
+            "temp_write",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "delete_temp",
+            "do_attack",
+            "is_busy",
+            "is_fighting",
+            "living",
+            "message_vision",
+            "name",
+            "objectp",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_str",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "set_temp",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/kuihua-dafa.c",
+          "line": 151,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/kuihua-dafa.c:151",
+      "roi_rank": 15
+    },
+    {
+      "primitive": "temp_key:mingyu_pfm/qiong_hit_done",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "mingyu-gong",
+          "family": "temp_flag",
+          "source": "kungfu/skill/mingyu-gong.c:156",
+          "line": 156,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'mingyu_pfm/qiong_hit_done'",
+          "other_constructs": [
+            "channel:add",
+            "channel:receive_wound",
+            "object:COMBAT_D",
+            "query_temp",
+            "temp_write"
+          ],
+          "index_calls": [
+            "add",
+            "delete_temp",
+            "do_attack",
+            "living",
+            "message_vision",
+            "query",
+            "query_con",
+            "query_skill",
+            "query_skill_mapped",
+            "query_skill_prepared",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "set_temp"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/mingyu-gong.c",
+          "line": 156,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "temp_flag"
+      ],
+      "representative": "kungfu/skill/mingyu-gong.c:156",
+      "roi_rank": 16
+    },
+    {
+      "primitive": "temp_key:rulai-zhang/hit_msg",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "rulai-zhang",
+          "family": "start_busy",
+          "source": "kungfu/skill/rulai-zhang.c:135",
+          "line": 135,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'rulai-zhang/hit_msg'",
+          "other_constructs": [
+            "channel:add",
+            "hit_ob_delta_return",
+            "object:COMBAT_D",
+            "object:RANK_D",
+            "query_temp",
+            "statement_loop"
+          ],
+          "index_calls": [
+            "add",
+            "do_attack",
+            "is_busy",
+            "is_fighting",
+            "living",
+            "message_sort",
+            "query",
+            "query_con",
+            "query_respect",
+            "query_self",
+            "query_skill",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/rulai-zhang.c",
+          "line": 135,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/rulai-zhang.c:135",
+      "roi_rank": 17
+    },
+    {
+      "primitive": "temp_key:shenghuo-ling/max_hit",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "shenghuo-shengong",
+          "family": "start_busy",
+          "source": "kungfu/skill/shenghuo-shengong.c:36",
+          "line": 36,
+          "function": "hit_ob",
+          "reason": "query_temp key is not modeled: 'shenghuo-ling/max_hit'",
+          "other_constructs": [
+            "channel:add",
+            "hit_ob_delta_return",
+            "object:COMBAT_D",
+            "query_temp",
+            "statement_loop",
+            "temp_write",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "add_temp",
+            "delete_temp",
+            "do_attack",
+            "is_fighting",
+            "message_vision",
+            "objectp",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/shenghuo-shengong.c",
+          "line": 36,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/shenghuo-shengong.c:36",
+      "roi_rank": 18
+    },
+    {
+      "primitive": "weapon_field:rigidity",
+      "kind": "data_model",
+      "effort": "medium",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "yinlong-bian",
+          "family": "start_busy",
+          "source": "kungfu/skill/yinlong-bian.c:80",
+          "line": 80,
+          "function": "hit_ob",
+          "reason": "weapon->query field is not modeled: 'rigidity'",
+          "other_constructs": [
+            "global:environment",
+            "method:reset_action",
+            "weapon_field:name",
+            "weapon_field:sharpness",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "environment",
+            "is_busy",
+            "message_vision",
+            "move",
+            "name",
+            "objectp",
+            "query",
+            "query_skill",
+            "query_str",
+            "query_temp",
+            "random",
+            "reset_action",
+            "set",
+            "start_busy",
+            "unequip"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/yinlong-bian.c",
+          "line": 80,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/yinlong-bian.c:80",
+      "roi_rank": 19
+    },
+    {
+      "primitive": "hit_ob_delta_return",
+      "kind": "semantics",
+      "effort": "high",
+      "blocked_count": 7,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "badao",
+          "family": "start_busy",
+          "source": "kungfu/skill/badao.c:143",
+          "line": 143,
+          "function": "hit_ob",
+          "reason": "hit_ob integer return changes damage delta",
+          "other_constructs": [
+            "array_index",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "is_busy",
+            "living",
+            "name",
+            "objectp",
+            "query",
+            "query_skill",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "sizeof",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "huashan-jian",
+          "family": "resource_add",
+          "source": "kungfu/skill/huashan-jian.c:137",
+          "line": 137,
+          "function": "hit_ob",
+          "reason": "hit_ob integer return changes damage delta",
+          "other_constructs": [
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "name",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_wound"
+          ]
+        },
+        {
+          "name": "mingyue-blade",
+          "family": "start_busy",
+          "source": "kungfu/skill/mingyue-blade.c:119",
+          "line": 119,
+          "function": "hit_ob",
+          "reason": "hit_ob integer return changes damage delta",
+          "other_constructs": [
+            "channel:add",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "is_busy",
+            "message_vision",
+            "name",
+            "query",
+            "query_skill",
+            "query_temp",
+            "random",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "sanwu-shou",
+          "family": "resource_add",
+          "source": "kungfu/skill/sanwu-shou.c:159",
+          "line": 159,
+          "function": "hit_ob",
+          "reason": "hit_ob integer return changes damage delta",
+          "other_constructs": [
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "living",
+            "name",
+            "query",
+            "query_skill",
+            "query_temp",
+            "random",
+            "receive_wound"
+          ]
+        },
+        {
+          "name": "xiaoyao-jian",
+          "family": "start_busy",
+          "source": "kungfu/skill/xiaoyao-jian.c:161",
+          "line": 161,
+          "function": "hit_ob",
+          "reason": "hit_ob integer return changes damage delta",
+          "other_constructs": [
+            "channel:add",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "is_busy",
+            "message_vision",
+            "name",
+            "query",
+            "query_skill",
+            "query_temp",
+            "random",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "xuantie-jianfa",
+          "family": "resource_add",
+          "source": "kungfu/skill/xuantie-jianfa.c:42",
+          "line": 42,
+          "function": "hit_ob",
+          "reason": "hit_ob integer return changes damage delta",
+          "other_constructs": [
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "name",
+            "objectp",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "receive_wound"
+          ]
+        },
+        {
+          "name": "xuantie-sword",
+          "family": "resource_add",
+          "source": "kungfu/skill/xuantie-sword.c:58",
+          "line": 58,
+          "function": "hit_ob",
+          "reason": "hit_ob integer return changes damage delta",
+          "other_constructs": [
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "name",
+            "objectp",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "receive_wound"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/badao.c",
+          "line": 143,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/huashan-jian.c",
+          "line": 137,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/mingyue-blade.c",
+          "line": 119,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/sanwu-shou.c",
+          "line": 159,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/xiaoyao-jian.c",
+          "line": 161,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/xuantie-jianfa.c",
+          "line": 42,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/xuantie-sword.c",
+          "line": 58,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "resource_add",
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/badao.c:143",
+      "roi_rank": 20
+    },
+    {
+      "primitive": "unclassified:apply_condition name must be a string literal",
+      "kind": "unclassified",
+      "effort": "high",
+      "blocked_count": 5,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "dusha-zhang",
+          "family": "apply_condition",
+          "source": "kungfu/skill/dusha-zhang.c:120",
+          "line": 120,
+          "function": "hit_ob",
+          "reason": "apply_condition name must be a string literal",
+          "other_constructs": [
+            "array_index",
+            "channel:receive_damage"
+          ],
+          "index_calls": [
+            "apply_condition",
+            "is_busy",
+            "query_skill",
+            "query_skill_mapped",
+            "random",
+            "receive_damage",
+            "receive_wound",
+            "sizeof",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "lansha-shou",
+          "family": "apply_condition",
+          "source": "kungfu/skill/lansha-shou.c:158",
+          "line": 158,
+          "function": "hit_ob",
+          "reason": "apply_condition name must be a string literal",
+          "other_constructs": [
+            "array_index",
+            "channel:receive_damage"
+          ],
+          "index_calls": [
+            "apply_condition",
+            "is_busy",
+            "query_skill",
+            "query_skill_mapped",
+            "random",
+            "receive_damage",
+            "receive_wound",
+            "sizeof",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "pili-biao",
+          "family": "apply_condition",
+          "source": "kungfu/skill/pili-biao.c:123",
+          "line": 123,
+          "function": "hit_ob",
+          "reason": "apply_condition name must be a string literal",
+          "other_constructs": [
+            "array_index",
+            "channel:receive_damage",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "apply_condition",
+            "is_busy",
+            "query",
+            "query_condition",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "receive_wound",
+            "sizeof",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "zhuihun-biao",
+          "family": "apply_condition",
+          "source": "kungfu/skill/zhuihun-biao.c:153",
+          "line": 153,
+          "function": "hit_ob",
+          "reason": "apply_condition name must be a string literal",
+          "other_constructs": [
+            "array_index",
+            "channel:add",
+            "channel:receive_damage",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "is_busy",
+            "query",
+            "query_condition",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "receive_wound",
+            "sizeof",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "zimu-zhen",
+          "family": "apply_condition",
+          "source": "kungfu/skill/zimu-zhen.c:190",
+          "line": 190,
+          "function": "hit_ob",
+          "reason": "apply_condition name must be a string literal",
+          "other_constructs": [
+            "array_index",
+            "channel:add",
+            "channel:receive_damage",
+            "query_temp",
+            "weapon_field:name",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "is_busy",
+            "query",
+            "query_condition",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "receive_wound",
+            "sizeof",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/dusha-zhang.c",
+          "line": 120,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/lansha-shou.c",
+          "line": 158,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/pili-biao.c",
+          "line": 123,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/zhuihun-biao.c",
+          "line": 153,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/zimu-zhen.c",
+          "line": 190,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/dusha-zhang.c:120",
+      "roi_rank": 21
+    },
+    {
+      "primitive": "unclassified:add amount must be explicitly non-positive",
+      "kind": "unclassified",
+      "effort": "high",
+      "blocked_count": 4,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "chilian-shenzhang",
+          "family": "apply_condition",
+          "source": "kungfu/skill/chilian-shenzhang.c:98",
+          "line": 98,
+          "function": "hit_ob",
+          "reason": "add amount must be explicitly non-positive",
+          "other_constructs": [
+            "channel:add",
+            "method:set"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "is_busy",
+            "message_vision",
+            "query",
+            "query_condition",
+            "query_skill",
+            "query_skill_mapped",
+            "random",
+            "set",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "jueqing-bian",
+          "family": "apply_condition",
+          "source": "kungfu/skill/jueqing-bian.c:125",
+          "line": 125,
+          "function": "hit_ob",
+          "reason": "add amount must be explicitly non-positive",
+          "other_constructs": [
+            "channel:add",
+            "method:set"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "is_busy",
+            "message_vision",
+            "query",
+            "query_condition",
+            "query_skill",
+            "query_skill_mapped",
+            "random",
+            "set",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "wudu-goufa",
+          "family": "apply_condition",
+          "source": "kungfu/skill/wudu-goufa.c:117",
+          "line": 117,
+          "function": "hit_ob",
+          "reason": "add amount must be explicitly non-positive",
+          "other_constructs": [
+            "channel:add",
+            "statement_switch"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "is_busy",
+            "query",
+            "query_con",
+            "query_condition",
+            "query_skill",
+            "query_skill_mapped",
+            "random",
+            "receive_wound",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "youming-guizhao",
+          "family": "apply_condition",
+          "source": "kungfu/skill/youming-guizhao.c:81",
+          "line": 81,
+          "function": "hit_ob",
+          "reason": "add amount must be explicitly non-positive",
+          "other_constructs": [
+            "channel:add",
+            "condition:ss_poison",
+            "object:COMBAT_D",
+            "query_temp",
+            "temp_write"
+          ],
+          "index_calls": [
+            "add",
+            "apply_condition",
+            "delete_temp",
+            "do_attack",
+            "query",
+            "query_condition",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "set_temp"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/chilian-shenzhang.c",
+          "line": 98,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/jueqing-bian.c",
+          "line": 125,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/wudu-goufa.c",
+          "line": 117,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/youming-guizhao.c",
+          "line": 81,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "apply_condition"
+      ],
+      "representative": "kungfu/skill/chilian-shenzhang.c:98",
+      "roi_rank": 22
+    },
+    {
+      "primitive": "start_busy_target:me",
+      "kind": "semantics",
+      "effort": "high",
+      "blocked_count": 2,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "wushen-jian",
+          "family": "start_busy",
+          "source": "kungfu/skill/wushen-jian.c:221",
+          "line": 221,
+          "function": "hit_ob",
+          "reason": "start_busy target: me",
+          "other_constructs": [
+            "channel:add",
+            "object:COMBAT_D",
+            "query_temp",
+            "statement_loop",
+            "statement_switch",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "do_attack",
+            "is_busy",
+            "is_fighting",
+            "message_sort",
+            "name",
+            "query",
+            "query_con",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "start_busy"
+          ]
+        },
+        {
+          "name": "yipai-liangsan",
+          "family": "start_busy",
+          "source": "kungfu/skill/yipai-liangsan.c:82",
+          "line": 82,
+          "function": "hit_ob",
+          "reason": "start_busy target: me",
+          "other_constructs": [
+            "channel:add",
+            "channel:receive_damage",
+            "method:set"
+          ],
+          "index_calls": [
+            "add",
+            "query",
+            "receive_damage",
+            "set",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/wushen-jian.c",
+          "line": 221,
+          "function": "hit_ob",
+          "indexed": true
+        },
+        {
+          "file": "kungfu/skill/yipai-liangsan.c",
+          "line": 82,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/wushen-jian.c:221",
+      "roi_rank": 23
+    },
+    {
+      "primitive": "message_vision_target",
+      "kind": "semantics",
+      "effort": "high",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "dafumo-quan",
+          "family": "resource_add",
+          "source": "kungfu/skill/dafumo-quan.c:125",
+          "line": 125,
+          "function": "hit_ob",
+          "reason": "message_vision target must be me/victim",
+          "other_constructs": [
+            "object:ob"
+          ],
+          "index_calls": [
+            "add",
+            "message_vision",
+            "query",
+            "query_skill",
+            "random",
+            "set"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/dafumo-quan.c",
+          "line": 125,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "resource_add"
+      ],
+      "representative": "kungfu/skill/dafumo-quan.c:125",
+      "roi_rank": 24
+    },
+    {
+      "primitive": "object:weap",
+      "kind": "primitive_missing",
+      "effort": "high",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "tiezhang-zhangfa",
+          "family": "start_busy",
+          "source": "kungfu/skill/tiezhang-zhangfa.c:173",
+          "line": 173,
+          "function": "hit_ob",
+          "reason": "unsupported object: weap",
+          "other_constructs": [
+            "array_index",
+            "channel:add",
+            "global:environment",
+            "hit_ob_delta_return",
+            "method:reset_action"
+          ],
+          "index_calls": [
+            "add",
+            "environment",
+            "message_vision",
+            "move",
+            "name",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_str",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "reset_action",
+            "set",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/tiezhang-zhangfa.c",
+          "line": 173,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/tiezhang-zhangfa.c:173",
+      "roi_rank": 25
+    },
+    {
+      "primitive": "object:weap1",
+      "kind": "primitive_missing",
+      "effort": "high",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "leiming-bian",
+          "family": "resource_add",
+          "source": "kungfu/skill/leiming-bian.c:105",
+          "line": 105,
+          "function": "hit_ob",
+          "reason": "unsupported object: weap1",
+          "other_constructs": [
+            "global:environment",
+            "hit_ob_delta_return",
+            "method:reset_action",
+            "object:weap"
+          ],
+          "index_calls": [
+            "add",
+            "environment",
+            "message_vision",
+            "move",
+            "name",
+            "query",
+            "query_skill",
+            "query_str",
+            "query_temp",
+            "random",
+            "reset_action"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/leiming-bian.c",
+          "line": 105,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "resource_add"
+      ],
+      "representative": "kungfu/skill/leiming-bian.c:105",
+      "roi_rank": 26
+    },
+    {
+      "primitive": "object:weapon2",
+      "kind": "primitive_missing",
+      "effort": "high",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "dugu-jiujian",
+          "family": "start_busy",
+          "source": "kungfu/skill/dugu-jiujian.c:417",
+          "line": 417,
+          "function": "hit_ob",
+          "reason": "unsupported object: weapon2",
+          "other_constructs": [
+            "channel:add",
+            "global:environment",
+            "object:COMBAT_D",
+            "query_temp",
+            "statement_loop",
+            "statement_switch",
+            "temp_write",
+            "weapon_object"
+          ],
+          "index_calls": [
+            "add",
+            "delete_temp",
+            "do_attack",
+            "environment",
+            "is_busy",
+            "is_fighting",
+            "message_combatd",
+            "message_sort",
+            "message_vision",
+            "move",
+            "name",
+            "objectp",
+            "query",
+            "query_skill",
+            "query_skill_mapped",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "set_temp",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/dugu-jiujian.c",
+          "line": 417,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/dugu-jiujian.c:417",
+      "roi_rank": 27
+    },
+    {
+      "primitive": "unclassified:unknown identifier: attack_name",
+      "kind": "unclassified",
+      "effort": "high",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "yinyang-shiertian",
+          "family": "start_busy",
+          "source": "kungfu/skill/yinyang-shiertian.c:248",
+          "line": 248,
+          "function": "hit_ob",
+          "reason": "unknown identifier: attack_name",
+          "other_constructs": [
+            "array_index",
+            "channel:add",
+            "method:set"
+          ],
+          "index_calls": [
+            "add",
+            "is_busy",
+            "query",
+            "query_temp",
+            "random",
+            "receive_wound",
+            "set",
+            "sizeof",
+            "start_busy",
+            "userp"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/yinyang-shiertian.c",
+          "line": 248,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/yinyang-shiertian.c:248",
+      "roi_rank": 28
+    },
+    {
+      "primitive": "unclassified:unknown identifier: body_name",
+      "kind": "unclassified",
+      "effort": "high",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "shenfeng-bian",
+          "family": "start_busy",
+          "source": "kungfu/skill/shenfeng-bian.c:150",
+          "line": 150,
+          "function": "hit_ob",
+          "reason": "unknown identifier: body_name",
+          "other_constructs": [
+            "array_index",
+            "channel:add",
+            "channel:receive_damage",
+            "global:environment",
+            "hit_ob_delta_return",
+            "method:reset_action",
+            "object:weap",
+            "object:weap1"
+          ],
+          "index_calls": [
+            "add",
+            "environment",
+            "message_vision",
+            "move",
+            "name",
+            "query",
+            "query_skill",
+            "query_temp",
+            "random",
+            "receive_damage",
+            "reset_action",
+            "sizeof",
+            "start_busy"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/shenfeng-bian.c",
+          "line": 150,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/shenfeng-bian.c:150",
+      "roi_rank": 29
+    },
+    {
+      "primitive": "unclassified:unknown identifier: finger_name",
+      "kind": "unclassified",
+      "effort": "high",
+      "blocked_count": 1,
+      "estimated_unlock": 0,
+      "records": [
+        {
+          "name": "taishang-wangqingjue",
+          "family": "resource_add",
+          "source": "kungfu/skill/taishang-wangqingjue.c:228",
+          "line": 228,
+          "function": "hit_ob",
+          "reason": "unknown identifier: finger_name",
+          "other_constructs": [
+            "array_index",
+            "method:set"
+          ],
+          "index_calls": [
+            "add",
+            "query",
+            "random",
+            "receive_wound",
+            "set",
+            "sizeof"
+          ]
+        }
+      ],
+      "source_refs": [
+        {
+          "file": "kungfu/skill/taishang-wangqingjue.c",
+          "line": 228,
+          "function": "hit_ob",
+          "indexed": true
+        }
+      ],
+      "families": [
+        "resource_add"
+      ],
+      "representative": "kungfu/skill/taishang-wangqingjue.c:228",
+      "roi_rank": 30
+    }
+  ],
+  "implemented": {
+    "available": true,
+    "batch": "v15_interp_primitives",
+    "scope": "本段是本批（v15，E6 收尾）实际实现的原语与决策依据。Top-3 取自实现前 git HEAD 119de2a7 的 ranking.selected_top3；blocked_count / estimated_unlock / representative 逐字段来自该快照。因写入边界不含 plan_baseline.json，本段手工维护而不是由 plan.py 重算。",
+    "baseline_source": "content/data/interp_primitive_plan.json @ git HEAD 119de2a7",
+    "baseline_sha256": "d33693e9e87b83b4da6a79127405bc5bcc683fdc572af3c1c8e78da9393a1ecb",
+    "selected_top3": [
+      "temp_write",
+      "object:weap1",
+      "object:weapon2"
+    ],
+    "primitives": [
+      {
+        "primitive": "temp_write",
+        "selection": "top3",
+        "blocked_count": 3,
+        "estimated_unlock": 0,
+        "representative": "kungfu/skill/jingang-chu.c:107",
+        "implemented_in": "",
+        "note": "未接入。逐条读源码后没有一条同时满足「白名单键有真实消费点 + body 在受限子集内」：jingang-chu 的 set_temp(\"xiuluo\") 全库没有 query_temp(\"xiuluo\") 读者；kuihua-shengong / xuekui 的 set_temp(action_flag/auto_hit) 有消费者，但 body 还有 for 循环、select_opponent、COMBAT_D->do_attack。按任务约束 「不能确证的不接」，set_temp/add_temp/delete_temp 本批不实现，TEMP_FLAG_REGISTERED 仍只登记。"
+      },
+      {
+        "primitive": "object:weap1",
+        "selection": "top3",
+        "blocked_count": 1,
+        "estimated_unlock": 0,
+        "representative": "kungfu/skill/leiming-bian.c:105",
+        "implemented_in": "",
+        "note": "未接入。leiming-bian 的 weap1/weap 只是 query_temp(\"weapon\") 的 不同局部名，真正阻塞是 weapon->move(environment(me))、victim->reset_action()、全局 environment 与整数 return 改变伤害 增量；这些是对象生命周期/语义原语，不在本批边界。"
+      },
+      {
+        "primitive": "object:weapon2",
+        "selection": "top3",
+        "blocked_count": 1,
+        "estimated_unlock": 0,
+        "representative": "kungfu/skill/dugu-jiujian.c:417",
+        "implemented_in": "",
+        "note": "未接入。dugu-jiujian 的 weapon2 位于 for + switch + COMBAT_D->do_attack + set_temp/delete_temp 的复合 body 内；单独放行 weapon2 仍会在下一个原语处阻塞，且 do_attack 会改变伤害结算，按「不伪造 N」保留在阻塞表。"
+      },
+      {
+        "primitive": "weapon_field:id",
+        "selection": "additional",
+        "blocked_count": 1,
+        "estimated_unlock": 0,
+        "representative": "kungfu/skill/yitian-jian.c:177",
+        "implemented_in": "kernel/zfxx_kernel/damage_hooks.py: _FAMILY_WEAPON_FIELDS(id) / _fv_weapon_call（obj0 只接受 query(\"id\")）",
+        "note": "yitian-jian 的 ``object weapon;`` 声明后从未赋值，objectp(weapon) 恒假，weapon->query(\"id\") 在 && 右侧不可达；校验期接受该死分支，运行时 _fe_weapon_call 对空武器返回空串。绑定到 query_temp(\"weapon\") 的武器仍拒绝 id：combat_ref.Weapon 只有 name/skill_type/damage/baoji，没有 id 承载。"
+      },
+      {
+        "primitive": "message_vision_varargs",
+        "selection": "additional",
+        "blocked_count": 6,
+        "estimated_unlock": 2,
+        "representative": "kungfu/skill/bitao-shengong.c:72",
+        "implemented_in": "kernel/zfxx_kernel/damage_hooks.py: _fv_message_vision（前两个 object 实参 me/victim，第 4 个起求值后忽略）",
+        "note": "adm/simul_efun/message.c:72 的签名是 varargs void message_vision(string msg, object me, object you)，尾部多余实参由被调方忽略但仍先求值；bitao-shengong / wudie-xinjing 等把 damage 与颜色串放在第 4/5 个实参。"
+      },
+      {
+        "primitive": "ansi:HBWHT/BLINK",
+        "selection": "additional",
+        "blocked_count": 0,
+        "estimated_unlock": 0,
+        "representative": "include/ansi.h:36",
+        "implemented_in": "kernel/zfxx_kernel/damage_hooks.py: _FAMILY_ANSI",
+        "note": "HBWHT（include/ansi.h:36）与 BLINK（:68）是纯颜色常量，补齐后 message_vision 尾部实参可求值。"
+      },
+      {
+        "primitive": "query_temp_readonly",
+        "selection": "additional",
+        "blocked_count": 0,
+        "estimated_unlock": 0,
+        "representative": "kungfu/skill/hamashengong.c:238",
+        "implemented_in": "kernel/zfxx_kernel/damage_hooks.py: _FAMILY_QUERY_TEMP_KEYS (hmg_dzjm / lianhuan / action_flag / is_attacking / ly_hebi / mingyu_pfm/qiong / noauto / shenghuo-ling/hit / tzzf)",
+        "note": "这些键的写入点全部在未移植的 perform/exert body（hamagong/reserve.c、mingyu-gong/perform/qiong.c、shexing-diaoshou/diaoshou.c、tiezhang-zhangfa/zhangdao.c 等），已移植 body 只有只读查询；未置位读 0 与 feature/dbase.c:114-131 一致。"
+      },
+      {
+        "primitive": "query_key:jiajing/cognize/jm",
+        "selection": "additional",
+        "blocked_count": 0,
+        "estimated_unlock": 0,
+        "representative": "kungfu/skill/baihua-zhang.c:136",
+        "implemented_in": "kernel/zfxx_kernel/damage_hooks.py: _FAMILY_QUERY_KEYS / HookCtx.query",
+        "note": "jiajing / cognize 全库只有 query（cognize 只在显示串），jm/nanhai / jm/wudie 的唯一 set 在未移植的 d/hainan 与 d/wudie 房间；未置位读 0，与 breakup / kongming 同一口径。"
+      },
+      {
+        "primitive": "family_v15_expansion",
+        "selection": "additional",
+        "blocked_count": 0,
+        "estimated_unlock": 0,
+        "representative": "content/data/damage_hooks_static.json",
+        "implemented_in": "kernel/zfxx_kernel/damage_hooks.py: BUSY_FAMILY / CONDITION_FAMILY / RESOURCE_ADD_FAMILY / WOUND_AND_DIRECT_FAMILY",
+        "note": "v15 实测解锁 10 条：v7 +3（baihua-zhang / dieyi-jianfa / meihua-sannong）、v8 +3（hamashengong / shentuo-zhang / shexing-diaoshou）、v9 +1（yitian-jian）、v10 +3（bitao-shengong / feixian-jian / wudie-xinjing）。"
+      }
+    ],
+    "baseline_blocked_records": 71,
+    "current_blocked_records": 61,
+    "predicted_unlock_total": 0,
+    "measured_unlock_total": 10,
+    "note": "Top-3 的 solo 预计解锁合计 0；本批实测 +10 全部来自附加的只读边界（message_vision varargs / ANSI / temp 键 / query 键 / 未绑定 weapon id）。``ranking`` 段由 plan.py 从新数据派生（hit_ob blocked 71→61，excluded 79→69），是下一批候选，不要与本段混读。"
+  },
+  "ranking": {
+    "scope": "post_implementation_remaining",
+    "scope_note": "本段是实现后剩余阻塞的下一批候选，不代表本批决策；本批实际实现与决策依据见 implemented 段",
+    "rule": "estimated_unlock desc -> effort asc -> blocked_count desc -> primitive asc",
+    "eligible_kinds": [
+      "primitive_missing"
+    ],
+    "selected_top3": [
+      "temp_write",
+      "object:weap",
+      "object:weap1"
+    ]
+  }
+}

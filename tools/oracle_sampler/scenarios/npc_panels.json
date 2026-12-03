@@ -1,0 +1,56 @@
+{
+  "name": "npc_panels",
+  "description": "NPC 面板多 NPC 采样：登录后依次 goto 5 个地点（goto 后补 look 断房间名，避免角色已在目标房间时 goto 回『你在原地乱蹦什么？』），对普通/商人/师父/任务/活动 NPC 发 look，采 007/008/009/022。每个地点后 sleep 3 等 NPC 首轮心跳的 ESC022（仅首次加载会发）。",
+  "default_timeout": 8.0,
+  "steps": [
+    {"note": "场景目标：为 npc_panel 实现采多 NPC 的 007/008/009 真实字节与动作差异；look 用英文 id（中文 name 不参与 present 匹配）"},
+
+    {"note": "① 宝昌客栈：普通店小二 + 商人游讯 + 任务使者 + 活动福利老头同屋"},
+    {"send": "goto /d/city/kedian", "idle": 0.5, "timeout": 10,
+     "note": "角色可能已在客栈（上次离线点），此时回『你在原地乱蹦什么？』属正常"},
+    {"send": "look", "expect": "宝昌客栈", "timeout": 10},
+    {"sleep": 3.0, "note": "等首次 spawn 的 NPC 心跳发 ESC022"},
+    {"send": "look xiao er", "expect": "〖气血〗", "timeout": 8,
+     "note": "普通 NPC 店小二（无 inquiry → 无 008）"},
+    {"send": "look youxun", "expect": "购物", "timeout": 8,
+     "note": "商人游讯：009 带『购物:list』；008 有发呆神功/打听/收费/谣言"},
+    {"send": "look wufu renwu", "expect": "领取任务", "timeout": 8,
+     "note": "任务 NPC 五福任务使者：008 仅『领取任务』"},
+    {"send": "look fu li", "expect": "护心丹", "timeout": 8,
+     "note": "带任务/活动 NPC 福利老头：008 多话题（历练/护心丹/礼包…）"},
+
+    {"note": "② 北大街：师父欧阳克（已有单样本，用于同批对照）"},
+    {"send": "goto /d/city/beidajie1", "idle": 0.5, "timeout": 10},
+    {"send": "look", "expect": "北大街", "timeout": 10},
+    {"sleep": 3.0, "note": "等首次 spawn 的 ESC022"},
+    {"send": "look ouyang", "expect": "拜师", "timeout": 8,
+     "note": "师父：009 带拜师；008 引路神蛇/神蛇"},
+
+    {"note": "③ 武馆大厅：任务型弟子鲁坤（工作/复命）"},
+    {"send": "goto /d/city/wuguan/dating", "idle": 0.5, "timeout": 10},
+    {"send": "look", "expect": "武馆", "timeout": 10},
+    {"sleep": 3.0, "note": "等首次 spawn 的 ESC022"},
+    {"send": "look lu kun", "expect": "复命", "timeout": 8,
+     "note": "任务 NPC 鲁坤：008 复命/工作/工具"},
+
+    {"note": "④ 钱庄：钱眼开 + 理财钱老板（活动/理财 NPC）"},
+    {"send": "goto /d/city/qianzhuang", "idle": 0.5, "timeout": 10},
+    {"send": "look", "expect": "钱庄", "timeout": 10},
+    {"sleep": 3.0, "note": "等首次 spawn 的 ESC022"},
+    {"send": "look qian", "expect": "〖气血〗", "timeout": 8,
+     "note": "钱庄老板：普通 look 面板，无 inquiry"},
+    {"send": "look lc", "expect": "购买理财", "timeout": 8,
+     "note": "理财钱老板：008 购买理财/领取理财（活动型）"},
+
+    {"note": "⑤ 药铺：平一指（商人 + inquiry 工作）与伙计"},
+    {"send": "goto /d/city/yaopu", "idle": 0.5, "timeout": 10},
+    {"send": "look", "expect": "药铺", "timeout": 10},
+    {"sleep": 3.0, "note": "等首次 spawn 的 ESC022"},
+    {"send": "look ping yizhi", "expect": "工作", "timeout": 8,
+     "note": "药铺大夫平一指：shop=True（009 购物/列出）+ 008『工作』"},
+    {"send": "look huoji", "expect": "〖气血〗", "timeout": 8,
+     "note": "药铺伙计：普通商人面板对照"},
+
+    {"note": "场景约 25-30s/次；022 只在 NPC 首次加载的心跳发，重复跑同房间可能不再出现（属正常）"}
+  ]
+}

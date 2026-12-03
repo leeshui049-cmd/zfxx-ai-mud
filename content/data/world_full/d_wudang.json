@@ -1,0 +1,2130 @@
+{
+  "area": "d/wudang",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "southdown": "d/wudang/xilang"
+      },
+      "file": "d/wudang/cangjingge.c",
+      "id": "d/wudang/cangjingge",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "道家静修之地，请保持安静。\n\u001b009静修:jingxiu1\n"
+        }
+      ],
+      "line": 20,
+      "long": "这里是藏经阁，靠墙是一排书架，摆满了道教的典籍。中央有一个长方\n形的大桌子，上面也堆满了书。一个道童正在整理书籍。由几个老道盘\n膝而做，若有所思，看来是在静修(jingxiu)。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/daotong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/daotong\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "\"/clone/book/\"+books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "\"/clone/book/\"+books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "藏经阁",
+      "source": "d/wudang/cangjingge.c:20",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/caolianfang"
+      },
+      "file": "d/wudang/caolian1.c",
+      "id": "d/wudang/caolian1",
+      "line": 9,
+      "long": "这里摆满了大刀长剑、沙袋绑腿等，是武当弟子日常练功的地方。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "南间操练房",
+      "source": "d/wudang/caolian1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudang/caolianfang"
+      },
+      "file": "d/wudang/caolian2.c",
+      "id": "d/wudang/caolian2",
+      "line": 8,
+      "long": "这里摆满了大刀长剑、沙袋绑腿等，是武当弟子日常练功的地方。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "北间操练房",
+      "source": "d/wudang/caolian2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/caolianfang"
+      },
+      "file": "d/wudang/caolian3.c",
+      "id": "d/wudang/caolian3",
+      "line": 10,
+      "long": "这里摆满了大刀长剑、沙袋绑腿等，是武当弟子日常练功的地方。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "西间操练房",
+      "source": "d/wudang/caolian3.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wudang/xilang",
+        "north": "d/wudang/caolian2",
+        "south": "d/wudang/caolian1",
+        "west": "d/wudang/caolian3"
+      },
+      "file": "d/wudang/caolianfang.c",
+      "id": "d/wudang/caolianfang",
+      "line": 9,
+      "long": "这是二楼操练房上，四面八方都是打斗声，武当弟子来去匆匆。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/yin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/yin\""
+        }
+      ],
+      "short": "操练房",
+      "source": "d/wudang/caolianfang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/hutouyan",
+        "south": "d/wudang/huixianqiao"
+      },
+      "file": "d/wudang/chaotiangong.c",
+      "id": "d/wudang/chaotiangong",
+      "line": 8,
+      "long": "这里已近武当绝顶，只见石梯直耸，危蹬高悬，两旁辅以索链、铁拦勾\n连。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/qingxu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") +\"/qingxu\""
+        }
+      ],
+      "short": "朝天宫",
+      "source": "d/wudang/chaotiangong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/donglang2"
+      },
+      "file": "d/wudang/chashi.c",
+      "id": "d/wudang/chashi",
+      "item_desc": [
+        {
+          "label": "【木桌】",
+          "text": "一张典雅的桃木小桌，上面放着水果盘和饮茶器具。\n\u001b009敲桌子:knock table\n"
+        },
+        {
+          "label": "【靠椅】",
+          "text": "一只青竹打制的靠椅，躺上去摇摇晃晃，好舒服耶！\n\u001b009坐下:sit chair\n"
+        },
+        {
+          "label": "【窗子】",
+          "text": "可以看得见东南远处桃花一片，拟似彩云盖地，让人神往。窗子下面就是广场．\n\u001b009跳窗户:jump window\n"
+        }
+      ],
+      "line": 15,
+      "long": "满屋的果香和茶香，沁人心脾。山西面的茶农们因感激武当弟子保护他们免受\n土匪的骚乱和官府的苛捐杂税，每年开春采茶季节，总要送来上好的茶叶。这茶叶\n由少女在三更至日出间采摘，并放在怀中用体温焙制，得天地精华，汇处子体香，\n故名＂女儿香＂，据说喝了能提精补神，十分珍贵。屋里四周得体地摆着些桌子(table)\n和椅子(chair)，坐满了武当的男女弟子。南边有扇窗子(window)，景色宜人。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/xiaocui",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaocui\""
+        },
+        {
+          "path": "d/wudang/obj/mitao",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/mitao\""
+        },
+        {
+          "path": "d/wudang/obj/dawancha",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/dawancha\""
+        }
+      ],
+      "short": "茶室",
+      "source": "d/wudang/chashi.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/donglang2",
+        "west": "d/wudang/sanqingdian"
+      },
+      "file": "d/wudang/donglang1.c",
+      "id": "d/wudang/donglang1",
+      "line": 7,
+      "long": "你走在一条走廊上，东边有几间雅室，人来人往很热闹。西边是大殿。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/xi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/xi\""
+        }
+      ],
+      "short": "东厢走廊",
+      "source": "d/wudang/donglang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/liangongfang",
+        "south": "d/wudang/chashi",
+        "west": "d/wudang/donglang1"
+      },
+      "file": "d/wudang/donglang2.c",
+      "id": "d/wudang/donglang2",
+      "item_desc": [
+        {
+          "label": "【小门】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_men :)"
+        }
+      ],
+      "line": 15,
+      "long": "你走在一条走廊上，隐约可以听到东边传来呼吸声，似乎有人正在那里练功，\n北边有一扇门（men），好象是虚掩着。南边是间竹子扎就的屋子，十分的素雅，\n里面飘出一阵阵的茶香，有人轻声细语地不知说那些什么，引得女孩子＂吃吃＂\n笑出声来。",
+      "objects": [],
+      "short": "东厢走廊",
+      "source": "d/wudang/donglang2.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/toutiangate",
+        "southup": "d/wudang/santiangate"
+      },
+      "file": "d/wudang/ertiangate.c",
+      "id": "d/wudang/ertiangate",
+      "line": 8,
+      "long": "这里是“二天门”，金光灿灿的金顶就在眼前了。",
+      "objects": [],
+      "short": "二天门",
+      "source": "d/wudang/ertiangate.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudang/taizipo"
+      },
+      "file": "d/wudang/fuzhenguan.c",
+      "id": "d/wudang/fuzhenguan",
+      "line": 8,
+      "long": "复真观五层楼构造奇特，其间有十二根梁枋交叉重叠，下面仅用\n一柱支撑，即有名的“一柱十二梁”。在这里俯瞰群山，烟云迷离，\n远望金顶，一柱擎天，为观景胜地。",
+      "objects": [],
+      "short": "复真观五层楼",
+      "source": "d/wudang/fuzhenguan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/nanyangong"
+      },
+      "file": "d/wudang/gaotai.c",
+      "id": "d/wudang/gaotai",
+      "line": 9,
+      "long": "这里是就是南岩宫高台。高台孤悬崖侧，四望临渊，深不可测。山风夹\n耳，松清涤面，顿觉心窍大开。\n    武当真武剑阵就在这里。真武剑阵由五名五行弟子按东西南北中的木、\n金、火、水、土方位，八名八卦弟子按乾、坤、坎、离、巽、震、艮、兑八\n方天、地、水、火、风、雷、山、泽排列。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/wuxing",
+          "quantity": 5,
+          "raw": "CLASS_D(\"wudang\") +\"/wuxing\""
+        },
+        {
+          "path": "kungfu/class/wudang/bagua",
+          "quantity": 8,
+          "raw": "CLASS_D(\"wudang\") +\"/bagua\""
+        },
+        {
+          "path": "kungfu/class/wudang/yan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") +\"/yan\""
+        }
+      ],
+      "short": "南岩宫高台",
+      "source": "d/wudang/gaotai.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/shanlu2",
+        "northdown": "d/wudang/zixiaogate",
+        "northeast": "d/wudang/tyroad1",
+        "south": "d/wudang/sanqingdian"
+      },
+      "file": "d/wudang/guangchang.c",
+      "id": "d/wudang/guangchang",
+      "item_desc": [
+        {
+          "label": "【脚印】",
+          "text": "一些修为高深的武当弟子经常在此直接运起轻功飘向山下，久而久之此处踩出一些淡淡的脚印。\n\u001b009飘一下:piao\n"
+        }
+      ],
+      "line": 8,
+      "long": "这是一个由大石板铺成的广场，是武当弟子学习武功和互相切磋的地点。\n周围种满了梧桐树，一到秋天就是满地的落叶。一个年纪轻轻的道童正在打扫。\n南边是灵霄宫三清殿。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/daotong",
+          "quantity": 2,
+          "raw": "CLASS_D(\"wudang\") +\"/daotong\""
+        }
+      ],
+      "short": "武当广场",
+      "source": "d/wudang/guangchang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/gyroad2",
+        "west": "d/wudang/tyroad13"
+      },
+      "file": "d/wudang/gyroad1.c",
+      "id": "d/wudang/gyroad1",
+      "line": 9,
+      "long": "眼前豁然开朗，你轻松地走在果园边的小路上。路上落英缤纷，两边是桃\n树林，盛开着粉红的桃花，红云一片，望不到边。还可以看蜜蜂「嗡嗡」地在\n花间飞上飞下忙个不停，间或传来猿猴的叽咋声。",
+      "objects": [
+        {
+          "path": "clone/beast/snake",
+          "quantity": 1,
+          "raw": "\"/clone/beast/snake\""
+        }
+      ],
+      "short": "果园小路",
+      "source": "d/wudang/gyroad1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudang/gyroad1"
+      },
+      "file": "d/wudang/gyroad2.c",
+      "id": "d/wudang/gyroad2",
+      "item_desc": [
+        {
+          "label": "tree",
+          "text": "这是一株人参果树，上面结着人参果，据说摘下吃了对武功进益很有好处。\n"
+        }
+      ],
+      "line": 9,
+      "long": "你轻松地走进果园。园中落英缤纷，两边是桃树林，盛开着粉红的桃花，\n红云一片，望不到边。中间却是一株冠盖数亩的大树(tree)，遮住地面好大一\n片绿荫。",
+      "objects": [],
+      "short": "果园",
+      "source": "d/wudang/gyroad2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/wdbl",
+        "southdown": "d/wudang/shanlu1"
+      },
+      "file": "d/wudang/haohanpo.c",
+      "id": "d/wudang/haohanpo",
+      "line": 8,
+      "long": "此处连绵十几里山势陡峭，名为好汉坡，山路两旁种满了细竹，翠色横空\n景象怡人，不知不觉让你忘记了爬坡的疲劳。坡顶有一座回龙观，是展望岳顶\n的最佳去处，但见天柱峰青紫插天，如在眼前，而相去实际上还有五十里。",
+      "objects": [],
+      "short": "好汉坡",
+      "source": "d/wudang/haohanpo.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/wdroad6"
+      },
+      "file": "d/wudang/house.c",
+      "id": "d/wudang/house",
+      "line": 8,
+      "long": "这是一间小土屋，看样子是一户农家的房子。屋里简单地摆着些家具，墙\n角里堆着些农具。炕上坐着一个老婆婆和一个小孩，见有人冲进来，都神色紧\n张地望着你。",
+      "objects": [
+        {
+          "path": "d/village/npc/oldwoman",
+          "quantity": 1,
+          "raw": "\"/d/village/npc/oldwoman\""
+        },
+        {
+          "path": "d/village/npc/kid",
+          "quantity": 1,
+          "raw": "\"/d/village/npc/kid\""
+        }
+      ],
+      "short": "小土屋",
+      "source": "d/wudang/house.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/sanqingdian",
+        "south": "d/wudang/xiaolu1"
+      },
+      "file": "d/wudang/houyuan.c",
+      "id": "d/wudang/houyuan",
+      "line": 8,
+      "long": "这里是后院，北面是三清殿，南面是一个圆形的门洞，有一条小路通往\n后山。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/yu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/yu\""
+        }
+      ],
+      "short": "后院",
+      "source": "d/wudang/houyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/chaotiangong",
+        "south": "d/wudang/toutiangate"
+      },
+      "file": "d/wudang/huixianqiao.c",
+      "id": "d/wudang/huixianqiao",
+      "line": 8,
+      "long": "这里地势稍平，一道山涧缓缓流过，一座窄窄的木桥横在涧上，只溶一人\n经过。",
+      "objects": [],
+      "short": "会仙桥",
+      "source": "d/wudang/huixianqiao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/wulaofeng",
+        "southup": "d/wudang/chaotiangong"
+      },
+      "file": "d/wudang/hutouyan.c",
+      "id": "d/wudang/hutouyan",
+      "line": 6,
+      "long": "一块巨大的岩石看上去好象一个虎头正张大了血盆大口咆哮，虎身隐藏\n在草木丛中。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/laohu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laohu\""
+        }
+      ],
+      "short": "虎头岩",
+      "source": "d/wudang/hutouyan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wudang/slxl2",
+        "north": "d/wudang/jingji/enter",
+        "westup": "d/wudang/slxl3"
+      },
+      "file": "d/wudang/jiejianyan.c",
+      "id": "d/wudang/jiejianyan",
+      "line": 9,
+      "long": "这是武林中极负盛名的武当解剑岩，岩下解剑池水明澈照人。武林\n人士经此都自觉解剑，以示对武当派的尊敬。千百年来，概无例外。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/shan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") +\"/shan\""
+        }
+      ],
+      "short": "解剑岩",
+      "source": "d/wudang/jiejianyan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/zijincheng"
+      },
+      "file": "d/wudang/jindian.c",
+      "id": "d/wudang/jindian",
+      "line": 8,
+      "long": "金殿中间供着真武大帝铜像，披发跣足，体态丰满；左右有金童玉女侍立，\n虔诚恭敬；水、火二将，威武庄严。殿前供器皆为铜铸。殿宇和殿内铜像、供\n桌铆焊一体，构件精确，技巧高超。",
+      "objects": [],
+      "short": "金殿",
+      "source": "d/wudang/jindian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/santiangate",
+        "south": "d/wudang/zijincheng",
+        "west": "d/wudang/shierliantai"
+      },
+      "file": "d/wudang/jinding.c",
+      "id": "d/wudang/jinding",
+      "line": 8,
+      "long": "你感到寒意阵阵袭来，原来你已到了武当山的主峰天柱峰的绝顶。前面\n的金殿由铜铸成，镀以黄金，每当旭日临空，整个殿宇金光闪闪，故名金顶。\n天柱峰高高独立于群峰之上，东西壁立二山，名叫蜡烛峰，中壁立一山似香\n炉，名香炉峰，万山千壑，隐隐下伏。",
+      "objects": [],
+      "short": "金顶",
+      "source": "d/wudang/jinding.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/jingji/east",
+        "north": "d/wudang/jingji/north",
+        "south": "d/wudang/jingji/south",
+        "west": "d/wudang/jingji/west"
+      },
+      "file": "d/wudang/jingji/center.c",
+      "id": "d/wudang/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/wudang/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudang/jingji/north",
+        "southwest": "d/wudang/jingji/south",
+        "west": "d/wudang/jingji/center"
+      },
+      "file": "d/wudang/jingji/east.c",
+      "id": "d/wudang/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/wudang/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudang/jiejianyan"
+      },
+      "file": "d/wudang/jingji/enter.c",
+      "id": "d/wudang/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/wudang/jiejianyan（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/wudang/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudang/jingji/center",
+        "southeast": "d/wudang/jingji/east",
+        "southwest": "d/wudang/jingji/west"
+      },
+      "file": "d/wudang/jingji/north.c",
+      "id": "d/wudang/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/wudang/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/jingji/center",
+        "northeast": "d/wudang/jingji/east",
+        "northwest": "d/wudang/jingji/west"
+      },
+      "file": "d/wudang/jingji/south.c",
+      "id": "d/wudang/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/wudang/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/jingji/center",
+        "northeast": "d/wudang/jingji/north",
+        "southeast": "d/wudang/jingji/south"
+      },
+      "file": "d/wudang/jingji/west.c",
+      "id": "d/wudang/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/wudang/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/lameigt"
+      },
+      "file": "d/wudang/langmei.c",
+      "id": "d/wudang/langmei",
+      "item_desc": [
+        {
+          "label": "feng",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:look_feng:)"
+        },
+        {
+          "label": "tree",
+          "text": "这是一片桃林，上面结满了水蜜桃，引得人哈喇子都掉下来了。\n"
+        }
+      ],
+      "line": 21,
+      "long": "眼前豁然开朗，你轻松地走在榔梅园的小路上。两边是桃树林(tree)，树上盛开\n着粉红的桃花，红云一片，望不到边。不时有蜜蜂「嗡嗡」地飞过，消失在在花丛\n中；几只猴子在树上互相追逐着，叽叽喳喳地争抢桃子。远处是高高的天柱峰(feng)。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/shouyuan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/shouyuan\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"npc/\"+npcs[i]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "榔梅园",
+      "source": "d/wudang/langmei.c:21",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudang/taiziyan",
+        "southup": "d/wudang/wuyaling",
+        "westup": "d/wudang/nanyanfeng"
+      },
+      "file": "d/wudang/langmeiyuan.c",
+      "id": "d/wudang/langmeiyuan",
+      "line": 8,
+      "long": "这里种满了榔梅树，花色深浅一如桃花，蒂垂丝作海棠状。榔和梅本是山\n中的两种树，相传有一天玄武帝把梅枝插在榔干上，久而复合，成此异种。据\n说榔梅果核不可以带出武当山，违者必遭不昌。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/shouyuan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") +\"/shouyuan\""
+        }
+      ],
+      "short": "榔梅园",
+      "source": "d/wudang/langmeiyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudang/donglang2"
+      },
+      "file": "d/wudang/liangongfang.c",
+      "id": "d/wudang/liangongfang",
+      "line": 8,
+      "long": "这里是练功房，地下凌乱地放着几个蒲团，几位武当弟子正盘膝坐在上\n面打坐。",
+      "objects": [
+        {
+          "path": "d/village/obj/zhujian",
+          "quantity": 3,
+          "raw": "\"/d/village/obj/zhujian\""
+        }
+      ],
+      "short": "练功房",
+      "source": "d/wudang/liangongfang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudang/shanlu1"
+      },
+      "file": "d/wudang/mozhenjing.c",
+      "id": "d/wudang/mozhenjing",
+      "item_desc": [
+        {
+          "label": "jing",
+          "text": "井沿古朴，水色悠蓝，可以装瓶饮用。\n"
+        }
+      ],
+      "line": 8,
+      "long": "相传当年真武进山修炼，日久思归，偶遇一老妇持铁杵研磨。问磨杵\n为何？答以磨针。又问铁杵岂能磨针？答云功到自然成。真武由此醒悟，\n终于修炼成仙。后人因建磨针井道观以为纪念。殿前立大铁杵一根，殿\n旁有老母亭，亭正中有井(jing)。",
+      "objects": [],
+      "short": "磨针井",
+      "source": "d/wudang/mozhenjing.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/nanyan1",
+        "north": "d/wudang/nanyan4",
+        "south": "d/wudang/nanyan3",
+        "up": "d/wudang/nanyangong",
+        "west": "d/wudang/nanyan2"
+      },
+      "file": "d/wudang/nanyan0.c",
+      "id": "d/wudang/nanyan0",
+      "line": 10,
+      "long": "这是一个干燥洁净的地下室，四壁用光滑的大理石砌就，十数支松明\n照得这里通明透亮。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/xiaosong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") +\"/xiaosong\""
+        }
+      ],
+      "short": "南岩宫地下室",
+      "source": "d/wudang/nanyan0.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/nanyan1",
+        "north": "d/wudang/nanyan4",
+        "northeast": "d/wudang/nanyan3",
+        "northwest": "d/wudang/nanyan4",
+        "south": "d/wudang/nanyan2",
+        "southeast": "d/wudang/nanyan0",
+        "southwest": "d/wudang/nanyan2",
+        "west": "d/wudang/nanyan3"
+      },
+      "file": "d/wudang/nanyan1.c",
+      "id": "d/wudang/nanyan1",
+      "line": 11,
+      "long": "你现在南岩宫地下密室中，高挂的腕粗的油烛照得满堂透亮。但周围静\n谧如夜，除了烛火闪烁的风声外，你什么也听不见。这里只有你一个人。你\n脚下缓缓而动，全神戒备，没有人能帮助你。",
+      "objects": [
+        {
+          "path": "d/wudang/obj/table",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/table\""
+        },
+        {
+          "path": "clone/misc/corpse",
+          "quantity": 1,
+          "raw": "\"/clone/misc/corpse\""
+        }
+      ],
+      "short": "南岩迷宫",
+      "source": "d/wudang/nanyan1.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/nanyan1",
+        "north": "d/wudang/nanyan4",
+        "northeast": "d/wudang/nanyan3",
+        "northwest": "d/wudang/nanyan4",
+        "south": "d/wudang/nanyan2",
+        "southeast": "d/wudang/nanyan1",
+        "southwest": "d/wudang/nanyan0",
+        "west": "d/wudang/nanyan3"
+      },
+      "file": "d/wudang/nanyan2.c",
+      "id": "d/wudang/nanyan2",
+      "line": 11,
+      "long": "你现在南岩宫地下密室中，高挂的腕粗的油烛照得满堂透亮。但周围静\n谧如夜，除了烛火闪烁的风声外，你什么也听不见。这里只有你一个人。你\n脚下缓缓而动，全神戒备，没有人能帮助你。",
+      "objects": [
+        {
+          "path": "d/wudang/obj/table",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/table\""
+        },
+        {
+          "path": "clone/misc/corpse",
+          "quantity": 1,
+          "raw": "\"/clone/misc/corpse\""
+        }
+      ],
+      "short": "南岩迷宫",
+      "source": "d/wudang/nanyan2.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/nanyan1",
+        "north": "d/wudang/nanyan4",
+        "northeast": "d/wudang/nanyan0",
+        "northwest": "d/wudang/nanyan4",
+        "south": "d/wudang/nanyan2",
+        "southeast": "d/wudang/nanyan1",
+        "southwest": "d/wudang/nanyan2",
+        "west": "d/wudang/nanyan3"
+      },
+      "file": "d/wudang/nanyan3.c",
+      "id": "d/wudang/nanyan3",
+      "line": 11,
+      "long": "你现在南岩宫地下密室中，高挂的腕粗的油烛照得满堂透亮。但周围静\n谧如夜，除了烛火闪烁的风声外，你什么也听不见。这里只有你一个人。你\n脚下缓缓而动，全神戒备，没有人能帮助你。",
+      "objects": [
+        {
+          "path": "d/wudang/obj/table",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/table\""
+        },
+        {
+          "path": "clone/misc/corpse",
+          "quantity": 1,
+          "raw": "\"/clone/misc/corpse\""
+        }
+      ],
+      "short": "南岩迷宫",
+      "source": "d/wudang/nanyan3.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/nanyan1",
+        "north": "d/wudang/nanyan4",
+        "northeast": "d/wudang/nanyan3",
+        "northwest": "d/wudang/nanyan0",
+        "south": "d/wudang/nanyan2",
+        "southeast": "d/wudang/nanyan1",
+        "southwest": "d/wudang/nanyan2",
+        "west": "d/wudang/nanyan3"
+      },
+      "file": "d/wudang/nanyan4.c",
+      "id": "d/wudang/nanyan4",
+      "line": 11,
+      "long": "你现在南岩宫地下密室中，高挂的腕粗的油烛照得满堂透亮。但周围静\n谧如夜，除了烛火闪烁的风声外，你什么也听不见。这里只有你一个人。你\n脚下缓缓而动，全神戒备，没有人能帮助你。",
+      "objects": [
+        {
+          "path": "d/wudang/obj/table",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/table\""
+        },
+        {
+          "path": "clone/misc/corpse",
+          "quantity": 1,
+          "raw": "\"/clone/misc/corpse\""
+        }
+      ],
+      "short": "南岩迷宫",
+      "source": "d/wudang/nanyan4.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wudang/langmeiyuan",
+        "southdown": "d/wudang/shizhu",
+        "west": "d/wudang/sheshenya"
+      },
+      "file": "d/wudang/nanyanfeng.c",
+      "id": "d/wudang/nanyanfeng",
+      "line": 8,
+      "long": "这里是武当三十六岩之最，松树翳天，木石争奇，峭壁万仞。在悬崖\n之半筑有一宫宇，下临深渊，工程浩大。宫前有一石柱，自峭壁上横出。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/mo",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") +\"/mo\""
+        }
+      ],
+      "short": "南岩峰",
+      "source": "d/wudang/nanyanfeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/wudang/shizhu",
+        "southup": "d/wudang/gaotai"
+      },
+      "file": "d/wudang/nanyangong.c",
+      "id": "d/wudang/nanyangong",
+      "item_desc": [
+        {
+          "label": "三清坐像",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_xiang :)"
+        }
+      ],
+      "line": 13,
+      "long": "这里是就是南岩宫。此宫半卧悬崖之下。殿内三清坐像金光闪闪，气宇\n轩昂。殿内天井处芳草迷径，百卉争妍。\n    有几个装束醒目的武当三代弟子从这匆匆走过。\n    南面高台就是真武剑阵。叛师或半路投师者珍重。",
+      "objects": [],
+      "short": "南岩宫",
+      "source": "d/wudang/nanyangong.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/wdroad8",
+        "southeast": "d/wudang/wdroad9",
+        "southwest": "d/emei/wdroad"
+      },
+      "file": "d/wudang/sanbuguan.c",
+      "id": "d/wudang/sanbuguan",
+      "line": 8,
+      "long": "这里是四川、湖北与陕西的交界，俗称三不管。小土路的两旁有疏疏落落\n的农舍耕田，几只牛羊正在吃草。路上行人很少，都匆匆赶路。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/cow",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cow\""
+        }
+      ],
+      "short": "三不管",
+      "source": "d/wudang/sanbuguan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/wuyaling",
+        "southup": "d/wudang/wulaofeng"
+      },
+      "file": "d/wudang/sanlaofeng.c",
+      "id": "d/wudang/sanlaofeng",
+      "line": 8,
+      "long": "只见三座奇峰突兀，惊险无比，行人多不敢放胆在此玩赏风景。",
+      "objects": [],
+      "short": "三老峰",
+      "source": "d/wudang/sanlaofeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/donglang1",
+        "north": "d/wudang/guangchang",
+        "south": "d/wudang/houyuan",
+        "west": "d/wudang/xilang"
+      },
+      "file": "d/wudang/sanqingdian.c",
+      "id": "d/wudang/sanqingdian",
+      "line": 6,
+      "long": "这里是凌霄宫的三清殿，是武当派会客的地点。供着元始天尊、太上道\n君和天上老君的神像，香案上香烟缭绕。靠墙放着几张太师椅，地上放着几\n个蒲团。东西两侧是走廊，北边是练武的广场，南边是后院。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/guxu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/guxu\""
+        },
+        {
+          "path": "kungfu/class/wudang/song",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/song\""
+        }
+      ],
+      "short": "三清殿",
+      "source": "d/wudang/sanqingdian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/ertiangate",
+        "southup": "d/wudang/jinding"
+      },
+      "file": "d/wudang/santiangate.c",
+      "id": "d/wudang/santiangate",
+      "line": 8,
+      "long": "这里是登山石阶的尽头“三天门”，再往上走就是武当绝顶了。",
+      "objects": [],
+      "short": "三天门",
+      "source": "d/wudang/santiangate.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/mozhenjing",
+        "northup": "d/wudang/haohanpo",
+        "southup": "d/wudang/taizipo"
+      },
+      "file": "d/wudang/shanlu1.c",
+      "id": "d/wudang/shanlu1",
+      "line": 8,
+      "long": "你走在登山的路径上，路的左右各有一条大铁链，象两条长蛇向山上山\n下蜿蜒爬去。满眼是乔木夹道，如行于绿幕中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/wudang/shanlu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/shanlu3",
+        "west": "d/wudang/guangchang"
+      },
+      "file": "d/wudang/shanlu2.c",
+      "id": "d/wudang/shanlu2",
+      "line": 8,
+      "long": "你走在登山的路径上，路的左右各有一条大铁链，象两条长蛇向山上山\n下蜿蜒爬去。满眼是乔木夹道，如行于绿幕中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/wudang/shanlu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/wudang/shanlu4",
+        "west": "d/wudang/shanlu2"
+      },
+      "file": "d/wudang/shanlu3.c",
+      "id": "d/wudang/shanlu3",
+      "line": 8,
+      "long": "你走在登山的路径上，路的左右各有一条大铁链，象两条长蛇向山上山\n下蜿蜒爬去。满眼是乔木夹道，如行于绿幕中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/wudang/shanlu3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/shanlu3",
+        "southup": "d/wudang/taiziyan"
+      },
+      "file": "d/wudang/shanlu4.c",
+      "id": "d/wudang/shanlu4",
+      "line": 8,
+      "long": "你走在登山的路径上，路的左右各有一条大铁链，象两条长蛇向山上山\n下蜿蜒爬去。满眼是乔木夹道，如行于绿幕中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/wudang/shanlu4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/nanyanfeng"
+      },
+      "file": "d/wudang/sheshenya.c",
+      "id": "d/wudang/sheshenya",
+      "line": 8,
+      "long": "这是一处险峻的悬崖峭壁，相传真武帝在此舍身得道。崖上立有铁栅栏，\n防止有人自杀步真武帝的后尘。",
+      "objects": [],
+      "short": "舍身崖",
+      "source": "d/wudang/sheshenya.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/shiliang",
+        "southup": "d/wudang/shijie2"
+      },
+      "file": "d/wudang/shibapan.c",
+      "id": "d/wudang/shibapan",
+      "line": 8,
+      "long": "这是一个很大的斜坡，俗称十八盘，大石阶一级一级笔直而上，颇费脚力。\n这里坡坡有神，拐拐有祠，往上十里之后即是灵霄宫。",
+      "objects": [],
+      "short": "十八盘",
+      "source": "d/wudang/shibapan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/jinding"
+      },
+      "file": "d/wudang/shierliantai.c",
+      "id": "d/wudang/shierliantai",
+      "line": 8,
+      "long": "这里是武当绝顶的十二莲台，台与台之间以曲栏相连，雕刻精美，是远眺\n的最佳所在。站立此台四眺，宛如身在千叶宝莲之上，千峰万壑都在脚下。往\n西可望到七百里外的华山，东望则汉水如练，襄、樊一带尽收眼底。",
+      "objects": [],
+      "short": "十二莲台",
+      "source": "d/wudang/shierliantai.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/xuanyuegate",
+        "southup": "d/wudang/yuzhengong"
+      },
+      "file": "d/wudang/shijie1.c",
+      "id": "d/wudang/shijie1",
+      "line": 8,
+      "long": "你走在一条坚实的石阶上，不时地有进香客从你的身边走过。一边是峭\n壁，一边是悬崖，抬头隐约可见笼罩在云雾中的天柱峰，听着流水淙淙，令\n人心旷神怡。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 2,
+          "raw": "__DIR__+\"npc/guest\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/wudang/shijie1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/shibapan",
+        "southup": "d/wudang/zixiaogate"
+      },
+      "file": "d/wudang/shijie2.c",
+      "id": "d/wudang/shijie2",
+      "line": 8,
+      "long": "你走在一条坚实的石阶上，不时地有进香客从你的身边走过。一边是峭\n壁，一边是悬崖，抬头隐约可见笼罩在云雾中的天柱峰，听着流水淙淙，令\n人心旷神怡。北边是一座牌坊。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guest\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/wudang/shijie2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/shop",
+        "northup": "d/wudang/taizipo",
+        "southup": "d/wudang/shibapan"
+      },
+      "file": "d/wudang/shiliang.c",
+      "id": "d/wudang/shiliang",
+      "line": 8,
+      "long": "你走入山坞中，有一道石梁跨溪而建，这里是九渡涧的下流，各岭之水均\n在此交汇，景色极佳。附近设有许多小吃店，游人至此，大多小住歇歇脚力。\n再往上就是陡峭的十八盘了。",
+      "objects": [],
+      "short": "石梁",
+      "source": "d/wudang/shiliang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/wudang/nanyangong",
+        "northup": "d/wudang/nanyanfeng"
+      },
+      "file": "d/wudang/shizhu.c",
+      "id": "d/wudang/shizhu",
+      "line": 8,
+      "long": "这是南岩宫前的一根石柱，雕成龙形，自峭壁上横出，犹如飞龙在天。龙首\n刻一香炉，在此上香称为“上龙头香”，是香客的最大心愿。石柱仅粗如屋梁，\n旁无扶栏，前有白云缭绕，下有万丈深渊，稍一失足，即尸骨无存。",
+      "objects": [],
+      "short": "石柱",
+      "source": "d/wudang/shizhu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudang/shiliang"
+      },
+      "file": "d/wudang/shop.c",
+      "id": "d/wudang/shop",
+      "line": 7,
+      "long": "这里是石梁边的一间小吃店，卖些简单的饮食，专门赚那些游客\n的钱。",
+      "objects": [
+        {
+          "path": "d/city/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/xiaoer2\""
+        }
+      ],
+      "short": "小吃店",
+      "source": "d/wudang/shop.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/wdroad10",
+        "west": "d/wudang/slxl2"
+      },
+      "file": "d/wudang/slxl1.c",
+      "id": "d/wudang/slxl1",
+      "line": 8,
+      "long": "这是山脚松林中的小路，两边长满参天的红松树，只能看见一线天空。\n路旁有道士在奋力砍树。西边通向密林深处，东边可回大道。",
+      "objects": [],
+      "short": "松林小路",
+      "source": "d/wudang/slxl1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/slxl1",
+        "north": "d/wudang/songlin2",
+        "south": "d/wudang/songlin1",
+        "westup": "d/wudang/jiejianyan"
+      },
+      "file": "d/wudang/slxl2.c",
+      "id": "d/wudang/slxl2",
+      "item_desc": [
+        {
+          "label": "【石碑】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_shibei :)"
+        }
+      ],
+      "line": 8,
+      "long": "这是山脚松林中的小路，两边长满参天的红松树，只能看见一线天空。\n路旁有道士在奋力砍树。东边可回大道。\n    路边有个石碑(shibei)，很多游客在围那里。原来西边上去就是名镇\n天下的解剑岩了，",
+      "objects": [],
+      "short": "松林小路",
+      "source": "d/wudang/slxl2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wudang/jiejianyan",
+        "west": "d/wudang/xuanyuegate"
+      },
+      "file": "d/wudang/slxl3.c",
+      "id": "d/wudang/slxl3",
+      "line": 8,
+      "long": "这是山脚松林中的小路，两边长满参天的红松树，只能看见一线天空。\n路旁有道士在奋力砍树。西边通向武当山门，东边可通往解剑岩。",
+      "objects": [],
+      "short": "松林小路",
+      "source": "d/wudang/slxl3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/slxl2",
+        "south": "d/wudang/songlin3"
+      },
+      "file": "d/wudang/songlin1.c",
+      "id": "d/wudang/songlin1",
+      "line": 8,
+      "long": "这是松林深处，暗无天日，朦胧中只感觉到左右前后到处\n都是树影。地上有一两个死人骷髅，发着绿荧荧的磷光。你惊\n骇之间，一脚踩在钢针般的松针上！",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/famu",
+          "quantity": 2,
+          "raw": "CLASS_D(\"wudang\") +\"/famu\""
+        }
+      ],
+      "short": "松林",
+      "source": "d/wudang/songlin1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/songlin4",
+        "south": "d/wudang/slxl2"
+      },
+      "file": "d/wudang/songlin2.c",
+      "id": "d/wudang/songlin2",
+      "line": 8,
+      "long": "这是松林深处，暗无天日，朦胧中只感觉到左右前后到处\n都是树影。地上有一两个死人骷髅，发着绿荧荧的磷光。你惊\n骇之间，一脚踩在钢针般的松针上！",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/famu",
+          "quantity": 2,
+          "raw": "CLASS_D(\"wudang\") +\"/famu\""
+        }
+      ],
+      "short": "松林",
+      "source": "d/wudang/songlin2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/songlin1"
+      },
+      "file": "d/wudang/songlin3.c",
+      "id": "d/wudang/songlin3",
+      "line": 8,
+      "long": "这是松林深处，暗无天日，朦胧中只感觉到左右前后到处\n都是树影。地上有一两个死人骷髅，发着绿荧荧的磷光。你惊\n骇之间，一脚踩在钢针般的松针上！",
+      "objects": [
+        {
+          "path": "d/wudang/npc/monkey",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/monkey\""
+        }
+      ],
+      "short": "松林",
+      "source": "d/wudang/songlin3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudang/songlin2"
+      },
+      "file": "d/wudang/songlin4.c",
+      "id": "d/wudang/songlin4",
+      "line": 8,
+      "long": "这是松林深处，暗无天日，朦胧中只感觉到左右前后到处\n都是树影。地上有一两个死人骷髅，发着绿荧荧的磷光。你惊\n骇之间，一脚踩在钢针般的松针上！",
+      "objects": [
+        {
+          "path": "d/wudang/npc/xiao_louluo",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiao_louluo\""
+        }
+      ],
+      "short": "松林",
+      "source": "d/wudang/songlin4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/fuzhenguan",
+        "northdown": "d/wudang/shanlu1",
+        "southdown": "d/wudang/shiliang"
+      },
+      "file": "d/wudang/taizipo.c",
+      "id": "d/wudang/taizipo",
+      "line": 8,
+      "long": "此处地处坡陀之隘，形势险要，相传净乐国太子(少年真武)入山修道\n时，曾在此留住读书，故名叫太子坡，好象一朵出水芙蓉，涌出绿波，瓣\n萼历历可数。远处峰回路转，忽明忽灭，尽在云雾之中。",
+      "objects": [],
+      "short": "太子坡",
+      "source": "d/wudang/taizipo.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/shanlu4",
+        "southdown": "d/wudang/langmeiyuan"
+      },
+      "file": "d/wudang/taiziyan.c",
+      "id": "d/wudang/taiziyan",
+      "line": 8,
+      "long": "这里是群山环抱中的太子岩，岩上有一块三清石和一座太子亭。",
+      "objects": [],
+      "short": "太子岩",
+      "source": "d/wudang/taiziyan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/huixianqiao",
+        "southup": "d/wudang/ertiangate"
+      },
+      "file": "d/wudang/toutiangate.c",
+      "id": "d/wudang/toutiangate",
+      "line": 8,
+      "long": "只见有石梯无数通往山巅，一座石坊上写着“头天门”三个大字，这是攀\n登武当绝顶天柱峰的起点。",
+      "objects": [],
+      "short": "头天门",
+      "source": "d/wudang/toutiangate.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/wdroad10",
+        "south": "d/wudang/tufeiwo2"
+      },
+      "file": "d/wudang/tufeiwo1.c",
+      "id": "d/wudang/tufeiwo1",
+      "item_desc": [
+        {
+          "label": "【山洞】",
+          "text": "这是一个幽深的小洞，里面不知道有些什么古怪。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 6,
+      "long": "你走在一条僻静的林中小路上，两旁是阴森森的树林。只见左右前后，到处\n都是铺天盖地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬巨伞\n般伸向天空，把阳光遮得丝毫也无。据说这里经常有土匪出没，不可久留。边上\n有个小山洞(dong)。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/tufei2",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/tufei2\""
+        }
+      ],
+      "short": "林中小路",
+      "source": "d/wudang/tufeiwo1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/tufeiwo3",
+        "north": "d/wudang/tufeiwo1"
+      },
+      "file": "d/wudang/tufeiwo2.c",
+      "id": "d/wudang/tufeiwo2",
+      "line": 8,
+      "long": "你走在一条僻静的林中小路上，两旁是阴森森的树林。只见左右前后，到处\n都是铺天盖地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬巨伞\n般伸向天空，把阳光遮得丝毫也无。据说这里经常有土匪出没，不可久留。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/tufei1",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/tufei1\""
+        },
+        {
+          "path": "d/wudang/npc/baibian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baibian\""
+        }
+      ],
+      "short": "林中小路",
+      "source": "d/wudang/tufeiwo2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudang/tufeiwo2"
+      },
+      "file": "d/wudang/tufeiwo3.c",
+      "id": "d/wudang/tufeiwo3",
+      "line": 8,
+      "long": "你走在一条僻静的林中小路上，两旁是阴森森的树林。只见左右前后，到处\n都是铺天盖地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬巨伞\n般伸向天空，把阳光遮得丝毫也无。据说这里经常有土匪出没，不可久留。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/tufei1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/tufei1\""
+        },
+        {
+          "path": "d/wudang/npc/tufeitou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tufeitou\""
+        }
+      ],
+      "short": "林中小路",
+      "source": "d/wudang/tufeiwo3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudang/tyroad10"
+      },
+      "file": "d/wudang/tygate1.c",
+      "id": "d/wudang/tygate1",
+      "item_desc": [
+        {
+          "label": "fence",
+          "text": "\n\t\t\t篱笆门上有首诗：\n\n\n\t\t∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷　应　怜　屐　齿　印　苍　苔　∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷　小　扣　柴　扉　久　不　开　∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷　春　色　满　园　关　不　住　∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷　一　枝　红　杏　出　墙　来　∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷\n\n\n"
+        }
+      ],
+      "line": 8,
+      "long": "你走在一条通往桃树林深处的小道上，前面有个篱笆门(fence)。",
+      "objects": [],
+      "short": "桃园篱笆",
+      "source": "d/wudang/tygate1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/tyroad10"
+      },
+      "file": "d/wudang/tygate2.c",
+      "id": "d/wudang/tygate2",
+      "item_desc": [
+        {
+          "label": "door",
+          "text": "\n\t\t\t桃木门上有首诗：\n\n\n\t\t∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷　去　年　今　日　此　门　中　∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷　人　面　桃　花　相　映　红　∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷　人　面　不　知　何　处　去　∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷　桃　花　依　旧　笑　春　风　∷∷∷\n\t\t∷∷∷　　　　　　　　　　　　　　　∷∷∷\n\t\t∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷\n\n\n"
+        }
+      ],
+      "line": 8,
+      "long": "你走在一条通往桃树林深处的小道上，前面有个桃木门(door)。",
+      "objects": [],
+      "short": "桃园木门",
+      "source": "d/wudang/tygate2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudang/tyroad8"
+      },
+      "file": "d/wudang/tynroad.c",
+      "id": "d/wudang/tynroad",
+      "line": 18,
+      "long": "眼前豁然开朗，你轻松地走在桃园边的小路上。路上落英缤纷，一边是桃树\n林，盛开着粉红的桃花，红云一片，望不到边。还可以看见蜜蜂「嗡嗡」地在花\n间飞上飞下忙个不停，间或传来猿猴的叽咋声。这儿是武当山脚，北边是条环山\n的黄土路。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"npc/\"+npcs[i]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "桃园小路",
+      "source": "d/wudang/tynroad.c:18",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/tyroad2",
+        "southwest": "d/wudang/guangchang"
+      },
+      "file": "d/wudang/tyroad1.c",
+      "id": "d/wudang/tyroad1",
+      "line": 8,
+      "long": "这是一条宽大坚实的石阶路，不时地有进香客和游人从你的身边走过。抬头西\n望，雄伟的三清殿顶浮现在香烟袅绕之中，巍峨壮观；东边一条石阶通往山下，隐\n约可见远处桃花片片，赏心悦目。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/wudang/tyroad1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/tyroad11",
+        "north": "d/wudang/tygate1",
+        "south": "d/wudang/tygate2",
+        "west": "d/wudang/tyroad9"
+      },
+      "file": "d/wudang/tyroad10.c",
+      "id": "d/wudang/tyroad10",
+      "line": 8,
+      "long": "眼前豁然开朗，你轻松地走在桃园边的小路上。两边是桃树林，树上盛开\n着粉红的桃花，红云一片，望不到边。不时有蜜蜂「嗡嗡」地飞过，消失在在\n花丛中；几只猴子在树上互相追逐着，叽叽喳喳地争抢桃子。南北方向是通向\n两个桃园的入口。",
+      "objects": [],
+      "short": "桃园小路",
+      "source": "d/wudang/tyroad10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/tyroad12",
+        "west": "d/wudang/tyroad10"
+      },
+      "file": "d/wudang/tyroad11.c",
+      "id": "d/wudang/tyroad11",
+      "line": 19,
+      "long": "眼前豁然开朗，你轻松地走在桃园边的小路上。两边是桃树林，树上盛开\n着粉红的桃花，红云一片，望不到边。不时有蜜蜂「嗡嗡」地飞过，消失在在\n花丛中；几只猴子在树上互相追逐着，叽叽喳喳地争抢桃子。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"npc/\"+npcs[i]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "桃园小路",
+      "source": "d/wudang/tyroad11.c:19",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/tyroad13",
+        "west": "d/wudang/tyroad11"
+      },
+      "file": "d/wudang/tyroad12.c",
+      "id": "d/wudang/tyroad12",
+      "line": 19,
+      "long": "眼前豁然开朗，你轻松地走在桃园边的小路上。路上落英缤纷，两边是桃\n树林，盛开着粉红的桃花，红云一片，望不到边。还可以看蜜蜂「嗡嗡」地在\n花间飞上飞下忙个不停，间或传来猿猴的叽咋声。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"npc/\"+npcs[i]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "桃园小路",
+      "source": "d/wudang/tyroad12.c:19",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/gyroad1",
+        "west": "d/wudang/tyroad12"
+      },
+      "file": "d/wudang/tyroad13.c",
+      "id": "d/wudang/tyroad13",
+      "item_desc": [
+        {
+          "label": "feng",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:look_feng:)"
+        },
+        {
+          "label": "tree",
+          "text": "这是一片桃林，上面结满了水蜜桃，引得人哈喇子都掉下来了。\n"
+        }
+      ],
+      "line": 21,
+      "long": "眼前豁然开朗，你轻松地走在桃园的小路上。两边是桃树林(tree)，树上\n盛开着粉红的桃花，红云一片，望不到边。不时有蜜蜂「嗡嗡」地飞过，消失\n在在花丛中；几只猴子在树上互相追逐着，叽叽喳喳地争抢桃子。远处是高高\n的天柱峰(feng)。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/shouyuan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/shouyuan\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"npc/\"+npcs[i]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "桃园",
+      "source": "d/wudang/tyroad13.c:21",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/tyroad3",
+        "west": "d/wudang/tyroad1"
+      },
+      "file": "d/wudang/tyroad2.c",
+      "id": "d/wudang/tyroad2",
+      "line": 8,
+      "long": "这是一条宽大坚实的石阶路，不时地有进香客和游人从你的身边走过。抬头西望，\n雄伟的三清殿顶浮现在香烟袅绕之中，巍峨壮观；东边一条石阶通往山下，隐约可见\n远处桃花片片，赏心悦目。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guest\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/wudang/tyroad2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wudang/tyroad4",
+        "west": "d/wudang/tyroad2"
+      },
+      "file": "d/wudang/tyroad3.c",
+      "id": "d/wudang/tyroad3",
+      "line": 8,
+      "long": "这是一条宽大坚实的石阶路，不时地有进香客和游人从你的身边走过。抬头西望，\n雄伟的三清殿顶浮现在香烟袅绕之中，巍峨壮观；东边一条石阶通往山下，隐约可见\n远处桃花片片，赏心悦目。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/wudang/tyroad3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/wudang/tyroad5",
+        "westup": "d/wudang/tyroad3"
+      },
+      "file": "d/wudang/tyroad4.c",
+      "id": "d/wudang/tyroad4",
+      "item_desc": [
+        {
+          "label": "feng",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:look_feng:)"
+        }
+      ],
+      "line": 21,
+      "long": "你走在一条崎岖狭隘的山路上，一边是峭壁，一边是悬崖。高高的天柱峰(feng)\n笼罩在云雾中，隐约可见。可是身旁的进香客和游人都仔细地町着自己的脚下，不敢\n抬头望一眼，惟恐一不小心摔下去。更有强人趁机打劫，行人无不噤声闭气，只求快\n点赶路。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"npc/\"+npcs[i]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "崎岖山路",
+      "source": "d/wudang/tyroad4.c:21",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wudang/tyroad6",
+        "northup": "d/wudang/tyroad4"
+      },
+      "file": "d/wudang/tyroad5.c",
+      "id": "d/wudang/tyroad5",
+      "item_desc": [
+        {
+          "label": "feng",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:look_feng:)"
+        }
+      ],
+      "line": 10,
+      "long": "你走在一条崎岖狭窄的山路上，一边是峭壁，一边是悬崖，高高的天柱峰(feng)\n在云雾中隐约可见。身旁的进香客和游人都仔细地盯着自己的脚下，不敢抬头望一眼，\n惟恐一不小心摔下去。更有强人趁机打劫，行人无不噤声闭气，只求快点赶路。",
+      "objects": [],
+      "short": "崎岖山路",
+      "source": "d/wudang/tyroad5.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/wudang/tyroad7",
+        "westup": "d/wudang/tyroad5"
+      },
+      "file": "d/wudang/tyroad6.c",
+      "id": "d/wudang/tyroad6",
+      "item_desc": [
+        {
+          "label": "feng",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:look_feng:)"
+        }
+      ],
+      "line": 21,
+      "long": "你走在一条崎岖狭隘的山路上，一边是峭壁，一边是悬崖。高高的天柱峰(feng)\n笼罩在云雾中，隐约可见。可是身旁的进香客和游人都仔细地町着自己的脚下，不敢\n抬头望一眼，惟恐一不小心摔下去。更有强人趁机打劫，行人无不噤声闭气，只求快\n点赶路。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"npc/\"+npcs[i]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "崎岖山路",
+      "source": "d/wudang/tyroad6.c:21",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wudang/tyroad8",
+        "northup": "d/wudang/tyroad6"
+      },
+      "file": "d/wudang/tyroad7.c",
+      "id": "d/wudang/tyroad7",
+      "item_desc": [
+        {
+          "label": "feng",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:look_feng:)"
+        }
+      ],
+      "line": 10,
+      "long": "你走在一条崎岖狭隘的山路上，一边是峭壁，一边是悬崖。高高的天柱峰(feng)\n笼罩在云雾中，隐约可见。可是身旁的进香客和游人都仔细地町着自己的脚下，不敢\n抬头望一眼，惟恐一不小心摔下去。更有强人趁机打劫，行人无不噤声闭气，只求快\n点赶路。",
+      "objects": [],
+      "short": "崎岖山路",
+      "source": "d/wudang/tyroad7.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/tyroad9",
+        "north": "d/wudang/tynroad",
+        "south": "d/wudang/tysroad",
+        "westup": "d/wudang/tyroad7"
+      },
+      "file": "d/wudang/tyroad8.c",
+      "id": "d/wudang/tyroad8",
+      "line": 8,
+      "long": "眼前豁然开朗，你轻松地走在桃园边的小路上。两边是桃树林，树上盛开\n着粉红的桃花，红云一片，望不到边。不时有蜜蜂「嗡嗡」地飞过，消失在在\n花丛中；几只猴子在树上互相追逐着，叽叽喳喳地争抢桃子。这是武当山脚，\n西边有条陡峭的山路，通向山顶。",
+      "objects": [],
+      "short": "桃园小路",
+      "source": "d/wudang/tyroad8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/tyroad10",
+        "west": "d/wudang/tyroad8"
+      },
+      "file": "d/wudang/tyroad9.c",
+      "id": "d/wudang/tyroad9",
+      "line": 8,
+      "long": "眼前豁然开朗，你轻松地走在桃园边的小路上。两边是桃树林，树上盛开\n着粉红的桃花，红云一片，望不到边。不时有蜜蜂「嗡嗡」地飞过，消失在在\n花丛中；几只猴子在树上互相追逐着，叽叽喳喳地争抢桃子。",
+      "objects": [],
+      "short": "桃园小路",
+      "source": "d/wudang/tyroad9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/tyroad8"
+      },
+      "file": "d/wudang/tysroad.c",
+      "id": "d/wudang/tysroad",
+      "line": 19,
+      "long": "眼前豁然开朗，你轻松地走在桃园边的小路上。路上落英缤纷，一边是桃树林，\n盛开着粉红的桃花，红云一片，望不到边。还可以看见蜜蜂「嗡嗡」地在花间飞上\n飞下忙个不停，间或传来猿猴的叽咋声。这儿是武当山脚，南边是条环山的黄土路。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"npc/\"+npcs[i]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "桃园小路",
+      "source": "d/wudang/tysroad.c:19",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/yuzhengong",
+        "southup": "d/wudang/haohanpo"
+      },
+      "file": "d/wudang/wdbl.c",
+      "id": "d/wudang/wdbl",
+      "line": 8,
+      "long": "你穿行在一片茂密的柏林中，阴森郁翠，怪石嶙峋，草深没人。不时地\n有兔子从你的身边飞跑而过。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/yetu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/yetu\""
+        }
+      ],
+      "short": "武当柏林",
+      "source": "d/wudang/wdbl.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city/nanmen",
+        "south": "d/wudang/wdroad2"
+      },
+      "file": "d/wudang/wdroad1.c",
+      "id": "d/wudang/wdroad1",
+      "line": 8,
+      "long": "你走在一条青石大道上，人来人往非常繁忙，不时地有人骑着马匆匆\n而过。大道两旁有一些小货摊，似乎是一处集市。北边通向扬州城。东南\n是一大片树林。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/wudang/wdroad1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/wdroad9",
+        "southup": "d/wudang/tufeiwo1",
+        "west": "d/wudang/slxl1"
+      },
+      "file": "d/wudang/wdroad10.c",
+      "id": "d/wudang/wdroad10",
+      "line": 8,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。这里是湖北境界，\n据说经常有土匪出没，不可久留。南边一条小道，通向密林深处。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/xiao_louluo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao_louluo\""
+        }
+      ],
+      "short": "黄土路",
+      "source": "d/wudang/wdroad10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/wdroad1",
+        "south": "d/wudang/wdroad3",
+        "southeast": "d/guiyun/yixing"
+      },
+      "file": "d/wudang/wdroad2.c",
+      "id": "d/wudang/wdroad2",
+      "line": 8,
+      "long": "你走在一条青石大道上，北边隐约可见到扬州城的城墙。此处往东南\n望去，可以看到一个市镇。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/wudang/wdroad2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/wdroad2",
+        "south": "d/wudang/wdroad4"
+      },
+      "file": "d/wudang/wdroad3.c",
+      "id": "d/wudang/wdroad3",
+      "line": 8,
+      "long": "你走在一条青石大道上，四周静悄悄的。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/wudang/wdroad3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/shulin3",
+        "north": "d/wudang/wdroad3",
+        "southup": "d/henshan/hsroad1",
+        "west": "d/wudang/wdroad5"
+      },
+      "file": "d/wudang/wdroad4.c",
+      "id": "d/wudang/wdroad4",
+      "line": 8,
+      "long": "你走在一条青石大道上，四周静悄悄的。西边是一条大道，东边是好\n大的一片树林。往南还有一条大道，掩映在密密的树林中。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/wudang/wdroad4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/wdroad4",
+        "north": "d/xiangyang/caodi6",
+        "northwest": "d/wudang/wdroad6"
+      },
+      "file": "d/wudang/wdroad5.c",
+      "id": "d/wudang/wdroad5",
+      "line": 10,
+      "long": "你走在一条青石大道上，四周静悄悄的。四周是浓密的树林，阴森森\n的十分怕人。西北方就是陕鄂边界了。北边却是一片草地。抬头远望，隐\n隐约约能够看到武当山的影子，只令人想飞奔而上。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/wudang/wdroad5.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudang/house",
+        "southeast": "d/wudang/wdroad5",
+        "west": "d/wudang/wdroad7"
+      },
+      "file": "d/wudang/wdroad6.c",
+      "id": "d/wudang/wdroad6",
+      "line": 8,
+      "long": "这里是陕西境内的一条静悄悄的黄土路，两旁有些小土屋，疏疏落落\n的。路上行人很少，都行色匆匆地向前赶路。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/wudang/wdroad6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/wdroad6",
+        "southwest": "d/wudang/wdroad8"
+      },
+      "file": "d/wudang/wdroad7.c",
+      "id": "d/wudang/wdroad7",
+      "line": 8,
+      "long": "这里一条静悄悄的黄土路，两旁有些小土屋，疏疏落落的。路上行人\n很少，都行色匆匆向前赶路。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/wudang/wdroad7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wudang/wdroad7",
+        "west": "d/wudang/sanbuguan"
+      },
+      "file": "d/wudang/wdroad8.c",
+      "id": "d/wudang/wdroad8",
+      "line": 8,
+      "long": "这里是陕西境内。一条静悄悄的黄土路，两旁有些小土屋，疏疏落落\n的。但路上行人很少，都行色匆匆向前赶路。",
+      "objects": [
+        {
+          "path": "d/wudang/obj/shitou",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shitou\""
+        }
+      ],
+      "short": "小路",
+      "source": "d/wudang/wdroad8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudang/sanbuguan",
+        "south": "d/wudang/wdroad10",
+        "southeast": "d/henshan/hsroad8"
+      },
+      "file": "d/wudang/wdroad9.c",
+      "id": "d/wudang/wdroad9",
+      "line": 8,
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。这里是湖北境界，\n据说经常有土匪出没，不可久留。向东南去可至湖南。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/wudang/wdroad9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/sanlaofeng",
+        "southup": "d/wudang/hutouyan"
+      },
+      "file": "d/wudang/wulaofeng.c",
+      "id": "d/wudang/wulaofeng",
+      "line": 8,
+      "long": "只见五座奇峰突兀，惊险无比，行人多不敢放胆在此玩赏风景。",
+      "objects": [],
+      "short": "五老峰",
+      "source": "d/wudang/wulaofeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/langmeiyuan",
+        "southup": "d/wudang/sanlaofeng"
+      },
+      "file": "d/wudang/wuyaling.c",
+      "id": "d/wudang/wuyaling",
+      "line": 8,
+      "long": "这是一狭长的脊岭，两侧悬削，一无所傍，但见白云朵朵，冉冉而过，山\n风拂拂，阵阵袭来。数百只乌鸦正翱翔云际，黑白分明，蔚成奇观。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/wuya",
+          "quantity": 5,
+          "raw": "__DIR__\"npc/wuya\""
+        }
+      ],
+      "short": "乌鸦岭",
+      "source": "d/wudang/wuyaling.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/houyuan",
+        "south": "d/wudang/xiaolu2"
+      },
+      "file": "d/wudang/xiaolu1.c",
+      "id": "d/wudang/xiaolu1",
+      "line": 8,
+      "long": "你走在一条小径上，两旁种满了竹子，修篁森森，绿荫满地，除了竹叶\n声和鸟鸣声，听不到别的动静。",
+      "objects": [],
+      "short": "林间小径",
+      "source": "d/wudang/xiaolu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/xiaolu1",
+        "south": "d/wudang/xiaoyuan"
+      },
+      "file": "d/wudang/xiaolu2.c",
+      "id": "d/wudang/xiaolu2",
+      "line": 9,
+      "long": "你走在一条小径上，两旁种满了竹子，修篁森森，绿荫满地，除了竹叶\n声和鸟鸣声，听不到别的动静。南面似乎有一座简陋的小院。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/qingfeng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\")+\"/qingfeng\""
+        },
+        {
+          "path": "kungfu/class/wudang/mingyue",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\")+\"/mingyue\""
+        }
+      ],
+      "short": "林间小径",
+      "source": "d/wudang/xiaolu2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/xiaolu2"
+      },
+      "file": "d/wudang/xiaoyuan.c",
+      "id": "d/wudang/xiaoyuan",
+      "line": 9,
+      "long": "这是后山的一座小院，布置简简单单，除了一床、一桌、一椅、一蒲团，\n再也没有别的什物。比较引人注目的是墙上挂着一把剑。这里就是武当开山\n祖师张三丰的练功所在。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/zhang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") + \"/zhang\""
+        }
+      ],
+      "short": "后山小院",
+      "source": "d/wudang/xiaoyuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/sanqingdian",
+        "northup": "d/wudang/cangjingge",
+        "westup": "d/wudang/caolianfang"
+      },
+      "file": "d/wudang/xilang.c",
+      "id": "d/wudang/xilang",
+      "line": 8,
+      "long": "你走在一条走廊上，东边是大殿，北边是一座楼阁。西面楼上传来\n阵阵打斗声。",
+      "objects": [],
+      "short": "西厢走廊",
+      "source": "d/wudang/xilang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/wudang/xiuxishi.c",
+      "id": "d/wudang/xiuxishi",
+      "item_desc": [
+        {
+          "label": "【小门】",
+          "text": "一扇小木门。\n\u001b009$3,3,9,30#开门:open men$zj#关门:close men\n"
+        }
+      ],
+      "line": 12,
+      "long": "这是间整洁的厢房，因门窗常闭着，光线很昏暗。房里别无他物，\n只有中间放着一张收拾得舒舒服服的大床，看着就让人想睡觉。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "休息室",
+      "source": "d/wudang/xiuxishi.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudang/slxl3",
+        "southup": "d/wudang/shijie1"
+      },
+      "file": "d/wudang/xuanyuegate.c",
+      "id": "d/wudang/xuanyuegate",
+      "line": 9,
+      "long": "你的面前是一座林木繁茂的高山，几座山峰在云雾中隐约可见，一条石\n阶向山上延伸，走着几个进香客。一个四柱三间五楼式的石坊跨山而建，正\n面镌有“治世玄岳”四个大字，原来这就是天下闻名的武当山。武当山一名\n太和山，为七十二福地之一，有二十七峰、三十六岩、二十四涧、五台、五\n井、三潭、三天门、三洞天和一福地，百里内密树森罗，蔽日参天，景物幽\n绝。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/zhike",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") +\"/zhike\""
+        },
+        {
+          "path": "kungfu/class/wudang/daotong",
+          "quantity": 2,
+          "raw": "CLASS_D(\"wudang\") +\"/daotong\""
+        }
+      ],
+      "short": "玄岳门",
+      "source": "d/wudang/xuanyuegate.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/shijie1",
+        "southup": "d/wudang/wdbl"
+      },
+      "file": "d/wudang/yuzhengong.c",
+      "id": "d/wudang/yuzhengong",
+      "line": 8,
+      "long": "这里是进入武当山的第一道宫宇遇真宫，宽敞无比，可容千人食宿，\n是进香客的一大歇脚处。三丰真人曾在此结庵修炼，因此宫中供着张三\n丰真人像。由于张真人闭关已久，外人不知其是否仍在人间，民间传说\n他已得道仙逝，立像膜拜。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/zhixiang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudang\") +\"/zhixiang\""
+        }
+      ],
+      "short": "遇真宫",
+      "source": "d/wudang/yuzhengong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudang/jinding",
+        "south": "d/wudang/jindian"
+      },
+      "file": "d/wudang/zijincheng.c",
+      "id": "d/wudang/zijincheng",
+      "line": 8,
+      "long": "这是守护金殿的紫金城墙，周长三里，城墙由花岗石依山势砌成，东西北\n城门均面临绝壁，南门为上下路口，气势壮观。",
+      "objects": [],
+      "short": "紫金城",
+      "source": "d/wudang/zijincheng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudang/shijie2",
+        "southup": "d/wudang/guangchang"
+      },
+      "file": "d/wudang/zixiaogate.c",
+      "id": "d/wudang/zixiaogate",
+      "line": 8,
+      "long": "你已走到了展旗峰下，前面就是武当山最为宏大的宫宇紫霄宫了。\n殿宇依山而筑，高低错落有致。周围古木森森，翠竹成林，景色清幽\n。这里是武当师徒的主要活动场所。",
+      "objects": [],
+      "short": "紫霄宫大门",
+      "source": "d/wudang/zixiaogate.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/wudang/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 251,
+    "exits_dynamic": 0,
+    "exits_resolved": 251,
+    "exits_static": 251,
+    "exits_unresolved": 0,
+    "object_ref_entries": 70,
+    "rooms": 108,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 52,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

@@ -1,0 +1,521 @@
+{
+  "schema": "zfxx-entry-points/1",
+  "generator": "curated from content/data/transfer_points.json + source-verified evidence (2026-11-26)；第二切片补 PK 12 + 挑战 6（2026-11-26）",
+  "source_root": "mudlib",
+  "rule": "非 exits 入口模型 v1。每条 entry 表示一次可触发的换房：from 为房间动作宿主（room_action）或 null（global_command，任意可达房可用）。入口作为额外可达源：from 可达（或全局）时，target 及其静态出口闭包并入可达集；不改写 exits，不混淆解析率。条件入口按 assumed_available=true 处理并在产物标注。",
+  "stats": {
+    "entries_total": 40,
+    "by_kind": {
+      "carriage_goto": 15,
+      "fuben_sign_join": 25
+    },
+    "by_from_kind": {
+      "room_action": 34,
+      "global_command": 6
+    },
+    "assumed_available": 25,
+    "targets_in_world": 40,
+    "deferred_rooms": 9,
+    "deferred_by_kind": {
+      "guild_house": 7,
+      "wolong_member": 2
+    },
+    "deferred_kinds": [
+      "guild_house",
+      "wolong_member"
+    ]
+  },
+  "sources": {
+    "carriage_goto": "d/gaibang/undertre.c:19-35 direct 表；:65-95 init/add_action/do_goto",
+    "fuben_clone": "cmds/usr/fuben.c:131 me->move(info[\"enter\"])；adm/daemons/fubend.c:9/14/19 登记 heifeng/wolong/sshl；:90-93 enter.c 入 fb[\"enter\"]",
+    "fuben_d": "cmds/usr/fuben_d.c:59/101/117 固定副本 new + start_fuben_*；各控制房 who->move(this_object())",
+    "fuben_jiaofei": "d/city/ymzhengting.c:32,55-60 start_jiaofei_fuben；d/fuben_jiaofei/create_map.c:16,48 建营地并 move 队伍"
+  },
+  "entries": [
+    {
+      "id": "gaibang-goto-1",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/bjandao1",
+      "evidence": "d/gaibang/undertre.c:20 | \"1\"    : __DIR__\"bjandao1\",",
+      "source": "d/gaibang/undertre.c:20,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-2",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/slandao1",
+      "evidence": "d/gaibang/undertre.c:21 | \"2\"    : __DIR__\"slandao1\",",
+      "source": "d/gaibang/undertre.c:21,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-3",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/gwandao1",
+      "evidence": "d/gaibang/undertre.c:22 | \"3\"    : __DIR__\"gwandao1\",",
+      "source": "d/gaibang/undertre.c:22,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-4",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/hzandao1",
+      "evidence": "d/gaibang/undertre.c:23 | \"4\"    : __DIR__\"hzandao1\",",
+      "source": "d/gaibang/undertre.c:23,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-5",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/qzandao1",
+      "evidence": "d/gaibang/undertre.c:24 | \"5\"    : __DIR__\"qzandao1\",",
+      "source": "d/gaibang/undertre.c:24,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-6",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/fzandao1",
+      "evidence": "d/gaibang/undertre.c:25 | \"6\"    : __DIR__\"fzandao1\",",
+      "source": "d/gaibang/undertre.c:25,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-7",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/fsandao1",
+      "evidence": "d/gaibang/undertre.c:26 | \"7\"    : __DIR__\"fsandao1\",",
+      "source": "d/gaibang/undertre.c:26,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-8",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/wgandao1",
+      "evidence": "d/gaibang/undertre.c:27 | \"8\"    : __DIR__\"wgandao1\",",
+      "source": "d/gaibang/undertre.c:27,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-9",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/xsandao1",
+      "evidence": "d/gaibang/undertre.c:28 | \"9\"    : __DIR__\"xsandao1\",",
+      "source": "d/gaibang/undertre.c:28,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-a",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/xxandao1",
+      "evidence": "d/gaibang/undertre.c:29 | \"a\"    : __DIR__\"xxandao1\",",
+      "source": "d/gaibang/undertre.c:29,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-b",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/lzandao1",
+      "evidence": "d/gaibang/undertre.c:30 | \"b\"    : __DIR__\"lzandao1\",",
+      "source": "d/gaibang/undertre.c:30,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-c",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/dlandao1",
+      "evidence": "d/gaibang/undertre.c:31 | \"c\"    : __DIR__\"dlandao1\",",
+      "source": "d/gaibang/undertre.c:31,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-d",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/cdandao1",
+      "evidence": "d/gaibang/undertre.c:32 | \"d\"    : __DIR__\"cdandao1\",",
+      "source": "d/gaibang/undertre.c:32,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-e",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/hsandao1",
+      "evidence": "d/gaibang/undertre.c:33 | \"e\"    : __DIR__\"hsandao1\",",
+      "source": "d/gaibang/undertre.c:33,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "gaibang-goto-f",
+      "kind": "carriage_goto",
+      "from_kind": "room_action",
+      "from": "d/gaibang/undertre",
+      "target": "d/gaibang/wdandao1",
+      "evidence": "d/gaibang/undertre.c:34 | \"f\"    : __DIR__\"wdandao1\",",
+      "source": "d/gaibang/undertre.c:34,69,92",
+      "assumed_available": false,
+      "note": "房间动作 goto；do_goto 不检查门派，只判 not_busy（:85）"
+    },
+    {
+      "id": "fuben-heifeng-enter",
+      "kind": "fuben_sign_join",
+      "from_kind": "global_command",
+      "from": null,
+      "target": "d/fuben/heifeng/enter",
+      "evidence": "cmds/usr/fuben.c:131 | me->move(info[\"enter\"]);；adm/daemons/fubend.c:9 | \"heifeng\":\t([；adm/daemons/fubend.c:93 | fb[\"enter\"] = file_name(room);",
+      "source": "cmds/usr/fuben.c:131; adm/daemons/fubend.c:9,90-93",
+      "assumed_available": true,
+      "note": "全局命令 fuben；需存在本人/队伍副本实例，按可满足处理"
+    },
+    {
+      "id": "fuben-wolong-enter",
+      "kind": "fuben_sign_join",
+      "from_kind": "global_command",
+      "from": null,
+      "target": "d/fuben/wolong/enter",
+      "evidence": "cmds/usr/fuben.c:131 | me->move(info[\"enter\"]);；adm/daemons/fubend.c:14 | \"wolong\":\t([；adm/daemons/fubend.c:93 | fb[\"enter\"] = file_name(room);",
+      "source": "cmds/usr/fuben.c:131; adm/daemons/fubend.c:14,90-93",
+      "assumed_available": true,
+      "note": "全局命令 fuben；需存在本人/队伍副本实例，按可满足处理"
+    },
+    {
+      "id": "fuben-sshl-enter",
+      "kind": "fuben_sign_join",
+      "from_kind": "global_command",
+      "from": null,
+      "target": "d/fuben/sshl/enter",
+      "evidence": "cmds/usr/fuben.c:131 | me->move(info[\"enter\"]);；adm/daemons/fubend.c:19 | \"sshl\":\t([；adm/daemons/fubend.c:93 | fb[\"enter\"] = file_name(room);",
+      "source": "cmds/usr/fuben.c:131; adm/daemons/fubend.c:19,90-93",
+      "assumed_available": true,
+      "note": "全局命令 fuben；需存在本人/队伍副本实例，按可满足处理"
+    },
+    {
+      "id": "fuben-gaoshou-gswb",
+      "kind": "fuben_sign_join",
+      "from_kind": "global_command",
+      "from": null,
+      "target": "d/fuben_gaoshou/gswb",
+      "evidence": "cmds/usr/fuben_d.c:59 | if (!objectp(room = new (\"/d/fuben_gaoshou/gswb\")))；cmds/usr/fuben_d.c:64 | if (!room->start_fuben_gaoshou(this_player()))；d/fuben_gaoshou/gswb.c:71 | who->move(this_object());",
+      "source": "cmds/usr/fuben_d.c:59,64; d/fuben_gaoshou/gswb.c:71",
+      "assumed_available": true,
+      "note": "全局命令 fuben_d gaoshou；combat_exp>=50000，按可满足处理"
+    },
+    {
+      "id": "fuben-caoren-shilianchang",
+      "kind": "fuben_sign_join",
+      "from_kind": "global_command",
+      "from": null,
+      "target": "d/fuben_caoren/shilianchang",
+      "evidence": "cmds/usr/fuben_d.c:101 | if (!objectp(room = new (\"/d/fuben_caoren/shilianchang\")))；cmds/usr/fuben_d.c:106 | if (!room->start_fuben_caoren(this_player()))；d/fuben_caoren/shilianchang.c:71 | who->move(this_object());",
+      "source": "cmds/usr/fuben_d.c:101,106; d/fuben_caoren/shilianchang.c:71",
+      "assumed_available": true,
+      "note": "全局命令 fuben_d caoren；combat_exp<=5000000，按可满足处理"
+    },
+    {
+      "id": "fuben-huanjing-room",
+      "kind": "fuben_sign_join",
+      "from_kind": "global_command",
+      "from": null,
+      "target": "d/fuben_huanjing/room",
+      "evidence": "cmds/usr/fuben_d.c:117 | \"/d/fuben_huanjing/huanjing\"->start_fuben(me);；d/fuben_huanjing/huanjing.c:31 | room = new(__DIR__\"room\");；d/fuben_huanjing/huanjing.c:52 | who->move(temp_arr[random(sizeof(temp_arr))]);",
+      "source": "cmds/usr/fuben_d.c:117; d/fuben_huanjing/huanjing.c:31,52",
+      "assumed_available": true,
+      "note": "全局命令 fuben_d huanjing；需水玉且 combat_exp<=5000000，按可满足处理；36 个 room 克隆随机落点，静态代理取该房"
+    },
+    {
+      "id": "fuben-jiaofei-yingdi",
+      "kind": "fuben_sign_join",
+      "from_kind": "room_action",
+      "from": "d/city/ymzhengting",
+      "target": "d/fuben_jiaofei/room/yingdi",
+      "evidence": "d/city/ymzhengting.c:32 | add_action(\"do_start_jiaofei_fuben\", \"start_jiaofei_fuben\");；d/city/ymzhengting.c:59 | \"/d/fuben_jiaofei/fb_main\"->main(who);；d/fuben_jiaofei/create_map.c:16 | yingdi = new(__DIR__\"room/yingdi\");；d/fuben_jiaofei/create_map.c:48 | temp1->move(yingdi);",
+      "source": "d/city/ymzhengting.c:32,55-60; d/fuben_jiaofei/create_map.c:16,48",
+      "assumed_available": true,
+      "note": "房间动作 start_jiaofei_fuben；队伍/次数/实例条件按可满足处理"
+    },
+    {
+      "id": "pk-turen-1",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen1",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-2",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen2",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-3",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen3",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-4",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen4",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-5",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen5",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-6",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen6",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-7",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen7",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-8",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen8",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-9",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen9",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-10",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen10",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-11",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen11",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "pk-turen-12",
+      "kind": "fuben_sign_join",
+      "mechanism": "pk_join",
+      "from_kind": "room_action",
+      "from": "d/pk/entry",
+      "target": "d/pk/turen12",
+      "evidence": "adm/daemons/pkd.c:254-264 init_player | me->move(sprintf(PK_ROOM \"%d\", random(12) + 1));；d/pk/npc/wu.c:39 | add_action(\"do_sign\", \"sign\");；d/pk/npc/wu.c:181 | me->move(\"/d/pk/ready\");；d/pk/entry.c:22 | __DIR__\"npc/wu\" : 1",
+      "source": "adm/daemons/pkd.c:254-264; d/pk/npc/wu.c:39,151-186; d/pk/entry.c:22,26-27",
+      "assumed_available": true,
+      "note": "条件入口：PK_D 比赛状态 + combat_exp>=1000。sign 先把玩家移入 d/pk/ready，PK_D init_player 再随机分配 turen1..12；from 取 sign 动作宿主 d/pk/entry（A 层可达），ready 亦在 A 层。"
+    },
+    {
+      "id": "fuben-tiaozhan-enter",
+      "kind": "fuben_sign_join",
+      "mechanism": "fuben_tiaozhan_npc",
+      "from_kind": "room_action",
+      "from": "d/city/guangchang",
+      "target": "d/fuben/tiaozhan/enter",
+      "evidence": "adm/npc/tiaoz.c:32-38 | set(\"inquiry\", ([ ... 独臂雪人 ... 心魔 ... ]));；adm/npc/tiaoz.c:72 | me->move(\"/d/fuben/tiaozhan/enter\");；d/city/guangchang.c:45 | \"/adm/npc/tiaoz\" :1",
+      "source": "adm/npc/tiaoz.c:72,32-38; d/city/guangchang.c:45",
+      "assumed_available": true,
+      "note": "条件入口：向挑战使 ask「独臂雪人」后直接 move 到雪山之巅；BOSS 战斗与挑战条件未建模，按可满足处理。from 取挑战使宿主 d/city/guangchang（出生点，A 层可达）。"
+    },
+    {
+      "id": "fuben-tiaozhan-enter1",
+      "kind": "fuben_sign_join",
+      "mechanism": "fuben_tiaozhan_npc",
+      "from_kind": "room_action",
+      "from": "d/city/guangchang",
+      "target": "d/fuben/tiaozhan/enter1",
+      "evidence": "adm/npc/tiaoz.c:32-38 | set(\"inquiry\", ([ ... 独臂雪人 ... 心魔 ... ]));；adm/npc/tiaoz.c:92 | me->move(\"/d/fuben/tiaozhan/enter1\");；d/city/guangchang.c:45 | \"/adm/npc/tiaoz\" :1",
+      "source": "adm/npc/tiaoz.c:92,32-38; d/city/guangchang.c:45",
+      "assumed_available": true,
+      "note": "条件入口：向挑战使 ask「九头妖蛇」后直接 move 到九头魔河；BOSS 战斗与挑战条件未建模，按可满足处理。from 取挑战使宿主 d/city/guangchang（出生点，A 层可达）。"
+    },
+    {
+      "id": "fuben-tiaozhan-enter2",
+      "kind": "fuben_sign_join",
+      "mechanism": "fuben_tiaozhan_npc",
+      "from_kind": "room_action",
+      "from": "d/city/guangchang",
+      "target": "d/fuben/tiaozhan/enter2",
+      "evidence": "adm/npc/tiaoz.c:32-38 | set(\"inquiry\", ([ ... 独臂雪人 ... 心魔 ... ]));；adm/npc/tiaoz.c:109 | me->move(\"/d/fuben/tiaozhan/enter2\");；d/city/guangchang.c:45 | \"/adm/npc/tiaoz\" :1",
+      "source": "adm/npc/tiaoz.c:109,32-38; d/city/guangchang.c:45",
+      "assumed_available": true,
+      "note": "条件入口：向挑战使 ask「九爪孽龙」后直接 move 到汪洋大海；BOSS 战斗与挑战条件未建模，按可满足处理。from 取挑战使宿主 d/city/guangchang（出生点，A 层可达）。"
+    },
+    {
+      "id": "fuben-tiaozhan-enter3",
+      "kind": "fuben_sign_join",
+      "mechanism": "fuben_tiaozhan_npc",
+      "from_kind": "room_action",
+      "from": "d/city/guangchang",
+      "target": "d/fuben/tiaozhan/enter3",
+      "evidence": "adm/npc/tiaoz.c:32-38 | set(\"inquiry\", ([ ... 独臂雪人 ... 心魔 ... ]));；adm/npc/tiaoz.c:125 | me->move(\"/d/fuben/tiaozhan/enter3\");；d/city/guangchang.c:45 | \"/adm/npc/tiaoz\" :1",
+      "source": "adm/npc/tiaoz.c:125,32-38; d/city/guangchang.c:45",
+      "assumed_available": true,
+      "note": "条件入口：向挑战使 ask「万年火龟」后直接 move 到大海之中；BOSS 战斗与挑战条件未建模，按可满足处理。from 取挑战使宿主 d/city/guangchang（出生点，A 层可达）。"
+    },
+    {
+      "id": "fuben-tiaozhan-enter4",
+      "kind": "fuben_sign_join",
+      "mechanism": "fuben_tiaozhan_npc",
+      "from_kind": "room_action",
+      "from": "d/city/guangchang",
+      "target": "d/fuben/tiaozhan/enter4",
+      "evidence": "adm/npc/tiaoz.c:32-38 | set(\"inquiry\", ([ ... 独臂雪人 ... 心魔 ... ]));；adm/npc/tiaoz.c:141 | me->move(\"/d/fuben/tiaozhan/enter4\");；d/city/guangchang.c:45 | \"/adm/npc/tiaoz\" :1",
+      "source": "adm/npc/tiaoz.c:141,32-38; d/city/guangchang.c:45",
+      "assumed_available": true,
+      "note": "条件入口：向挑战使 ask「射影沙龙」后直接 move 到沼泽之地；BOSS 战斗与挑战条件未建模，按可满足处理。from 取挑战使宿主 d/city/guangchang（出生点，A 层可达）。"
+    },
+    {
+      "id": "fuben-tiaozhan-enter5",
+      "kind": "fuben_sign_join",
+      "mechanism": "fuben_tiaozhan_npc",
+      "from_kind": "room_action",
+      "from": "d/city/guangchang",
+      "target": "d/fuben/tiaozhan/enter5",
+      "evidence": "adm/npc/tiaoz.c:32-38 | set(\"inquiry\", ([ ... 独臂雪人 ... 心魔 ... ]));；adm/npc/tiaoz.c:157 | me->move(\"/d/fuben/tiaozhan/enter5\");；d/city/guangchang.c:45 | \"/adm/npc/tiaoz\" :1",
+      "source": "adm/npc/tiaoz.c:157,32-38; d/city/guangchang.c:45",
+      "assumed_available": true,
+      "note": "条件入口：向挑战使 ask「心魔」后直接 move 到虚空幻境；BOSS 战斗与挑战条件未建模，按可满足处理。from 取挑战使宿主 d/city/guangchang（出生点，A 层可达）。"
+    }
+  ],
+  "deferred": [
+    {
+      "kind": "guild_house",
+      "mechanism": "banghui_zhudi",
+      "source": "cmds/usr/banghui.c:124,708-718",
+      "targets": [
+        "d/bangpai/map/guangchang",
+        "d/bangpai/map/biguan",
+        "d/bangpai/map/caiyuan",
+        "d/bangpai/map/chufang",
+        "d/bangpai/map/liandan",
+        "d/bangpai/map/liangong",
+        "d/bangpai/map/muchang"
+      ],
+      "note": "7 个 d/bangpai/map/* 均为模板房。banghui zhudi 的 me->move(BANGHUI_D->query_banghui(short+\"/zhudi_room\")) 目标是运行期 \"/data/bangpai/<uid>/map/guangchang\" 实例；banghui.c:708-718 只用 assure_file/write_file 把模板复制到该目录。实例路径依赖 uid、不在 4774 房数据集，无法静态判定，故 7 房全部 deferred。"
+    },
+    {
+      "kind": "wolong_member",
+      "mechanism": "fuben_clone_member",
+      "source": "d/fuben/wolong/room15.c:12-14; d/fuben/wolong/room16.c:12-14; d/fuben/wolong/room3.c:15-16",
+      "targets": [
+        "d/fuben/wolong/room15",
+        "d/fuben/wolong/room16"
+      ],
+      "note": "wolong 副本入口 d/fuben/wolong/enter 已由 fuben 全局命令接入 E 层。但 room15/16 只有单向出口到 room3（room15.c:13 west→room3；room16.c:13 east→room3），room3 指向它们的 east/west 出口在 room3.c:15-16 被注释；副本克隆不补运行期连边，静态不可从 enter 到达，故 2 房 deferred。"
+    }
+  ]
+}

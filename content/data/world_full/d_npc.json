@@ -1,0 +1,37 @@
+{
+  "area": "d/npc",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {},
+      "file": "d/npc/enter.c",
+      "id": "d/npc/enter",
+      "line": 8,
+      "long": "这是九头妖蛇的领地九头魔河，四周弥漫着邪恶的气息，一股股恶臭传来。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "九头魔河",
+      "source": "d/npc/enter.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/npc/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 0,
+    "exits_dynamic": 0,
+    "exits_resolved": 0,
+    "exits_static": 0,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 1,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

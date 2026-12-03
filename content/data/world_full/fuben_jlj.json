@@ -1,0 +1,1722 @@
+{
+  "area": "fuben/jlj",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc1",
+        "north": "d/city/lajichang",
+        "south": "fuben/jlj/ljc9",
+        "west": "fuben/jlj/ljc5"
+      },
+      "file": "fuben/jlj/ljc.c",
+      "id": "fuben/jlj/ljc",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc2",
+        "west": "fuben/jlj/ljc"
+      },
+      "file": "fuben/jlj/ljc1.c",
+      "id": "fuben/jlj/ljc1",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc37",
+        "north": "fuben/jlj/ljc9",
+        "south": "fuben/jlj/ljc11",
+        "west": "fuben/jlj/ljc31"
+      },
+      "file": "fuben/jlj/ljc10.c",
+      "id": "fuben/jlj/ljc10",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc50",
+        "north": "fuben/jlj/ljc10",
+        "south": "fuben/jlj/ljc12",
+        "west": "fuben/jlj/ljc44"
+      },
+      "file": "fuben/jlj/ljc11.c",
+      "id": "fuben/jlj/ljc11",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc62",
+        "north": "fuben/jlj/ljc11",
+        "south": "fuben/jlj/ljc13",
+        "west": "fuben/jlj/ljc58"
+      },
+      "file": "fuben/jlj/ljc12.c",
+      "id": "fuben/jlj/ljc12",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc70",
+        "north": "fuben/jlj/ljc12",
+        "south": "fuben/jlj/ljc14",
+        "west": "fuben/jlj/ljc66"
+      },
+      "file": "fuben/jlj/ljc13.c",
+      "id": "fuben/jlj/ljc13",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc79",
+        "north": "fuben/jlj/ljc13",
+        "south": "fuben/jlj/ljc15",
+        "west": "fuben/jlj/ljc78"
+      },
+      "file": "fuben/jlj/ljc14.c",
+      "id": "fuben/jlj/ljc14",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc83",
+        "north": "fuben/jlj/ljc14",
+        "south": "fuben/jlj/ljc16",
+        "west": "fuben/jlj/ljc82"
+      },
+      "file": "fuben/jlj/ljc15.c",
+      "id": "fuben/jlj/ljc15",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc91",
+        "north": "fuben/jlj/ljc15",
+        "south": "fuben/jlj/ljc17",
+        "west": "fuben/jlj/ljc90"
+      },
+      "file": "fuben/jlj/ljc16.c",
+      "id": "fuben/jlj/ljc16",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc93",
+        "north": "fuben/jlj/ljc16",
+        "south": "fuben/jlj/ljc18",
+        "west": "fuben/jlj/ljc92"
+      },
+      "file": "fuben/jlj/ljc17.c",
+      "id": "fuben/jlj/ljc17",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc17.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc94",
+        "north": "fuben/jlj/ljc17",
+        "west": "fuben/jlj/ljc95"
+      },
+      "file": "fuben/jlj/ljc18.c",
+      "id": "fuben/jlj/ljc18",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc18.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc9",
+        "west": "fuben/jlj/ljc20"
+      },
+      "file": "fuben/jlj/ljc19.c",
+      "id": "fuben/jlj/ljc19",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc19.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc3",
+        "west": "fuben/jlj/ljc1"
+      },
+      "file": "fuben/jlj/ljc2.c",
+      "id": "fuben/jlj/ljc2",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc19",
+        "west": "fuben/jlj/ljc21"
+      },
+      "file": "fuben/jlj/ljc20.c",
+      "id": "fuben/jlj/ljc20",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc20.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc20",
+        "west": "fuben/jlj/ljc22"
+      },
+      "file": "fuben/jlj/ljc21.c",
+      "id": "fuben/jlj/ljc21",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc21.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc21",
+        "west": "fuben/jlj/ljc23"
+      },
+      "file": "fuben/jlj/ljc22.c",
+      "id": "fuben/jlj/ljc22",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc22.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc22",
+        "west": "fuben/jlj/ljc30"
+      },
+      "file": "fuben/jlj/ljc23.c",
+      "id": "fuben/jlj/ljc23",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc23.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc25",
+        "west": "fuben/jlj/ljc9"
+      },
+      "file": "fuben/jlj/ljc24.c",
+      "id": "fuben/jlj/ljc24",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc24.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc26",
+        "west": "fuben/jlj/ljc24"
+      },
+      "file": "fuben/jlj/ljc25.c",
+      "id": "fuben/jlj/ljc25",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc25.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc27",
+        "west": "fuben/jlj/ljc25"
+      },
+      "file": "fuben/jlj/ljc26.c",
+      "id": "fuben/jlj/ljc26",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc26.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc28",
+        "west": "fuben/jlj/ljc26"
+      },
+      "file": "fuben/jlj/ljc27.c",
+      "id": "fuben/jlj/ljc27",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc27.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc29",
+        "west": "fuben/jlj/ljc27"
+      },
+      "file": "fuben/jlj/ljc28.c",
+      "id": "fuben/jlj/ljc28",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc28.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc28"
+      },
+      "file": "fuben/jlj/ljc29.c",
+      "id": "fuben/jlj/ljc29",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc29.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc4",
+        "west": "fuben/jlj/ljc2"
+      },
+      "file": "fuben/jlj/ljc3.c",
+      "id": "fuben/jlj/ljc3",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc23"
+      },
+      "file": "fuben/jlj/ljc30.c",
+      "id": "fuben/jlj/ljc30",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc30.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc10",
+        "west": "fuben/jlj/ljc32"
+      },
+      "file": "fuben/jlj/ljc31.c",
+      "id": "fuben/jlj/ljc31",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc31.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc31",
+        "west": "fuben/jlj/ljc33"
+      },
+      "file": "fuben/jlj/ljc32.c",
+      "id": "fuben/jlj/ljc32",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc32.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc32",
+        "west": "fuben/jlj/ljc34"
+      },
+      "file": "fuben/jlj/ljc33.c",
+      "id": "fuben/jlj/ljc33",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc33.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc33",
+        "west": "fuben/jlj/ljc35"
+      },
+      "file": "fuben/jlj/ljc34.c",
+      "id": "fuben/jlj/ljc34",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc34.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc34",
+        "west": "fuben/jlj/ljc36"
+      },
+      "file": "fuben/jlj/ljc35.c",
+      "id": "fuben/jlj/ljc35",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc35.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc35",
+        "west": "fuben/jlj/ljc43"
+      },
+      "file": "fuben/jlj/ljc36.c",
+      "id": "fuben/jlj/ljc36",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc36.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc38",
+        "west": "fuben/jlj/ljc10"
+      },
+      "file": "fuben/jlj/ljc37.c",
+      "id": "fuben/jlj/ljc37",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc37.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc39",
+        "west": "fuben/jlj/ljc37"
+      },
+      "file": "fuben/jlj/ljc38.c",
+      "id": "fuben/jlj/ljc38",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc38.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc40",
+        "west": "fuben/jlj/ljc38"
+      },
+      "file": "fuben/jlj/ljc39.c",
+      "id": "fuben/jlj/ljc39",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc39.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc3"
+      },
+      "file": "fuben/jlj/ljc4.c",
+      "id": "fuben/jlj/ljc4",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc41",
+        "west": "fuben/jlj/ljc39"
+      },
+      "file": "fuben/jlj/ljc40.c",
+      "id": "fuben/jlj/ljc40",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc40.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc42",
+        "west": "fuben/jlj/ljc40"
+      },
+      "file": "fuben/jlj/ljc41.c",
+      "id": "fuben/jlj/ljc41",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc41.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc41"
+      },
+      "file": "fuben/jlj/ljc42.c",
+      "id": "fuben/jlj/ljc42",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc42.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc36"
+      },
+      "file": "fuben/jlj/ljc43.c",
+      "id": "fuben/jlj/ljc43",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc43.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc11",
+        "west": "fuben/jlj/ljc45"
+      },
+      "file": "fuben/jlj/ljc44.c",
+      "id": "fuben/jlj/ljc44",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc44.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc44",
+        "west": "fuben/jlj/ljc46"
+      },
+      "file": "fuben/jlj/ljc45.c",
+      "id": "fuben/jlj/ljc45",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc45.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc45",
+        "west": "fuben/jlj/ljc47"
+      },
+      "file": "fuben/jlj/ljc46.c",
+      "id": "fuben/jlj/ljc46",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc46.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc46",
+        "west": "fuben/jlj/ljc48"
+      },
+      "file": "fuben/jlj/ljc47.c",
+      "id": "fuben/jlj/ljc47",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc47.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc47",
+        "west": "fuben/jlj/ljc49"
+      },
+      "file": "fuben/jlj/ljc48.c",
+      "id": "fuben/jlj/ljc48",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc48.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc48",
+        "west": "fuben/jlj/ljc57"
+      },
+      "file": "fuben/jlj/ljc49.c",
+      "id": "fuben/jlj/ljc49",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc49.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc",
+        "west": "fuben/jlj/ljc6"
+      },
+      "file": "fuben/jlj/ljc5.c",
+      "id": "fuben/jlj/ljc5",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc51",
+        "west": "fuben/jlj/ljc11"
+      },
+      "file": "fuben/jlj/ljc50.c",
+      "id": "fuben/jlj/ljc50",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc50.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc52",
+        "west": "fuben/jlj/ljc50"
+      },
+      "file": "fuben/jlj/ljc51.c",
+      "id": "fuben/jlj/ljc51",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc51.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc53",
+        "west": "fuben/jlj/ljc51"
+      },
+      "file": "fuben/jlj/ljc52.c",
+      "id": "fuben/jlj/ljc52",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc52.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc54",
+        "west": "fuben/jlj/ljc52"
+      },
+      "file": "fuben/jlj/ljc53.c",
+      "id": "fuben/jlj/ljc53",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc53.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc55",
+        "west": "fuben/jlj/ljc53"
+      },
+      "file": "fuben/jlj/ljc54.c",
+      "id": "fuben/jlj/ljc54",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc54.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc56",
+        "west": "fuben/jlj/ljc54"
+      },
+      "file": "fuben/jlj/ljc55.c",
+      "id": "fuben/jlj/ljc55",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc55.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc55"
+      },
+      "file": "fuben/jlj/ljc56.c",
+      "id": "fuben/jlj/ljc56",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc56.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc49"
+      },
+      "file": "fuben/jlj/ljc57.c",
+      "id": "fuben/jlj/ljc57",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc57.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc12",
+        "west": "fuben/jlj/ljc59"
+      },
+      "file": "fuben/jlj/ljc58.c",
+      "id": "fuben/jlj/ljc58",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc58.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc58",
+        "west": "fuben/jlj/ljc60"
+      },
+      "file": "fuben/jlj/ljc59.c",
+      "id": "fuben/jlj/ljc59",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc59.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc5",
+        "west": "fuben/jlj/ljc7"
+      },
+      "file": "fuben/jlj/ljc6.c",
+      "id": "fuben/jlj/ljc6",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc59",
+        "west": "fuben/jlj/ljc61"
+      },
+      "file": "fuben/jlj/ljc60.c",
+      "id": "fuben/jlj/ljc60",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc60.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc60"
+      },
+      "file": "fuben/jlj/ljc61.c",
+      "id": "fuben/jlj/ljc61",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc61.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc63",
+        "west": "fuben/jlj/ljc12"
+      },
+      "file": "fuben/jlj/ljc62.c",
+      "id": "fuben/jlj/ljc62",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc62.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc64",
+        "west": "fuben/jlj/ljc62"
+      },
+      "file": "fuben/jlj/ljc63.c",
+      "id": "fuben/jlj/ljc63",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc63.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc65",
+        "west": "fuben/jlj/ljc63"
+      },
+      "file": "fuben/jlj/ljc64.c",
+      "id": "fuben/jlj/ljc64",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc64.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc64"
+      },
+      "file": "fuben/jlj/ljc65.c",
+      "id": "fuben/jlj/ljc65",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc65.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc13",
+        "west": "fuben/jlj/ljc67"
+      },
+      "file": "fuben/jlj/ljc66.c",
+      "id": "fuben/jlj/ljc66",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc66.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc66",
+        "west": "fuben/jlj/ljc68"
+      },
+      "file": "fuben/jlj/ljc67.c",
+      "id": "fuben/jlj/ljc67",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc67.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc67",
+        "west": "fuben/jlj/ljc69"
+      },
+      "file": "fuben/jlj/ljc68.c",
+      "id": "fuben/jlj/ljc68",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc68.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc68",
+        "west": "fuben/jlj/ljc76"
+      },
+      "file": "fuben/jlj/ljc69.c",
+      "id": "fuben/jlj/ljc69",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc69.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc6",
+        "west": "fuben/jlj/ljc8"
+      },
+      "file": "fuben/jlj/ljc7.c",
+      "id": "fuben/jlj/ljc7",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc71",
+        "west": "fuben/jlj/ljc13"
+      },
+      "file": "fuben/jlj/ljc70.c",
+      "id": "fuben/jlj/ljc70",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc70.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc72",
+        "west": "fuben/jlj/ljc70"
+      },
+      "file": "fuben/jlj/ljc71.c",
+      "id": "fuben/jlj/ljc71",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc71.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc73",
+        "west": "fuben/jlj/ljc71"
+      },
+      "file": "fuben/jlj/ljc72.c",
+      "id": "fuben/jlj/ljc72",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc72.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc74",
+        "west": "fuben/jlj/ljc72"
+      },
+      "file": "fuben/jlj/ljc73.c",
+      "id": "fuben/jlj/ljc73",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc73.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc75",
+        "west": "fuben/jlj/ljc73"
+      },
+      "file": "fuben/jlj/ljc74.c",
+      "id": "fuben/jlj/ljc74",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc74.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc74"
+      },
+      "file": "fuben/jlj/ljc75.c",
+      "id": "fuben/jlj/ljc75",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc75.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc69",
+        "west": "fuben/jlj/ljc77"
+      },
+      "file": "fuben/jlj/ljc76.c",
+      "id": "fuben/jlj/ljc76",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc76.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc76"
+      },
+      "file": "fuben/jlj/ljc77.c",
+      "id": "fuben/jlj/ljc77",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc77.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc14",
+        "west": "fuben/jlj/ljc81"
+      },
+      "file": "fuben/jlj/ljc78.c",
+      "id": "fuben/jlj/ljc78",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc78.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc80",
+        "west": "fuben/jlj/ljc14"
+      },
+      "file": "fuben/jlj/ljc79.c",
+      "id": "fuben/jlj/ljc79",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc79.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc7"
+      },
+      "file": "fuben/jlj/ljc8.c",
+      "id": "fuben/jlj/ljc8",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc79"
+      },
+      "file": "fuben/jlj/ljc80.c",
+      "id": "fuben/jlj/ljc80",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc80.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc78"
+      },
+      "file": "fuben/jlj/ljc81.c",
+      "id": "fuben/jlj/ljc81",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc81.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc15",
+        "west": "fuben/jlj/ljc86"
+      },
+      "file": "fuben/jlj/ljc82.c",
+      "id": "fuben/jlj/ljc82",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc82.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc84",
+        "west": "fuben/jlj/ljc15"
+      },
+      "file": "fuben/jlj/ljc83.c",
+      "id": "fuben/jlj/ljc83",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc83.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc85",
+        "west": "fuben/jlj/ljc83"
+      },
+      "file": "fuben/jlj/ljc84.c",
+      "id": "fuben/jlj/ljc84",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc84.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc89",
+        "west": "fuben/jlj/ljc84"
+      },
+      "file": "fuben/jlj/ljc85.c",
+      "id": "fuben/jlj/ljc85",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc85.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc82",
+        "west": "fuben/jlj/ljc87"
+      },
+      "file": "fuben/jlj/ljc86.c",
+      "id": "fuben/jlj/ljc86",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc86.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc86",
+        "west": "fuben/jlj/ljc88"
+      },
+      "file": "fuben/jlj/ljc87.c",
+      "id": "fuben/jlj/ljc87",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc87.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc87"
+      },
+      "file": "fuben/jlj/ljc88.c",
+      "id": "fuben/jlj/ljc88",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc88.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc85"
+      },
+      "file": "fuben/jlj/ljc89.c",
+      "id": "fuben/jlj/ljc89",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc89.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc24",
+        "north": "fuben/jlj/ljc",
+        "south": "fuben/jlj/ljc10",
+        "west": "fuben/jlj/ljc19"
+      },
+      "file": "fuben/jlj/ljc9.c",
+      "id": "fuben/jlj/ljc9",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc16"
+      },
+      "file": "fuben/jlj/ljc90.c",
+      "id": "fuben/jlj/ljc90",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc90.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc16"
+      },
+      "file": "fuben/jlj/ljc91.c",
+      "id": "fuben/jlj/ljc91",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc91.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc17",
+        "west": "fuben/jlj/ljc98"
+      },
+      "file": "fuben/jlj/ljc92.c",
+      "id": "fuben/jlj/ljc92",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc92.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc99",
+        "west": "fuben/jlj/ljc17"
+      },
+      "file": "fuben/jlj/ljc93.c",
+      "id": "fuben/jlj/ljc93",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc93.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc97",
+        "west": "fuben/jlj/ljc18"
+      },
+      "file": "fuben/jlj/ljc94.c",
+      "id": "fuben/jlj/ljc94",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc94.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc18",
+        "west": "fuben/jlj/ljc96"
+      },
+      "file": "fuben/jlj/ljc95.c",
+      "id": "fuben/jlj/ljc95",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc95.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc95"
+      },
+      "file": "fuben/jlj/ljc96.c",
+      "id": "fuben/jlj/ljc96",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc96.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc94"
+      },
+      "file": "fuben/jlj/ljc97.c",
+      "id": "fuben/jlj/ljc97",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc97.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "fuben/jlj/ljc92"
+      },
+      "file": "fuben/jlj/ljc98.c",
+      "id": "fuben/jlj/ljc98",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc98.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "fuben/jlj/ljc93"
+      },
+      "file": "fuben/jlj/ljc99.c",
+      "id": "fuben/jlj/ljc99",
+      "line": 7,
+      "long": "这里是垃圾场",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "垃圾场",
+      "source": "fuben/jlj/ljc99.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "fuben/jlj/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 199,
+    "exits_dynamic": 0,
+    "exits_resolved": 199,
+    "exits_static": 199,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 100,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

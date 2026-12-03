@@ -1,0 +1,15 @@
+{
+  "schema": "zfxx-world-manifest/1",
+  "source_root": "mudlib",
+  "generator": "content/tools/extract_bridges.py",
+  "start": "d/city/guangchang",
+  "strict_exits": false,
+  "border_shorts_file": "world_border_shorts.json",
+  "objects_file": "city_objects.json",
+  "npc_combat_file": "city_npc_combat.json",
+  "note": "默认连通世界（M14）：world_rooms.json 是纯片区数据集（908 房）；world_bridge_rooms.json 是源码存在但此前未抽取的桥接房间（含渡船动态出口的静态投影）。清单按顺序合并，跨片区重复 id 直接报错。",
+  "districts": [
+    "world_rooms.json",
+    "world_bridge_rooms.json"
+  ]
+}

@@ -1,0 +1,1664 @@
+{
+  "area": "d/huashan",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "eastup": "d/huashan/pingxinshi",
+        "northdown": "d/huashan/qianchi"
+      },
+      "file": "d/huashan/baichi.c",
+      "id": "d/huashan/baichi",
+      "line": 7,
+      "long": "走过千尺幢，前面又见另一要命的百尺峡，百尺峡不似千尺幢般险峻\n，但亦十分陡峭，岩壁两侧设有铁索以作扶拦。百尺峡又称百丈崖，是一\n座壁立千仞的悬崖。崖底到上面的最低的垭口处约百尺，故有是名。",
+      "objects": [],
+      "short": "百尺峡",
+      "source": "d/huashan/baichi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/huashan/square"
+      },
+      "file": "d/huashan/bingqifang.c",
+      "id": "d/huashan/bingqifang",
+      "line": 7,
+      "long": "这里是华山派的兵器房，四周放这几个兵器架，上面是华山派各弟子\n平时练剑用的竹剑。",
+      "objects": [
+        {
+          "path": "clone/weapon/zhujian",
+          "quantity": 4,
+          "raw": "\"/clone/weapon/zhujian\""
+        }
+      ],
+      "short": "兵器房",
+      "source": "d/huashan/bingqifang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/buwei3",
+        "north": "d/huashan/buwei2",
+        "south": "d/huashan/qunxianguan",
+        "west": "d/huashan/garden"
+      },
+      "file": "d/huashan/buwei1.c",
+      "id": "d/huashan/buwei1",
+      "line": 7,
+      "long": "这是华山掌门岳不群的居所「有所不为轩」，此处是前厅，厅上挂着\n「正气堂」三字匾额。厅中很宽敞，却没什么摆设，靠墙放着两把交椅，\n这里是岳不群议事、授徒的地方，后面是寝室。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/dayou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dayou\""
+        },
+        {
+          "path": "d/huashan/npc/little_monkey",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/little_monkey\""
+        }
+      ],
+      "short": "有所不为轩",
+      "source": "d/huashan/buwei1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huashan/buwei1"
+      },
+      "file": "d/huashan/buwei2.c",
+      "id": "d/huashan/buwei2",
+      "item_desc": [
+        {
+          "label": "desk",
+          "text": "这是一张很结实的红木书桌，桌面上摆着几只狼毫笔，磨了一半的墨，\n还有一叠未用的白纸。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是岳不群的寝室，岳不群在江湖上人称「君子剑」，他虽为一大\n派掌门，可他的卧室却布置的很简单。除了一张床，几只箱子，墙角有张\n化妆台，只有靠墙一张红木书桌(desk)还显得略有气派。",
+      "objects": [],
+      "short": "寝室",
+      "source": "d/huashan/buwei2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/huashan/buwei1"
+      },
+      "file": "d/huashan/buwei3.c",
+      "id": "d/huashan/buwei3",
+      "line": 7,
+      "long": "偏厅里供奉着华山历代祖师的神位。正中神案的墙上是华山派开山祖\n师风祖师的画象。画象神情清隽，非常传神。神案上香炉里插着三柱清香，\n香烟袅袅上升，散发着一股檀香味。西面有扇门通往外面的正厅。",
+      "objects": [],
+      "short": "偏厅",
+      "source": "d/huashan/buwei3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/huashan/shangtianti",
+        "northup": "d/huashan/yuntai",
+        "westup": "d/huashan/sheshen"
+      },
+      "file": "d/huashan/canglong.c",
+      "id": "d/huashan/canglong",
+      "item_desc": [
+        {
+          "label": "【石碑】",
+          "text": "石碑刻着几个大字：「韩退之投书处」，据说当年韩愈爬上此岭之后，再也不敢下来，自以为要死在山上，就在山上写信投下来，和家人诀别。后来还是华阴县的县官派人上山拿绳子把他捆着吊下来的。\n"
+        }
+      ],
+      "line": 7,
+      "long": "华山五峰中最惊险的是北峰，北峰之上最陡峭的则是苍龙岭。此岭高\n约百米，宽仅一米，而登山之路则在其山脊之上，两侧脊坡光滑挺拔，其\n下悬崖深邃，云涛隐伏，岭体蜿蜒逶迤，体青背黑，如苍龙腾空，故有是\n名。岭侧有一石碑(shibei)。\n    从这里往东是下山的路，再往南是上其它四峰的路，西面是华山极险\n处之一，叫做“舍身崖”。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/liang-fa",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liang-fa\""
+        }
+      ],
+      "short": "苍龙岭",
+      "source": "d/huashan/canglong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/songlin1",
+        "south": "d/huashan/garden",
+        "west": "d/huashan/jushi"
+      },
+      "file": "d/huashan/changlang.c",
+      "id": "d/huashan/changlang",
+      "line": 7,
+      "long": "你走在长廊上只见红栏碧瓦，雕梁画栋，廊外风吹翠竹，细吟阵阵，\n看来华山派气派果然不凡。西面是岳夫人的居室。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/huashan/changlang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/huashan/chaopath2",
+        "southeast": "d/huashan/square"
+      },
+      "file": "d/huashan/chaopath1.c",
+      "id": "d/huashan/chaopath1",
+      "line": 7,
+      "long": "这里是朝阳峰小路，山势陡峭，两边下临深谷，一不小心都会掉\n了下去。",
+      "objects": [],
+      "short": "朝阳峰小路",
+      "source": "d/huashan/chaopath1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/huashan/chaoyang",
+        "southwest": "d/huashan/chaopath1",
+        "westup": "d/huashan/ziqitai"
+      },
+      "file": "d/huashan/chaopath2.c",
+      "id": "d/huashan/chaopath2",
+      "line": 7,
+      "long": "这里是朝阳峰小路，山势陡峭，两边下临深谷，一不小心都会掉\n了下去。西面有一条小路，长草没径。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/shi-daizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shi-daizi\""
+        }
+      ],
+      "short": "朝阳峰小路",
+      "source": "d/huashan/chaopath2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/huashan/chaopath2"
+      },
+      "file": "d/huashan/chaoyang.c",
+      "id": "d/huashan/chaoyang",
+      "line": 7,
+      "long": "这里就是华山的东峰，也称朝阳峰，是华山看日出的绝佳处。於此俯\n瞰，黄河隐显东迤如带，南望小孤峰背倚山河。小孤峰上有一小亭，覆以\n铁瓦，亭中有铁棋盘一局，那就是华山著名的“博台”了。东壁悬崖上，\n更有一个巨型掌印，相传为「河神巨灵」劈山时所留下的，李白诗中“巨\n灵咆哮劈两山，洪波喷流射东海”就是指这个上古传说。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/gao-laozhe",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\")+\"/gao-laozhe\""
+        },
+        {
+          "path": "kungfu/class/huashan/ai-laozhe",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\")+\"/ai-laozhe\""
+        }
+      ],
+      "short": "朝阳峰",
+      "source": "d/huashan/chaoyang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/huashan/lianpath2",
+        "westup": "d/huashan/lianhua"
+      },
+      "file": "d/huashan/chengxiang.c",
+      "id": "d/huashan/chengxiang",
+      "line": 7,
+      "long": "传说华山三圣母爱上了一个叫刘彦昌的书生，结为夫妇，其兄二郎神\n反对他们结合，将她压在华山下，她的儿子沉香长大后用斧子劈开华山，\n救出了母亲。旁边有一块中间裂开的大石，象用斧子劈开的一般，叫做斧\n劈石。传说就是沉香劈山救母的地方。",
+      "objects": [],
+      "short": "沉香劈山处",
+      "source": "d/huashan/chengxiang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/garden"
+      },
+      "file": "d/huashan/chufang.c",
+      "id": "d/huashan/chufang",
+      "item_desc": [
+        {
+          "label": "启事",
+          "text": "一粥一饭，当思来之不易。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是华山派的厨房，一位华山小师妹正在烧饭。整个房间弥漫着饭菜\n香。你可以向小师妹要(serve) 些吃的喝的。墙上贴着一张启事(note)。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/girldizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girldizi\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/huashan/chufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/road1"
+      },
+      "file": "d/huashan/doctorroom.c",
+      "id": "d/huashan/doctorroom",
+      "line": 7,
+      "long": "这间屋子里住着一位郎中，号称仙医，据说无论遇到什么疑难杂症,只要到了\n他手里，都能手到病除。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/doctor",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/doctor\""
+        }
+      ],
+      "short": "郎中家",
+      "source": "d/huashan/doctorroom.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/buwei1",
+        "north": "d/huashan/changlang",
+        "south": "d/huashan/shufang",
+        "southwest": "d/huashan/houyuan",
+        "west": "d/huashan/chufang"
+      },
+      "file": "d/huashan/garden.c",
+      "id": "d/huashan/garden",
+      "line": 5,
+      "long": "这是一个园子，庭院清幽，异种花卉甚是不少。百花争放，山石古拙，\n杨柳垂清，苍松翠竹，景致煞是宜人。清澈的溪流旁耸立着一座小亭子，\n潺潺溪水向西南流去。东面通往有所不为轩，北面是一条长廊，西边小屋\n传出阵阵香味，引得你真想去看看。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/huashan/garden.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huashan/shandian"
+      },
+      "file": "d/huashan/guizhen.c",
+      "id": "d/huashan/guizhen",
+      "line": 43,
+      "long": "这里武学圣地！",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "武学圣地",
+      "source": "d/huashan/guizhen.c:43",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/xuanya",
+        "northeast": "d/huashan/garden",
+        "west": "d/huashan/jiashan"
+      },
+      "file": "d/huashan/houyuan.c",
+      "id": "d/huashan/houyuan",
+      "line": 5,
+      "long": "这里是华山派的后院，里面是华山弟子的居室和练功房。华山派总所\n倚山而建，地势险峻，往东便是悬崖。西面是另一个小花院，有假山小池，\n景色怡人，颇有江南林园的特色。",
+      "objects": [],
+      "short": "后院",
+      "source": "d/huashan/houyuan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/huashan/qianchi",
+        "westdown": "d/huashan/qingke"
+      },
+      "file": "d/huashan/huixinshi.c",
+      "id": "d/huashan/huixinshi",
+      "line": 7,
+      "long": "从青柯坪沿石阶上山，山路到此而尽，前面山势险恶，石崖间仅有窄\n窄的石阶犹如天梯耸立，两边铁链斜悬，令人不寒而栗，不敢前行。北壁\n下大石当路，此石因此叫做回心石，再上去山道奇险，游客至此，就该回\n头了。",
+      "objects": [],
+      "short": "回心石",
+      "source": "d/huashan/huixinshi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/laojun",
+        "southup": "d/huashan/shangtianti"
+      },
+      "file": "d/huashan/husun.c",
+      "id": "d/huashan/husun",
+      "line": 7,
+      "long": "前面又是一处十分陡峭的山岭，上面有四只铁猿，盘踞台畔，据说以\n前从华山水帘洞出来的猿猴，每到这里就要返回去，连它们也感到难于超\n越，此岭因而得名。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/monkey",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/monkey\""
+        },
+        {
+          "path": "d/wudang/npc/little_monkey",
+          "quantity": 2,
+          "raw": "\"/d/wudang/npc/little_monkey\""
+        }
+      ],
+      "short": "猢狲愁",
+      "source": "d/huashan/husun.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/houyuan"
+      },
+      "file": "d/huashan/jiashan.c",
+      "id": "d/huashan/jiashan",
+      "line": 5,
+      "long": "这是另一个小园子，里头有个小池塘。四周布有假山，增添林园美景。\n下雨时雨水落入溪塘中，清脆的水珠声有如玉珠落盘般悦耳。水气朦胧中\n抬头西望，只见远处苍山如黛，若隐若现，雨景妙趣无穷。",
+      "objects": [],
+      "short": "假山小池",
+      "source": "d/huashan/jiashan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/jingji/east",
+        "north": "d/huashan/jingji/north",
+        "south": "d/huashan/jingji/south",
+        "west": "d/huashan/jingji/west"
+      },
+      "file": "d/huashan/jingji/center.c",
+      "id": "d/huashan/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/huashan/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/huashan/jingji/north",
+        "southwest": "d/huashan/jingji/south",
+        "west": "d/huashan/jingji/center"
+      },
+      "file": "d/huashan/jingji/east.c",
+      "id": "d/huashan/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/huashan/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huashan/shaluo"
+      },
+      "file": "d/huashan/jingji/enter.c",
+      "id": "d/huashan/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/huashan/shaluo（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/huashan/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huashan/jingji/center",
+        "southeast": "d/huashan/jingji/east",
+        "southwest": "d/huashan/jingji/west"
+      },
+      "file": "d/huashan/jingji/north.c",
+      "id": "d/huashan/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/huashan/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/jingji/center",
+        "northeast": "d/huashan/jingji/east",
+        "northwest": "d/huashan/jingji/west"
+      },
+      "file": "d/huashan/jingji/south.c",
+      "id": "d/huashan/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/huashan/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/jingji/center",
+        "northeast": "d/huashan/jingji/north",
+        "southeast": "d/huashan/jingji/south"
+      },
+      "file": "d/huashan/jingji/west.c",
+      "id": "d/huashan/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/huashan/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/jingji2/east",
+        "north": "d/huashan/jingji2/north",
+        "south": "d/huashan/jingji2/south",
+        "west": "d/huashan/jingji2/west"
+      },
+      "file": "d/huashan/jingji2/center.c",
+      "id": "d/huashan/jingji2/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/huashan/jingji2/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/huashan/jingji2/north",
+        "southwest": "d/huashan/jingji2/south",
+        "west": "d/huashan/jingji2/center"
+      },
+      "file": "d/huashan/jingji2/east.c",
+      "id": "d/huashan/jingji2/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/huashan/jingji2/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/pingdi"
+      },
+      "file": "d/huashan/jingji2/enter.c",
+      "id": "d/huashan/jingji2/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 north 经静态展开解析为 d/huashan/pingdi（原文 '\"north\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/huashan/jingji2/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huashan/jingji2/center",
+        "southeast": "d/huashan/jingji2/east",
+        "southwest": "d/huashan/jingji2/west"
+      },
+      "file": "d/huashan/jingji2/north.c",
+      "id": "d/huashan/jingji2/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/huashan/jingji2/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/jingji2/center",
+        "northeast": "d/huashan/jingji2/east",
+        "northwest": "d/huashan/jingji2/west"
+      },
+      "file": "d/huashan/jingji2/south.c",
+      "id": "d/huashan/jingji2/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/huashan/jingji2/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/jingji2/center",
+        "northeast": "d/huashan/jingji2/north",
+        "southeast": "d/huashan/jingji2/south"
+      },
+      "file": "d/huashan/jingji2/west.c",
+      "id": "d/huashan/jingji2/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/huashan/jingji2/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/shangtianti",
+        "southup": "d/huashan/zhenyue"
+      },
+      "file": "d/huashan/jinsuo.c",
+      "id": "d/huashan/jinsuo",
+      "line": 6,
+      "long": "金锁关山势形如一把锁，下面是一片开阔地，两旁是高耸入云的峭壁，中间\n一条羊肠小道。真是一夫当关，万夫莫开。",
+      "objects": [],
+      "short": "金锁关",
+      "source": "d/huashan/jinsuo.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/changlang"
+      },
+      "file": "d/huashan/jushi.c",
+      "id": "d/huashan/jushi",
+      "item_desc": [
+        {
+          "label": "靠窗",
+          "text": "窗外就是天声峡了。往外望去，云深谷幽令人目眩。\n"
+        },
+        {
+          "label": "宝剑",
+          "text": "这是上次前往福建时带回的龙泉剑。\n"
+        },
+        {
+          "label": "梳妆台",
+          "text": "这是一张红漆梳妆台，半开的抽屉斜插着几朵鲜花。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是岳夫人的寝室，岳夫人在江湖上人称「淑女剑」，为人极有骨\n气，她的居室却相当朴素，床椅之外，靠窗(window)处有个梳妆台(tai)，\n墙上挂着一口宝剑(sword)， 蛇皮吞口看来很是锋利。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/yue-wife",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\") + \"/yue-wife\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/huashan/jushi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/jzroad2",
+        "southwest": "d/village/hsroad2"
+      },
+      "file": "d/huashan/jzroad1.c",
+      "id": "d/huashan/jzroad1",
+      "line": 6,
+      "long": "这是一片松树林。中间一条小路，两边都是黑森森的几丈高的松\n树。树上结着不少松果，间或有野兔游悠游而过。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/yetu",
+          "quantity": 2,
+          "raw": "\"/d/wudang/npc/yetu\""
+        }
+      ],
+      "short": "松树林",
+      "source": "d/huashan/jzroad1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/jzroad3",
+        "west": "d/huashan/jzroad1"
+      },
+      "file": "d/huashan/jzroad2.c",
+      "id": "d/huashan/jzroad2",
+      "line": 6,
+      "long": "这是一片松树林。中间一条小路，两边都是黑森森的几丈高的松\n树。快出林了，可以看到东边好高的一道大山。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/huashan/jzroad2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/huashan/jzroad4",
+        "west": "d/huashan/jzroad2"
+      },
+      "file": "d/huashan/jzroad3.c",
+      "id": "d/huashan/jzroad3",
+      "line": 6,
+      "long": "你来到中条山脚。仰望天空，山势压顶，天边的红霞映透了整个\n山林，呼啸的穿山风刮个不停。你不禁有些惧意。向东有一条上山小\n路。",
+      "objects": [],
+      "short": "中条山脚",
+      "source": "d/huashan/jzroad3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/huashan/jzroad5",
+        "westdown": "d/huashan/jzroad3"
+      },
+      "file": "d/huashan/jzroad4.c",
+      "id": "d/huashan/jzroad4",
+      "line": 6,
+      "long": "你走在中条山路上。路径狭小，周围茂密森林里，传来阵阵野兽\n夜禽的嘶鸣，听来让人毛骨悚然。",
+      "objects": [],
+      "short": "中条山森林",
+      "source": "d/huashan/jzroad4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/jzroad4"
+      },
+      "file": "d/huashan/jzroad5.c",
+      "id": "d/huashan/jzroad5",
+      "item_desc": [
+        {
+          "label": "道路",
+          "text": "路边模模糊糊，好象有个碑。可是太暗了实在看不见。\n"
+        }
+      ],
+      "line": 6,
+      "long": "山路越来越小，周围茂密森林里和脚下的茅草封住了路，上不见\n天光，后不见归路(road)，你简直绝望了。",
+      "objects": [],
+      "short": "中条山密林",
+      "source": "d/huashan/jzroad5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/huashan/jzroad5",
+        "westup": "d/huashan/jzroad7"
+      },
+      "file": "d/huashan/jzroad6.c",
+      "id": "d/huashan/jzroad6",
+      "line": 8,
+      "long": "树林外，赫然站着一个汉子，在阴森森的林子边上，凭添一股煞\n气。西上是登山的路，东边就进入森林了。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/cheng-buyou",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\") + \"/cheng-buyou\""
+        }
+      ],
+      "short": "树林外",
+      "source": "d/huashan/jzroad6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/huashan/jzroad6",
+        "north": "d/huashan/shandian",
+        "southup": "d/huashan/shangu",
+        "west": "d/huashan/murqju"
+      },
+      "file": "d/huashan/jzroad7.c",
+      "id": "d/huashan/jzroad7",
+      "line": 8,
+      "long": "你走在峭壁边的小路上。一侧是密密的丛林，外侧却是极深的陡\n壁。山风凛冽，几乎要把你刮落崖去。",
+      "objects": [],
+      "short": "峭壁",
+      "source": "d/huashan/jzroad7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/songlin4"
+      },
+      "file": "d/huashan/kuihua_1.c",
+      "id": "d/huashan/kuihua_1",
+      "line": 6,
+      "long": "这是华山后山的陡峭山崖，做上方便是华山派掌门岳不群的居室，居室\n的窗户正对着你的头顶。",
+      "objects": [],
+      "short": "山崖",
+      "source": "d/huashan/kuihua_1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/huashan/kuihua_2.c",
+      "id": "d/huashan/kuihua_2",
+      "line": 5,
+      "long": "这里是玉女祠山下的陡峭山崖，离前边的山崖比较远，看来想要爬过\n去并不容易。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "山崖",
+      "source": "d/huashan/kuihua_2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/huashan/husun",
+        "westdown": "d/huashan/pingxinshi"
+      },
+      "file": "d/huashan/laojun.c",
+      "id": "d/huashan/laojun",
+      "line": 7,
+      "long": "爬过两个要命的悬崖，可在这里稍作歇息。老君沟是一条半里多长的\n山沟，相传为太上老君到此，见无路可通，因而套上大青牛用铁犁犁出了\n这条沟作为登山通道。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/lao-denuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lao-denuo\""
+        }
+      ],
+      "short": "老君沟",
+      "source": "d/huashan/laojun.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/huashan/chengxiang"
+      },
+      "file": "d/huashan/lianhua.c",
+      "id": "d/huashan/lianhua",
+      "line": 7,
+      "long": "太华西峰－又名莲花峰，也叫芙蓉峰，峰顶有一块巨石，状如莲花，覆盖\n崖巅。该处由此得名。这里悬崖陡峭，壁立千仞，登临远眺，秦川莽莽，渭、\n洛二水盘屈如带。峰顶有石名“摘星石”，取“手可摘星辰”之意，以状西峰\n之高。",
+      "objects": [],
+      "short": "莲花峰",
+      "source": "d/huashan/lianhua.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/huashan/zhenyue",
+        "westup": "d/huashan/lianpath2"
+      },
+      "file": "d/huashan/lianpath1.c",
+      "id": "d/huashan/lianpath1",
+      "line": 7,
+      "long": "小路通往莲花峰，周围静静悄悄，微闻蝉鸣。四望密林幽谷，让人\n胆寒。",
+      "objects": [],
+      "short": "莲花峰小路",
+      "source": "d/huashan/lianpath1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/huashan/lianpath1",
+        "westup": "d/huashan/chengxiang"
+      },
+      "file": "d/huashan/lianpath2.c",
+      "id": "d/huashan/lianpath2",
+      "line": 7,
+      "long": "小路通往莲花峰，周围静静悄悄，微闻蝉鸣。四望密林幽谷，让人\n胆寒。",
+      "objects": [],
+      "short": "莲花峰小路",
+      "source": "d/huashan/lianpath2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/zhandao"
+      },
+      "file": "d/huashan/luoyan.c",
+      "id": "d/huashan/luoyan",
+      "line": 5,
+      "long": "南峰又名落雁峰，是华山最高峰。峰头题刻极多，如“太华峰头”、“竣\n极于天”、“袖拂天星”等，极言华岳之高。环顾四周，皆在足下。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/feng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\") + \"/feng\""
+        }
+      ],
+      "short": "落雁峰",
+      "source": "d/huashan/luoyan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/jzroad7"
+      },
+      "file": "d/huashan/murqju.c",
+      "id": "d/huashan/murqju",
+      "line": 8,
+      "long": "拳剑双绝的穆人清早年居所。房间内简雅朴素。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/mu-renqing",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\") + \"/mu-renqing\""
+        }
+      ],
+      "short": "穆人清居",
+      "source": "d/huashan/murqju.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/huashan/xiaowu"
+      },
+      "file": "d/huashan/neishi.c",
+      "id": "d/huashan/neishi",
+      "line": 7,
+      "long": "这里有些昏暗，窗棂上落了少许灰尘，看来平时并没有人勤于打扫。\n有一些剑宗弟子斜斜的靠在角落的床上沉沉的睡着。",
+      "objects": [],
+      "short": "内室",
+      "source": "d/huashan/neishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/yuquan",
+        "southeast": "d/huashan/shaluo",
+        "west": "d/village/eexit"
+      },
+      "file": "d/huashan/path1.c",
+      "id": "d/huashan/path1",
+      "line": 7,
+      "long": "西岳华山，巍然耸立于陕西省华阴县城南。它北瞰黄河，南连秦岭，\n五座山峰高低错落，各据一方，其间又有一段若断若续的山岭相连，疏密\n有度，神韵天成，远远望去，状若巨朵青莲，外围诸峰如莲瓣，中间三峰\n似莲蕊，因此山便因'花'得名，取名华山。又因其西临少华山，故华山又\n称太华。它素有「奇峰天下第一山」之称，西面是小村。北是玉泉院。",
+      "objects": [],
+      "short": "华山脚下",
+      "source": "d/huashan/path1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/xiaowu",
+        "north": "d/huashan/shangu",
+        "south": "d/huashan/jingji2/enter"
+      },
+      "file": "d/huashan/pingdi.c",
+      "id": "d/huashan/pingdi",
+      "line": 8,
+      "long": "你走在中条山山间平地上。靠东山壁上有一小屋。传闻当年华山\n玉女峰剑气两宗大对决，中计败北的剑宗弟子大多隐匿中条山。难道\n就是这里？林中冷风轻吹门响。很失意的感觉。",
+      "objects": [],
+      "short": "山间平地",
+      "source": "d/huashan/pingdi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/huashan/laojun",
+        "westdown": "d/huashan/baichi"
+      },
+      "file": "d/huashan/pingxinshi.c",
+      "id": "d/huashan/pingxinshi",
+      "line": 7,
+      "long": "百尺峡尽头，两边岩崖势欲相合，中夹两块巨石，前边一块刻有“惊\n心石”三字。过此回望，石上刻有“平心石”三字，示人们以险境已经过\n去，已进入平安之途了。顿时心情至此一舒。",
+      "objects": [],
+      "short": "平心石",
+      "source": "d/huashan/pingxinshi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben/qianchipu/qianchipu",
+        "southup": "d/huashan/baichi",
+        "westdown": "d/huashan/huixinshi"
+      },
+      "file": "d/huashan/qianchi.c",
+      "id": "d/huashan/qianchi",
+      "line": 7,
+      "long": "前面有一斜如天垂石梯的山阶，这就是赫赫有名的千尺幢，千尺幢是\n依一陡峭岩脊的裂缝开凿而成，斜度约七十度，高约二十米，仅容一人上\n落。抬头仅见一线天光，两旁岩壁陡峭，尽头是个仅能容身的方形石洞，\n俗称“天井”，天井旁的危崖上刻有“太华咽喉”的题刻。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/youke",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/youke\""
+        }
+      ],
+      "short": "千尺幢",
+      "source": "d/huashan/qianchi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/huashan/huixinshi",
+        "northdown": "d/huashan/yunmen"
+      },
+      "file": "d/huashan/qingke.c",
+      "id": "d/huashan/qingke",
+      "line": 7,
+      "long": "走过崎岖的十八盘，穿过云门，就到了青柯坪。青柯坪是一山间盆地\n，地势略为平坦。从这里开始，上山的路都是由原地凿出的石阶。远远望\n见一个小小石亭，便是玩棋亭了。相传宋太祖与华夷先生曾弈棋于此，将\n华山作为玩注，宋太祖输了，从此华山上的土地就不须缴纳钱粮。",
+      "objects": [],
+      "short": "青柯坪",
+      "source": "d/huashan/qingke.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/buwei1",
+        "south": "d/huashan/square"
+      },
+      "file": "d/huashan/qunxianguan.c",
+      "id": "d/huashan/qunxianguan",
+      "line": 8,
+      "long": "这里是华山派历来之根本重地，墙上挂着华山派历代掌门人的画像，\n华山派一切重大礼仪都在这里举行。这里也是华山弟子讲武习剑之地。北\n边就是华山掌门岳不群的居所「有所不为轩」。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/yue-buqun",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\") + \"/yue-buqun\""
+        }
+      ],
+      "short": "群仙观",
+      "source": "d/huashan/qunxianguan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/huashan/sgyhole1",
+        "southup": "d/huashan/zhandao"
+      },
+      "file": "d/huashan/sgyhole.c",
+      "id": "d/huashan/sgyhole",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "       o    | o      o    \\ o      o      o     <o     <o>\n    --^|\\    ^|^  --v|^    v|v    |/v   \\|X|    \\|      |\n       /\\     >\\    /<      >\\    /<      >\\    /<      >\\\n\n       o>     o      o      o      o      o      o      o\n       \\ __   x     </     <|>    </>    <\\>    <)>     |\\__\n      /<      >\\    /<      >\\    /<      >\\     >>     L"
+        }
+      ],
+      "line": 7,
+      "long": "这是一个毫不起眼的山洞，但是里面的石壁上却画满了五岳剑派所有已\n经失传的精妙绝招。花岗岩石壁(wall)上很多小人，全是用利器刻制，想见\n当初运力之人内力十分深厚。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/huashan/sgyhole.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/huashan/siguoya"
+      },
+      "file": "d/huashan/sgyhole1.c",
+      "id": "d/huashan/sgyhole1",
+      "item_desc": [
+        {
+          "label": "【墙壁】",
+          "text": "一面很厚的石壁(wall)。\n"
+        }
+      ],
+      "line": 8,
+      "long": "山洞内有块光溜溜的大石，不知道曾有多少华山派的前辈在此思过面\n壁，以致这块大石竟被坐得滑溜。石壁(wall)左侧刻着「风清扬」三个大\n字，是以利器所刻，笔划苍劲，深有半寸。这三字刻得劲力非凡，想必其\n人武功一定十分了得。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/linghu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\")+\"/linghu\""
+        }
+      ],
+      "short": "山洞",
+      "source": "d/huashan/sgyhole1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/jingji/enter",
+        "northeast": "d/huashan/shanhongpb",
+        "northwest": "d/huashan/path1",
+        "southup": "d/huashan/yunmen"
+      },
+      "file": "d/huashan/shaluo.c",
+      "id": "d/huashan/shaluo",
+      "line": 7,
+      "long": "沿着玉泉，踏过累累石涧，由山径迤逦而上，就来到了莎萝坪。从这\n里山路开始陡峭，南面一条迂回盘旋的山道，称作「十八盘」，通往山上。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/haoke",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/haoke\""
+        }
+      ],
+      "short": "莎萝坪",
+      "source": "d/huashan/shaluo.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/shandian2",
+        "south": "d/huashan/jzroad7"
+      },
+      "file": "d/huashan/shandian.c",
+      "id": "d/huashan/shandian",
+      "line": 43,
+      "long": "这里是华山之巅，是天下群雄向往之地，据说许多前辈高人在此评武论剑，不断突破到更高境界，甚至有人曾在此破碎虚空乘风而去！",
+      "objects": [],
+      "short": "华山之巅",
+      "source": "d/huashan/shandian.c:43",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huashan/shandian"
+      },
+      "file": "d/huashan/shandian2.c",
+      "id": "d/huashan/shandian2",
+      "line": 43,
+      "long": "这里是华山之巅神秘洞穴，此处是大宗师返璞归真的场所！",
+      "objects": [],
+      "short": "山巅洞穴",
+      "source": "d/huashan/shandian2.c:43",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/huashan/shanhongpb"
+      },
+      "file": "d/huashan/shandong.c",
+      "id": "d/huashan/shandong",
+      "line": 7,
+      "long": "这里是一个不大的山洞，奔腾的瀑布成了它的门帘，阳光轻易就可以的透过水帘射进来，因此这里白天并不阴暗。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/huashan/shandong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/husun",
+        "southup": "d/huashan/jinsuo",
+        "westup": "d/huashan/canglong"
+      },
+      "file": "d/huashan/shangtianti.c",
+      "id": "d/huashan/shangtianti",
+      "line": 6,
+      "long": "此处绝险，必须面壁挽索，贴身探足前进，步不登高，故名\"上天梯\"。\n北面是下山的路，往南面是金锁关。西面上去可以通达北峰云台峰。",
+      "objects": [],
+      "short": "上天梯",
+      "source": "d/huashan/shangtianti.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/jzroad7",
+        "south": "d/huashan/pingdi"
+      },
+      "file": "d/huashan/shangu.c",
+      "id": "d/huashan/shangu",
+      "line": 8,
+      "long": "这里是中条山的一个隐秘山谷。四周是高可及天的山峰，云深林\n密，一径小溪潺潺流过，溅入坡下塘中。溪畔有一汉子舞剑正酣。不\n打扰的为妙。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/cong-buqi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\")+\"/cong-buqi\""
+        }
+      ],
+      "short": "山谷",
+      "source": "d/huashan/shangu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/huashan/shaluo"
+      },
+      "file": "d/huashan/shanhongpb.c",
+      "id": "d/huashan/shanhongpb",
+      "item_desc": [
+        {
+          "label": "洪水",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_hongshui :)"
+        }
+      ],
+      "line": 13,
+      "long": "这里是一处峡谷，每年雨季山洪爆发时就形成了一处蔚为壮观的\n瀑布。传说当年神雕侠杨过就是在这里练成绝世的玄铁剑法的。现在\n人去谷空，只剩下空寥的山谷和奔腾的洪水(hongshui)。看来倒是个\n隐居的好去处。",
+      "objects": [],
+      "short": "山洪瀑布",
+      "source": "d/huashan/shanhongpb.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/huashan/canglong"
+      },
+      "file": "d/huashan/sheshen.c",
+      "id": "d/huashan/sheshen",
+      "item_desc": [
+        {
+          "label": "【山洞】",
+          "text": "紧靠飞崖下石壁的小洞，黑呼呼的不知有多深。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一段极窄极险的山崖，四周云雾飞绕，下面渊深无底。如不小心\n，一失足掉下去，只怕连骨头都找不到。边上有个小山洞(dong)。",
+      "objects": [],
+      "short": "舍身崖",
+      "source": "d/huashan/sheshen.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/square"
+      },
+      "file": "d/huashan/shop.c",
+      "id": "d/huashan/shop",
+      "line": 7,
+      "long": "这里是华山山顶的一间小店，卖些简单的饮食，专门赚那些游客\n的钱。",
+      "objects": [
+        {
+          "path": "d/city/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/xiaoer2\""
+        }
+      ],
+      "short": "山顶小店",
+      "source": "d/huashan/shop.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/huashan/garden"
+      },
+      "file": "d/huashan/shufang.c",
+      "id": "d/huashan/shufang",
+      "line": 9,
+      "long": "这里是华山派的书房，靠墙是一排书架，里面堆着乱七八糟的一大堆\n书，最近老有人上山寻事，都很久没人整理书房了，要找啥书都很麻烦。\n右侧有张书桌，桌上四宝俱备。",
+      "objects": [],
+      "short": "华山书房",
+      "source": "d/huashan/shufang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/huashan/sgyhole1",
+        "northdown": "d/huashan/yunupath2"
+      },
+      "file": "d/huashan/siguoya.c",
+      "id": "d/huashan/siguoya",
+      "line": 6,
+      "long": "这是华山的思过崖。危崖上有个山洞，是华山派历代弟子犯规后囚禁\n受罚之所。崖上光秃秃的寸草不生，更无一株树木。这危崖自来自来相传\n是玉女发钗上的一颗珍珠，当年华山派的祖师以此危崖为惩罚弟子之所，\n主要是此处无草无木，无虫无鸟，受罚的弟子在面壁思过之时，不致为外\n物所扰，心有旁鹜。",
+      "objects": [],
+      "short": "思过崖",
+      "source": "d/huashan/siguoya.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"songlin\" + (random(4) + 1)"
+        },
+        "west": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"songlin\" + (random(4) + 1)"
+        }
+      },
+      "exits": {
+        "east": "d/huashan/songlin2",
+        "south": "d/huashan/changlang"
+      },
+      "file": "d/huashan/songlin1.c",
+      "id": "d/huashan/songlin1",
+      "line": 7,
+      "long": "这是一片松树林。几丈高的松树密密麻麻，遮得不见天日。地上\n落满松针，有不知名的野兔偷偷逃过。四周一片寂静。",
+      "notes": [
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"songlin\" + (random(4) + 1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"songlin\" + (random(4) + 1)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/huashan/songlin1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"songlin\" + (random(4) + 1)"
+        },
+        "north": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"songlin\" + (random(4) + 1)"
+        },
+        "south": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"songlin\" + (random(4) + 1)"
+        }
+      },
+      "exits": {
+        "west": "d/huashan/songlin3"
+      },
+      "file": "d/huashan/songlin2.c",
+      "id": "d/huashan/songlin2",
+      "line": 7,
+      "long": "这是一片松树林。几丈高的松树密密麻麻，遮得不见天日。地上\n落满松针，有不知名的野兔偷偷逃过。四周一片寂静。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"songlin\" + (random(4) + 1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"songlin\" + (random(4) + 1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"songlin\" + (random(4) + 1)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/huashan/songlin2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"songlin\" + (random(4) + 1)"
+        },
+        "south": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"songlin\" + (random(4) + 1)"
+        },
+        "west": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"songlin\" + (random(4) + 1)"
+        }
+      },
+      "exits": {
+        "east": "d/huashan/songlin3"
+      },
+      "file": "d/huashan/songlin3.c",
+      "id": "d/huashan/songlin3",
+      "line": 7,
+      "long": "这是一片松树林。几丈高的松树密密麻麻，遮得不见天日。地上\n落满松针，有不知名的野兔偷偷逃过。四周一片寂静。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"songlin\" + (random(4) + 1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"songlin\" + (random(4) + 1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"songlin\" + (random(4) + 1)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/huashan/songlin3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"songlin\" + (random(4) + 1)"
+        },
+        "south": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"songlin\" + (random(4) + 1)"
+        },
+        "west": {
+          "base": "d/huashan/songlin",
+          "count": 4,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"songlin\" + (random(4) + 1)"
+        }
+      },
+      "exits": {
+        "north": "d/huashan/songlin1"
+      },
+      "file": "d/huashan/songlin4.c",
+      "id": "d/huashan/songlin4",
+      "line": 7,
+      "long": "这是一片松树林。几丈高的松树密密麻麻，遮得不见天日。地上\n落满松针，有不知名的野兔偷偷逃过。四周一片寂静。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"songlin\" + (random(4) + 1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"songlin\" + (random(4) + 1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"songlin\" + (random(4) + 1)'"
+      ],
+      "objects": [
+        {
+          "path": "d/huashan/npc/lin-pingzhi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lin-pingzhi\""
+        }
+      ],
+      "short": "松树林",
+      "source": "d/huashan/songlin4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/bingqifang",
+        "north": "d/huashan/qunxianguan",
+        "northeast": "d/huashan/wuchang1",
+        "northwest": "d/huashan/chaopath1",
+        "south": "d/huashan/yunu",
+        "west": "d/huashan/shop"
+      },
+      "file": "d/huashan/square.c",
+      "id": "d/huashan/square",
+      "line": 7,
+      "long": "这里是华山派在山顶开辟的一块平台，平时聚会的时候使用。虽然不\n大却很平整。东北通向练武场，那里是华山弟子练习功夫的地方，人来人\n往，热闹非凡。西面有个小店。通常有许多华山派弟子在此买些物品。北\n边的房屋门上挂着一块匾，上书「群仙观」，西北方似乎有条小道通往山\n上。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/gao-genming",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gao-genming\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/huashan/square.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/wuchang3",
+        "north": "d/huashan/wuchang2",
+        "southwest": "d/huashan/square"
+      },
+      "file": "d/huashan/wuchang1.c",
+      "id": "d/huashan/wuchang1",
+      "line": 7,
+      "long": "这里是华山派的练武场，场上立这几个木人，西南通向广场，北面是另一\n个练武场，东边也是一个练武场，可是不知怎么的，似乎很少有人过去。附近\n到处是华山的弟子人来人往，热闹非凡。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "南练武场",
+      "source": "d/huashan/wuchang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huashan/wuchang1"
+      },
+      "file": "d/huashan/wuchang2.c",
+      "id": "d/huashan/wuchang2",
+      "line": 7,
+      "long": "这里是华山派的练武场，场上立这几个木人，南面是另一个练武场，\n到处是华山的弟子人来人往，热闹非凡。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "北练武场",
+      "source": "d/huashan/wuchang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/huashan/wuchang1"
+      },
+      "file": "d/huashan/wuchang3.c",
+      "id": "d/huashan/wuchang3",
+      "line": 7,
+      "long": "这里是华山派的练武场，场上立这几个木人，地处偏僻，有些荒凉。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "东练武场",
+      "source": "d/huashan/wuchang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/huashan/xiaolu2",
+        "southwest": "d/huashan/yunu"
+      },
+      "file": "d/huashan/xiaolu1.c",
+      "id": "d/huashan/xiaolu1",
+      "line": 7,
+      "long": "这里是华山的一条小山路，地势较为平缓，不似其它地方那么险\n峻。你走在这里，四周静悄悄的，你就象走进了一个世外桃源。",
+      "objects": [],
+      "short": "小山路",
+      "source": "d/huashan/xiaolu1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/huashan/xiaolu1"
+      },
+      "file": "d/huashan/xiaolu2.c",
+      "id": "d/huashan/xiaolu2",
+      "line": 7,
+      "long": "这里是华山的一条小山路，地势较为平缓，不似其它地方那么险峻。\n你走在这里，四周静悄悄的，你就象走进了一个世外桃源。东面好象有一\n扇竹门(men)。",
+      "objects": [],
+      "short": "小山路",
+      "source": "d/huashan/xiaolu2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/neishi",
+        "west": "d/huashan/pingdi"
+      },
+      "file": "d/huashan/xiaowu.c",
+      "id": "d/huashan/xiaowu",
+      "line": 8,
+      "long": "这里就是华山剑宗的的根本之地。二十五年来，剑宗弟子卧薪尝胆，\n只是为了夺回华山门派掌门，为此，付出了极大牺牲。\n    屋里陈设极为简陋，只是西面开了一个小门，上面挂着一道竹帘。",
+      "objects": [
+        {
+          "path": "kungfu/class/huashan/feng-buping",
+          "quantity": 1,
+          "raw": "CLASS_D(\"huashan\") + \"/feng-buping\""
+        }
+      ],
+      "short": "林间小屋",
+      "source": "d/huashan/xiaowu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/huashan/xiuxishi.c",
+      "id": "d/huashan/xiuxishi",
+      "line": 12,
+      "long": "这是间整洁的厢房，因门窗常闭着，光线很昏暗。房里别无他物，\n只有中间放着一张收拾得舒舒服服的大床，看着就让人想睡觉。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "华山小筑",
+      "source": "d/huashan/xiuxishi.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/huashan/houyuan"
+      },
+      "file": "d/huashan/xuanya.c",
+      "id": "d/huashan/xuanya",
+      "line": 5,
+      "long": "这是华山上悬崖上的一片平台，地势险恶。平台旁便是万丈深渊，低\n头望下，只见一天云海。华山弟子多在此练剑打坐，借天时地势，勤练武\n功。平时华山掌门也在此指点及考教门下弟子。",
+      "objects": [],
+      "short": "悬崖",
+      "source": "d/huashan/xuanya.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/shaluo",
+        "southup": "d/huashan/qingke"
+      },
+      "file": "d/huashan/yunmen.c",
+      "id": "d/huashan/yunmen",
+      "line": 7,
+      "long": "过莎萝坪，是华山十八盘。十八盘的尽处就是“云门”了。这里刻着\n“仙境”、“天下第一名山”等石刻。云门之内的小盆地就是青柯坪。",
+      "objects": [],
+      "short": "云门",
+      "source": "d/huashan/yunmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/huashan/canglong"
+      },
+      "file": "d/huashan/yuntai.c",
+      "id": "d/huashan/yuntai",
+      "line": 7,
+      "long": "太华北峰又名云台峰，它和南面的诸峰连成一条崎岖的长岭，构成\n了一条鱼椎脊似的登峰天梯。香炉峰和梁张峰拱立左右，峥嵘兀突。云\n台四面都是悬崖绝壁，十分险峻。峰顶建有真武宫，朝南通道上立着石\n牌楼两座，高镶“北峰顶”三字。",
+      "objects": [],
+      "short": "云台峰",
+      "source": "d/huashan/yuntai.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/yunuci",
+        "north": "d/huashan/square",
+        "northeast": "d/huashan/xiaolu1",
+        "southdown": "d/huashan/yunupath1",
+        "westdown": "d/huashan/zhenyue"
+      },
+      "file": "d/huashan/yunu.c",
+      "id": "d/huashan/yunu",
+      "line": 7,
+      "long": "这里是华山的中峰，玉女峰。江湖上赫赫有名的华山\n剑派就在此处。东边有所小小的庙宇，那就是玉女祠了。北面稀稀落落有\n十几间房子，是华山派的地方，闲杂游客最好别往那里去。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/yue-lingshan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yue-lingshan\""
+        }
+      ],
+      "short": "玉女峰",
+      "source": "d/huashan/yunu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/huashan/yunu"
+      },
+      "file": "d/huashan/yunuci.c",
+      "id": "d/huashan/yunuci",
+      "item_desc": [
+        {
+          "label": "悬崖",
+          "text": "玉女祠下的山崖很是陡峭，似乎连接了一条小路。\n"
+        }
+      ],
+      "line": 5,
+      "long": "玉女祠里供奉的到底是哪位玉女，有许多不同的说法，现在所能看到\n的只一尊呆板的石像。祠中大石上有一处深陷，凹处积水清碧，这是玉女\n的洗脸盆，碧水终年不干。玉女祠左边是一处山崖(cliff)，很是陡峭。",
+      "objects": [],
+      "short": "玉女祠",
+      "source": "d/huashan/yunuci.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/huashan/yunu",
+        "southup": "d/huashan/yunupath2"
+      },
+      "file": "d/huashan/yunupath1.c",
+      "id": "d/huashan/yunupath1",
+      "line": 7,
+      "long": "这里是玉女峰后山的一条山路。路边长满了翠竹，每当微风拂过\n，竹叶便沙沙作响，显得分外的幽静。",
+      "objects": [],
+      "short": "玉女峰山路",
+      "source": "d/huashan/yunupath1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/yunupath1",
+        "southup": "d/huashan/siguoya"
+      },
+      "file": "d/huashan/yunupath2.c",
+      "id": "d/huashan/yunupath2",
+      "line": 7,
+      "long": "这里是玉女峰后山的一条山路。路边长满了翠竹，每当微风拂过\n，竹叶便沙沙作响，显得分外的幽静。",
+      "objects": [],
+      "short": "玉女峰山路",
+      "source": "d/huashan/yunupath2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/huashan/path1"
+      },
+      "file": "d/huashan/yuquan.c",
+      "id": "d/huashan/yuquan",
+      "line": 7,
+      "long": "这里因屋后的玉泉而得名，是宋代陈希夷隐居的地方。周围生着十二\n株大龙藤，夭矫多姿，枝干中空，就如飞龙相似，相传是希夷先生陈抟老\n祖所植。院内绿荫蔽日，泉石如画，流水萦回，回廊曲折。院中有清泉一\n股，泉水甘冽，传与山顶镇岳宫玉井相通，故名玉泉，玉泉院因此得名。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/teller",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/teller\""
+        }
+      ],
+      "short": "玉泉院",
+      "source": "d/huashan/yuquan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/huashan/sgyhole",
+        "southup": "d/huashan/luoyan"
+      },
+      "file": "d/huashan/zhandao.c",
+      "id": "d/huashan/zhandao",
+      "line": 6,
+      "long": "栈道以铁斜插，上覆青石板，宽不足八寸。上乃绝壁，下亦绝壁。挽索\n登其上，只听山风呼啸，林涛怒吼。远处偶传一两声禽鸣兽嘶，更使人毛骨\n悚然。踏上悬空的栈道，紧攀铁索，屏息静气，缓步挪动，才能过去。",
+      "objects": [],
+      "short": "长空栈道",
+      "source": "d/huashan/zhandao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/huashan/yunu",
+        "northdown": "d/huashan/jinsuo",
+        "southwest": "d/huashan/lianpath1"
+      },
+      "file": "d/huashan/zhenyue.c",
+      "id": "d/huashan/zhenyue",
+      "item_desc": [
+        {
+          "label": "【井】",
+          "text": "井中水色碧透，掬手可饮。\n"
+        }
+      ],
+      "line": 7,
+      "long": "镇岳宫倚壁而构，四边松林蔽日，景色幽美。宫前有玉井(jing)，相\n传井中曾生千叶白莲。这里地势略为平坦，上、下山的游客多在此稍作休\n息再继续前行。附近有几间简陋的旅社，欲登东峰观日出者，大都于头晚\n歇息于此。",
+      "objects": [],
+      "short": "镇岳宫",
+      "source": "d/huashan/zhenyue.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/huashan/chaopath2"
+      },
+      "file": "d/huashan/ziqitai.c",
+      "id": "d/huashan/ziqitai",
+      "line": 8,
+      "long": "紫气台终年云遮雾掩，迷蒙不见天日，更为怪异的是：没逢下雨\n天，山谷之中就隐隐有紫气出现。极目四望，风景如画。在这里隐居\n相必非常惬意。",
+      "objects": [],
+      "short": "紫气台",
+      "source": "d/huashan/ziqitai.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/huashan/**/*.c",
+  "stats": {
+    "dynamic_exits": 11,
+    "exit_entries": 192,
+    "exits_dynamic": 11,
+    "exits_resolved": 192,
+    "exits_static": 181,
+    "exits_unresolved": 0,
+    "object_ref_entries": 31,
+    "rooms": 91,
+    "rooms_with_dynamic_exits": 4,
+    "rooms_with_objects": 28,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 2
+  },
+  "strict_exits": false
+}

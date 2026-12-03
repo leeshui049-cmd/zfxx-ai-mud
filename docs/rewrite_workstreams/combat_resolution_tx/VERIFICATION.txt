@@ -1,0 +1,95 @@
+TRANSACTION=combat_resolution_report
+CHANGED_BRANCH=docs/rewrite_workstreams/combat_resolution.md
+CHANGED_FIELD=新增“原生战斗回合与攻击结算”源码证据报告；combatd.c、attack.c、damage.c、技能/AI源文件未修改
+EVIDENCE_BOUNDARY=源码静态追踪与离线文件验证；未登录正式服、未操作真实角色/档案、未读取凭据、未重启服务
+
+ARTIFACTS
+  MODIFIED_FILE=.\docs\rewrite_workstreams\combat_resolution_tx\MODIFIED_FILE
+  DIFF_FILE=.\docs\rewrite_workstreams\combat_resolution_tx\DIFF_FILE
+  VERIFICATION=.\docs\rewrite_workstreams\combat_resolution_tx\VERIFICATION.txt
+  ROLLBACK=.\docs\rewrite_workstreams\combat_resolution_tx\ROLLBACK.sh
+  PRIMARY_REPORT=.\docs\rewrite_workstreams\combat_resolution.md
+
+BASELINE
+COMMAND:
+$ErrorActionPreference='Stop'; $expected=@{'TANGMEN/adm/daemons/combatd.c'='B479A897F2B4716EE36BA84EFE4DD87BFC71F029400A16C39801DE8251BC85DB';'TANGMEN/feature/attack.c'='2AB57418E7443E10B68B7A6208CD93F606C55CB473D2D1D4D03E7AA2E05CD056'}; $ok=$true; foreach($p in $expected.Keys){$h=(Get-FileHash -Algorithm SHA256 -LiteralPath $p).Hash; Write-Output ('BASELINE_HASH {0} {1}' -f $p,$h); if($h -ne $expected[$p]){$ok=$false}}; $r='docs/rewrite_workstreams/combat_resolution.md'; Write-Output ('BASELINE_REPORT_EXISTS {0}' -f (Test-Path -LiteralPath $r)); if(Test-Path -LiteralPath $r){$ok=$false}; $c=(Get-Content -LiteralPath 'TANGMEN/adm/daemons/combatd.c' -Raw); $a=(Get-Content -LiteralPath 'TANGMEN/feature/attack.c' -Raw); foreach($needle in @('varargs int do_attack','varargs string do_damage','void fight(','void auto_fight(')){ $present=$c.Contains($needle); Write-Output ('BASELINE_COMBAT_SYMBOL {0} {1}' -f $needle,$present); if(!$present){$ok=$false}}; foreach($needle in @('void fight_ob','void kill_ob','int attack()','void reset_action')){$present=$a.Contains($needle); Write-Output ('BASELINE_ATTACK_SYMBOL {0} {1}' -f $needle,$present); if(!$present){$ok=$false}}; if(!$ok){exit 1}; Write-Output 'BASELINE_RESULT PASS'; exit 0
+
+INPUT:
+., before the primary report was created.
+
+LITERAL_OUTPUT:
+BASELINE_HASH TANGMEN/adm/daemons/combatd.c B479A897F2B4716EE36BA84EFE4DD87BFC71F029400A16C39801DE8251BC85DB
+BASELINE_HASH TANGMEN/feature/attack.c 2AB57418E7443E10B68B7A6208CD93F606C55CB473D2D1D4D03E7AA2E05CD056
+BASELINE_REPORT_EXISTS False
+BASELINE_COMBAT_SYMBOL varargs int do_attack True
+BASELINE_COMBAT_SYMBOL varargs string do_damage True
+BASELINE_COMBAT_SYMBOL void fight( True
+BASELINE_COMBAT_SYMBOL void auto_fight( True
+BASELINE_ATTACK_SYMBOL void fight_ob True
+BASELINE_ATTACK_SYMBOL void kill_ob True
+BASELINE_ATTACK_SYMBOL int attack() True
+BASELINE_ATTACK_SYMBOL void reset_action True
+BASELINE_RESULT PASS
+
+EXIT_STATUS=0
+
+MODIFIED
+COMMAND:
+$ErrorActionPreference='Stop'; $report='docs/rewrite_workstreams/combat_resolution.md'; $copy='docs/rewrite_workstreams/combat_resolution_tx/MODIFIED_FILE'; $diff='docs/rewrite_workstreams/combat_resolution_tx/DIFF_FILE'; $expected=@{'TANGMEN/adm/daemons/combatd.c'='B479A897F2B4716EE36BA84EFE4DD87BFC71F029400A16C39801DE8251BC85DB';'TANGMEN/feature/attack.c'='2AB57418E7443E10B68B7A6208CD93F606C55CB473D2D1D4D03E7AA2E05CD056'}; $ok=$true; foreach($p in $expected.Keys){$h=(Get-FileHash -Algorithm SHA256 -LiteralPath $p).Hash; Write-Output ('MODIFIED_SOURCE_HASH {0} {1}' -f $p,$h); if($h -ne $expected[$p]){$ok=$false}}; $rh=(Get-FileHash -Algorithm SHA256 -LiteralPath $report).Hash; $ch=(Get-FileHash -Algorithm SHA256 -LiteralPath $copy).Hash; Write-Output ('MODIFIED_REPORT_HASH ' + $rh); Write-Output ('MODIFIED_COPY_HASH ' + $ch); if($rh -ne $ch){$ok=$false}; $text=Get-Content -LiteralPath $report -Raw; $need=@('# TANGMEN 原生战斗回合与攻击结算源码证据报告','### Entry Points','### First-principles state machine','### 隔离 RNG 流程','## 隔离验收矩阵','## UNKNOWN 与证据等级','quety_temp','combatd.c:321-879','combatd.c:882-1132','attack.c:81-110'); foreach($n in $need){$present=$text.Contains($n); Write-Output ('MODIFIED_REQUIRED {0} {1}' -f $n,$present); if(!$present){$ok=$false}}; $dtext=Get-Content -LiteralPath $diff -Raw; $diffok=$dtext.StartsWith('--- /dev/null') -and $dtext.Contains('+++ b/docs/rewrite_workstreams/combat_resolution.md') -and $dtext.Contains('@@ -0,0 +1,343 @@'); Write-Output ('MODIFIED_DIFF_HEADER ' + $diffok); if(!$diffok){$ok=$false}; if(!$ok){Write-Output 'MODIFIED_RESULT FAIL'; exit 1}; Write-Output 'MODIFIED_RESULT PASS'; exit 0
+
+INPUT:
+Primary report plus the copy at MODIFIED_FILE; source hashes must remain equal to BASELINE; DIFF_FILE must have the report creation header and 343 added lines.
+
+LITERAL_OUTPUT:
+MODIFIED_SOURCE_HASH TANGMEN/feature/attack.c 2AB57418E7443E10B68B7A6208CD93F606C55CB473D2D1D4D03E7AA2E05CD056
+MODIFIED_SOURCE_HASH TANGMEN/adm/daemons/combatd.c B479A897F2B4716EE36BA84EFE4DD87BFC71F029400A16C39801DE8251BC85DB
+MODIFIED_REPORT_HASH 572A74C31BC7004BB6A5DB6670D73E7BDBA4A9D7E3A3FEE4425B97DB793572F5
+MODIFIED_COPY_HASH 572A74C31BC7004BB6A5DB6670D73E7BDBA4A9D7E3A3FEE4425B97DB793572F5
+MODIFIED_REQUIRED # TANGMEN 原生战斗回合与攻击结算源码证据报告 True
+MODIFIED_REQUIRED ### Entry Points True
+MODIFIED_REQUIRED ### First-principles state machine True
+MODIFIED_REQUIRED ### 隔离 RNG 流程 True
+MODIFIED_REQUIRED ## 隔离验收矩阵 True
+MODIFIED_REQUIRED ## UNKNOWN 与证据等级 True
+MODIFIED_REQUIRED quety_temp True
+MODIFIED_REQUIRED combatd.c:321-879 True
+MODIFIED_REQUIRED combatd.c:882-1132 True
+MODIFIED_REQUIRED attack.c:81-110 True
+MODIFIED_DIFF_HEADER True
+MODIFIED_RESULT PASS
+
+EXIT_STATUS=0
+
+ROLLBACK_REHEARSAL
+SETUP_COMMAND:
+$dir='tmp/combat_resolution_rollback_test'; $target=Join-Path $dir 'MODIFIED_COPY'; New-Item -ItemType Directory -Force -Path $dir | Out-Null; Copy-Item -LiteralPath 'docs/rewrite_workstreams/combat_resolution_tx/MODIFIED_FILE' -Destination $target -Force; Write-Output ('ROLLBACK_BEFORE_EXISTS ' + (Test-Path -LiteralPath $target)); Write-Output ('ROLLBACK_TARGET ' + $target)
+
+SETUP_INPUT:
+Another copy, relative target tmp/combat_resolution_rollback_test/MODIFIED_COPY; the primary report and MODIFIED_FILE remain untouched.
+
+SETUP_LITERAL_OUTPUT:
+ROLLBACK_BEFORE_EXISTS True
+ROLLBACK_TARGET tmp\combat_resolution_rollback_test\MODIFIED_COPY
+
+SETUP_EXIT_STATUS=0
+
+ROLLBACK_COMMAND:
+$env:ROLLBACK_TARGET='tmp/combat_resolution_rollback_test/MODIFIED_COPY'; & 'C:\Program Files\Git\bin\bash.exe' -lc 'docs/rewrite_workstreams/combat_resolution_tx/ROLLBACK.sh'; $code=$LASTEXITCODE; Write-Output ('ROLLBACK_EXIT ' + $code); Write-Output ('ROLLBACK_AFTER_EXISTS ' + (Test-Path -LiteralPath 'tmp/combat_resolution_rollback_test/MODIFIED_COPY')); if($code -ne 0 -or (Test-Path -LiteralPath 'tmp/combat_resolution_rollback_test/MODIFIED_COPY')){exit 1}; Write-Output 'ROLLBACK_RESULT PASS'; exit 0
+
+ROLLBACK_INPUT:
+`ROLLBACK_TARGET=tmp/combat_resolution_rollback_test/MODIFIED_COPY`; this is the second copy, not the primary report.
+
+ROLLBACK_LITERAL_OUTPUT:
+ROLLBACK_REMOVED tmp/combat_resolution_rollback_test/MODIFIED_COPY
+ROLLBACK_EXIT 0
+ROLLBACK_AFTER_EXISTS False
+ROLLBACK_RESULT PASS
+
+ROLLBACK_EXIT_STATUS=0
+RESTORED_BEHAVIOR=The rehearsal copy was absent after rollback, while the primary report and MODIFIED_FILE remained present and unchanged. The primary changed branch remains intentionally present.
+
+FINAL_ARTIFACT_HASHES
+  PRIMARY_REPORT=572A74C31BC7004BB6A5DB6670D73E7BDBA4A9D7E3A3FEE4425B97DB793572F5
+  MODIFIED_FILE=572A74C31BC7004BB6A5DB6670D73E7BDBA4A9D7E3A3FEE4425B97DB793572F5
+  DIFF_FILE=4FEC97595C055DA11E1634D23318261ECA4A471E607DDEE94C12419DAB6D4077
+  ROLLBACK_MODE=755 (Git for Windows stat)

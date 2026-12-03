@@ -1,0 +1,112 @@
+{
+  "area": "d/item",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "eastup": "d/item/road2",
+        "west": "d/suzhou/road5"
+      },
+      "file": "d/item/road1.c",
+      "id": "d/item/road1",
+      "line": 9,
+      "long": "这是一条蜿蜒的小径，曲曲折折通往山里。路面上光滑平实，看来是\n经常有人来往。东面隐隐约约可以看到青石铺就的官道。",
+      "objects": [],
+      "short": "小径",
+      "source": "d/item/road1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/item/road3",
+        "westdown": "d/item/road1"
+      },
+      "file": "d/item/road2.c",
+      "id": "d/item/road2",
+      "line": 9,
+      "long": "这是一条蜿蜒的小径，曲曲折折通往山里。路面上光滑平实，看来是\n经常有人来往。四周非常安静，道旁都是田园村户。",
+      "objects": [],
+      "short": "小径",
+      "source": "d/item/road2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/item/road4",
+        "westup": "d/item/road2"
+      },
+      "file": "d/item/road3.c",
+      "id": "d/item/road3",
+      "line": 9,
+      "long": "这是一条蜿蜒的小径，曲曲折折通往山里。路面上光滑平实，看来是\n经常有人来往。四周非常安静，道旁都是田园村户。有时可以听见几声清\n脆动人的鸟叫。",
+      "objects": [],
+      "short": "小径",
+      "source": "d/item/road3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/item/road5",
+        "southwest": "d/item/road3"
+      },
+      "file": "d/item/road4.c",
+      "id": "d/item/road4",
+      "line": 9,
+      "long": "这是一条蜿蜒的小径，曲曲折折通往山里。路面上光滑平实，看来是\n经常有人来往。这里已经是山脚了，山坡上有一些梯田，附近间或有一些\n茅屋。只有东边不远的地方有一见小砖房，烟筒里面时不时冒出一股股黑\n烟，不象是炊火。",
+      "objects": [
+        {
+          "path": "d/item/npc/zhang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhang\""
+        }
+      ],
+      "short": "小径",
+      "source": "d/item/road4.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/item/xiaowu",
+        "west": "d/item/road4"
+      },
+      "file": "d/item/road5.c",
+      "id": "d/item/road5",
+      "line": 9,
+      "long": "这是一条蜿蜒的小径，曲曲折折通往山里。路旁有一间小砖房，烟筒\n里面时不时冒出一股股黑烟，闻起来有些难受，你一时忍不住想打两个喷\n嚏。屋里面传来阵阵的敲打声音，看来这里是给村民们打造菜刀、犁头的\n铁匠铺。",
+      "objects": [],
+      "short": "小径",
+      "source": "d/item/road5.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/item/road5"
+      },
+      "file": "d/item/xiaowu.c",
+      "id": "d/item/xiaowu",
+      "line": 12,
+      "long": "你一走进这个屋子，就感觉到有一股热浪扑面而来。屋角有一个炉子，\n里面燃着熊熊火光，似乎无数的金蛇在你面前晃动。屋角堆放着一堆堆黑\n乎乎的东西，不知道是什么。",
+      "objects": [],
+      "short": "铸剑室",
+      "source": "d/item/xiaowu.c:12",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/item/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 11,
+    "exits_dynamic": 0,
+    "exits_resolved": 11,
+    "exits_static": 11,
+    "exits_unresolved": 0,
+    "object_ref_entries": 1,
+    "rooms": 6,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 1,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

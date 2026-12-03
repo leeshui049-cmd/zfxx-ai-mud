@@ -1,0 +1,618 @@
+{
+ "schema": "zfxx-entry-points-extra/1",
+ "source_root": "mudlib",
+ "generator": "subagent unknown-entries (2026-11-27): isolated_entry_analysis.json f2122fda + 原服只读源码逐条复核",
+ "world_model": "walk+fly(global)+dynamic-overlays+entries",
+ "world_model_version": 4,
+ "rule": "候选入口只收「已在可达集的主机房 + 房间命令动词 + 字面 move 目标」：move 行不在注释块内；add_action 生效且函数体除命令参数（arg 比较）外无物品/门派/技能/时间/随机/NPC 在场等前置；target 必须在 4774 房数据集内；与 entry_points.json 的 (from,target) 和 id 均不重复。",
+ "base": {
+  "entry_points": {
+   "path": "content/data/entry_points.json",
+   "sha256": "232e8a71976babc7aac7479a208cd7583c044b538675b27a54af5a31acd5cfdb",
+   "entries_total": 40
+  },
+  "isolated_entry_analysis": {
+   "path": "content/data/isolated_entry_analysis.json",
+   "sha256": "f2122fda2ace5237c76baa04620712c4ce327680f472b2cffce6f5759bb60953",
+   "unknown": 713
+  },
+  "reachability_full": {
+   "path": "content/data/reachability_full.json",
+   "sha256": "503b241fa08232616823a4271ec456f5434f2f438544d623382df1450862d652"
+  },
+  "world_full": {
+   "path": "content/data/world_full.json",
+   "sha256": "3083afbcec9a77c68161d815b948b17ffe3122586c392aad24fbaabd0e7d4584"
+  },
+  "world_reach": {
+   "path": "verify/world_reach.py",
+   "sha256": "e5fc3288c67d5306d0bc073060e2a3c1fab3116f5b8c9f112e869064f9c1bf92",
+   "modified": false
+  }
+ },
+ "classification": {
+  "total": 713,
+  "static_confirmable": {
+   "count": 72,
+   "entries": 24
+  },
+  "needs_runtime": {
+   "count": 169,
+   "timer_follow_move": 20,
+   "gated_or_clone": 49,
+   "combat_teleport": 57,
+   "login_spawn": 2,
+   "upstream_unproven_hint": 41
+  },
+  "truly_unreachable_no_evidence": {
+   "count": 472
+  }
+ },
+ "impact": {
+  "baseline": {
+   "reached": 3947,
+   "total": 4774,
+   "pct": 82.677,
+   "c": 827
+  },
+  "static_only": {
+   "reached": 4019,
+   "pct": 84.185,
+   "unlocked": 72,
+   "delta_pp": 1.508
+  },
+  "static_plus_timer": {
+   "reached": 4039,
+   "pct": 84.604,
+   "unlocked": 92
+  },
+  "scenarios": {
+   "combat_teleport_shiroom24": {
+    "added_rooms": 59,
+    "basis": "static_plus_timer",
+    "reached": 4098
+   },
+   "login_spawn_death_block": {
+    "added_rooms": 2,
+    "basis": "static_only",
+    "reached": 4021
+   },
+   "all_assumed": {
+    "reached": 4100,
+    "pct": 85.882
+   }
+  },
+  "note": "估算只加不减、按 from 可达后 target 静态出口闭包并入；与 world_reach.py 的 E 层固定点同规则，未改 world_reach 与任何现有数据。"
+ },
+ "stats": {
+  "entries_total": 24,
+  "by_kind": {
+   "room_verb_move": 24
+  },
+  "hosts_reachable": 24,
+  "targets_in_world": 24,
+  "assumed_available": 0,
+  "unlocked_rooms": 72
+ },
+ "entries": [
+  {
+   "id": "rvm-01",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/changan/kzsleep",
+   "target": "d/changan/bed",
+   "file": "d/changan/kzsleep.c",
+   "line": 34,
+   "evidence": "d/changan/kzsleep.c:34 | me->move(__DIR__\"bed\");",
+   "source": "d/changan/kzsleep.c:28,34",
+   "function": "do_bed",
+   "trigger": {
+    "command": "bed",
+    "function": "do_bed",
+    "add_action_line": 28
+   },
+   "condition": "命令 `bed`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_bed 无前置，直接 move 到床内"
+  },
+  {
+   "id": "rvm-02",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/emei/hcawest",
+   "target": "d/emei/xiaoshulin1",
+   "file": "d/emei/hcawest.c",
+   "line": 48,
+   "evidence": "d/emei/hcawest.c:48 | me->move(__DIR__\"xiaoshulin1\");",
+   "source": "d/emei/hcawest.c:40,48",
+   "function": "do_jump",
+   "trigger": {
+    "command": "jump chuang",
+    "function": "do_jump",
+    "add_action_line": 40
+   },
+   "condition": "命令 `jump chuang`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_jump 需参数 chuang（跳窗）；无其他前置"
+  },
+  {
+   "id": "rvm-03",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/guiyun/matou",
+   "target": "d/guiyun/ship",
+   "file": "d/guiyun/matou.c",
+   "line": 203,
+   "evidence": "d/guiyun/matou.c:203 | ob ->move(\"/d/guiyun/ship\") ;",
+   "source": "d/guiyun/matou.c:43,203",
+   "function": "do_shang",
+   "trigger": {
+    "command": "shang ship",
+    "function": "do_shang",
+    "add_action_line": 43
+   },
+   "condition": "命令 `shang ship`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_shang 需参数 ship；上船后 call_out rjinbing 只补 ship/jinship 出口"
+  },
+  {
+   "id": "rvm-04",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/gumu/taiyi1",
+   "target": "d/gumu/taiyi2",
+   "file": "d/gumu/taiyi1.c",
+   "line": 42,
+   "evidence": "d/gumu/taiyi1.c:42 | me->move(\"/d/gumu/taiyi2\");",
+   "source": "d/gumu/taiyi1.c:28,42",
+   "function": "do_jump",
+   "trigger": {
+    "command": "jump chi",
+    "function": "do_jump",
+    "add_action_line": 28
+   },
+   "condition": "命令 `jump chi`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_jump 需参数 chi；无其他前置"
+  },
+  {
+   "id": "rvm-05",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/hainan/pubu",
+   "target": "d/hainan/pubuhou",
+   "file": "d/hainan/pubu.c",
+   "line": 32,
+   "evidence": "d/hainan/pubu.c:32 | this_player()->move(\"/d/hainan/pubuhou\");",
+   "source": "d/hainan/pubu.c:25,32",
+   "function": "do_jump",
+   "trigger": {
+    "command": "jump 瀑布",
+    "function": "do_jump",
+    "add_action_line": 25
+   },
+   "condition": "命令 `jump 瀑布`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_jump 参数接受 瀑布/pubu；无其他前置"
+  },
+  {
+   "id": "rvm-06",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/hainan/taotree3",
+   "target": "d/hainan/wenquan",
+   "file": "d/hainan/taotree3.c",
+   "line": 41,
+   "evidence": "d/hainan/taotree3.c:41 | ob->move(\"/d/hainan/wenquan.c\");",
+   "source": "d/hainan/taotree3.c:32,41",
+   "function": "do_jump",
+   "trigger": {
+    "command": "jump down",
+    "function": "do_jump",
+    "add_action_line": 32
+   },
+   "condition": "命令 `jump down`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_jump 需参数 down；无其他前置"
+  },
+  {
+   "id": "rvm-07",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/hainan/jueqinya",
+   "target": "d/hainan/xialuo",
+   "file": "d/hainan/jueqinya.c",
+   "line": 30,
+   "evidence": "d/hainan/jueqinya.c:30 | ob->move(\"/d/hainan/xialuo.c\");",
+   "source": "d/hainan/jueqinya.c:21,30",
+   "function": "do_jump",
+   "trigger": {
+    "command": "jump down",
+    "function": "do_jump",
+    "add_action_line": 21
+   },
+   "condition": "命令 `jump down`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_jump 需参数 down；无其他前置"
+  },
+  {
+   "id": "rvm-08",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/huashan/yunuci",
+   "target": "d/huashan/kuihua_2",
+   "file": "d/huashan/yunuci.c",
+   "line": 44,
+   "evidence": "d/huashan/yunuci.c:44 | me->move(__DIR__\"kuihua_2\");",
+   "source": "d/huashan/yunuci.c:27,44",
+   "function": "do_jump",
+   "trigger": {
+    "command": "jump cliff",
+    "function": "do_jump",
+    "add_action_line": 27
+   },
+   "condition": "命令 `jump cliff`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_jump 需参数 cliff；dex 分支只决定是否摔晕，落点均为 kuihua_2"
+  },
+  {
+   "id": "rvm-09",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/city/kedian",
+   "target": "d/lingjiu/damen",
+   "file": "d/city/kedian.c",
+   "line": 72,
+   "evidence": "d/city/kedian.c:72 | else if (arg==\"lingjiu\") me->move(\"/d/lingjiu/damen\");",
+   "source": "d/city/kedian.c:52,72",
+   "function": "fly",
+   "trigger": {
+    "command": "fly2 lingjiu",
+    "function": "fly",
+    "add_action_line": 52
+   },
+   "condition": "命令 `fly2 lingjiu`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "fly2 命令参数 lingjiu；同函数另 3 个目的地已在可达集"
+  },
+  {
+   "id": "rvm-10",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/meizhuang/neitang",
+   "target": "d/meizhuang/mishi",
+   "file": "d/meizhuang/neitang.c",
+   "line": 41,
+   "evidence": "d/meizhuang/neitang.c:41 | me->move(__DIR__\"mishi\");",
+   "source": "d/meizhuang/neitang.c:28,41",
+   "function": "do_push",
+   "trigger": {
+    "command": "push eye",
+    "function": "do_push",
+    "add_action_line": 28
+   },
+   "condition": "命令 `push eye`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_push 需参数 eye；无其他前置"
+  },
+  {
+   "id": "rvm-11",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/mingjiao/xuantianshi",
+   "target": "d/mingjiao/gudi1",
+   "file": "d/mingjiao/xuantianshi.c",
+   "line": 38,
+   "evidence": "d/mingjiao/xuantianshi.c:38 | me->move(__DIR__\"gudi1\");",
+   "source": "d/mingjiao/xuantianshi.c:30,38",
+   "function": "do_tiao",
+   "trigger": {
+    "command": "tiao",
+    "function": "do_tiao",
+    "add_action_line": 30
+   },
+   "condition": "命令 `tiao`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "tiao 无参数；三个 dex 分支落点均为 gudi1（低 dex 先 move 后 die）"
+  },
+  {
+   "id": "rvm-12",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/mingjiao/tohsq3",
+   "target": "d/mingjiao/hsqtan1",
+   "file": "d/mingjiao/tohsq3.c",
+   "line": 36,
+   "evidence": "d/mingjiao/tohsq3.c:36 | me->move(\"/d/mingjiao/hsqtan1\");",
+   "source": "d/mingjiao/tohsq3.c:24,36",
+   "function": "do_jump",
+   "trigger": {
+    "command": "jump",
+    "function": "do_jump",
+    "add_action_line": 24
+   },
+   "condition": "命令 `jump`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "jump 无参数即入潭；带参数走 notify_fail"
+  },
+  {
+   "id": "rvm-13",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/motianya/mtyadi",
+   "target": "d/motianya/mtdating",
+   "file": "d/motianya/mtyadi.c",
+   "line": 45,
+   "evidence": "d/motianya/mtyadi.c:45 | me->move(__DIR__\"mtdating\");",
+   "source": "d/motianya/mtyadi.c:24,45",
+   "function": "do_climb",
+   "trigger": {
+    "command": "climb lian",
+    "function": "do_climb",
+    "add_action_line": 24
+   },
+   "condition": "命令 `climb lian`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_climb 需参数 lian；无其他前置"
+  },
+  {
+   "id": "rvm-14",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/quanzhou/haigang",
+   "target": "d/quanzhou/dahai",
+   "file": "d/quanzhou/haigang.c",
+   "line": 47,
+   "evidence": "d/quanzhou/haigang.c:47 | ob->move(__DIR__\"dahai\");",
+   "source": "d/quanzhou/haigang.c:30,47",
+   "function": "do_enter",
+   "trigger": {
+    "command": "enter chuan",
+    "function": "do_enter",
+    "add_action_line": 30
+   },
+   "condition": "命令 `enter chuan`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "enter 需参数 chuan；10s 后 tpenghu 再 move 到 penghu（见 deferred timer）"
+  },
+  {
+   "id": "rvm-15",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/shenlong/haitan",
+   "target": "d/shenlong/dahai",
+   "file": "d/shenlong/haitan.c",
+   "line": 48,
+   "evidence": "d/shenlong/haitan.c:48 | ob ->move(__DIR__\"dahai\") ;",
+   "source": "d/shenlong/haitan.c:31,48",
+   "function": "do_enter",
+   "trigger": {
+    "command": "enter chuan",
+    "function": "do_enter",
+    "add_action_line": 31
+   },
+   "condition": "命令 `enter chuan`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "enter 需参数 chuan；无其他前置"
+  },
+  {
+   "id": "rvm-16",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/tangmen/jizuting",
+   "target": "d/tangmen/mubian",
+   "file": "d/tangmen/jizuting.c",
+   "line": 51,
+   "evidence": "d/tangmen/jizuting.c:51 | me->move(\"/d/tangmen/mubian\");",
+   "source": "d/tangmen/jizuting.c:30,51",
+   "function": "do_jump",
+   "trigger": {
+    "command": "jump bian",
+    "function": "do_jump",
+    "add_action_line": 30
+   },
+   "condition": "命令 `jump bian`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_jump 需参数 bian；无其他前置"
+  },
+  {
+   "id": "rvm-17",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/wudu/minju10",
+   "target": "d/wudu/dijiao",
+   "file": "d/wudu/minju10.c",
+   "line": 37,
+   "evidence": "d/wudu/minju10.c:37 | me->move(__DIR__\"dijiao\");",
+   "source": "d/wudu/minju10.c:24,37",
+   "function": "do_move",
+   "trigger": {
+    "command": "pull xi",
+    "function": "do_move",
+    "add_action_line": 24
+   },
+   "condition": "命令 `pull xi`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "pull 需参数 xi；无其他前置"
+  },
+  {
+   "id": "rvm-18",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/wudu/wandu3",
+   "target": "d/wudu/dongxue",
+   "file": "d/wudu/wandu3.c",
+   "line": 54,
+   "evidence": "d/wudu/wandu3.c:54 | me->move(__DIR__\"dongxue\");",
+   "source": "d/wudu/wandu3.c:41,54",
+   "function": "do_climb",
+   "trigger": {
+    "command": "climb wall",
+    "function": "do_climb",
+    "add_action_line": 41
+   },
+   "condition": "命令 `climb wall`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "climb 需参数 wall/洞壁；无其他前置"
+  },
+  {
+   "id": "rvm-19",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/wudu/minju7",
+   "target": "d/wudu/minju9",
+   "file": "d/wudu/minju7.c",
+   "line": 41,
+   "evidence": "d/wudu/minju7.c:41 | me->move(__DIR__\"minju9\");",
+   "source": "d/wudu/minju7.c:28,41",
+   "function": "do_enter",
+   "trigger": {
+    "command": "enter zhuo",
+    "function": "do_enter",
+    "add_action_line": 28
+   },
+   "condition": "命令 `enter zhuo`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "enter 需参数 zhuo；无其他前置"
+  },
+  {
+   "id": "rvm-20",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/wudu/nanyuan",
+   "target": "d/wudu/tree",
+   "file": "d/wudu/nanyuan.c",
+   "line": 45,
+   "evidence": "d/wudu/nanyuan.c:45 | me->move(__DIR__\"tree\");",
+   "source": "d/wudu/nanyuan.c:27,45",
+   "function": "do_climb",
+   "trigger": {
+    "command": "climb tree",
+    "function": "do_climb",
+    "add_action_line": 27
+   },
+   "condition": "命令 `climb tree`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "climb 需参数 tree；无其他前置"
+  },
+  {
+   "id": "rvm-21",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/xiakedao/haigang",
+   "target": "d/xiakedao/duchuan",
+   "file": "d/xiakedao/haigang.c",
+   "line": 50,
+   "evidence": "d/xiakedao/haigang.c:50 | ob->move(\"/d/xiakedao/duchuan\");",
+   "source": "d/xiakedao/haigang.c:36,50",
+   "function": "do_enter",
+   "trigger": {
+    "command": "enter boat",
+    "function": "do_enter",
+    "add_action_line": 36
+   },
+   "condition": "命令 `enter boat`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "enter 需参数 boat；7s 后 home 再 move 到 haitan（见 deferred timer）"
+  },
+  {
+   "id": "rvm-22",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/xingxiu/silk3",
+   "target": "d/xingxiu/shashan",
+   "file": "d/xingxiu/silk3.c",
+   "line": 46,
+   "evidence": "d/xingxiu/silk3.c:46 | me->move(\"/d/xingxiu/shashan\");",
+   "source": "d/xingxiu/silk3.c:34,46",
+   "function": "do_climb",
+   "trigger": {
+    "command": "climb mount",
+    "function": "do_climb",
+    "add_action_line": 34
+   },
+   "condition": "命令 `climb mount`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_climb 需参数 mount；无其他前置"
+  },
+  {
+   "id": "rvm-23",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/xuantian/wall",
+   "target": "d/xuantian/midao",
+   "file": "d/xuantian/wall.c",
+   "line": 38,
+   "evidence": "d/xuantian/wall.c:38 | me->move(__DIR__\"midao\");",
+   "source": "d/xuantian/wall.c:25,38",
+   "function": "do_climb",
+   "trigger": {
+    "command": "climb wall",
+    "function": "do_climb",
+    "add_action_line": 25
+   },
+   "condition": "命令 `climb wall`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_climb 需参数 wall/down；无其他前置"
+  },
+  {
+   "id": "rvm-24",
+   "kind": "room_verb_move",
+   "from_kind": "room_action",
+   "from": "d/yanziwu/bozhou",
+   "target": "d/yanziwu/taihu",
+   "file": "d/yanziwu/bozhou.c",
+   "line": 59,
+   "evidence": "d/yanziwu/bozhou.c:59 | ob->move(__DIR__\"taihu\");",
+   "source": "d/yanziwu/bozhou.c:41,59",
+   "function": "do_enter",
+   "trigger": {
+    "command": "enter zhou",
+    "function": "do_enter",
+    "add_action_line": 41
+   },
+   "condition": "命令 `enter zhou`；无物品/门派/技能/时间/随机前置",
+   "assumed_available": false,
+   "note": "do_enter 需参数 zhou；无其他前置"
+  }
+ ],
+ "deferred": [
+  {
+   "kind": "timer_follow_move",
+   "rooms": 20,
+   "sources": [
+    "d/quanzhou/haigang.c:59 tpenghu",
+    "d/xiakedao/haigang.c:62 home",
+    "d/beijing/haigang.c:116 arrive2"
+   ],
+   "reason": "由已接入命令的 call_out 定时换房：目标为字面量但依赖计时器，未纳入严格静态类"
+  },
+  {
+   "kind": "gated_or_clone",
+   "rooms": 49,
+   "reason": "move 存在但被物品/门派/技能/随机/标记/NPC 在场/副本 clone 门槛拦截；两条为注释代码（add_action 被注释或整段在 /* */ 内）不可触发"
+  },
+  {
+   "kind": "combat_teleport",
+   "rooms": 57,
+   "source": "adm/daemons/combatd.c:1521",
+   "reason": "战斗失败传送 d/xiakedao/shiroom24；触发为战斗失败，属运行期"
+  },
+  {
+   "kind": "login_spawn",
+   "rooms": 2,
+   "source": "adm/daemons/logind.c:457",
+   "reason": "startroom 复活点 d/death/block；属运行期"
+  },
+  {
+   "kind": "upstream_unproven_hint",
+   "rooms": 41,
+   "reason": "仅有一跳 move/new 引用，但上游是 object/NPC 或自身仍在 C 层，未证明可达"
+  },
+  {
+   "kind": "no_evidence",
+   "rooms": 472,
+   "reason": "源码中无 move/new/transfer/startroom 指向本房；静态模型下无入口证据"
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+  "area": "d/fuben_jiaofei",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {},
+      "file": "d/fuben_jiaofei/room/yingdi.c",
+      "id": "d/fuben_jiaofei/room/yingdi",
+      "item_desc": [
+        {
+          "label": "副本说明",
+          "text": "击杀匪徒时，全队成员必须和匪徒在同一房间\n成员离开副本会导致副本结束\n使用追杀令(商城购买)可以获得匪徒位置\n每十环获得一个物品奖励（仅队长）\n每日五十环后不再获得经验潜能\n匪徒会自动叫杀经过的玩家\n"
+        },
+        {
+          "label": "火堆",
+          "text": "啊！熊熊的烈火啊，把一切焚烧殆尽。\n"
+        }
+      ],
+      "line": 5,
+      "long": "为剿匪所搭建的临时营地，通向各个城市。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "营地",
+      "source": "d/fuben_jiaofei/room/yingdi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben_jiaofei/test/room2",
+        "south": "d/fuben_jiaofei/test/room4"
+      },
+      "file": "d/fuben_jiaofei/test/room1.c",
+      "id": "d/fuben_jiaofei/test/room1",
+      "line": 5,
+      "long": "测试房间。",
+      "objects": [],
+      "short": "测试房间一",
+      "source": "d/fuben_jiaofei/test/room1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/fuben_jiaofei/test/room3",
+        "west": "d/fuben_jiaofei/test/room1"
+      },
+      "file": "d/fuben_jiaofei/test/room2.c",
+      "id": "d/fuben_jiaofei/test/room2",
+      "line": 5,
+      "long": "测试房间。",
+      "objects": [],
+      "short": "测试房间二",
+      "source": "d/fuben_jiaofei/test/room2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/fuben_jiaofei/test/room2",
+        "west": "d/fuben_jiaofei/test/room4"
+      },
+      "file": "d/fuben_jiaofei/test/room3.c",
+      "id": "d/fuben_jiaofei/test/room3",
+      "line": 5,
+      "long": "测试房间。",
+      "objects": [],
+      "short": "测试房间三",
+      "source": "d/fuben_jiaofei/test/room3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/fuben_jiaofei/test/room3",
+        "north": "d/fuben_jiaofei/test/room1"
+      },
+      "file": "d/fuben_jiaofei/test/room4.c",
+      "id": "d/fuben_jiaofei/test/room4",
+      "line": 5,
+      "long": "测试房间。",
+      "objects": [],
+      "short": "测试房间四",
+      "source": "d/fuben_jiaofei/test/room4.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/fuben_jiaofei/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 8,
+    "exits_dynamic": 0,
+    "exits_resolved": 8,
+    "exits_static": 8,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 5,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

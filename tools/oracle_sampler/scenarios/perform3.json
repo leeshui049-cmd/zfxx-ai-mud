@@ -1,0 +1,1730 @@
+{
+  "name": "perform3",
+  "description": "第三批 perform/exert 运行期采样：碧云驱毒(exert/cleanse/busy5/50)、杀意驱毒(exert/cleanse/busy4/50/jiali归零)、功散八脉(exert/utility/busy1/max_neili-1)、唱仙加力(buff/内力-200/chang+1)、唱仙回内(buff/内力+100/chang-1)、乱刀诀(5段/内力-100/目标随机busy)；每条 3 发，含前后状态查询与首发 busy 探针",
+  "default_timeout": 8.0,
+  "steps": [
+    {
+      "note": "第三批 perform/exert 采样：碧云驱毒 / 杀意驱毒 / 功散八脉 / 唱仙加力 / 唱仙回内 / 乱刀诀"
+    },
+    {
+      "send": "goto d/city/wuguan/liangong",
+      "expect": "练功房",
+      "timeout": 10
+    },
+    {
+      "send": "update here",
+      "expect": "成功",
+      "timeout": 8
+    },
+    {
+      "send": "call /d/city/wuguan/liangong->delete(\"no_fight\")",
+      "expect": "delete",
+      "timeout": 6
+    },
+    {
+      "note": "关闭玩家自动平砍，使目标气血差只反映 perform"
+    },
+    {
+      "send": "call me->set_temp(\"fight_team\",1)",
+      "expect": "= 1",
+      "timeout": 6
+    },
+    {
+      "note": "技能统一抬高：基础 200、心法/专精过门槛"
+    },
+    {
+      "send": "call me->set_skill(\"force\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"dodge\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"parry\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"sword\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"blade\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"biyun-xinfa\",300)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"shayi-xinfa\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"xixing-dafa\",300)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"shedao-qigong\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"dongyang-dao\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "note": "气血/内力拉高；set_skill 之后设置，避免 max_qi 被内功重算"
+    },
+    {
+      "send": "call me->set(\"max_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"max_neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "note": "样本 1：exert:biyun-xinfa/jiedu 碧云驱毒（busy5/内力-50/驱散 drunk）"
+    },
+    {
+      "note": "enable force 会重置内力(内力必须重新锻练)，因此每发先 enable、再回填内力"
+    },
+    {
+      "send": "enable force biyun-xinfa",
+      "idle": 0.4
+    },
+    {
+      "note": "P3 S1C1 jiedu"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->apply_condition(\"drunk\",10)",
+      "expect": "apply_condition",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert jiedu",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S1C1 busy 探针：忙乱中立刻再放一次，应被「上一个动作还没有完成」拦截"
+    },
+    {
+      "send": "exert jiedu",
+      "idle": 0.15
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S1C2 jiedu"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->apply_condition(\"drunk\",10)",
+      "expect": "apply_condition",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert jiedu",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S1C3 jiedu"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->apply_condition(\"drunk\",10)",
+      "expect": "apply_condition",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert jiedu",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 2：exert:shayi-xinfa/qudu 杀意驱毒（busy4/内力-50/清 drunk/重置 jiali）"
+    },
+    {
+      "send": "enable force shayi-xinfa",
+      "idle": 0.4
+    },
+    {
+      "note": "P3 S2C1 qudu"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"jiali\",10)",
+      "expect": "= 10",
+      "timeout": 6
+    },
+    {
+      "send": "call me->apply_condition(\"drunk\",10)",
+      "expect": "apply_condition",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"jiali\")",
+      "expect": "query(\"jiali\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert qudu",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"jiali\")",
+      "expect": "query(\"jiali\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S2C1 busy 探针：忙乱中立刻再放一次"
+    },
+    {
+      "send": "exert qudu",
+      "idle": 0.15
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S2C2 qudu"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"jiali\",10)",
+      "expect": "= 10",
+      "timeout": 6
+    },
+    {
+      "send": "call me->apply_condition(\"drunk\",10)",
+      "expect": "apply_condition",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"jiali\")",
+      "expect": "query(\"jiali\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert qudu",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"jiali\")",
+      "expect": "query(\"jiali\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S2C3 qudu"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"jiali\",10)",
+      "expect": "= 10",
+      "timeout": 6
+    },
+    {
+      "send": "call me->apply_condition(\"drunk\",10)",
+      "expect": "apply_condition",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"jiali\")",
+      "expect": "query(\"jiali\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert qudu",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"jiali\")",
+      "expect": "query(\"jiali\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_condition(\"drunk\")",
+      "expect": "query_condition(\"drunk\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 3：exert:xixing-dafa/sangong 功散八脉（busy1/max_neili-1/无内力消耗）"
+    },
+    {
+      "send": "enable force xixing-dafa",
+      "idle": 0.4
+    },
+    {
+      "note": "P3 S3C1 sangong"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"max_neili\")",
+      "expect": "query(\"max_neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert sangong",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"max_neili\")",
+      "expect": "query(\"max_neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S3C1 busy 探针：忙乱中立刻再放一次"
+    },
+    {
+      "send": "exert sangong",
+      "idle": 0.15
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S3C2 sangong"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"max_neili\")",
+      "expect": "query(\"max_neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert sangong",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"max_neili\")",
+      "expect": "query(\"max_neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S3C3 sangong"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"max_neili\")",
+      "expect": "query(\"max_neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "exert sangong",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"max_neili\")",
+      "expect": "query(\"max_neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "进入战斗段：复木人并清 dodge/parry，木人 accept_fight 会复制玩家技能"
+    },
+    {
+      "send": "call me->set(\"max_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"max_neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "clone d/city/wuguan/npc/muren",
+      "expect": "复制成功",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"max_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "fight muren",
+      "expect": "领教",
+      "timeout": 8
+    },
+    {
+      "send": "call muren->set_skill(\"dodge\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"parry\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"sword\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"blade\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"staff\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"unarmed\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "note": "样本 4：perform:shedao-qigong/chang1 唱仙加力（buff 自身/内力-200/chang+1/apply attack+dodge+defense+1/busy 无）"
+    },
+    {
+      "send": "enable sword shedao-qigong",
+      "idle": 0.4
+    },
+    {
+      "send": "clone d/city/obj/changjian",
+      "expect": "复制成功",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "wield jian",
+      "idle": 0.4
+    },
+    {
+      "note": "P3 S4C1 chang1"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform sword.chang1",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S4C2 chang1"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform sword.chang1",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S4C3 chang1"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform sword.chang1",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 5：perform:shedao-qigong/chang2 唱仙回内（buff 自身/内力+100/chang-1/apply 各-1/busy 无）"
+    },
+    {
+      "note": "P3 S5C1 chang2"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform sword.chang2",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S5C2 chang2"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform sword.chang2",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S5C3 chang2"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform sword.chang2",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"chang\")",
+      "expect": "query_temp(\"chang\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/attack\")",
+      "expect": "query_temp(\"apply/attack\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/dodge\")",
+      "expect": "query_temp(\"apply/dodge\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_temp(\"apply/defense\")",
+      "expect": "query_temp(\"apply/defense\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 6：perform:dongyang-dao/luan 乱刀诀（5 段/内力-100/自身 busy 1+random(5)/目标 random busy1）"
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "unwield jian",
+      "idle": 0.3
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "clone d/city/obj/gangdao",
+      "expect": "复制成功",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "wield blade",
+      "idle": 0.6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "enable blade dongyang-dao",
+      "idle": 0.4
+    },
+    {
+      "note": "P3 S6C1 luan"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform blade.luan",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S6C2 luan"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform blade.luan",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "P3 S6C3 luan"
+    },
+    {
+      "send": "call me->set(\"neili\",50000)",
+      "expect": "= 50000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "perform blade.luan",
+      "idle": 0.1
+    },
+    {
+      "sleep": 0.05
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query_busy()",
+      "expect": "query_busy",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "全部样本结束：halt + 清 busy + quit"
+    },
+    {
+      "send": "halt",
+      "expect": "跳出战圈",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "sleep": 0.4
+    },
+    {
+      "send": "halt",
+      "idle": 0.4
+    },
+    {
+      "send": "quit",
+      "expect": "下次光临",
+      "timeout": 8
+    }
+  ]
+}

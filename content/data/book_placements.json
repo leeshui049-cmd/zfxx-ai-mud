@@ -1,0 +1,267 @@
+{
+  "books": ".\\content\\data\\books.json",
+  "generator": "kernel/tools/extract_book_placements.py",
+  "merchant_shelves": {
+    "d/city/npc/chen": {
+      "books": [
+        {
+          "path": "clone/book/basic-sword",
+          "source": "d/city/npc/chen.c:39"
+        },
+        {
+          "path": "clone/book/basic-blade",
+          "source": "d/city/npc/chen.c:40"
+        },
+        {
+          "path": "clone/book/basic-dagger",
+          "source": "d/city/npc/chen.c:41"
+        },
+        {
+          "path": "clone/book/basic-unarmed",
+          "source": "d/city/npc/chen.c:42"
+        },
+        {
+          "path": "clone/book/basic-dodge",
+          "source": "d/city/npc/chen.c:43"
+        },
+        {
+          "path": "clone/book/basic-parry",
+          "source": "d/city/npc/chen.c:44"
+        },
+        {
+          "path": "clone/book/basic-force",
+          "source": "d/city/npc/chen.c:45"
+        },
+        {
+          "path": "clone/book/basic-staff",
+          "source": "d/city/npc/chen.c:46"
+        },
+        {
+          "path": "clone/book/basic-whip",
+          "source": "d/city/npc/chen.c:47"
+        },
+        {
+          "path": "clone/book/basic-club",
+          "source": "d/city/npc/chen.c:48"
+        },
+        {
+          "path": "clone/book/basic-throwing",
+          "source": "d/city/npc/chen.c:49"
+        }
+      ],
+      "name": "陈有德",
+      "reachable": false,
+      "room": "d/city/wuguan",
+      "steps": null
+    },
+    "d/city/npc/zhu": {
+      "books": [
+        {
+          "path": "clone/book/lbook1",
+          "source": "d/city/npc/zhu.c:39"
+        },
+        {
+          "path": "clone/book/lbook2",
+          "source": "d/city/npc/zhu.c:40"
+        },
+        {
+          "path": "clone/book/lbook3",
+          "source": "d/city/npc/zhu.c:41"
+        }
+      ],
+      "name": "朱熹",
+      "reachable": true,
+      "room": "d/city/shuyuan",
+      "steps": 2
+    }
+  },
+  "rooms": {
+    "d/gaibang/mishi": {
+      "books": [],
+      "file": "d/gaibang/mishi.c",
+      "reachable": true,
+      "runtime": [
+        {
+          "kind": "runtime",
+          "note": "源码在 create()/触发动作里 new() 后 move()，不是静态 objects",
+          "path": "clone/book/staff_book",
+          "source": "d/gaibang/mishi.c:47"
+        }
+      ],
+      "short": "密室",
+      "steps": 14
+    },
+    "d/shaolin/beilin3": {
+      "books": [
+        {
+          "kind": "static",
+          "path": "clone/book/book-stone",
+          "quantity": 1,
+          "source": "d/shaolin/beilin3.c:22"
+        }
+      ],
+      "file": "d/shaolin/beilin3.c",
+      "reachable": false,
+      "runtime": [],
+      "short": "地下室",
+      "steps": null
+    },
+    "d/shaolin/cjlou1": {
+      "books": [
+        {
+          "kind": "static",
+          "path": "clone/book/wuji1",
+          "quantity": 1,
+          "source": "d/shaolin/cjlou1.c:21"
+        },
+        {
+          "kind": "static",
+          "path": "clone/book/wuji2",
+          "quantity": 1,
+          "source": "d/shaolin/cjlou1.c:22"
+        },
+        {
+          "kind": "static",
+          "path": "clone/book/wuji3",
+          "quantity": 1,
+          "source": "d/shaolin/cjlou1.c:23"
+        }
+      ],
+      "file": "d/shaolin/cjlou1.c",
+      "reachable": false,
+      "runtime": [
+        {
+          "kind": "runtime",
+          "note": "源码运行期 move() 到房间，不是静态 objects",
+          "path": "clone/book/wuji4",
+          "source": "d/shaolin/cjlou1.c:29"
+        }
+      ],
+      "short": "藏经阁二楼",
+      "steps": null
+    },
+    "d/shaolin/damodong": {
+      "books": [
+        {
+          "kind": "static",
+          "path": "clone/book/book-bamboo",
+          "quantity": 1,
+          "source": "d/shaolin/damodong.c:19"
+        }
+      ],
+      "file": "d/shaolin/damodong.c",
+      "reachable": false,
+      "runtime": [],
+      "short": "达摩洞",
+      "steps": null
+    },
+    "d/shaolin/dmyuan2": {
+      "books": [
+        {
+          "kind": "static",
+          "path": "clone/book/xisuijing",
+          "quantity": 1,
+          "source": "d/shaolin/dmyuan2.c:20"
+        }
+      ],
+      "file": "d/shaolin/dmyuan2.c",
+      "reachable": false,
+      "runtime": [],
+      "short": "达摩院二楼",
+      "steps": null
+    },
+    "d/shaolin/dxbdian": {
+      "books": [],
+      "file": "d/shaolin/dxbdian.c",
+      "reachable": false,
+      "runtime": [
+        {
+          "kind": "runtime",
+          "note": "源码在 create()/触发动作里 new() 后 move()，不是静态 objects",
+          "path": "clone/book/book-silk",
+          "source": "d/shaolin/dxbdian.c:56"
+        }
+      ],
+      "short": "大雄宝殿",
+      "steps": null
+    },
+    "d/shaolin/putiyuan": {
+      "books": [],
+      "file": "d/shaolin/putiyuan.c",
+      "reachable": false,
+      "runtime": [
+        {
+          "kind": "runtime",
+          "note": "源码运行期 load_object(BOOK) 后 move()（任务/机关触发），不是静态 objects",
+          "path": "clone/book/yijinjing",
+          "source": "d/shaolin/putiyuan.c:176"
+        }
+      ],
+      "short": "菩提院",
+      "steps": null
+    },
+    "d/wudang/cangjingge": {
+      "books": [
+        {
+          "kind": "random",
+          "note": "books[random(sizeof(books))]，源码每次随机取一本",
+          "path": null,
+          "quantity": 1,
+          "source": "d/wudang/cangjingge.c:31",
+          "variants": [
+            "clone/book/laozi1",
+            "clone/book/daodejing-i",
+            "clone/book/laozi2",
+            "clone/book/daodejing-i",
+            "clone/book/laozi8",
+            "clone/book/daodejing-i",
+            "clone/book/laozi13",
+            "clone/book/laozi1",
+            "clone/book/laozi16",
+            "clone/book/daodejing-i",
+            "clone/book/laozi18"
+          ]
+        },
+        {
+          "kind": "random",
+          "note": "books[random(sizeof(books))]，源码每次随机取一本",
+          "path": null,
+          "quantity": 1,
+          "source": "d/wudang/cangjingge.c:32",
+          "variants": [
+            "clone/book/laozi1",
+            "clone/book/daodejing-i",
+            "clone/book/laozi2",
+            "clone/book/daodejing-i",
+            "clone/book/laozi8",
+            "clone/book/daodejing-i",
+            "clone/book/laozi13",
+            "clone/book/laozi1",
+            "clone/book/laozi16",
+            "clone/book/daodejing-i",
+            "clone/book/laozi18"
+          ]
+        }
+      ],
+      "file": "d/wudang/cangjingge.c",
+      "reachable": true,
+      "runtime": [],
+      "short": "藏经阁",
+      "steps": 33
+    }
+  },
+  "schema": "zfxx-book-placements/1",
+  "source_root": "mudlib",
+  "stats": {
+    "merchant_shelves": 2,
+    "reachable_rooms": 516,
+    "rooms_reachable_with_books": 2,
+    "rooms_with_books": 8,
+    "runtime_entries": 4,
+    "static_entries": 8,
+    "unresolved": 0,
+    "world_rooms": 908
+  },
+  "unresolved": [],
+  "world": ".\\content\\data\\world_rooms.json"
+}

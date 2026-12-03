@@ -1,0 +1,714 @@
+{
+  "area": "d/xuantian",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/xuantian/xiaolu",
+        "north": "d/xuantian/room7",
+        "out": "d/xuantian/pomiao",
+        "south": "d/xuantian/room2",
+        "west": "d/xuantian/room1"
+      },
+      "file": "d/xuantian/chi.c",
+      "id": "d/xuantian/chi",
+      "line": 6,
+      "long": "你面前突然出现一座巨大的水池，池水黑漆漆的，十分恐怖。\n你不由想起不少鬼故事中主人公跳水自尽的一段...",
+      "objects": [],
+      "short": "黑水池",
+      "source": "d/xuantian/chi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/dadao",
+        "enter": "d/xuantian/d/xuantian/room2",
+        "north": "d/xuantian/dadao",
+        "south": "d/xuantian/dadao",
+        "west": "d/xuantian/dadao"
+      },
+      "file": "d/xuantian/dadao.c",
+      "id": "d/xuantian/dadao",
+      "line": 7,
+      "long": "你一脚深一脚浅的走在黄泥之中，甭提有多难过\n更要命的是这里的地下似乎还有股吸力在不断的吸收\n你的生命力，还是走快些吧。",
+      "notes": [
+        "出口 enter 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 经静态展开解析为 d/xuantian/dadao（原文 '\"east\" :  __FILE__'）",
+        "出口 west 经静态展开解析为 d/xuantian/dadao（原文 '\"west\" :  __FILE__'）",
+        "出口 south 经静态展开解析为 d/xuantian/dadao（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xuantian/dadao（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "黄土大道",
+      "source": "d/xuantian/dadao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room2",
+        "south": "d/xuantian/d/xuantian/room6",
+        "west": "d/xuantian/d/xuantian/room4"
+      },
+      "file": "d/xuantian/dong.c",
+      "id": "d/xuantian/dong",
+      "item_desc": [
+        {
+          "label": "石头",
+          "text": "很光滑的钟乳石，你用手一推，竟然可以推动。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是一个天然的石洞，到处长满了钟乳石(shi)，\n你看着这天然的奇景，不由觉得大自然的魅力之大。\n简直无所不在，无所不包。",
+      "notes": [
+        "出口 south 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room4'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room4；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xuantian/dong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xuantian/d/xuantian/lyj"
+      },
+      "file": "d/xuantian/door.c",
+      "id": "d/xuantian/door",
+      "line": 6,
+      "long": "你拖着疲惫的身体来到了一座石门前，只听道一阵悠扬的\n琴声从门内传出来，你精神一振，想要进去看个究竟，可是一\n位面带落寞的青衣少年站在门口，用冷冰冰的眼神望着你。",
+      "notes": [
+        "出口 north 使用纯相对名 'd/xuantian/lyj'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/lyj；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": "d/xuantian/d/xuantian/npc/han",
+          "quantity": 1,
+          "raw": "\"d/xuantian/npc/han\""
+        }
+      ],
+      "short": "石门",
+      "source": "d/xuantian/door.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xuantian/d/xuantian/xiaolu"
+      },
+      "file": "d/xuantian/lian.c",
+      "id": "d/xuantian/lian",
+      "line": 7,
+      "long": "这里就是玄天派的面壁间了，你只见到四面的墙壁上都\n雕刻着不同形状的人，演示着不同的轻功身法和拳脚招式。",
+      "notes": [
+        "出口 west 使用纯相对名 'd/xuantian/xiaolu'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/xiaolu；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "面壁间",
+      "source": "d/xuantian/lian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room1",
+        "south": "d/xuantian/door"
+      },
+      "file": "d/xuantian/lyj.c",
+      "id": "d/xuantian/lyj",
+      "line": 6,
+      "long": "你一进的门来就闻到一股香气，只见一为面貌清\n雅的老人正背对着你弹琴，琴音时浊时清，清如春林\n鸟语，浊如黄河波涛，你直听的入迷了。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room1'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room1；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": "d/xuantian/d/xuantian/npc/wuming",
+          "quantity": 1,
+          "raw": "\"d/xuantian/npc/wuming\""
+        }
+      ],
+      "short": "凌云居",
+      "source": "d/xuantian/lyj.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/xuantian/midao.c",
+      "id": "d/xuantian/midao",
+      "line": 8,
+      "long": "玄天派的秘密通道，无名老人所造。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "玄天秘道",
+      "source": "d/xuantian/midao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xuantian/d/xuantian/room1"
+      },
+      "file": "d/xuantian/pomiao.c",
+      "id": "d/xuantian/pomiao",
+      "item_desc": [
+        {
+          "label": "字画",
+          "text": "天马行空破流星，摧心销魂化无形。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是一座多年未有人来过的破庙，一眼望去灰蒙蒙的尽是灰尘。\n奇怪的是庙中的一副字画(zihua)竟然是干净异常，与别的地方\n形成了鲜明的对比。",
+      "notes": [
+        "出口 north 使用纯相对名 'd/xuantian/room1'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room1；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "破庙",
+      "source": "d/xuantian/pomiao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room2",
+        "north": "d/xuantian/d/xuantian/room1",
+        "south": "d/xuantian/d/xuantian/room2",
+        "up": "d/xuantian/d/xuantian/pomiao",
+        "west": "d/xuantian/d/xuantian/room3"
+      },
+      "file": "d/xuantian/room1.c",
+      "id": "d/xuantian/room1",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 up 使用纯相对名 'd/xuantian/pomiao'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/pomiao；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room1'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room1；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room3'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room3；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room11",
+        "north": "d/xuantian/d/xuantian/room6",
+        "south": "d/xuantian/d/xuantian/room2",
+        "west": "d/xuantian/d/xuantian/room7"
+      },
+      "file": "d/xuantian/room10.c",
+      "id": "d/xuantian/room10",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room11'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room11；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room10.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room7",
+        "north": "d/xuantian/d/xuantian/room6",
+        "south": "d/xuantian/d/xuantian/room2",
+        "west": "d/xuantian/d/xuantian/room13"
+      },
+      "file": "d/xuantian/room11.c",
+      "id": "d/xuantian/room11",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room13'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room13；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room11.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room7",
+        "north": "d/xuantian/d/xuantian/room6",
+        "south": "d/xuantian/d/xuantian/room2",
+        "west": "d/xuantian/d/xuantian/shui"
+      },
+      "file": "d/xuantian/room12.c",
+      "id": "d/xuantian/room12",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/shui'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/shui；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room12.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room7",
+        "north": "d/xuantian/d/xuantian/room6",
+        "south": "d/xuantian/d/xuantian/room2",
+        "west": "d/xuantian/d/xuantian/room14"
+      },
+      "file": "d/xuantian/room13.c",
+      "id": "d/xuantian/room13",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room14'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room14；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room13.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room7",
+        "north": "d/xuantian/d/xuantian/room15",
+        "south": "d/xuantian/d/xuantian/room2",
+        "west": "d/xuantian/d/xuantian/room8"
+      },
+      "file": "d/xuantian/room14.c",
+      "id": "d/xuantian/room14",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room15'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room15；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room8'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room8；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room14.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room12",
+        "north": "d/xuantian/d/xuantian/room6",
+        "south": "d/xuantian/d/xuantian/room2",
+        "west": "d/xuantian/d/xuantian/room3"
+      },
+      "file": "d/xuantian/room15.c",
+      "id": "d/xuantian/room15",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room12'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room12；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room3'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room3；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room15.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room1",
+        "north": "d/xuantian/d/xuantian/room6",
+        "south": "d/xuantian/d/xuantian/room2",
+        "west": "d/xuantian/d/xuantian/room3"
+      },
+      "file": "d/xuantian/room2.c",
+      "id": "d/xuantian/room2",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room1'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room1；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room3'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room3；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room2.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room7",
+        "north": "d/xuantian/d/xuantian/room2",
+        "south": "d/xuantian/d/xuantian/room4",
+        "west": "d/xuantian/d/xuantian/room3"
+      },
+      "file": "d/xuantian/room3.c",
+      "id": "d/xuantian/room3",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room4'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room4；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room3'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room3；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room3.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room1",
+        "north": "d/xuantian/d/xuantian/room5",
+        "south": "d/xuantian/d/xuantian/room6",
+        "west": "d/xuantian/d/xuantian/room3"
+      },
+      "file": "d/xuantian/room4.c",
+      "id": "d/xuantian/room4",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room1'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room1；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room5'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room5；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room3'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room3；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room4.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room1",
+        "north": "d/xuantian/d/xuantian/room7",
+        "south": "d/xuantian/d/xuantian/chi",
+        "west": "d/xuantian/d/xuantian/room3"
+      },
+      "file": "d/xuantian/room5.c",
+      "id": "d/xuantian/room5",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room1'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room1；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/chi'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/chi；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room3'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room3；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room5.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room7",
+        "north": "d/xuantian/d/xuantian/room8",
+        "south": "d/xuantian/d/xuantian/room9",
+        "west": "d/xuantian/d/xuantian/room6"
+      },
+      "file": "d/xuantian/room6.c",
+      "id": "d/xuantian/room6",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room8'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room8；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room9'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room9；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room6.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room6",
+        "north": "d/xuantian/d/xuantian/room7",
+        "south": "d/xuantian/d/xuantian/room8",
+        "west": "d/xuantian/d/xuantian/room6"
+      },
+      "file": "d/xuantian/room7.c",
+      "id": "d/xuantian/room7",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room8'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room8；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room7.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room6",
+        "north": "d/xuantian/d/xuantian/room7",
+        "south": "d/xuantian/d/xuantian/room8",
+        "west": "d/xuantian/d/xuantian/room7"
+      },
+      "file": "d/xuantian/room8.c",
+      "id": "d/xuantian/room8",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room8'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room8；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room8.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/room6",
+        "north": "d/xuantian/d/xuantian/room2",
+        "south": "d/xuantian/d/xuantian/room8",
+        "west": "d/xuantian/d/xuantian/room7"
+      },
+      "file": "d/xuantian/room9.c",
+      "id": "d/xuantian/room9",
+      "line": 10,
+      "long": "你走进这灯光昏暗的石头小道里，四周传来些奇怪的吼声。",
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/room6'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room6；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 north 使用纯相对名 'd/xuantian/room2'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room2；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/room8'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room8；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/xuantian/room7'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/room7；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 2,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石道",
+      "source": "d/xuantian/room9.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/room3",
+        "north": "d/xuantian/room7",
+        "south": "d/xuantian/room5",
+        "west": "d/xuantian/room2"
+      },
+      "file": "d/xuantian/shui.c",
+      "id": "d/xuantian/shui",
+      "line": 6,
+      "long": "你眼前是一道天然的地下河流，黑暗中透着凉意，\n你根本不知道这地下水的深浅，也不知道水中是否会\n有怪物等着闻到血腥，你可以尝试（qian)潜下去看看。",
+      "objects": [],
+      "short": "地下水",
+      "source": "d/xuantian/shui.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xuantian/work"
+      },
+      "file": "d/xuantian/wall.c",
+      "id": "d/xuantian/wall",
+      "line": 6,
+      "long": "你爬上墙头，四周黑蒙蒙的，忽然一个人影出现在你面前。",
+      "objects": [],
+      "short": "墙上",
+      "source": "d/xuantian/wall.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/wall",
+        "west": "d/xuantian/d/city/work1"
+      },
+      "file": "d/xuantian/work.c",
+      "id": "d/xuantian/work",
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": "现在正紧缺人手，急需雇佣一批短工来干活。\nwork     开始工作。"
+        }
+      ],
+      "line": 8,
+      "long": "这是一间谷物加工厂，这里是谷子脱壳成米的地方。米厂老板是一\n个一看就知道是十分精明的干瘦的中年人，老是带着一脸奸笑。你可以\n看到许多人正在忙忙碌碌的工作着，门口挂著一块牌子(sign)。",
+      "notes": [
+        "出口 west 使用纯相对名 'd/city/work1'，按 LPC 规则相对房间目录解析为 d/xuantian/d/city/work1；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "谷物加工厂",
+      "source": "d/xuantian/work.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/xuantian/d/xuantian/pomiao",
+        "out": "d/xuantian/d/xuantian/dadao"
+      },
+      "file": "d/xuantian/xiaojin.c",
+      "id": "d/xuantian/xiaojin",
+      "line": 5,
+      "long": "你终于走出了地底来到了一条小径，高兴的你\n用力吸了一口气，忽然你看到一块巨大的圆石，奇怪\n的是石头上竟然插着把生锈的短刀。",
+      "notes": [
+        "出口 out 使用纯相对名 'd/xuantian/dadao'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/dadao；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 enter 使用纯相对名 'd/xuantian/pomiao'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/pomiao；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "小径",
+      "source": "d/xuantian/xiaojin.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuantian/d/xuantian/lian",
+        "south": "d/xuantian/d/xuantian/lyj",
+        "west": "d/xuantian/d/xuantian/chi"
+      },
+      "file": "d/xuantian/xiaolu.c",
+      "id": "d/xuantian/xiaolu",
+      "line": 5,
+      "long": "这是一条小石头铺成的小路，东边好像是通往\n玄天派的面壁间，而西边则是到玄天派黑水池子的路。\n",
+      "notes": [
+        "出口 west 使用纯相对名 'd/xuantian/chi'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/chi；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'd/xuantian/lian'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/lian；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 south 使用纯相对名 'd/xuantian/lyj'，按 LPC 规则相对房间目录解析为 d/xuantian/d/xuantian/lyj；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "石头小路",
+      "source": "d/xuantian/xiaolu.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/xuantian/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 91,
+    "exits_dynamic": 0,
+    "exits_resolved": 91,
+    "exits_static": 91,
+    "exits_unresolved": 0,
+    "object_ref_entries": 17,
+    "rooms": 28,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 17,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

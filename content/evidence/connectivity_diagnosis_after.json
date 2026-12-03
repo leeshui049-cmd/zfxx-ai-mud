@@ -1,0 +1,2637 @@
+{
+  "world": "content\\data\\world_connected.json",
+  "source_root": "mudlib",
+  "start": "d/city/guangchang",
+  "rooms": 955,
+  "walkable_reachable": 710,
+  "walkable_unreachable": 245,
+  "graph_reachable": 714,
+  "graph_unreachable": 241,
+  "walkable_per_area": {
+    "cmds/bz": {
+      "rooms": 5,
+      "reachable": 5,
+      "unreachable": 0
+    },
+    "d/beijing": {
+      "rooms": 3,
+      "reachable": 3,
+      "unreachable": 0
+    },
+    "d/changan": {
+      "rooms": 141,
+      "reachable": 137,
+      "unreachable": 4
+    },
+    "d/city": {
+      "rooms": 217,
+      "reachable": 167,
+      "unreachable": 50
+    },
+    "d/emei": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/fuben": {
+      "rooms": 67,
+      "reachable": 1,
+      "unreachable": 66
+    },
+    "d/gaibang": {
+      "rooms": 63,
+      "reachable": 6,
+      "unreachable": 57
+    },
+    "d/guiyun": {
+      "rooms": 25,
+      "reachable": 11,
+      "unreachable": 14
+    },
+    "d/heimuya": {
+      "rooms": 3,
+      "reachable": 3,
+      "unreachable": 0
+    },
+    "d/henshan": {
+      "rooms": 4,
+      "reachable": 4,
+      "unreachable": 0
+    },
+    "d/huanghe": {
+      "rooms": 56,
+      "reachable": 54,
+      "unreachable": 2
+    },
+    "d/migong": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/pk": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/quanzhen": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/quanzhou": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/room": {
+      "rooms": 4,
+      "reachable": 1,
+      "unreachable": 3
+    },
+    "d/shaolin": {
+      "rooms": 191,
+      "reachable": 155,
+      "unreachable": 36
+    },
+    "d/songshan": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/suzhou": {
+      "rooms": 3,
+      "reachable": 3,
+      "unreachable": 0
+    },
+    "d/taishan": {
+      "rooms": 33,
+      "reachable": 33,
+      "unreachable": 0
+    },
+    "d/village": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/wizard": {
+      "rooms": 2,
+      "reachable": 1,
+      "unreachable": 1
+    },
+    "d/wudang": {
+      "rooms": 108,
+      "reachable": 96,
+      "unreachable": 12
+    },
+    "d/xiangyang": {
+      "rooms": 4,
+      "reachable": 4,
+      "unreachable": 0
+    },
+    "d/xiaoyao": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/xingxiu": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/xuantian": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/xueshan": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "fuben/jlj": {
+      "rooms": 4,
+      "reachable": 4,
+      "unreachable": 0
+    }
+  },
+  "graph_per_area": {
+    "cmds/bz": {
+      "rooms": 5,
+      "reachable": 5,
+      "unreachable": 0
+    },
+    "d/beijing": {
+      "rooms": 3,
+      "reachable": 3,
+      "unreachable": 0
+    },
+    "d/changan": {
+      "rooms": 141,
+      "reachable": 137,
+      "unreachable": 4
+    },
+    "d/city": {
+      "rooms": 217,
+      "reachable": 168,
+      "unreachable": 49
+    },
+    "d/emei": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/fuben": {
+      "rooms": 67,
+      "reachable": 1,
+      "unreachable": 66
+    },
+    "d/gaibang": {
+      "rooms": 63,
+      "reachable": 6,
+      "unreachable": 57
+    },
+    "d/guiyun": {
+      "rooms": 25,
+      "reachable": 11,
+      "unreachable": 14
+    },
+    "d/heimuya": {
+      "rooms": 3,
+      "reachable": 3,
+      "unreachable": 0
+    },
+    "d/henshan": {
+      "rooms": 4,
+      "reachable": 4,
+      "unreachable": 0
+    },
+    "d/huanghe": {
+      "rooms": 56,
+      "reachable": 54,
+      "unreachable": 2
+    },
+    "d/migong": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/pk": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/quanzhen": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/quanzhou": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/room": {
+      "rooms": 4,
+      "reachable": 4,
+      "unreachable": 0
+    },
+    "d/shaolin": {
+      "rooms": 191,
+      "reachable": 155,
+      "unreachable": 36
+    },
+    "d/songshan": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/suzhou": {
+      "rooms": 3,
+      "reachable": 3,
+      "unreachable": 0
+    },
+    "d/taishan": {
+      "rooms": 33,
+      "reachable": 33,
+      "unreachable": 0
+    },
+    "d/village": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/wizard": {
+      "rooms": 2,
+      "reachable": 1,
+      "unreachable": 1
+    },
+    "d/wudang": {
+      "rooms": 108,
+      "reachable": 96,
+      "unreachable": 12
+    },
+    "d/xiangyang": {
+      "rooms": 4,
+      "reachable": 4,
+      "unreachable": 0
+    },
+    "d/xiaoyao": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/xingxiu": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/xuantian": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "d/xueshan": {
+      "rooms": 2,
+      "reachable": 2,
+      "unreachable": 0
+    },
+    "fuben/jlj": {
+      "rooms": 4,
+      "reachable": 4,
+      "unreachable": 0
+    }
+  },
+  "components": {
+    "count": 71,
+    "sizes": [
+      804,
+      15,
+      12,
+      11,
+      11,
+      10,
+      5,
+      5,
+      5,
+      5,
+      5,
+      4,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "main_size": 804,
+    "unreachable_components": [
+      {
+        "size": 15,
+        "rooms": [
+          "d/fuben/sshl/enter",
+          "d/fuben/sshl/h10",
+          "d/fuben/sshl/h11",
+          "d/fuben/sshl/h12",
+          "d/fuben/sshl/h13",
+          "d/fuben/sshl/h14",
+          "d/fuben/sshl/h15",
+          "d/fuben/sshl/h2",
+          "d/fuben/sshl/h3",
+          "d/fuben/sshl/h4",
+          "d/fuben/sshl/h5",
+          "d/fuben/sshl/h6",
+          "d/fuben/sshl/h7",
+          "d/fuben/sshl/h8",
+          "d/fuben/sshl/h9"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 15,
+            "reachable": 15,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 12,
+        "rooms": [
+          "d/fuben/wolong/enter",
+          "d/fuben/wolong/room0",
+          "d/fuben/wolong/room1",
+          "d/fuben/wolong/room11",
+          "d/fuben/wolong/room12",
+          "d/fuben/wolong/room13",
+          "d/fuben/wolong/room14",
+          "d/fuben/wolong/room15",
+          "d/fuben/wolong/room16",
+          "d/fuben/wolong/room2",
+          "d/fuben/wolong/room3",
+          "d/fuben/wolong/room4"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 12,
+            "reachable": 12,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 11,
+        "rooms": [
+          "d/fuben/heifeng/enter",
+          "d/fuben/heifeng/room1",
+          "d/fuben/heifeng/room11",
+          "d/fuben/heifeng/room12",
+          "d/fuben/heifeng/room13",
+          "d/fuben/heifeng/room14",
+          "d/fuben/heifeng/room15",
+          "d/fuben/heifeng/room16",
+          "d/fuben/heifeng/room2",
+          "d/fuben/heifeng/room3",
+          "d/fuben/heifeng/room4"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 11,
+            "reachable": 11,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 11,
+        "rooms": [
+          "d/guiyun/chufang",
+          "d/guiyun/damen",
+          "d/guiyun/dating",
+          "d/guiyun/huating",
+          "d/guiyun/huayuan",
+          "d/guiyun/liangong",
+          "d/guiyun/matou",
+          "d/guiyun/nanxiangfang",
+          "d/guiyun/nvxiangfang",
+          "d/guiyun/qianyuan",
+          "d/guiyun/shufang"
+        ],
+        "areas": {
+          "d/guiyun": {
+            "rooms": 11,
+            "reachable": 11,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 10,
+        "rooms": [
+          "d/fuben/canglong/enter",
+          "d/fuben/canglong/room1",
+          "d/fuben/canglong/room11",
+          "d/fuben/canglong/room12",
+          "d/fuben/canglong/room13",
+          "d/fuben/canglong/room14",
+          "d/fuben/canglong/room15",
+          "d/fuben/canglong/room16",
+          "d/fuben/canglong/room2",
+          "d/fuben/canglong/room3"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 10,
+            "reachable": 10,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 5,
+        "rooms": [
+          "d/city/khy/c1",
+          "d/city/khy/c2",
+          "d/city/khy/c3",
+          "d/city/khy/c4",
+          "d/city/khy/c5"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 5,
+            "reachable": 5,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 5,
+        "rooms": [
+          "d/gaibang/jingji/center",
+          "d/gaibang/jingji/east",
+          "d/gaibang/jingji/north",
+          "d/gaibang/jingji/south",
+          "d/gaibang/jingji/west"
+        ],
+        "areas": {
+          "d/gaibang": {
+            "rooms": 5,
+            "reachable": 5,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 5,
+        "rooms": [
+          "d/shaolin/jingji/center",
+          "d/shaolin/jingji/east",
+          "d/shaolin/jingji/north",
+          "d/shaolin/jingji/south",
+          "d/shaolin/jingji/west"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 5,
+            "reachable": 5,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 5,
+        "rooms": [
+          "d/shaolin/wuxing0",
+          "d/shaolin/wuxing1",
+          "d/shaolin/wuxing2",
+          "d/shaolin/wuxing3",
+          "d/shaolin/wuxing4"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 5,
+            "reachable": 5,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 5,
+        "rooms": [
+          "d/wudang/jingji/center",
+          "d/wudang/jingji/east",
+          "d/wudang/jingji/north",
+          "d/wudang/jingji/south",
+          "d/wudang/jingji/west"
+        ],
+        "areas": {
+          "d/wudang": {
+            "rooms": 5,
+            "reachable": 5,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 4,
+        "rooms": [
+          "d/shaolin/andao1",
+          "d/shaolin/jianyu",
+          "d/shaolin/jianyu1",
+          "d/shaolin/rukou"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 4,
+            "reachable": 4,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 2,
+        "rooms": [
+          "d/city/khy/a0",
+          "d/city/khy/b9"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 2,
+            "reachable": 2,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 2,
+        "rooms": [
+          "d/fuben/qianchipu/qianchipu",
+          "d/fuben/qianchipu/qianchipu2"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 2,
+            "reachable": 2,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 3,
+        "first_broken_edge": {
+          "target": "d/huashan/qianchi",
+          "exists_in_source": true,
+          "directions": [
+            "south"
+          ],
+          "refs": [
+            "d/fuben/qianchipu/qianchipu"
+          ]
+        },
+        "boundary_edges": [
+          {
+            "target": "d/huashan/qianchi",
+            "exists_in_source": true,
+            "directions": [
+              "south"
+            ],
+            "refs": [
+              "d/fuben/qianchipu/qianchipu"
+            ]
+          },
+          {
+            "target": "d/lunjian/enter",
+            "exists_in_source": true,
+            "directions": [
+              "north"
+            ],
+            "refs": [
+              "d/fuben/qianchipu/qianchipu"
+            ]
+          },
+          {
+            "target": "d/lunjians/enter",
+            "exists_in_source": true,
+            "directions": [
+              "east"
+            ],
+            "refs": [
+              "d/fuben/qianchipu/qianchipu"
+            ]
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "rooms": [
+          "d/fuben/xixia/jiaochang",
+          "d/fuben/xixia/jiaochang2"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 2,
+            "reachable": 2,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 1,
+        "first_broken_edge": {
+          "target": "d/lingzhou/beidajie",
+          "exists_in_source": true,
+          "directions": [
+            "east"
+          ],
+          "refs": [
+            "d/fuben/xixia/jiaochang"
+          ]
+        },
+        "boundary_edges": [
+          {
+            "target": "d/lingzhou/beidajie",
+            "exists_in_source": true,
+            "directions": [
+              "east"
+            ],
+            "refs": [
+              "d/fuben/xixia/jiaochang"
+            ]
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "rooms": [
+          "d/guiyun/jinship",
+          "d/guiyun/ship"
+        ],
+        "areas": {
+          "d/guiyun": {
+            "rooms": 2,
+            "reachable": 2,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/changan/prison"
+        ],
+        "areas": {
+          "d/changan": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/cangku"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/damo"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 1,
+        "first_broken_edge": {
+          "target": "d/city/road1",
+          "exists_in_source": false,
+          "directions": [
+            "east"
+          ],
+          "refs": [
+            "d/city/damo"
+          ]
+        },
+        "boundary_edges": [
+          {
+            "target": "d/city/road1",
+            "exists_in_source": false,
+            "directions": [
+              "east"
+            ],
+            "refs": [
+              "d/city/damo"
+            ]
+          }
+        ]
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/duchuan"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a1"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a2"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a3"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a4"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a5"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a6"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a7"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a8"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/a9"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/b0"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/b2"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/b3"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/b4"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/b5"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/b6"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/b7"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/khy/b8"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/kongzhong"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/mrtroom"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/obj/jiaonei"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/quanzhou"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 1,
+        "first_broken_edge": {
+          "target": "d/city/road10",
+          "exists_in_source": false,
+          "directions": [
+            "west"
+          ],
+          "refs": [
+            "d/city/quanzhou"
+          ]
+        },
+        "boundary_edges": [
+          {
+            "target": "d/city/road10",
+            "exists_in_source": false,
+            "directions": [
+              "west"
+            ],
+            "refs": [
+              "d/city/quanzhou"
+            ]
+          }
+        ]
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/shenlong"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 1,
+        "first_broken_edge": {
+          "target": "d/city/road7",
+          "exists_in_source": false,
+          "directions": [
+            "west"
+          ],
+          "refs": [
+            "d/city/shenlong"
+          ]
+        },
+        "boundary_edges": [
+          {
+            "target": "d/city/road7",
+            "exists_in_source": false,
+            "directions": [
+              "west"
+            ],
+            "refs": [
+              "d/city/shenlong"
+            ]
+          }
+        ]
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/tianshan"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 1,
+        "first_broken_edge": {
+          "target": "d/city/road2",
+          "exists_in_source": false,
+          "directions": [
+            "east"
+          ],
+          "refs": [
+            "d/city/tianshan"
+          ]
+        },
+        "boundary_edges": [
+          {
+            "target": "d/city/road2",
+            "exists_in_source": false,
+            "directions": [
+              "east"
+            ],
+            "refs": [
+              "d/city/tianshan"
+            ]
+          }
+        ]
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/city/wuguan/houyuan2"
+        ],
+        "areas": {
+          "d/city": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/canglong/room10"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/canglong/room4"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/canglong/room5"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/canglong/room6"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/canglong/room7"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/canglong/room8"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/canglong/room9"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/tiaozhan/enter"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/tiaozhan/enter1"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/tiaozhan/enter2"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/tiaozhan/enter3"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/tiaozhan/enter4"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/fuben/tiaozhan/enter5"
+        ],
+        "areas": {
+          "d/fuben": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/gaibang/jingji/enter"
+        ],
+        "areas": {
+          "d/gaibang": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/guiyun/duchuan"
+        ],
+        "areas": {
+          "d/guiyun": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/huanghe/duchuan"
+        ],
+        "areas": {
+          "d/huanghe": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/hanshuim"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/hantan1"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/hantan2"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/hantan3"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/shulin10"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/shulin11"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/shulin12"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/shulin13"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/shaolin/shulin9"
+        ],
+        "areas": {
+          "d/shaolin": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/wudang/langmei"
+        ],
+        "areas": {
+          "d/wudang": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 1,
+        "first_broken_edge": {
+          "target": "d/wudang/lameigt",
+          "exists_in_source": false,
+          "directions": [
+            "east"
+          ],
+          "refs": [
+            "d/wudang/langmei"
+          ]
+        },
+        "boundary_edges": [
+          {
+            "target": "d/wudang/lameigt",
+            "exists_in_source": false,
+            "directions": [
+              "east"
+            ],
+            "refs": [
+              "d/wudang/langmei"
+            ]
+          }
+        ]
+      },
+      {
+        "size": 1,
+        "rooms": [
+          "d/wudang/xiuxishi"
+        ],
+        "areas": {
+          "d/wudang": {
+            "rooms": 1,
+            "reachable": 1,
+            "unreachable": 0
+          }
+        },
+        "broken_edge_count": 0,
+        "first_broken_edge": null,
+        "boundary_edges": []
+      }
+    ]
+  },
+  "walkable_broken_edges": [
+    {
+      "target": "d/beijing/road8",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/beijing/road9"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/emei/xiaolu2",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/emei/xiaolu1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/fuzhou/fzroad7",
+      "directions": [
+        "southeast"
+      ],
+      "refs": [
+        "d/henshan/hsroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/gaibang/d/city/guangchang",
+      "directions": [
+        "out"
+      ],
+      "refs": [
+        "d/gaibang/inhole"
+      ],
+      "ref_count": 1,
+      "exists_in_source": false
+    },
+    {
+      "target": "d/gaibang/d/gaibang/jingji/enter",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/gaibang/inhole"
+      ],
+      "ref_count": 1,
+      "exists_in_source": false
+    },
+    {
+      "target": "d/henshan/hsroad3",
+      "directions": [
+        "southwest"
+      ],
+      "refs": [
+        "d/henshan/hsroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/henshan/hsroad6",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/henshan/hsroad7"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/huashan/jzroad1",
+      "directions": [
+        "northeast"
+      ],
+      "refs": [
+        "d/village/hsroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/migong/12gong/toby2",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/migong/12gong/toby1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/migong/d/xiangyang/caodi3",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/migong/migong1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": false
+    },
+    {
+      "target": "d/migong/migong2",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/migong/migong1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/quanzhen/dongmen",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/quanzhen/guandao2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/quanzhou/jiaxing",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/quanzhou/qzroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/quanzhou/qzroad3",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/quanzhou/qzroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/songshan/chongsheng",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/songshan/tianzhongge"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/suzhou/beidajie2",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/suzhou/beimen"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/suzhou/dongmen",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/quanzhou/qzroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/suzhou/toumenshan",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/suzhou/huqiu"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/tulong/tulong/haian",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/beijing/haigang"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/village/hsroad3",
+      "directions": [
+        "northwest"
+      ],
+      "refs": [
+        "d/village/hsroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/village/wexit",
+      "directions": [
+        "southeast"
+      ],
+      "refs": [
+        "d/heimuya/road6"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/caodi1",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/xiangyang/northgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/caodi2",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/xiangyang/northgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/caodi4",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/xiangyang/southgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/caodi5",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/xiangyang/southgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/northgate1",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/xiangyang/northgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/southgate1",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/xiangyang/southgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiaoyao/shulin1",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/xiaoyao/shulin2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xingxiu/xxroad3",
+      "directions": [
+        "northup"
+      ],
+      "refs": [
+        "d/xingxiu/xxroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xuantian/d/city/work1",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/xuantian/work"
+      ],
+      "ref_count": 1,
+      "exists_in_source": false
+    },
+    {
+      "target": "d/xueshan/neidian",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/xueshan/midao"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc10",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "fuben/jlj/ljc9"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc19",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "fuben/jlj/ljc9"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc2",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "fuben/jlj/ljc1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc24",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "fuben/jlj/ljc9"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc6",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "fuben/jlj/ljc5"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    }
+  ],
+  "graph_broken_edges": [
+    {
+      "target": "d/beijing/road8",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/beijing/road9"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/emei/xiaolu2",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/emei/xiaolu1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/fuzhou/fzroad7",
+      "directions": [
+        "southeast"
+      ],
+      "refs": [
+        "d/henshan/hsroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/gaibang/d/city/guangchang",
+      "directions": [
+        "out"
+      ],
+      "refs": [
+        "d/gaibang/inhole"
+      ],
+      "ref_count": 1,
+      "exists_in_source": false
+    },
+    {
+      "target": "d/gaibang/d/gaibang/jingji/enter",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/gaibang/inhole"
+      ],
+      "ref_count": 1,
+      "exists_in_source": false
+    },
+    {
+      "target": "d/henshan/hsroad3",
+      "directions": [
+        "southwest"
+      ],
+      "refs": [
+        "d/henshan/hsroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/henshan/hsroad6",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/henshan/hsroad7"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/huashan/jzroad1",
+      "directions": [
+        "northeast"
+      ],
+      "refs": [
+        "d/village/hsroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/migong/12gong/toby2",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/migong/12gong/toby1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/migong/d/xiangyang/caodi3",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/migong/migong1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": false
+    },
+    {
+      "target": "d/migong/migong2",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/migong/migong1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/quanzhen/dongmen",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/quanzhen/guandao2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/quanzhou/jiaxing",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/quanzhou/qzroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/quanzhou/qzroad3",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/quanzhou/qzroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/room/caihong/dating",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/room/caihong/xiaoyuan"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/room/dule/dulewu",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/room/dule/xiaoyuan"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/room/panlong/qianting",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/room/panlong/dayuan"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/songshan/chongsheng",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/songshan/tianzhongge"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/suzhou/beidajie2",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/suzhou/beimen"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/suzhou/dongmen",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/quanzhou/qzroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/suzhou/toumenshan",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/suzhou/huqiu"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/tulong/tulong/haian",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/beijing/haigang"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/village/hsroad3",
+      "directions": [
+        "northwest"
+      ],
+      "refs": [
+        "d/village/hsroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/village/wexit",
+      "directions": [
+        "southeast"
+      ],
+      "refs": [
+        "d/heimuya/road6"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/caodi1",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/xiangyang/northgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/caodi2",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/xiangyang/northgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/caodi4",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/xiangyang/southgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/caodi5",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/xiangyang/southgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/northgate1",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/xiangyang/northgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiangyang/southgate1",
+      "directions": [
+        "north"
+      ],
+      "refs": [
+        "d/xiangyang/southgate2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xiaoyao/shulin1",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "d/xiaoyao/shulin2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xingxiu/xxroad3",
+      "directions": [
+        "northup"
+      ],
+      "refs": [
+        "d/xingxiu/xxroad2"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "d/xuantian/d/city/work1",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "d/xuantian/work"
+      ],
+      "ref_count": 1,
+      "exists_in_source": false
+    },
+    {
+      "target": "d/xueshan/neidian",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "d/xueshan/midao"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc10",
+      "directions": [
+        "south"
+      ],
+      "refs": [
+        "fuben/jlj/ljc9"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc19",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "fuben/jlj/ljc9"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc2",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "fuben/jlj/ljc1"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc24",
+      "directions": [
+        "east"
+      ],
+      "refs": [
+        "fuben/jlj/ljc9"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    },
+    {
+      "target": "fuben/jlj/ljc6",
+      "directions": [
+        "west"
+      ],
+      "refs": [
+        "fuben/jlj/ljc5"
+      ],
+      "ref_count": 1,
+      "exists_in_source": true
+    }
+  ],
+  "unreachable_no_exit": [
+    "d/changan/prison",
+    "d/city/cangku",
+    "d/city/duchuan",
+    "d/city/khy/a1",
+    "d/city/khy/a2",
+    "d/city/khy/a3",
+    "d/city/khy/a4",
+    "d/city/khy/a5",
+    "d/city/khy/a6",
+    "d/city/khy/a7",
+    "d/city/khy/a8",
+    "d/city/khy/a9",
+    "d/city/khy/b0",
+    "d/city/khy/b2",
+    "d/city/khy/b3",
+    "d/city/khy/b4",
+    "d/city/khy/b5",
+    "d/city/khy/b6",
+    "d/city/khy/b7",
+    "d/city/khy/b8",
+    "d/city/khy/b9",
+    "d/city/kongzhong",
+    "d/city/mrtroom",
+    "d/city/obj/jiaonei",
+    "d/city/wuguan/houyuan2",
+    "d/fuben/canglong/room10",
+    "d/fuben/canglong/room4",
+    "d/fuben/canglong/room5",
+    "d/fuben/canglong/room6",
+    "d/fuben/canglong/room7",
+    "d/fuben/canglong/room8",
+    "d/fuben/canglong/room9",
+    "d/fuben/tiaozhan/enter",
+    "d/fuben/tiaozhan/enter1",
+    "d/fuben/tiaozhan/enter2",
+    "d/fuben/tiaozhan/enter3",
+    "d/fuben/tiaozhan/enter4",
+    "d/fuben/tiaozhan/enter5",
+    "d/gaibang/jingji/enter",
+    "d/guiyun/duchuan",
+    "d/guiyun/ship",
+    "d/huanghe/duchuan",
+    "d/shaolin/hanshuim",
+    "d/shaolin/hantan1",
+    "d/shaolin/hantan2",
+    "d/shaolin/hantan3",
+    "d/shaolin/shulin10",
+    "d/shaolin/shulin11",
+    "d/shaolin/shulin12",
+    "d/shaolin/shulin13",
+    "d/shaolin/shulin9",
+    "d/wudang/xiuxishi"
+  ],
+  "unreachable_special_only": [
+    "d/shaolin/bagua0",
+    "d/shaolin/bagua1",
+    "d/shaolin/bagua2",
+    "d/shaolin/bagua3",
+    "d/shaolin/bagua4",
+    "d/shaolin/bagua5",
+    "d/shaolin/bagua6",
+    "d/shaolin/bagua7"
+  ]
+}

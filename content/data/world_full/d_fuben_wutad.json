@@ -1,0 +1,50 @@
+{
+  "area": "d/fuben_wutad",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {},
+      "file": "d/fuben_wutad/wuxita.c",
+      "id": "d/fuben_wutad/wuxita",
+      "line": 9,
+      "long": "    这里是有着无穷无尽侠客的武塔，据说这座塔通天\n彻地，没有人知道具体有多少层，也没有人真正的到达过终点。",
+      "notes": [
+        "short 原文含宏 ['z']，已保留宏后的字面量",
+        "出口 up 无法静态解析（函数调用/数组）：'\"up\":__DIR__ \"wuxita/\"+x+\",\"+y+\",\"+(z+1)'",
+        "出口 down 无法静态解析（函数调用/数组）：'\"down\":__DIR__ \"wuxita/\"+x+\",\"+y+\",\"+(z-1)'"
+      ],
+      "objects": [],
+      "short": "武塔第层",
+      "source": "d/fuben_wutad/wuxita.c:9",
+      "unresolved_exits": [
+        {
+          "direction": "down",
+          "raw": "\"down\":__DIR__ \"wuxita/\"+x+\",\"+y+\",\"+(z-1)",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "up",
+          "raw": "\"up\":__DIR__ \"wuxita/\"+x+\",\"+y+\",\"+(z+1)",
+          "reason": "函数调用/数组"
+        }
+      ]
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/fuben_wutad/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 2,
+    "exits_dynamic": 0,
+    "exits_resolved": 0,
+    "exits_static": 0,
+    "exits_unresolved": 2,
+    "object_ref_entries": 0,
+    "rooms": 1,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 1,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

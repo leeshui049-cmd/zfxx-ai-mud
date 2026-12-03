@@ -1,0 +1,3580 @@
+{
+ "name": "coordinate_rooms",
+ "description": "坐标虚拟房间：langhuan7 坐标点/边界删出口、wuxita 层数/choisefloor；真实方向走位 + 巫师 data/info/where 取证",
+ "default_timeout": 8.0,
+ "steps": [
+  {
+   "note": "阶段0：保命准备（清条件；巨额气血/精神缓冲；临时护甲与全闪避；均末尾还原）"
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"max_qi\", 2000000000)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"eff_qi\", 2000000000)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"qi\", 2000000000)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"max_jing\", 2000000000)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"eff_jing\", 2000000000)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"jing\", 2000000000)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set_temp(\"apply/armor\", 50000000)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set_temp(\"apply/defense\", 10000000)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "note": "阶段0：goto 直达坐标路径（冷启动未实体化 → 失败）与基础文件入口"
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7/0,0,0",
+   "expect_any": [
+    "没有这个玩家",
+    "你到了地方",
+    "你在原地乱蹦"
+   ],
+   "timeout": 6
+  },
+  {
+   "send": "goto d/fuben_langhuan/langhuan7/0,0,0",
+   "expect_any": [
+    "没有这个玩家",
+    "你到了地方",
+    "你在原地乱蹦"
+   ],
+   "timeout": 6
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7",
+   "expect": "你到了地方",
+   "timeout": 6
+  },
+  {
+   "note": "采样点 (0,0,0)：基础文件对象（非虚拟）"
+  },
+  {
+   "send": "look",
+   "expect": "秘境入口",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7)",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7",
+   "expect": "档案",
+   "timeout": 6
+  },
+  {
+   "send": "call /d/fuben_langhuan/langhuan7->query(\"sllv\")",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "score",
+   "timeout": 4,
+   "idle": 0.8
+  },
+  {
+   "note": "goto 未实体化坐标 (0,2,0) 应失败（尚未被任何 look/出口拉入对象表）"
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7/0,2,0",
+   "expect_any": [
+    "没有这个玩家",
+    "你到了地方",
+    "你在原地乱蹦"
+   ],
+   "timeout": 6
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7",
+   "expect_any": [
+    "你到了地方",
+    "你在原地乱蹦"
+   ],
+   "timeout": 6
+  },
+  {
+   "note": "阶段1：(0,1,0) 经真实出口 north 进入；近入口无 mob"
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,1,0",
+   "timeout": 6
+  },
+  {
+   "note": "采样点 (0,1,0)"
+  },
+  {
+   "send": "look",
+   "expect": "秘境入口",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,1,0",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7/0,1,0",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7/0,1,0",
+   "expect_any": [
+    "你在原地乱蹦",
+    "你到了地方"
+   ],
+   "timeout": 6
+  },
+  {
+   "send": "south",
+   "expect": "langhuan7/0,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,0,0",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,1,0",
+   "timeout": 6
+  },
+  {
+   "note": "阶段2：(0,2,0) 与横向方向走位（y<=2 无 mob）"
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,2,0",
+   "timeout": 6
+  },
+  {
+   "note": "采样点 (0,2,0)"
+  },
+  {
+   "send": "look",
+   "expect": "秘境入口",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,2,0",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7/0,2,0",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "west",
+   "expect": "langhuan7/-1,2,0",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/-1,2,0",
+   "timeout": 5
+  },
+  {
+   "send": "east",
+   "expect": "langhuan7/0,2,0",
+   "timeout": 6
+  },
+  {
+   "note": "阶段3：(0,3,0) α 圈首个 mob 房：先取样，再麻醉清场"
+  },
+  {
+   "send": "north",
+   "expect": "α圈",
+   "timeout": 6
+  },
+  {
+   "note": "采样点 (0,3,0)"
+  },
+  {
+   "send": "look",
+   "expect": "α圈",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,3,0",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7/0,3,0",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "west",
+   "expect": "langhuan7/-1,3,0",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/-1,3,0",
+   "timeout": 5
+  },
+  {
+   "send": "look",
+   "expect": "α圈",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "east",
+   "expect": "langhuan7/0,3,0",
+   "timeout": 6
+  },
+  {
+   "note": "阶段4：north 逐层推进到 (0,30,0)；每房麻醉清场，避免战斗拦路"
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,4,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,5,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,6,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,7,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,8,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,9,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,10,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,11,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,12,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,13,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,14,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,15,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,16,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,17,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,18,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,19,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,20,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,21,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,22,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,23,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,24,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,25,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,26,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,27,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,28,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,29,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,30,0",
+   "timeout": 6
+  },
+  {
+   "send": "look",
+   "expect": "β圈",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,30,0",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7/0,30,0",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "note": "阶段5：继续 north 到 (0,70,0) Ω 圈"
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,31,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,32,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,33,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,34,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,35,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,36,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,37,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,38,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,39,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,40,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,41,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,42,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,43,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,44,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,45,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,46,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,47,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,48,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,49,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,50,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,51,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,52,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,53,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,54,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,55,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,56,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,57,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,58,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,59,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,60,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,61,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,62,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,63,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,64,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,65,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,66,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,67,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,68,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,69,0",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,70,0",
+   "timeout": 6
+  },
+  {
+   "send": "look",
+   "expect": "Ω圈",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,70,0",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7/0,70,0",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "note": "阶段6：(0,70,0) north 出口目标 (0,71,0) 验证后返回"
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,71,0",
+   "timeout": 6
+  },
+  {
+   "send": "look",
+   "expect": "Ω圈",
+   "timeout": 6
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call weizhi->move(\"/d/city/lajichang\")",
+   "timeout": 5,
+   "idle": 0.2
+  },
+  {
+   "send": "call me->remove_all_enemy(0)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "south",
+   "expect": "langhuan7/0,70,0",
+   "timeout": 6
+  },
+  {
+   "note": "阶段7：(0,-1,0)（y=-1 无 mob，方向走位可用）"
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7",
+   "expect": "你到了地方",
+   "timeout": 6
+  },
+  {
+   "send": "halt",
+   "timeout": 5,
+   "idle": 0.5
+  },
+  {
+   "send": "south",
+   "expect": "langhuan7/0,-1,0",
+   "timeout": 6
+  },
+  {
+   "note": "采样点 (0,-1,0)"
+  },
+  {
+   "send": "look",
+   "expect": "秘境入口",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,-1,0",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7/0,-1,0",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "west",
+   "expect": "langhuan7/-1,-1,0",
+   "timeout": 6
+  },
+  {
+   "send": "east",
+   "expect": "langhuan7/0,-1,0",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/0,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,0,0",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "note": "阶段8：西边界走位 100 步 → (-100,0,0)，验证 west 被删"
+  },
+  {
+   "note": "注意：x<=-3 且 |y|<3 的房间未设 short/long，look_room 会在 move_object 前抛"
+  },
+  {
+   "note": "replace_string(0) 运行时错误并中止移动；用 set brief 1 跳过 long 展示才能进入"
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7",
+   "expect": "你到了地方",
+   "timeout": 6
+  },
+  {
+   "send": "halt",
+   "timeout": 5,
+   "idle": 0.5
+  },
+  {
+   "send": "set brief 1",
+   "timeout": 6,
+   "idle": 0.6
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "west",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/-100,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7/-100,0,0",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "go west",
+   "expect": "这个方向没有出路",
+   "timeout": 6
+  },
+  {
+   "send": "east",
+   "expect": "langhuan7/-99,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "west",
+   "expect": "langhuan7/-100,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "north",
+   "expect": "langhuan7/-100,1,0",
+   "timeout": 6
+  },
+  {
+   "send": "south",
+   "expect": "langhuan7/-100,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "unset brief",
+   "timeout": 6,
+   "idle": 0.6
+  },
+  {
+   "note": "虚拟房间跨 goto 持久化：已实体化 (0,70,0) 可直接 goto"
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7/0,70,0",
+   "expect": "Ω圈",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/0,70,0",
+   "timeout": 5
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7",
+   "expect": "你到了地方",
+   "timeout": 6
+  },
+  {
+   "send": "halt",
+   "timeout": 5,
+   "idle": 0.5
+  },
+  {
+   "note": "阶段9：东边界走位 100 步 → (100,0,0)，验证 east 被删（同样需要 brief）"
+  },
+  {
+   "send": "set brief 1",
+   "timeout": 6,
+   "idle": 0.6
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "east",
+   "timeout": 5,
+   "idle": 0.16
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7/100,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_langhuan/langhuan7/100,0,0",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "go east",
+   "expect": "这个方向没有出路",
+   "timeout": 6
+  },
+  {
+   "send": "west",
+   "expect": "langhuan7/99,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "east",
+   "expect": "langhuan7/100,0,0",
+   "timeout": 6
+  },
+  {
+   "send": "unset brief",
+   "timeout": 6,
+   "idle": 0.6
+  },
+  {
+   "note": "阶段10：武塔 0,0,0（down 删除、无 NPC）"
+  },
+  {
+   "send": "goto /d/fuben_wutad/wuxita",
+   "expect": "武塔第0层",
+   "timeout": 6
+  },
+  {
+   "send": "look",
+   "expect": "武塔第0层",
+   "reject": "down:",
+   "timeout": 6,
+   "idle": 0.8
+  },
+  {
+   "send": "where oracle",
+   "expect": "wuxita)",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_wutad/wuxita",
+   "expect": "档案",
+   "timeout": 6
+  },
+  {
+   "send": "go down",
+   "expect": "这个方向没有出路",
+   "timeout": 6
+  },
+  {
+   "note": "阶段11：武塔 0,0,1（up/down + 无名侠客）；wmxke 和平，不攻击"
+  },
+  {
+   "send": "up",
+   "expect": "武塔第1层",
+   "timeout": 6
+  },
+  {
+   "send": "look",
+   "expect": "无名侠客",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "wuxita/0,0,1",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_wutad/wuxita/0,0,1",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "score",
+   "timeout": 4,
+   "idle": 0.8
+  },
+  {
+   "note": "choisefloor 分支（合法 1-10000；0/超限拒绝；同层拒绝）"
+  },
+  {
+   "send": "choisefloor 5",
+   "expect": "武塔第5层",
+   "timeout": 6
+  },
+  {
+   "send": "look",
+   "expect": "无名侠客",
+   "timeout": 6
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "choisefloor 0",
+   "expect": "你想到地下",
+   "timeout": 6
+  },
+  {
+   "send": "choisefloor 10001",
+   "expect": "你想上天",
+   "timeout": 6
+  },
+  {
+   "send": "choisefloor 5",
+   "expect": "你已经在这层了",
+   "timeout": 6
+  },
+  {
+   "send": "choisefloor 10000",
+   "expect": "武塔第10000层",
+   "timeout": 6
+  },
+  {
+   "send": "look",
+   "expect": "无名侠客",
+   "reject": "up:",
+   "timeout": 6,
+   "idle": 0.8
+  },
+  {
+   "send": "where oracle",
+   "expect": "wuxita/0,0,10000",
+   "timeout": 5
+  },
+  {
+   "send": "data here",
+   "expect": "exits",
+   "timeout": 6
+  },
+  {
+   "send": "info /d/fuben_wutad/wuxita/0,0,10000",
+   "expect": "虚拟",
+   "timeout": 6
+  },
+  {
+   "send": "go up",
+   "expect": "这个方向没有出路",
+   "timeout": 6
+  },
+  {
+   "send": "down",
+   "expect": "武塔第9999层",
+   "timeout": 6
+  },
+  {
+   "send": "look",
+   "expect": "无名侠客",
+   "timeout": 6
+  },
+  {
+   "note": "choisefloor 无参分支：返回 INPUTTXT 提示（$zj#choisefloor $txt# 前端动作，无 input_to）"
+  },
+  {
+   "send": "choisefloor",
+   "expect": "你要选择哪一层",
+   "timeout": 6,
+   "idle": 1.0
+  },
+  {
+   "send": "choisefloor 0",
+   "expect": "你想到地下",
+   "timeout": 6
+  },
+  {
+   "note": "阶段12：收尾——回安全点、清敌方列表、还原临时属性"
+  },
+  {
+   "send": "goto /d/fuben_langhuan/langhuan7",
+   "expect": "你到了地方",
+   "timeout": 6
+  },
+  {
+   "send": "halt",
+   "timeout": 5,
+   "idle": 0.6
+  },
+  {
+   "send": "call me->delete_temp(\"apply/armor\")",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->delete_temp(\"apply/defense\")",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->clear_condition()",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"qi\", 25800)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"eff_qi\", 25800)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"max_qi\", 25800)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"jing\", 233)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"eff_jing\", 233)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "call me->set(\"max_jing\", 233)",
+   "expect": "Total eval cost",
+   "timeout": 6
+  },
+  {
+   "send": "where oracle",
+   "expect": "langhuan7)",
+   "timeout": 5
+  }
+ ]
+}

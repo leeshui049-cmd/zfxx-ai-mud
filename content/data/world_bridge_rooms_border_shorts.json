@@ -1,0 +1,89 @@
+{
+  "schema": "zfxx-border-shorts/1",
+  "area": "bridge",
+  "source_root": "mudlib",
+  "generator": "content/tools/extract_bridges.py",
+  "note": "look 出口行需要目标房间短名；本文件只静态解析，不读运行时，不猜。",
+  "stats": {
+    "outside_targets": 37,
+    "resolved": 35,
+    "missing": 2,
+    "missing_with_root_candidate": 2,
+    "missing_confirmed": 0,
+    "unresolved_short": 0,
+    "covered": 37
+  },
+  "shorts": {
+    "d/beijing/road8": "大驿道",
+    "d/emei/xiaolu2": "小路",
+    "d/fuzhou/fzroad7": "闽赣古道",
+    "d/henshan/hsroad3": "土路",
+    "d/henshan/hsroad6": "林间大道",
+    "d/huashan/jzroad1": "松树林",
+    "d/migong/12gong/toby2": "山路",
+    "d/migong/migong2": "眠龙谷",
+    "d/quanzhen/dongmen": "东门",
+    "d/quanzhou/jiaxing": "嘉兴城",
+    "d/quanzhou/qzroad3": "山路",
+    "d/room/caihong/dating": "大厅",
+    "d/room/dule/dulewu": "小屋",
+    "d/room/panlong/qianting": "前庭",
+    "d/songshan/chongsheng": "崇圣门",
+    "d/suzhou/beidajie2": "北大街",
+    "d/suzhou/dongmen": "东门",
+    "d/suzhou/toumenshan": "头门山",
+    "d/tulong/tulong/haian": "蔚蓝海边",
+    "d/village/hsroad3": "黄土路",
+    "d/village/wexit": "西村口",
+    "d/xiangyang/caodi1": "草地",
+    "d/xiangyang/caodi2": "草地",
+    "d/xiangyang/caodi4": "草地",
+    "d/xiangyang/caodi5": "草地",
+    "d/xiangyang/northgate1": "玄武内门",
+    "d/xiangyang/southgate1": "朱雀内门",
+    "d/xiaoyao/shulin1": "树林",
+    "d/xingxiu/xxroad3": "六盘山",
+    "d/xueshan/neidian": "内殿",
+    "fuben/jlj/ljc10": "垃圾场",
+    "fuben/jlj/ljc19": "垃圾场",
+    "fuben/jlj/ljc2": "垃圾场",
+    "fuben/jlj/ljc24": "垃圾场",
+    "fuben/jlj/ljc6": "垃圾场"
+  },
+  "missing": [
+    {
+      "target": "d/migong/d/xiangyang/caodi3",
+      "raw": "\"east\" :\"d/xiangyang/caodi3\"",
+      "referenced_by": [
+        {
+          "room": "d/migong/migong1",
+          "direction": "east",
+          "raw": "\"east\" :\"d/xiangyang/caodi3\"",
+          "path_kind": "relative",
+          "literal": "d/xiangyang/caodi3"
+        }
+      ],
+      "file": "d/migong/d/xiangyang/caodi3.c",
+      "root_path_candidate": "d/xiangyang/caodi3",
+      "status": "root-candidate"
+    },
+    {
+      "target": "d/xuantian/d/city/work1",
+      "raw": "\"west\" : \"d/city/work1\"",
+      "referenced_by": [
+        {
+          "room": "d/xuantian/work",
+          "direction": "west",
+          "raw": "\"west\" : \"d/city/work1\"",
+          "path_kind": "relative",
+          "literal": "d/city/work1"
+        }
+      ],
+      "file": "d/xuantian/d/city/work1.c",
+      "root_path_candidate": "d/city/work1",
+      "status": "root-candidate"
+    }
+  ],
+  "unresolved_short": [],
+  "unresolved": []
+}

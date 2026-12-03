@@ -1,0 +1,373 @@
+ZFXX M1 中央广场片区内容接入 — 验证记录
+========================================
+
+时间：2026-11-21 16:39:51 +0800（Asia/Shanghai）
+平台：Windows-11-10.0.26200-SP0
+解释器：py -3 = Python 3.12.10 (MSC v.1943 64 bit)
+工作目录：.
+只读原件：mudlib（本任务全程只读，未写入、未在其中运行任何东西）
+端口：新内核 16001/16004；legacy 的 15001/15003/15004 未启动、未触碰
+账号：probeuser01║probe123║127.0.0.1║probe@invalid（一次性占位值，未写存档）
+
+
+一、已运行验证（真实执行，有命令与 exit code）
+---------------------------------------------
+
+1) 抽取脚本
+   命令：py -3 content/tools/extract_city.py
+   exit code：0
+   真实输出（content/evidence/extract_stdout.txt）：
+     房间数: 217（预期 217）
+     heredoc long: 175（预期 175）
+     exits 全静态: recon 口径 201（预期 201）；严格口径 180（预期 180）
+     short 字面量: 217 / long 字面量: 42 / long 缺失: 0 / 无 exits: 6 /
+     未解析出口房间: 31 / 静态出口条目: 396
+     三项断言全部达成。
+
+2) 可复现性（重复运行逐字节一致）
+   命令：py -3 content/tools/extract_city.py --check
+   exit code：0
+   真实输出：
+     房间数: 217（预期 217）
+     heredoc long: 175（预期 175）
+     exits 全静态: recon 口径 201（预期 201）；严格口径 180（预期 180）
+     --check 通过：.\content\data\city_rooms.json 与本次抽取一致
+
+3) pytest 全量
+   命令：cd .\kernel && py -3 -m pytest -q
+   exit code：0
+   真实输出（content/evidence/pytest_city_output.txt）：
+     ..................................................   [100%]
+     50 passed in 23.14s
+   其中新增 tests/test_city_content.py 9 项；原有 41 项仍全绿。
+
+4) 真实服务：telnet(16001) + WebSocket(16004)
+   命令：py -3 content/tools/capture_city_evidence.py
+   exit code：0
+   服务日志（content/evidence/server_stdout.log）：
+     zfxx_kernel 阶段一已启动
+       telnet : 127.0.0.1:16001  (编码 utf-8)
+       web    : http://127.0.0.1:16004/  (WebSocket 同源根路径，子协议 ascii)
+       tick   : 100ms
+       ver1.0 : byz0rmpISExtQ (版本门 token)
+   脚本在结束时 terminate 服务；capture_summary.json 记录 server returncode=1，
+   这是 Windows 上被终止进程的预期返回码，不是启动失败（日志与端口检查可证）。
+   21 项检查全部 true（见 capture_summary.json）：
+     telnet_16001_listening, ws_16004_listening, telnet_version_ok,
+     telnet_login_esc0000008, telnet_create_silent,
+     telnet_look_has_guangchang, telnet_look_has_title_marker,
+     telnet_look_has_exit_row, telnet_go_reaches_dongdajie,
+     telnet_exits_lists, ws_version_ok, ws_login_esc0000008,
+     ws_create_silent, ws_look_has_guangchang, ws_look_has_title_marker,
+     ws_go_reaches_dongdajie, ws_all_frames_binary, ws_subprotocol_ascii,
+     ws_accept_matches_rfc6455, port_16001_released, port_16004_released
+
+   真实透传序列（两步都先走版本门 → 4 段登录行 → 3 段建角行）：
+   - 版本门：任意一行 → 「版本验证成功」
+   - 登录行：probeuser01║probe123║127.0.0.1║probe@invalid → 空行 + ESC0000008
+   - 建角行：男║0║阿甲 → 0 字节（旧服此后的世界字节未采集，故不发明输出）
+   - 然后 look / go east / exits
+
+   telnet 的 look 原文（payload 含 CRLF 与旧服通道码，原始字节见 telnet_city.raw）：
+     \r\n
+     \x1b002\x1b[2;37;0m中央广场\x1b[2;37;0m\r\n
+     \x1b004\x1b[2;37;0m这里是城市的正中心，一个很宽阔的广场。中央有一棵大榕树，据传已有千年的树龄，是这座城市的历史见证。树干底部有一个很大的树洞。\x1b[2;37;0m\r\n
+     \r\n
+     \x1b003east:东大街$zj#north:北大街$zj#northeast:圣贤堂$zj#northwest:聚义厅$zj#south:南大街$zj#southeast:黑市$zj#southwest:垃圾场$zj#west:西大街\r\n
+     这里只有你一个人。\r\n
+
+   telnet 的 go east 原文（去控制码）：
+     你来到了 东大街 。
+     （空行）
+     东大街
+     这是一条宽阔的青石板街道。……南边是一家杂货铺。
+     （空行）
+     east:东大街$zj#north:书院$zj#south:杂货铺$zj#west:中央广场
+     这里只有你一个人。
+
+   WebSocket（子协议 ascii，服务端帧全部 opcode=2 BINARY）：
+     greeting opcode 2 len 22
+     version-gate opcode 2 len 19
+     login opcode 2 len 10
+     look opcode 2 len 438（LF 换行，内容与 telnet 同形）
+     go east opcode 2 len 403
+     exits opcode 2 len 72
+
+   停止后端口 16001/16004 均成功重新 bind（已释放）；全程未连接 15001/15003/15004。
+
+
+二、仅静态核对（读了源码，但没有拿活旧服的 look 字节做逐字节对比）
+---------------------------------------------------------------
+
+look 输出格式依据（详见 content/FORMAT.md，附行号）：
+  * inherit/room/room.c:304-307  short() 直接返回 set("short", ...) 原文，
+    因此房间名不加【】；long() 在 room.c:309-312 同样原样返回。
+  * cmds/std/look.c:197-303 look_room() 拼装房间输出；
+    look.c:213 的 sprintf 决定「空行 + ZJTITLE + short + ZJLONG + long（换行全删）
+    + 空行 + ZJEXIT + 方向:目标短名（ZJSEP 连接）」；
+    look.c:301 tell_object(str+"\n") 收尾。
+  * 控制码取值：zjmud.h:86/87/91/8 的 ZJTITLE=ESC"002"、ZJEXIT=ESC"003"、
+    ZJLONG=ESC"004"、ZJSEP="$zj#"；ansi.h:48 的 NOR=ESC"[2;37;0m"。
+  * 移动文案：go.c:69/185-190/192/295-298（你来到了 X 。）。
+  * cmds/std/look.c:1537-1548 原服 look <方向> 是查看相邻房间、不移动；
+    本 M1 按任务约定实现为移动，差异已在 FORMAT.md §4 明示。
+
+数字口径：
+  * 房间 217、heredoc 175：由抽取脚本对 d/city/**/*.c 静态统计得出。
+  * exits 全静态 201 是 recon 口径（recon/tools/priority_stats.py：
+    值以 __DIR__ 开头即静态、整块正则不剥注释），已精确复现。
+  * 严格口径 180：先剥注释再求值。二者差 21 个房间：
+    - 20 个 khy 迷宫房间使用 __DIR__"a"+random(9)（recon 误当静态）；
+    - 1 个 kongzhong.c 的 exits 块整段在 /* */ 注释里（recon 未剥注释）。
+    逐房间差异见 content/data/exit_report.md「口径差异」表。
+  * 片区外出口 21 条（21 个不同目标）、未解析出口 185 条（31 个房间：11 个 __FILE__ 房间 + 20 个随机迷宫房间），
+    清单见 content/data/exit_report.md；未解析项未被丢弃，原文保留在 JSON。
+
+
+三、未验证（明确列出，避免把推测当结论）
+---------------------------------------
+
+1. 没有拿活旧服的 look/go 输出做逐字节对比：legacy 只采集到建角前的 74B/107B，
+   建角成功后的世界字节未采集（legacy/evidence/protocol-baseline.md §4/§5）；
+   legacy 服务本次未启动（避免触碰 15001/15003/15004），因此 look 格式只做了
+   源码核对，没有 live 对照。
+2. 原服对「片区外出口」「__FILE__/random 动态出口」的运行时表现未验证；
+   新内核的拒绝语义（exit-outside-area / exit-unresolved）是 M1 设计，
+   不是旧服实测行为。
+3. 217 个房间中只有 guangchang、dongdajie1、beimen、ml1、cangku 等少量房间
+   在测试与真实网络里被走到；其余房间只做了 JSON 级加载与字段断言。
+4. 未验证 NPC、物品、门（doors）、item_desc、action_list、天气/昼夜等，
+   本阶段新内核也没有实现这些。
+5. WebSocket 的浏览器人工操作未做（只做了 RFC6455 客户端脚本）；静态页面由
+   既有 test_static.py 覆盖。
+6. 未在其它 Python 版本/操作系统上复验。
+
+
+四、证据文件清单（content/evidence/）
+-------------------------------------
+
+  VERIFICATION.txt            本文件
+  extract_stdout.txt          抽取命令真实输出
+  extract_check_stdout.txt    --check 一致性输出
+  pytest_city_output.txt      pytest 全量输出（50 passed）
+  capture_summary.json        真实服务 21 项检查 + exit code
+  server_stdout.log           服务启动日志
+  telnet_city.raw             telnet 全程原始字节
+  telnet_city_transcript.md   telnet 分步 payload repr + 去控制码文本
+  ws_city_frames.json         WebSocket 握手信息 + 全部帧（opcode/长度/base64）
+  ws_city_transcript.md       WebSocket 分步文本
+
+
+五、复现命令汇总
+----------------
+
+  cd .
+  py -3 content/tools/extract_city.py
+  py -3 content/tools/extract_city.py --check
+  cd kernel
+  py -3 -m pytest -q
+  cd ..
+  py -3 content/tools/capture_city_evidence.py
+
+
+================================================================================
+六、L3 复核修复（2026-11-21 16:56，路径语义 + 边界短名；只改 content/**）
+================================================================================
+
+触发：L3 真机验收指出 `d/city/beidajie1.c:22` 的 `"northeast" : "/cmds/bz/zhong"`
+在界面显示为 `northeast:cmds/bz/zhong（未连通）`，怀疑绝对路径被当成相对路径。
+
+复核结论（关键，先给事实）：
+- 旧版抽取器对带前导 `/` 的出口**已经**按根相对解析。本次用第二遍独立扫描
+  重新核对 31 条绝对路径出口：**0 处**被拼上 `d/city`、**0 条**进入 unresolved。
+  JSON 里 `d/city/beidajie1.northeast` 一直是 `cmds/bz/zhong`（片区外出口，
+  不是 unresolved）。
+- 界面显示「未连通」的真实原因是**缺边界短名**：look 出口行要显示目标房间
+  short（look.c:259-276），而片区外目标不在 city_rooms.json 内。
+
+本次改动（只改 content/**，未改 kernel/）：
+1. content/tools/extract_city.py
+   - `_resolve_target` 明确三分支：absolute（前导 `/`，根相对，不拼目录）/
+     dir（`__DIR__`，房间目录相对）/ relative（纯相对名，房间目录相对）。
+   - 纯相对名的原始字面量与解析结果写进房间 `notes`。
+   - 新增 `audit_absolute_exits()`：第二遍独立扫描源码里的绝对路径出口，
+     与 JSON 目标逐条比对，错配数进 stats 并参与断言（防回归）。
+   - 新增 border_shorts 抽取（命中/文件缺失/short 不可解析 三组 + 覆盖断言）。
+   - exit_report.md 增加「路径写法与 L3 复核」「边界短名」两节。
+2. content/data/border_shorts.json（新文件，21 个片区外目标全覆盖）。
+3. content/FORMAT.md 增补路径语义与边界短名说明。
+
+已运行命令与真实输出 / exit code：
+
+$ cd .
+$ py -3 content/tools/extract_city.py
+  exit code: 0
+  房间数: 217（预期 217）
+  heredoc long: 175（预期 175）
+  exits 全静态: recon 口径 201（预期 201）；严格口径 180（预期 180）
+  short 字面量: 217 / long 字面量: 42 / long 缺失: 0 / 无 exits: 6 /
+  未解析出口房间: 31 / 静态出口条目: 396
+  路径写法: 绝对 31 / __DIR__ 363 / 纯相对 2
+  片区外目标: 21 / border short 命中 14 / 文件缺失 7 / 不可解析 0
+  绝对路径独立复核: 错配 0 处
+  断言全部达成（房间/heredoc/双口径 exits/border 覆盖）。
+
+$ py -3 content/tools/extract_city.py --check
+  exit code: 0
+  --check 通过：city_rooms.json 与本次抽取一致
+  --check 通过：border_shorts.json 与本次抽取一致
+
+$ py -3 -m py_compile content/tools/extract_city.py content/tools/capture_city_evidence.py
+  exit code: 0
+
+数字对账（修复前 = 上一版 2026-11-21 16:39 实测）：
+
+| 指标 | 修复前 | 修复后 |
+| --- | ---: | ---: |
+| unresolved 出口条目 | 185 | 185 |
+| 含 unresolved 的房间 | 31 | 31 |
+| 片区外出口条目 | 21 | 21 |
+| 片区外目标（去重） | 21 | 21 |
+| 目标 .c 缺失 | 7 | 7 |
+| border short 命中 | — | 14 |
+| border short 不可解析 | — | 0 |
+
+为什么 unresolved 数字不变：旧版绝对路径分支本来就是根相对，L3 看到的
+「未连通」不是 unresolved；修复的实质是补边界短名，而不是改 185 这个数。
+
+7 条缺失目标（全部附原始字面量；2 条疑似源文件漏写前导 `/`）：
+1. `d/city/d/city/khy/b1` ← `d/city/khy` up `"up" : "d/city/khy/b1"`
+   根路径 `d/city/khy/b1.c` 存在 → 疑似漏写前导 `/`
+2. `d/city/d/xuantian/work` ← `d/city/work1` east `"east" : "d/xuantian/work"`
+   根路径 `d/xuantian/work.c` 存在 → 疑似漏写前导 `/`
+3. `d/city/road1` ← `d/city/damo` east `"east" : __DIR__"road1"`（确实不存在）
+4. `d/city/road10` ← `d/city/quanzhou` west `"west" : __DIR__"road10"`（确实不存在）
+5. `d/city/road2` ← `d/city/tianshan` east `"east" : __DIR__"road2"`（确实不存在）
+6. `d/city/road7` ← `d/city/shenlong` west `"west" : __DIR__"road7"`（确实不存在）
+7. `d/city/wuguan/damen` ← `d/city/wuguan` north `"north" : __DIR__"wuguan/damen"`（确实不存在）
+
+纯相对名 2 条按 LPC 语义相对房间目录解析，保持原样并写 notes；其中 2 条根路径
+有同名文件，报告标 `root_path_candidate`，供后续决定「修源」还是「加别名」，
+抽取器**不擅自改成根路径**。
+
+border_shorts.json 前几个条目：
+  `cmds/bz/zhong` -> `帮派之巅`
+  `d/changan/road1` -> `关洛道`
+  `d/fuben/shenshou/ruko` -> `神兽试炼`
+  `d/gaibang/sheyuan` -> `蛇园`
+  `d/gaibang/shoushe` -> `兽舍`
+  `d/gaibang/undertre` -> `树洞下`
+
+未验证：
+- 本次没有重新启动 16001/16004 做网络回归（渲染改动由另一个代理负责）；
+  但已用内核进程内加载验证它会消费 border_shorts.json（见文末补充）。
+- 2 条「疑似漏写前导 `/`」的源文件是否修改、或加别名，尚未决定。
+
+补充（2026-11-21 17:02，只读跨侧集成检查；未启动 16001/16004）：
+- 用内核 World.from_json_file 加载 city_rooms.json（会自动读同目录 border_shorts.json）：
+  rooms = 217
+  border_short("cmds/bz/zhong") = '帮派之巅'
+  border_short("d/shaolin/yidao") = '大驿道'
+  border_short("d/city/road1") = None（该目标真实缺失，属 missing 组）
+- 用内核 Engine/Session 在 d/city/beidajie1 执行 look，实测出口行：
+  east:宝昌客栈$zj#north:北大街$zj#northeast:帮派之巅$zj#northwest:名人堂$zj#south:中央广场$zj#southeast:谷物加工厂$zj#southwest:谷物加工厂$zj#west:钱庄
+  即 L3 截图里的 northeast:cmds/bz/zhong（未连通）已被修掉。
+- 该检查只读，未改 kernel/。
+
+================================================================================
+M2 子任务：NPC / 物品进入房间视图（2026-11-21 17:16，真跑 16001/16004）
+================================================================================
+
+一、抽取（可重跑）
+  py -3 content/tools/extract_objects.py           -> exit 0
+  py -3 content/tools/extract_objects.py --check   -> 与现有输出一致（无时间戳，确定性）
+  产出：content/data/city_objects.json、content/data/object_report.md
+  数字（与 city_rooms.json 的 217 房间对齐，脚本内自洽断言通过）：
+    - 扫描房间 217；源码出现 set("objects" 房间 139
+      = 只出现在注释 2 + 空映射 ([ ]) 47 + 非空 90
+    - 有对象引用房间 90；对象引用 144；去重对象文件 117（命中/存在 114，缺失 3）
+      （NPC 103 / 物品 11 / 无法分类 3）
+    - 对象文件缺失 3（全部是源码死引用，无前导 /，按 LPC 相对房间目录解析后不存在）：
+        d/city/qianzhuang.c:22      "adm/npc/licai"        -> d/city/adm/npc/licai
+        d/city/shiji.c:21           "adm/npc/beastseller"  -> d/city/adm/npc/beastseller
+        d/city/wuguan/wuchang4.c:35 "adm/npc/renou"        -> d/city/wuguan/adm/npc/renou
+      抽取器不替原作者补前导 /，如实进 missing
+    - 引用无法解析 0；数量非字面量 0；有 name 114 / 有 long 102
+    - 有 item_desc 房间 43 / 条目 56；值无法解析 13（全部是 LPC 函数值 (: ... :)）
+  脚本复用 extract_city.py 的词法器（注释先剥掉），宏求值：
+    __DIR__"x"、CLASS_D(x)+"/y"（globals.h:145）、include/*.h 里的对象式路径宏、
+    ZJMENUF(r,w,h,s)（zjmud.h:116）、ansi.h 颜色宏。
+
+二、格式结论（cmds/std/look.c，已写入 content/FORMAT.md §8）
+  1) desc_of_objects() 305-335：非空时 str = "\n" + ZJOBIN（313）；
+     条目 = query("name") + ":look " + file_name(obs[i])（317-327），
+     玩家条目加 HIC..NOR（322），条目间 ZJSEP "$zj#"（328）；
+     空数组 return ""（333-334），一个字节都不加。
+  2) look_all_inventory_of_room() 337-355：all_inventory 为空直接 ""（342-343）；
+     否则依次 filter 出「其他玩家(344-345) → 非玩家 is_character(346-347) → 其他物品(348)」，
+     每组调用 desc_of_objects，各自带 "\n"+ZJOBIN。
+  3) item_desc：look.c:292-299，在库存组之后再加一个 "\n"+ZJOBIN 组，
+     条目 = 键 + ":look " + 键，entry 间字面 "$zj#"；只列键不打印值。
+  4) ZJOBIN=ESC"005"（zjmud.h:92）、ZJSEP="$zj#"(8)、HIC=ESC"[1;36m"(ansi.h:25)、
+     NOR=ESC"[2;37;0m"(ansi.h:48)、ZJOBLONG=ESC"007"、ZJOBACTS2=ESC"009"。
+  5) file_name() 带前导 /（dirty_words.c:13 等直接与 "/d/death/qiushi" 比较）；
+     clone 名带 "#<id>"（simul_efun/object.c:8、file.c:73-81 的 base_name）。
+     静态数据无法知道 #id，本版动作串用 "/路径"（已知偏差，FORMAT.md §8.4）。
+
+三、内核改动
+  kernel/zfxx_kernel/world.py   + WorldObject / RoomObjectRef / RoomItemDesc /
+                                  ObjectCatalog / load_city_objects()；World 自动加载
+                                  city_rooms.json 同目录的 city_objects.json（sidecar，
+                                  缺失/坏 JSON 不抛异常），object_status_line() 供启动日志
+  kernel/zfxx_kernel/engine.py  _room_view_lines() 在出口行之后按
+                                  「玩家组 → NPC 组 → 物品组 → item_desc 组」渲染；
+                                  每组非空才输出「空行 + ZJOBIN+条目」；
+                                  新增 _object_view_entries() 与
+                                  _look_room_item_lines()（look <item_desc 键>）
+  kernel/zfxx_kernel/__main__.py 启动日志新增 objects: 一行（含 sidecar 状态与 warnings）
+  kernel/tests/test_objects.py  新增 13 项
+  kernel/tests/test_city_content.py 更新 1 条旧断言（原断言用「输出里没有【】」
+                                  代表「没有对象」；M2 起中央广场会列 item_desc 的
+                                  【树洞】等键，改为按 look.c:292-299 的精确格式断言）
+
+四、测试（真跑）
+  cd zfxx_next/kernel && py -3 -m pytest -q
+  -> 98 passed, 0 failed, exit 0（其中 tests/test_objects.py 13 项全部通过）
+  覆盖：中央广场 NPC 组+item_desc 组顺序；仓库 jitui:3 → 3 条重复条目；
+        林间小屋 NPC 组与物品组各自 ZJOBIN；玩家→NPC→物品→item_desc 四组顺序；
+        无对象房间（bang/a1）与显式空目录逐字节一致且不含 ZJOBIN；
+        city_objects.json 缺失 / 非法 JSON 两条降级路径（不崩、按无对象、日志有状态）；
+        引用缺失对象（含 qianzhuang 的真实死引用）跳过并记 object_warnings；
+        look 【树洞】 的 ZJOBLONG/$br#/ZJOBACTS2 字节；
+        look <NPC|物品> 本阶段不实现 → 原服兜底「你要看什么？」。
+
+五、真实服务字节（16001 telnet / 16004 WebSocket，同一世界同一账号流程）
+  启动日志：objects: ...\content\data\city_objects.json 已载入：90 房间 / 144 引用 / 117 对象
+  中央广场（telnet，CRLF；ws 换行归一后逐字节一致）：
+    \x1b005李阿婆:look /d/city/npc/liapo$zj#\x1b[1;31m挑战使\x1b[2;37;0m:look /adm/npc/tiaoz
+    \x1b005【树洞】:look 【树洞】$zj#武林楷模:look 武林楷模$zj#悬赏栏:look 悬赏栏
+  郊外2（d/city/jiaowai2，树林；NPC 组 + 物品组）：
+    \x1b005裘万家:look /kungfu/class/gaibang/qiu-wanjia
+    \x1b005\x1b[32m大树枝\x1b[2;37;0m:look /d/city/obj/shuzhi$zj#\x1b[1;37m大石头\x1b[2;37;0m:look /d/city/obj/shitou
+  look 【树洞】（look.c:1504-1539）：
+    \x1b007这是一个黑不溜湫的大洞，里面不知道有些什么古怪。$br#\r\n\x1b009钻洞:enter dong\r\n\r\n
+  证据文件：
+    content/evidence/look_objects_telnet.raw
+    content/evidence/look_objects_telnet_transcript.md
+    content/evidence/look_objects_ws_frames.json
+    content/evidence/look_objects_ws_transcript.md
+    content/evidence/look_objects_bytes.txt
+    content/evidence/server_stdout_m2_objects.log
+    content/evidence/objects_capture_summary.json（18 项检查全部 true）
+
+六、已知未做 / 偏差
+  - look <NPC> / look <物品> 本阶段不实现：look_item()/look_living() 的完整输出依赖
+    运行时状态（背包动作栏 look.c:441-449、气血状态、门派关系、装备/淬毒等），
+    只输出头部会是被截断的格式；未命中时按 look.c:1550 回「你要看什么？」。
+    详见 content/FORMAT.md §8.7。
+  - 动作串省略 clone 的 "#<id>"（静态数据不可知）。
+  - 玩家条目的 file 仍是 session_id（Session 没有 LPC 物件名）。
+  - item_desc 键序用源码顺序（原服 keys() 哈希序不稳定）；值为 LPC 函数的 13 条
+    不实现 look <键>。
+  - 数量按 room.c:79-112 的实例数重复条目；不合成「名字(数量)」（query_amount 是
+    运行时另一套语义）。

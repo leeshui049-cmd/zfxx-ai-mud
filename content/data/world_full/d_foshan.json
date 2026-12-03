@@ -1,0 +1,654 @@
+{
+  "area": "d/foshan",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "south": "d/foshan/street1"
+      },
+      "file": "d/foshan/beidimiao.c",
+      "id": "d/foshan/beidimiao",
+      "item_desc": [
+        {
+          "label": "【神像】",
+          "text": "在神像下隐藏仿佛有个小洞。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "北帝庙坐北朝南。院子中一个大水塘，塘中石龟石蛇，昂然盘\n踞。大殿神像石板上血迹殷然。北帝神像立于大殿正中。细看之下，\n神像下面还有一个小洞。",
+      "objects": [],
+      "short": "北帝庙",
+      "source": "d/foshan/beidimiao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/foshan/street5"
+      },
+      "file": "d/foshan/dangpu.c",
+      "id": "d/foshan/dangpu",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "公平交易\nsell\t   卖\nbuy\t   买\nvalue   估价\n"
+        }
+      ],
+      "line": 7,
+      "long": "当铺里一张高高的柜台，柜台后面坐着当铺的朝奉。这家当铺\n是凤老爷所开，十多年来从没人来闹过事，朝奉也就很放心。柜台\n上挂着一个木牌子(paizi)。",
+      "objects": [],
+      "short": "英雄典当",
+      "source": "d/foshan/dangpu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/road8",
+        "west": "d/foshan/street5"
+      },
+      "file": "d/foshan/eastgate.c",
+      "id": "d/foshan/eastgate",
+      "line": 7,
+      "long": "这里是佛山镇的东门。再往东走就要离开佛山，去往福建了。\n西面一条东西向的大街是佛山镇的主要街道。",
+      "objects": [],
+      "short": "东门",
+      "source": "d/foshan/eastgate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/foshan/street2"
+      },
+      "file": "d/foshan/huiguan.c",
+      "id": "d/foshan/huiguan",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "「大小」玩法：\n共用三粒色子撒在一只碗里，色子点数总和：\n       四 至 十 为「小」，\n       十一 至 十七 为「大」，\n       三粒色子点数相同，则大小通吃。\n\n开大赔大，开小赔小，一赔一。\n\n本玩场接受各种货币玩注。\n\n玩注为五十到五百。\n"
+        }
+      ],
+      "line": 9,
+      "long": "英雄会馆也是凤老爷的家业。来这里玩钱的，都是有能耐有来\n头的。玩场里围着黑压压的一群人，正在掷(gamble)骰子押大小。\n门边立着一个牌子(paizi)。",
+      "objects": [
+        {
+          "path": "d/foshan/npc/fengyiming",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fengyiming\""
+        }
+      ],
+      "short": "英雄会馆",
+      "source": "d/foshan/huiguan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/foshan/yingxionglou"
+      },
+      "file": "d/foshan/majiu.c",
+      "id": "d/foshan/majiu",
+      "line": 9,
+      "long": "这是佛山镇的马厩，常年供应新鲜草料。这里民风淳朴，\n马夫们会把马牵到马厩好生照看，将它们喂饱饮足，再洗刷得\n干乾净净，一直伺候到客人上路。马厩雨檐下的烂木柱上钉着\n一块破木牌(paizi)。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/foshan/majiu.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/hsroad9",
+        "south": "d/foshan/northgate"
+      },
+      "file": "d/foshan/nanling.c",
+      "id": "d/foshan/nanling",
+      "line": 7,
+      "long": "这里是南岭的一个山口。南面就是佛山了，北面是横亘湖南广\n东的五岭。这里地气炎热，百物速生快长，口音也远异中原了。",
+      "objects": [],
+      "short": "南岭山口",
+      "source": "d/foshan/nanling.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/foshan/nanling",
+        "south": "d/foshan/street3"
+      },
+      "file": "d/foshan/northgate.c",
+      "id": "d/foshan/northgate",
+      "line": 7,
+      "long": "这里是佛山镇的北门。出北门向北，翻过南岭可达中原。南面\n一条东西向的大街是佛山镇的主要街道。",
+      "objects": [],
+      "short": "北门",
+      "source": "d/foshan/northgate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/road2",
+        "northwest": "d/dali/road5"
+      },
+      "file": "d/foshan/road1.c",
+      "id": "d/foshan/road1",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。这里向东是广西。向西\n北走就是大理国的地界了。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/shikuai",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shikuai\""
+        }
+      ],
+      "short": "小道",
+      "source": "d/foshan/road1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/foshan/road11",
+        "southeast": "d/foshan/road12",
+        "west": "d/foshan/road9"
+      },
+      "file": "d/foshan/road10.c",
+      "id": "d/foshan/road10",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。岭南山林茂密，多产毒\n虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/hua3",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/hua3\""
+        }
+      ],
+      "short": "林间道",
+      "source": "d/foshan/road10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/foshan/road13",
+        "southwest": "d/foshan/road10"
+      },
+      "file": "d/foshan/road11.c",
+      "id": "d/foshan/road11",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。岭南山林茂密，多产毒\n虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/shikuai",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shikuai\""
+        }
+      ],
+      "short": "林间道",
+      "source": "d/foshan/road11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/foshan/road10"
+      },
+      "file": "d/foshan/road12.c",
+      "id": "d/foshan/road12",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。岭南山林茂密，多产毒\n虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/dushe\""
+        }
+      ],
+      "short": "林间道",
+      "source": "d/foshan/road12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/foshan/road14",
+        "southwest": "d/foshan/road11"
+      },
+      "file": "d/foshan/road13.c",
+      "id": "d/foshan/road13",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。进入福建省境了，闽西\n山林茂密，多产毒虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/shuzhi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shuzhi\""
+        }
+      ],
+      "short": "林间道",
+      "source": "d/foshan/road13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhou/westbridge",
+        "southwest": "d/foshan/road13"
+      },
+      "file": "d/foshan/road14.c",
+      "id": "d/foshan/road14",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。东面就是泉州城的西门\n吊桥，向西南可达岭南广东。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/hua3",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/hua3\""
+        }
+      ],
+      "short": "林间道",
+      "source": "d/foshan/road14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/road3",
+        "west": "d/foshan/road1"
+      },
+      "file": "d/foshan/road2.c",
+      "id": "d/foshan/road2",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。这里是广西了。岭南山\n林茂密，多产毒虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/hua1",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/hua1\""
+        }
+      ],
+      "short": "小道",
+      "source": "d/foshan/road2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/foshan/road4",
+        "west": "d/foshan/road2"
+      },
+      "file": "d/foshan/road3.c",
+      "id": "d/foshan/road3",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。这里是广西了。岭南山\n林茂密，多产毒虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "d/foshan/npc/bee",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bee\""
+        }
+      ],
+      "short": "小道",
+      "source": "d/foshan/road3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/foshan/road5",
+        "southwest": "d/foshan/road3"
+      },
+      "file": "d/foshan/road4.c",
+      "id": "d/foshan/road4",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。这里是广西了。岭南山\n林茂密，多产毒虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/dushe\""
+        }
+      ],
+      "short": "小道",
+      "source": "d/foshan/road4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/road6",
+        "northwest": "d/foshan/road4"
+      },
+      "file": "d/foshan/road5.c",
+      "id": "d/foshan/road5",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。这里是广西了。岭南山\n林茂密，多产毒虫，各位行路要十分小心。",
+      "objects": [],
+      "short": "小道",
+      "source": "d/foshan/road5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/road7",
+        "west": "d/foshan/road5"
+      },
+      "file": "d/foshan/road6.c",
+      "id": "d/foshan/road6",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。这里是广西了。岭南山\n林茂密，多产毒虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/shikuai",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shikuai\""
+        }
+      ],
+      "short": "小道",
+      "source": "d/foshan/road6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/westgate",
+        "west": "d/foshan/road6"
+      },
+      "file": "d/foshan/road7.c",
+      "id": "d/foshan/road7",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。东面是岭南重镇佛山，\n西边通向广西。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/shuzhi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shuzhi\""
+        }
+      ],
+      "short": "小道",
+      "source": "d/foshan/road7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/road9",
+        "west": "d/foshan/eastgate"
+      },
+      "file": "d/foshan/road8.c",
+      "id": "d/foshan/road8",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。西面是岭南重镇佛山，\n东边通向福建泉州。",
+      "objects": [
+        {
+          "path": "d/foshan/npc/zhang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhang\""
+        },
+        {
+          "path": "d/foshan/npc/zhangkang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhangkang\""
+        }
+      ],
+      "short": "林间道",
+      "source": "d/foshan/road8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/road10",
+        "west": "d/foshan/road8"
+      },
+      "file": "d/foshan/road9.c",
+      "id": "d/foshan/road9",
+      "line": 7,
+      "long": "这里是一条林间小道，在树丛中蜿蜒。岭南山林茂密，多产毒\n虫，各位行路要十分小心。",
+      "objects": [
+        {
+          "path": "d/foshan/obj/hua2",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/hua2\""
+        }
+      ],
+      "short": "林间道",
+      "source": "d/foshan/road9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/foshan/street3",
+        "south": "d/xiakedao/xkroad3"
+      },
+      "file": "d/foshan/southgate.c",
+      "id": "d/foshan/southgate",
+      "line": 5,
+      "long": "这里是佛山镇的南门。出南门向南，就到达南海之滨了。北面\n一条东西向的大街是佛山镇的主要街道。",
+      "objects": [],
+      "short": "南门",
+      "source": "d/foshan/southgate.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/street2",
+        "north": "d/foshan/beidimiao",
+        "west": "d/foshan/westgate"
+      },
+      "file": "d/foshan/street1.c",
+      "id": "d/foshan/street1",
+      "line": 7,
+      "long": "佛山镇街道平整。西面是镇西门，北面有一座北帝庙，建构宏\n伟，好大一座神祠。",
+      "objects": [
+        {
+          "path": "d/foshan/npc/jiading",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiading\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "西镇街",
+      "source": "d/foshan/street1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/street3",
+        "south": "d/foshan/huiguan",
+        "west": "d/foshan/street1"
+      },
+      "file": "d/foshan/street2.c",
+      "id": "d/foshan/street2",
+      "line": 7,
+      "long": "佛山镇街道横亘东西。南边有一座破败的庙宇，里面是一家玩\n场，大门上写着“英雄会馆”四个大字。",
+      "objects": [
+        {
+          "path": "d/city/npc/liumang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/liumang\""
+        }
+      ],
+      "short": "西镇街",
+      "source": "d/foshan/street2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/street4",
+        "north": "d/foshan/northgate",
+        "south": "d/foshan/southgate",
+        "west": "d/foshan/street2"
+      },
+      "file": "d/foshan/street3.c",
+      "id": "d/foshan/street3",
+      "line": 7,
+      "long": "佛山自古与朱仙、景德、汉口并称天下四大镇，端的是民丰物\n阜，市廛繁华。一条大街横亘东西。南边是南门，通往南海。北边\n出北门跨南岭可达中原。",
+      "objects": [
+        {
+          "path": "d/city/npc/liumangtou",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/liumangtou\""
+        }
+      ],
+      "short": "大镇街",
+      "source": "d/foshan/street3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/street5",
+        "north": "d/foshan/youtiaopu",
+        "south": "d/foshan/yingxionglou",
+        "west": "d/foshan/street3"
+      },
+      "file": "d/foshan/street4.c",
+      "id": "d/foshan/street4",
+      "line": 7,
+      "long": "凤家在佛山是首屈一指的大户，凤家的家丁常牵着狼狗鱼肉乡\n里。一般的百姓只好忍辱偷生。一条大街横亘东西。路南一家三开\n间门面的大酒楼，招牌上写着“英雄楼”三个金漆大字，两边敞着\n窗户，酒楼里刀杓乱响，酒肉香气阵阵喷出。路北有家烧饼油条铺，\n里面传出阵阵油烟香气。",
+      "objects": [
+        {
+          "path": "d/foshan/npc/wolfdog",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/wolfdog\""
+        },
+        {
+          "path": "d/foshan/npc/zhongxiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhongxiaoer\""
+        },
+        {
+          "path": "d/foshan/npc/zhongsisao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhongsisao\""
+        }
+      ],
+      "short": "东镇街",
+      "source": "d/foshan/street4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/eastgate",
+        "south": "d/foshan/dangpu",
+        "west": "d/foshan/street4"
+      },
+      "file": "d/foshan/street5.c",
+      "id": "d/foshan/street5",
+      "line": 7,
+      "long": "佛山镇街东西相连。东边是镇东门，南面一堵高墙，墙后便是\n凤天南开的“英雄典当”。",
+      "objects": [
+        {
+          "path": "d/foshan/npc/wolfdog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wolfdog\""
+        },
+        {
+          "path": "d/foshan/npc/jiading",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/jiading\""
+        }
+      ],
+      "short": "东镇街",
+      "source": "d/foshan/street5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/foshan/street1",
+        "west": "d/foshan/road7"
+      },
+      "file": "d/foshan/westgate.c",
+      "id": "d/foshan/westgate",
+      "line": 7,
+      "long": "这里是佛山镇的西门。岭南以西经由广西可至大理。东面一条\n东西向的大街是佛山镇的主要街道。",
+      "objects": [],
+      "short": "西门",
+      "source": "d/foshan/westgate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/foshan/street4",
+        "south": "d/foshan/majiu",
+        "up": "d/foshan/yingxionglou2"
+      },
+      "file": "d/foshan/yingxionglou.c",
+      "id": "d/foshan/yingxionglou",
+      "line": 7,
+      "long": "酒楼里桌椅洁净。座中客人衣饰豪奢，十九是富商大贾。佛山\n地处交通要地，来这吃饭的人还真不少。",
+      "objects": [
+        {
+          "path": "d/foshan/npc/fengqi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fengqi\""
+        }
+      ],
+      "short": "英雄楼",
+      "source": "d/foshan/yingxionglou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/foshan/yingxionglou"
+      },
+      "file": "d/foshan/yingxionglou2.c",
+      "id": "d/foshan/yingxionglou2",
+      "line": 7,
+      "long": "酒楼里桌椅洁净。座中客人衣饰豪奢，十九是富商大贾。这里\n可以俯瞰佛山镇全景。",
+      "objects": [
+        {
+          "path": "d/foshan/npc/pang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pang\""
+        },
+        {
+          "path": "d/foshan/npc/shou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shou\""
+        }
+      ],
+      "short": "英雄楼",
+      "source": "d/foshan/yingxionglou2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/foshan/street4"
+      },
+      "file": "d/foshan/youtiaopu.c",
+      "id": "d/foshan/youtiaopu",
+      "line": 7,
+      "long": "这家烧饼油条铺是新开张的。铺面不大，正中央摆了一个大炸\n锅和一个烤炉。",
+      "objects": [],
+      "short": "油条铺",
+      "source": "d/foshan/youtiaopu.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/foshan/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 64,
+    "exits_dynamic": 0,
+    "exits_resolved": 64,
+    "exits_static": 64,
+    "exits_unresolved": 0,
+    "object_ref_entries": 31,
+    "rooms": 31,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 22,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

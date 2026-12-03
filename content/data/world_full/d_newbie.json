@@ -1,0 +1,178 @@
+{
+  "area": "d/newbie",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/newbie/roome",
+        "north": "d/newbie/roomn",
+        "south": "d/newbie/rooms",
+        "west": "d/newbie/roomw"
+      },
+      "file": "d/newbie/entry.c",
+      "id": "d/newbie/entry",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "四个不同方向的出口代表不同的角色发展方向，请四处看一下然后选择你满意的内在品质进入阎罗殿转生。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里桃花如画，春意盎然。小桥流水，落英缤纷，好一番诗情雅意。河边有一块大石，一女子轻妆素裹，倚石凝眉，说不尽的哀思。旁边一男子英武挺拔，傲然而立。\n旁边有一个牌子，你也许应该仔细看看。",
+      "objects": [
+        {
+          "path": "d/newbie/npc/shuisheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shuisheng\""
+        },
+        {
+          "path": "d/newbie/npc/diyun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/diyun\""
+        }
+      ],
+      "short": "世外桃源",
+      "source": "d/newbie/entry.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/newbie/prison.c",
+      "id": "d/newbie/prison",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "第十八层地狱，你想翻身？那就试试！\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里极度阴森，你感到无数的鬼魂到处游荡，骇得你大气也不敢透\n一口，只想赶快离开这里。也不知道在这里会呆多久，想到这里，你不\n禁感到深深的懊恼。\n    旁边有一个牌子。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "第十八层地狱",
+      "source": "d/newbie/prison.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/newbie/yanluodian",
+        "west": "d/newbie/entry"
+      },
+      "file": "d/newbie/roome.c",
+      "id": "d/newbie/roome",
+      "line": 5,
+      "long": "这里是一间小竹屋，朴素异常，屋中立着一位气宇轩昂的大汉，正\n满怀笑意的看着你。从此方向进入阎罗殿转生将决定你今后的性格为【光明磊落】。",
+      "objects": [
+        {
+          "path": "d/newbie/npc/lu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lu\""
+        }
+      ],
+      "short": "光明磊落",
+      "source": "d/newbie/roome.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/newbie/yanluodian",
+        "south": "d/newbie/entry"
+      },
+      "file": "d/newbie/roomn.c",
+      "id": "d/newbie/roomn",
+      "line": 5,
+      "long": "这里是一间小茅屋，屋内一位大汉坦胸露乳，正大碗酒、大块肉落\n肚，看见你进来，只是略略一点头。从此方向进入阎罗殿转生将决定你今后的性格为【心狠手辣】。",
+      "objects": [
+        {
+          "path": "d/newbie/npc/li",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/li\""
+        }
+      ],
+      "short": "心狠手辣",
+      "source": "d/newbie/roomn.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/newbie/entry",
+        "out": "d/newbie/yanluodian"
+      },
+      "file": "d/newbie/rooms.c",
+      "id": "d/newbie/rooms",
+      "line": 8,
+      "long": "这里是一间小瓦房，布置的非常舒适，一小鬼舒舒服服的靠在椅子\n上，轻摇羽扇，有如关羽之长，宛若诸葛之亮。正笑吟吟的看着你进来。从此方向进入阎罗殿转生将决定你今后的性格为【狡黠多变】。",
+      "objects": [
+        {
+          "path": "d/newbie/npc/wei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wei\""
+        }
+      ],
+      "short": "狡黠多变",
+      "source": "d/newbie/rooms.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/newbie/entry",
+        "out": "d/newbie/yanluodian"
+      },
+      "file": "d/newbie/roomw.c",
+      "id": "d/newbie/roomw",
+      "line": 5,
+      "long": "这里是一间小石屋，看不出有什么特别，屋中立着一位正气凛然的\n大汉，正盯着你看。从此方向进入阎罗殿转生将决定你今后的性格为【阴险狡诈】。",
+      "objects": [
+        {
+          "path": "d/newbie/npc/hua",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hua\""
+        }
+      ],
+      "short": "阴险奸诈",
+      "source": "d/newbie/roomw.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/newbie/yanluodian.c",
+      "id": "d/newbie/yanluodian",
+      "line": 54,
+      "long": "这里阴深恐怖，让人感觉到一阵阵的寒意，两旁列着牛头马面，冥\n府狱卒，各个威严肃穆。十殿阎罗，尽皆在此，地藏王坐在大堂之上，\n不怒自威，你的腿脚不禁都有些软了。\n    大殿角落有一个石头砌成的池子，其中水清澈却不见底，不知道它\n究竟有多深。\n    旁边有几个牌子，你也许应该仔细看看。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/newbie/npc/dizangwang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizangwang\""
+        }
+      ],
+      "short": "阎罗殿",
+      "source": "d/newbie/yanluodian.c:54",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/newbie/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 12,
+    "exits_dynamic": 0,
+    "exits_resolved": 12,
+    "exits_static": 12,
+    "exits_unresolved": 0,
+    "object_ref_entries": 7,
+    "rooms": 7,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 6,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 2
+  },
+  "strict_exits": false
+}

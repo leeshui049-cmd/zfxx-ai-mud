@@ -1,0 +1,15 @@
+{
+  "name": "move",
+  "description": "移动：从宝昌客栈 north 到客店茶房、再 south 回宝昌客栈。比较每次移动后的落点房间标题(002)、长描述(004)、人物/物件(005)，人物段排序、实例号去掉、随机游荡 NPC（/clone/npc/）过滤。出口(003)不重复断言：出口列表已在 login_look 场景覆盖；且原服副本的 PROG_DUMP 是旧编译对象，房间被清空后再进入会从转储恢复，003 的 action_list（do_fly）会时有时无，不属于两侧语义差异。到达文案（无通道纯文本）与状态栏 012、NPC 心跳 022 也不参与：前者位置不同（原服在房间视图之后、内核之前），后两者是异步/角色数值。",
+  "expect_equivalent": true,
+  "compare": {
+    "channels": [2, 4, 5],
+    "sort_segments": [5],
+    "drop_segments": ["/clone/npc/"],
+    "include_text": false
+  },
+  "steps": [
+    {"send": "north"},
+    {"send": "south"}
+  ]
+}

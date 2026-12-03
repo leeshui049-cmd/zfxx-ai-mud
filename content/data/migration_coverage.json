@@ -1,0 +1,120 @@
+{
+  "definition": {
+    "abstract": "inherit/ 下的抽象基类模型（源里无身份声明、不可实例化），不计入 unparsed",
+    "conflicts": "与 objects_full / world_full 同 id 但字段不一致的记录数",
+    "extracted": "产出到 items.json / rooms.json 的记录数",
+    "source_candidates": "lpc_index 继承闭包命中的源程序数（排除 backup/ 历史副本）+ items/rooms 的 include 回退路径",
+    "unparsed": "候选程序中未能静态确定身份或读取失败的记录数"
+  },
+  "domains": {
+    "items": {
+      "abstract": 28,
+      "abstract_reasons": {
+        "abstract_base": 28
+      },
+      "conflict_fields": {
+        "aliases": 1,
+        "name": 3,
+        "value": 5
+      },
+      "conflicts": 8,
+      "extracted": 2397,
+      "extracted_ratio": 0.978767,
+      "missing_vs_reference": 3,
+      "new_vs_reference": 2180,
+      "path": ".\\content\\data\\items.json",
+      "present": true,
+      "records_with_unknown": 472,
+      "reference_records": 220,
+      "source_candidates": 2449,
+      "unknown_fields": 547,
+      "unknown_fields_by_name": {
+        "equip.armor_prop.armor": 7,
+        "equip.armor_prop.blade": 1,
+        "equip.armor_prop.claw": 1,
+        "equip.armor_prop.club": 1,
+        "equip.armor_prop.cuff": 1,
+        "equip.armor_prop.dagger": 1,
+        "equip.armor_prop.dodge": 1,
+        "equip.armor_prop.finger": 1,
+        "equip.armor_prop.hammer": 1,
+        "equip.armor_prop.hand": 1,
+        "equip.armor_prop.parry": 2,
+        "equip.armor_prop.staff": 1,
+        "equip.armor_prop.stick": 1,
+        "equip.armor_prop.strike": 1,
+        "equip.armor_prop.sword": 1,
+        "equip.armor_prop.unarmed": 1,
+        "equip.armor_prop.unarmed_damage": 4,
+        "equip.armor_prop.whip": 1,
+        "flags": 450,
+        "flags.no_sell": 1,
+        "unit": 1,
+        "value": 13,
+        "weapon.damage": 54
+      },
+      "unknown_reasons": {
+        "call": 16,
+        "conflicting_static_values": 5,
+        "inherited_bitmask_unresolved": 450,
+        "operand_dynamic": 76
+      },
+      "unparsed": 24,
+      "unparsed_reasons": {
+        "dynamic_name": 18,
+        "no_static_name": 6
+      }
+    },
+    "rooms": {
+      "abstract": 8,
+      "abstract_reasons": {
+        "abstract_base": 8
+      },
+      "conflict_fields": {
+        "exits": 35,
+        "long": 37,
+        "objects": 28
+      },
+      "conflicts": 82,
+      "extracted": 5215,
+      "extracted_ratio": 0.998086,
+      "missing_vs_reference": 0,
+      "new_vs_reference": 441,
+      "path": ".\\content\\data\\rooms.json",
+      "present": true,
+      "records_with_unknown": 329,
+      "reference_records": 4774,
+      "source_candidates": 5225,
+      "unknown_fields": 343,
+      "unknown_fields_by_name": {
+        "exits": 80,
+        "long": 11,
+        "no_fight": 55,
+        "objects": 197
+      },
+      "unknown_reasons": {
+        "conflicting_static_values": 8,
+        "dynamic_exits": 79,
+        "dynamic_objects": 190,
+        "identifier": 1,
+        "not_in_file": 65
+      },
+      "unparsed": 2,
+      "unparsed_reasons": {
+        "no_static_short": 2
+      }
+    }
+  },
+  "gate": "report-only",
+  "schema_version": "content-extract/coverage/1",
+  "totals": {
+    "abstract": 36,
+    "conflicts": 90,
+    "extracted": 7612,
+    "extracted_ratio": 0.991921,
+    "records_with_unknown": 801,
+    "source_candidates": 7674,
+    "unknown_fields": 890,
+    "unparsed": 26
+  }
+}

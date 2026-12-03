@@ -1,0 +1,1319 @@
+{
+  "schema_version": 1,
+  "source_root": "ZFXX/zfxx",
+  "policy": "content/data/damage_hook_policy.json",
+  "static_before": 125,
+  "static_after": 160,
+  "remaining_at_batch_start": {
+    "total": 186,
+    "hit_ob": 178,
+    "valid_damage": 5,
+    "force_hit_ob": 3
+  },
+  "families": [
+    {
+      "id": "receive_wound_pure",
+      "count": 55,
+      "skills": [
+        "baihua-cuocuff",
+        "baihua-cuoquan",
+        "bazhen-zhang",
+        "benlei-shou",
+        "boxing",
+        "dabei-zhang",
+        "daojian-guizhen",
+        "dragon-strike",
+        "guanchong-sword",
+        "huashan-sword",
+        "jiangjun-zhang",
+        "jingang-strike",
+        "jingang-zhang",
+        "jiuqu-zhegufa",
+        "jiuyin-baiguzhao",
+        "jiuyin-baiguzhua",
+        "jiuyin-shenzhua",
+        "kuang-blade",
+        "kuang-jian",
+        "kuangfeng-jian",
+        "liancheng-jian",
+        "liangyi-sword",
+        "lonely-sword",
+        "lunhui-zhang",
+        "luohua-jian",
+        "lxhd-sword",
+        "never-defeated",
+        "nine-moon-claw",
+        "piaoxue-hand",
+        "pixie-jian",
+        "qingmang-jian",
+        "shangyang-sword",
+        "shaochong-sword",
+        "shaoshang-sword",
+        "shaoze-sword",
+        "shiren-jianfa",
+        "shiren-quanfa",
+        "shou-yin",
+        "six-finger",
+        "songfeng-jian",
+        "taizu-quan",
+        "tangshi-jian",
+        "test",
+        "tiandaodao",
+        "tiandaojian",
+        "tiandaoquan",
+        "tianmo-jian",
+        "tie-zhang",
+        "westsword",
+        "wind-blade",
+        "wuxiang-finger",
+        "xianglong-zhang",
+        "yinlong-whip",
+        "zhong-qiang",
+        "zhongchong-sword"
+      ],
+      "required_primitives": [
+        "receive_wound"
+      ],
+      "representative": "kungfu/skill/baihua-cuocuff.c:140",
+      "sources": [
+        "kungfu/skill/baihua-cuocuff.c:140",
+        "kungfu/skill/baihua-cuoquan.c:196",
+        "kungfu/skill/bazhen-zhang.c:188",
+        "kungfu/skill/benlei-shou.c:121",
+        "kungfu/skill/boxing.c:77",
+        "kungfu/skill/dabei-zhang.c:118",
+        "kungfu/skill/daojian-guizhen.c:271",
+        "kungfu/skill/dragon-strike.c:290",
+        "kungfu/skill/guanchong-sword.c:62",
+        "kungfu/skill/huashan-sword.c:126",
+        "kungfu/skill/jiangjun-zhang.c:82",
+        "kungfu/skill/jingang-strike.c:141",
+        "kungfu/skill/jingang-zhang.c:131",
+        "kungfu/skill/jiuqu-zhegufa.c:142",
+        "kungfu/skill/jiuyin-baiguzhao.c:157",
+        "kungfu/skill/jiuyin-baiguzhua.c:152",
+        "kungfu/skill/jiuyin-shenzhua.c:161",
+        "kungfu/skill/kuang-blade.c:135",
+        "kungfu/skill/kuang-jian.c:94",
+        "kungfu/skill/kuangfeng-jian.c:69",
+        "kungfu/skill/liancheng-jian.c:206",
+        "kungfu/skill/liangyi-sword.c:82",
+        "kungfu/skill/lonely-sword.c:314",
+        "kungfu/skill/lunhui-zhang.c:223",
+        "kungfu/skill/luohua-jian.c:177",
+        "kungfu/skill/lxhd-sword.c:303",
+        "kungfu/skill/never-defeated.c:252",
+        "kungfu/skill/nine-moon-claw.c:88",
+        "kungfu/skill/piaoxue-hand.c:132",
+        "kungfu/skill/pixie-jian.c:465",
+        "kungfu/skill/qingmang-jian.c:160",
+        "kungfu/skill/shangyang-sword.c:61",
+        "kungfu/skill/shaochong-sword.c:61",
+        "kungfu/skill/shaoshang-sword.c:61",
+        "kungfu/skill/shaoze-sword.c:61",
+        "kungfu/skill/shiren-jianfa.c:305",
+        "kungfu/skill/shiren-quanfa.c:248",
+        "kungfu/skill/shou-yin.c:149",
+        "kungfu/skill/six-finger.c:192",
+        "kungfu/skill/songfeng-jian.c:144",
+        "kungfu/skill/taizu-quan.c:117",
+        "kungfu/skill/tangshi-jian.c:71",
+        "kungfu/skill/test.c:457",
+        "kungfu/skill/tiandaodao.c:180",
+        "kungfu/skill/tiandaojian.c:180",
+        "kungfu/skill/tiandaoquan.c:182",
+        "kungfu/skill/tianmo-jian.c:150",
+        "kungfu/skill/tie-zhang.c:176",
+        "kungfu/skill/westsword.c:79",
+        "kungfu/skill/wind-blade.c:98",
+        "kungfu/skill/wuxiang-finger.c:129",
+        "kungfu/skill/xianglong-zhang.c:310",
+        "kungfu/skill/yinlong-whip.c:160",
+        "kungfu/skill/zhong-qiang.c:73",
+        "kungfu/skill/zhongchong-sword.c:61"
+      ],
+      "executable": 45,
+      "shapes": {
+        "fixed_ratio": 3,
+        "conditional": 28,
+        "multi_stage": 24
+      },
+      "subfamilies": {
+        "fixed_ratio": {
+          "count": 3,
+          "title": "固定/比例 receive_wound"
+        },
+        "conditional": {
+          "count": 28,
+          "title": "条件概率 receive_wound"
+        },
+        "multi_stage": {
+          "count": 24,
+          "title": "多段/重复 receive_wound"
+        }
+      }
+    },
+    {
+      "id": "start_busy",
+      "count": 49,
+      "skills": [
+        "aikido",
+        "anranxiaohun-zhang",
+        "badao",
+        "baihua-zhang",
+        "boluomi-hand",
+        "canglang-bian",
+        "chongling-jian",
+        "dieyi-jianfa",
+        "dragon",
+        "dugu-jiujian",
+        "enmeiryu",
+        "feitian-yujianliu",
+        "feiyu-bian",
+        "huoxinliu-jianfa",
+        "ittouryu",
+        "jinwu-blade",
+        "kuihua-dafa",
+        "liumang-quan",
+        "luoying-zhang",
+        "magic-sword",
+        "magic-swordboss",
+        "magic-unarmed",
+        "magic-unarmedboss",
+        "meihua-sannong",
+        "mingyue-blade",
+        "murong-daofa",
+        "murong-jianfa",
+        "music",
+        "pomopima-jian",
+        "puyaogedou",
+        "qidao",
+        "qixian-jian",
+        "qixing-jian",
+        "qixing-shou",
+        "rulai-zhang",
+        "ruying-leg",
+        "shenfeng-bian",
+        "shenghuo-shengong",
+        "six-sword",
+        "tiexue-hammer",
+        "tiezhang-zhangfa",
+        "tongbi-zhang",
+        "wushen-jian",
+        "xiaoyao-jian",
+        "xuanhualiu-quanfa",
+        "xuanyuan-axe",
+        "yinlong-bian",
+        "yinyang-shiertian",
+        "yipai-liangsan"
+      ],
+      "required_primitives": [
+        "add",
+        "add_temp",
+        "delete_temp",
+        "move",
+        "receive_damage",
+        "receive_wound",
+        "set",
+        "set_temp",
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/aikido.c:166",
+      "sources": [
+        "kungfu/skill/aikido.c:166",
+        "kungfu/skill/anranxiaohun-zhang.c:571",
+        "kungfu/skill/badao.c:143",
+        "kungfu/skill/baihua-zhang.c:136",
+        "kungfu/skill/boluomi-hand.c:135",
+        "kungfu/skill/canglang-bian.c:107",
+        "kungfu/skill/chongling-jian.c:126",
+        "kungfu/skill/dieyi-jianfa.c:122",
+        "kungfu/skill/dragon.c:122",
+        "kungfu/skill/dugu-jiujian.c:417",
+        "kungfu/skill/enmeiryu.c:142",
+        "kungfu/skill/feitian-yujianliu.c:293",
+        "kungfu/skill/feiyu-bian.c:115",
+        "kungfu/skill/huoxinliu-jianfa.c:196",
+        "kungfu/skill/ittouryu.c:166",
+        "kungfu/skill/jinwu-blade.c:107",
+        "kungfu/skill/kuihua-dafa.c:151",
+        "kungfu/skill/liumang-quan.c:190",
+        "kungfu/skill/luoying-zhang.c:167",
+        "kungfu/skill/magic-sword.c:100",
+        "kungfu/skill/magic-swordboss.c:108",
+        "kungfu/skill/magic-unarmed.c:90",
+        "kungfu/skill/magic-unarmedboss.c:98",
+        "kungfu/skill/meihua-sannong.c:225",
+        "kungfu/skill/mingyue-blade.c:119",
+        "kungfu/skill/murong-daofa.c:114",
+        "kungfu/skill/murong-jianfa.c:113",
+        "kungfu/skill/music.c:172",
+        "kungfu/skill/pomopima-jian.c:52",
+        "kungfu/skill/puyaogedou.c:89",
+        "kungfu/skill/qidao.c:196",
+        "kungfu/skill/qixian-jian.c:238",
+        "kungfu/skill/qixing-jian.c:138",
+        "kungfu/skill/qixing-shou.c:101",
+        "kungfu/skill/rulai-zhang.c:135",
+        "kungfu/skill/ruying-leg.c:132",
+        "kungfu/skill/shenfeng-bian.c:150",
+        "kungfu/skill/shenghuo-shengong.c:36",
+        "kungfu/skill/six-sword.c:279",
+        "kungfu/skill/tiexue-hammer.c:104",
+        "kungfu/skill/tiezhang-zhangfa.c:173",
+        "kungfu/skill/tongbi-zhang.c:140",
+        "kungfu/skill/wushen-jian.c:221",
+        "kungfu/skill/xiaoyao-jian.c:161",
+        "kungfu/skill/xuanhualiu-quanfa.c:189",
+        "kungfu/skill/xuanyuan-axe.c:156",
+        "kungfu/skill/yinlong-bian.c:80",
+        "kungfu/skill/yinyang-shiertian.c:248",
+        "kungfu/skill/yipai-liangsan.c:82"
+      ],
+      "executable": 32,
+      "executable_skills": [
+        "aikido",
+        "anranxiaohun-zhang",
+        "baihua-zhang",
+        "boluomi-hand",
+        "canglang-bian",
+        "chongling-jian",
+        "dieyi-jianfa",
+        "dragon",
+        "enmeiryu",
+        "feitian-yujianliu",
+        "feiyu-bian",
+        "huoxinliu-jianfa",
+        "ittouryu",
+        "liumang-quan",
+        "luoying-zhang",
+        "magic-sword",
+        "magic-swordboss",
+        "magic-unarmed",
+        "magic-unarmedboss",
+        "meihua-sannong",
+        "music",
+        "pomopima-jian",
+        "puyaogedou",
+        "qidao",
+        "qixian-jian",
+        "qixing-jian",
+        "qixing-shou",
+        "ruying-leg",
+        "tiexue-hammer",
+        "tongbi-zhang",
+        "xuanhualiu-quanfa",
+        "xuanyuan-axe"
+      ],
+      "shapes": {
+        "busy_pure": 3,
+        "busy_with_wound": 8,
+        "busy_mixed": 38
+      },
+      "subfamilies": {
+        "busy_pure": {
+          "count": 3,
+          "title": "纯 start_busy（只定身）"
+        },
+        "busy_with_wound": {
+          "count": 8,
+          "title": "start_busy + receive_wound"
+        },
+        "busy_mixed": {
+          "count": 38,
+          "title": "混入 add/receive_damage 等其它原语（不可执行）"
+        }
+      },
+      "blocked": [
+        {
+          "name": "badao",
+          "source": "kungfu/skill/badao.c:143",
+          "reason": "hit_ob integer return changes damage delta"
+        },
+        {
+          "name": "dugu-jiujian",
+          "source": "kungfu/skill/dugu-jiujian.c:417",
+          "reason": "unsupported object: weapon2"
+        },
+        {
+          "name": "jinwu-blade",
+          "source": "kungfu/skill/jinwu-blade.c:107",
+          "reason": "query_temp key is not modeled: 'jwauto'"
+        },
+        {
+          "name": "kuihua-dafa",
+          "source": "kungfu/skill/kuihua-dafa.c:151",
+          "reason": "query_temp key is not modeled: 'kuihua-mogong/hit_msg'"
+        },
+        {
+          "name": "mingyue-blade",
+          "source": "kungfu/skill/mingyue-blade.c:119",
+          "reason": "hit_ob integer return changes damage delta"
+        },
+        {
+          "name": "murong-daofa",
+          "source": "kungfu/skill/murong-daofa.c:114",
+          "reason": "query_temp key is not modeled: 'lianhuan_hit'"
+        },
+        {
+          "name": "murong-jianfa",
+          "source": "kungfu/skill/murong-jianfa.c:113",
+          "reason": "query_temp key is not modeled: 'lianhuan_hit'"
+        },
+        {
+          "name": "rulai-zhang",
+          "source": "kungfu/skill/rulai-zhang.c:135",
+          "reason": "query_temp key is not modeled: 'rulai-zhang/hit_msg'"
+        },
+        {
+          "name": "shenfeng-bian",
+          "source": "kungfu/skill/shenfeng-bian.c:150",
+          "reason": "unknown identifier: body_name"
+        },
+        {
+          "name": "shenghuo-shengong",
+          "source": "kungfu/skill/shenghuo-shengong.c:36",
+          "reason": "query_temp key is not modeled: 'shenghuo-ling/max_hit'"
+        },
+        {
+          "name": "six-sword",
+          "source": "kungfu/skill/six-sword.c:279",
+          "reason": "query_temp key is not modeled: 'lianhuan_hit'"
+        },
+        {
+          "name": "tiezhang-zhangfa",
+          "source": "kungfu/skill/tiezhang-zhangfa.c:173",
+          "reason": "unsupported object: weap"
+        },
+        {
+          "name": "wushen-jian",
+          "source": "kungfu/skill/wushen-jian.c:221",
+          "reason": "start_busy target: me"
+        },
+        {
+          "name": "xiaoyao-jian",
+          "source": "kungfu/skill/xiaoyao-jian.c:161",
+          "reason": "hit_ob integer return changes damage delta"
+        },
+        {
+          "name": "yinlong-bian",
+          "source": "kungfu/skill/yinlong-bian.c:80",
+          "reason": "weapon->query field is not modeled: 'rigidity'"
+        },
+        {
+          "name": "yinyang-shiertian",
+          "source": "kungfu/skill/yinyang-shiertian.c:248",
+          "reason": "unknown identifier: attack_name"
+        },
+        {
+          "name": "yipai-liangsan",
+          "source": "kungfu/skill/yipai-liangsan.c:82",
+          "reason": "start_busy target: me"
+        }
+      ]
+    },
+    {
+      "id": "apply_condition",
+      "count": 31,
+      "skills": [
+        "bingpo-blade",
+        "chilian-shenzhang",
+        "diwangquan",
+        "doom-hand",
+        "dusha-zhang",
+        "hamashengong",
+        "hanbing-shenzhang",
+        "hanshan-strike",
+        "heisha-zhang",
+        "huixin-strike",
+        "jiuyin-zhua",
+        "jueqing-bian",
+        "lansha-shou",
+        "pili-biao",
+        "qingshe-sword",
+        "qixian-wuxingjian",
+        "shentuo-zhang",
+        "shenzhao-jing",
+        "shexing-diaoshou",
+        "snow-zhang",
+        "snowwhip",
+        "songshan-jian",
+        "wudu-goufa",
+        "wudu-shenzhang",
+        "wudu-zhang",
+        "xuantian-strike",
+        "xueshan-sword",
+        "yiyang-zhi",
+        "youming-guizhao",
+        "zhuihun-biao",
+        "zimu-zhen"
+      ],
+      "required_primitives": [
+        "add",
+        "apply_condition",
+        "delete_temp",
+        "receive_damage",
+        "receive_wound",
+        "set",
+        "set_temp",
+        "start_busy"
+      ],
+      "representative": "kungfu/skill/bingpo-blade.c:96",
+      "sources": [
+        "kungfu/skill/bingpo-blade.c:96",
+        "kungfu/skill/chilian-shenzhang.c:98",
+        "kungfu/skill/diwangquan.c:183",
+        "kungfu/skill/doom-hand.c:114",
+        "kungfu/skill/dusha-zhang.c:120",
+        "kungfu/skill/hamashengong.c:238",
+        "kungfu/skill/hanbing-shenzhang.c:104",
+        "kungfu/skill/hanshan-strike.c:132",
+        "kungfu/skill/heisha-zhang.c:58",
+        "kungfu/skill/huixin-strike.c:148",
+        "kungfu/skill/jiuyin-zhua.c:195",
+        "kungfu/skill/jueqing-bian.c:125",
+        "kungfu/skill/lansha-shou.c:158",
+        "kungfu/skill/pili-biao.c:123",
+        "kungfu/skill/qingshe-sword.c:210",
+        "kungfu/skill/qixian-wuxingjian.c:234",
+        "kungfu/skill/shentuo-zhang.c:73",
+        "kungfu/skill/shenzhao-jing.c:95",
+        "kungfu/skill/shexing-diaoshou.c:276",
+        "kungfu/skill/snow-zhang.c:82",
+        "kungfu/skill/snowwhip.c:99",
+        "kungfu/skill/songshan-jian.c:181",
+        "kungfu/skill/wudu-goufa.c:117",
+        "kungfu/skill/wudu-shenzhang.c:70",
+        "kungfu/skill/wudu-zhang.c:98",
+        "kungfu/skill/xuantian-strike.c:131",
+        "kungfu/skill/xueshan-sword.c:232",
+        "kungfu/skill/yiyang-zhi.c:292",
+        "kungfu/skill/youming-guizhao.c:81",
+        "kungfu/skill/zhuihun-biao.c:153",
+        "kungfu/skill/zimu-zhen.c:190"
+      ],
+      "executable": 12,
+      "executable_skills": [
+        "doom-hand",
+        "hamashengong",
+        "hanbing-shenzhang",
+        "hanshan-strike",
+        "heisha-zhang",
+        "jiuyin-zhua",
+        "qixian-wuxingjian",
+        "shentuo-zhang",
+        "shexing-diaoshou",
+        "snow-zhang",
+        "snowwhip",
+        "songshan-jian"
+      ],
+      "shapes": {
+        "apply_pure": 4,
+        "apply_with_wound": 6,
+        "apply_with_busy": 1,
+        "apply_mixed": 20
+      },
+      "subfamilies": {
+        "apply_pure": {
+          "count": 4,
+          "title": "纯 apply_condition（只施加条件）"
+        },
+        "apply_with_wound": {
+          "count": 6,
+          "title": "apply_condition + receive_wound"
+        },
+        "apply_with_busy": {
+          "count": 1,
+          "title": "apply_condition + start_busy"
+        },
+        "apply_mixed": {
+          "count": 20,
+          "title": "混入 add/receive_damage/set 等其它原语（不可执行）"
+        }
+      },
+      "blocked": [
+        {
+          "name": "bingpo-blade",
+          "source": "kungfu/skill/bingpo-blade.c:96",
+          "reason": "condition is not modeled: 'xx_poison'"
+        },
+        {
+          "name": "chilian-shenzhang",
+          "source": "kungfu/skill/chilian-shenzhang.c:98",
+          "reason": "add amount must be explicitly non-positive"
+        },
+        {
+          "name": "diwangquan",
+          "source": "kungfu/skill/diwangquan.c:183",
+          "reason": "condition is not modeled: 'ill_fashao'"
+        },
+        {
+          "name": "dusha-zhang",
+          "source": "kungfu/skill/dusha-zhang.c:120",
+          "reason": "apply_condition name must be a string literal"
+        },
+        {
+          "name": "huixin-strike",
+          "source": "kungfu/skill/huixin-strike.c:148",
+          "reason": "condition is not modeled: 'cuixin_zhang'"
+        },
+        {
+          "name": "jueqing-bian",
+          "source": "kungfu/skill/jueqing-bian.c:125",
+          "reason": "add amount must be explicitly non-positive"
+        },
+        {
+          "name": "lansha-shou",
+          "source": "kungfu/skill/lansha-shou.c:158",
+          "reason": "apply_condition name must be a string literal"
+        },
+        {
+          "name": "pili-biao",
+          "source": "kungfu/skill/pili-biao.c:123",
+          "reason": "apply_condition name must be a string literal"
+        },
+        {
+          "name": "qingshe-sword",
+          "source": "kungfu/skill/qingshe-sword.c:210",
+          "reason": "condition is not modeled: 'ill_fashao'"
+        },
+        {
+          "name": "shenzhao-jing",
+          "source": "kungfu/skill/shenzhao-jing.c:95",
+          "reason": "condition is not modeled: 'shenzhao'"
+        },
+        {
+          "name": "wudu-goufa",
+          "source": "kungfu/skill/wudu-goufa.c:117",
+          "reason": "add amount must be explicitly non-positive"
+        },
+        {
+          "name": "wudu-shenzhang",
+          "source": "kungfu/skill/wudu-shenzhang.c:70",
+          "reason": "condition is not modeled: 'wuduz_poison'"
+        },
+        {
+          "name": "wudu-zhang",
+          "source": "kungfu/skill/wudu-zhang.c:98",
+          "reason": "condition is not modeled: 'wudu_poison'"
+        },
+        {
+          "name": "xuantian-strike",
+          "source": "kungfu/skill/xuantian-strike.c:131",
+          "reason": "condition is not modeled: 'xx_poison'"
+        },
+        {
+          "name": "xueshan-sword",
+          "source": "kungfu/skill/xueshan-sword.c:232",
+          "reason": "condition is not modeled: 'ill_shanghan'"
+        },
+        {
+          "name": "yiyang-zhi",
+          "source": "kungfu/skill/yiyang-zhi.c:292",
+          "reason": "condition is not modeled: 'yyz_damage'"
+        },
+        {
+          "name": "youming-guizhao",
+          "source": "kungfu/skill/youming-guizhao.c:81",
+          "reason": "add amount must be explicitly non-positive"
+        },
+        {
+          "name": "zhuihun-biao",
+          "source": "kungfu/skill/zhuihun-biao.c:153",
+          "reason": "apply_condition name must be a string literal"
+        },
+        {
+          "name": "zimu-zhen",
+          "source": "kungfu/skill/zimu-zhen.c:190",
+          "reason": "apply_condition name must be a string literal"
+        }
+      ]
+    },
+    {
+      "id": "resource_add",
+      "count": 17,
+      "skills": [
+        "bitao-shengong",
+        "dafumo-quan",
+        "feixian-jian",
+        "huashan-jian",
+        "jiasha-fumogong",
+        "jiuyang-shengong",
+        "juehu-shou",
+        "leiming-bian",
+        "longxiang-gong",
+        "mingyu-shengong",
+        "sanwu-shou",
+        "taishang-wangqingjue",
+        "wudie-xinjing",
+        "wuying-jian",
+        "xiantian-qigong",
+        "xuantie-jianfa",
+        "xuantie-sword"
+      ],
+      "required_primitives": [
+        "add",
+        "move",
+        "receive_damage",
+        "receive_wound",
+        "set"
+      ],
+      "representative": "kungfu/skill/bitao-shengong.c:72",
+      "sources": [
+        "kungfu/skill/bitao-shengong.c:72",
+        "kungfu/skill/dafumo-quan.c:125",
+        "kungfu/skill/feixian-jian.c:158",
+        "kungfu/skill/huashan-jian.c:137",
+        "kungfu/skill/jiasha-fumogong.c:154",
+        "kungfu/skill/jiuyang-shengong.c:312",
+        "kungfu/skill/juehu-shou.c:117",
+        "kungfu/skill/leiming-bian.c:105",
+        "kungfu/skill/longxiang-gong.c:115",
+        "kungfu/skill/mingyu-shengong.c:35",
+        "kungfu/skill/sanwu-shou.c:159",
+        "kungfu/skill/taishang-wangqingjue.c:228",
+        "kungfu/skill/wudie-xinjing.c:68",
+        "kungfu/skill/wuying-jian.c:146",
+        "kungfu/skill/xiantian-qigong.c:58",
+        "kungfu/skill/xuantie-jianfa.c:42",
+        "kungfu/skill/xuantie-sword.c:58"
+      ],
+      "executable": 10,
+      "executable_skills": [
+        "bitao-shengong",
+        "feixian-jian",
+        "jiasha-fumogong",
+        "jiuyang-shengong",
+        "juehu-shou",
+        "longxiang-gong",
+        "mingyu-shengong",
+        "wudie-xinjing",
+        "wuying-jian",
+        "xiantian-qigong"
+      ],
+      "channels": [
+        "add",
+        "receive_damage",
+        "receive_wound"
+      ],
+      "add_fields": [
+        "eff_jing",
+        "eff_qi",
+        "jing",
+        "jingli",
+        "neili",
+        "qi"
+      ],
+      "shapes": {
+        "resource_add_executable": 10,
+        "resource_add_blocked": 7
+      },
+      "subfamilies": {
+        "resource_add_executable": {
+          "count": 10,
+          "title": "受控 add + receive_wound/damage（可执行）"
+        },
+        "resource_add_blocked": {
+          "count": 7,
+          "title": "混入 message_vision/query_temp 非 weapon 键/query_skill_prepared/weapon->name()/set 等子集外构造（不可执行）"
+        }
+      },
+      "note": "add 原语字段白名单 qi/neili/jingli、只接受非正增量（消耗/扣血）；正向 add 属未建模治疗，运行期拒绝。",
+      "blocked": [
+        {
+          "name": "dafumo-quan",
+          "source": "kungfu/skill/dafumo-quan.c:125",
+          "reason": "message_vision target must be me/victim"
+        },
+        {
+          "name": "huashan-jian",
+          "source": "kungfu/skill/huashan-jian.c:137",
+          "reason": "hit_ob integer return changes damage delta"
+        },
+        {
+          "name": "leiming-bian",
+          "source": "kungfu/skill/leiming-bian.c:105",
+          "reason": "unsupported object: weap1"
+        },
+        {
+          "name": "sanwu-shou",
+          "source": "kungfu/skill/sanwu-shou.c:159",
+          "reason": "hit_ob integer return changes damage delta"
+        },
+        {
+          "name": "taishang-wangqingjue",
+          "source": "kungfu/skill/taishang-wangqingjue.c:228",
+          "reason": "unknown identifier: finger_name"
+        },
+        {
+          "name": "xuantie-jianfa",
+          "source": "kungfu/skill/xuantie-jianfa.c:42",
+          "reason": "hit_ob integer return changes damage delta"
+        },
+        {
+          "name": "xuantie-sword",
+          "source": "kungfu/skill/xuantie-sword.c:58",
+          "reason": "hit_ob integer return changes damage delta"
+        }
+      ]
+    },
+    {
+      "id": "affect_by",
+      "count": 10,
+      "skills": [
+        "bingcan-duzhang",
+        "cuixin-zhang",
+        "hanbing-mianzhang",
+        "huagu-mianzhang",
+        "ningxue-shenzhao",
+        "qianzhu-wandushou",
+        "shenzhaojing",
+        "tougu-zhen",
+        "xuanming-zhang",
+        "yinfeng-dao"
+      ],
+      "required_primitives": [
+        "affect_by",
+        "receive_wound"
+      ],
+      "representative": "kungfu/skill/bingcan-duzhang.c:106",
+      "sources": [
+        "kungfu/skill/bingcan-duzhang.c:106",
+        "kungfu/skill/cuixin-zhang.c:126",
+        "kungfu/skill/hanbing-mianzhang.c:157",
+        "kungfu/skill/huagu-mianzhang.c:133",
+        "kungfu/skill/ningxue-shenzhao.c:165",
+        "kungfu/skill/qianzhu-wandushou.c:69",
+        "kungfu/skill/shenzhaojing.c:96",
+        "kungfu/skill/tougu-zhen.c:111",
+        "kungfu/skill/xuanming-zhang.c:161",
+        "kungfu/skill/yinfeng-dao.c:110"
+      ],
+      "executable": 8,
+      "executable_skills": [
+        "bingcan-duzhang",
+        "cuixin-zhang",
+        "hanbing-mianzhang",
+        "huagu-mianzhang",
+        "ningxue-shenzhao",
+        "shenzhaojing",
+        "tougu-zhen",
+        "yinfeng-dao"
+      ],
+      "channels": [
+        "affect_by",
+        "receive_wound"
+      ],
+      "affect_effects": [
+        "bingcan_duzhang",
+        "cuixin_zhang",
+        "huagu",
+        "ice_poison",
+        "ningxue_shenzhao",
+        "shenzhao",
+        "tougu_zhen",
+        "yinfeng_dao"
+      ],
+      "shapes": {
+        "affect_executable": 8,
+        "affect_blocked": 2
+      },
+      "subfamilies": {
+        "affect_executable": {
+          "count": 8,
+          "title": "affect_by(mapping) + receive_wound（可执行）"
+        },
+        "affect_blocked": {
+          "count": 2,
+          "title": "effect 未建模/模型冲突（不可执行）"
+        }
+      },
+      "note": "affect_by 的 10 个调用点全部传 mapping 载荷 (level/id/duration)；effects.apply_affect 按 poison.c:117-131 的 do_effect 补 remain=level*duration 并混合写入 conditions，消费点是 combat.py 的 tick_condition。本次接入原服存在条件对象的 8 个 effect；xuanming-zhang 因 xuanming_poison 已是旧式毒整型模型、qianzhu-wandushou 因原服缺 qzhu_poison 条件对象（affect_by 恒返回 0）只登记。",
+      "blocked": [
+        {
+          "name": "qianzhu-wandushou",
+          "source": "kungfu/skill/qianzhu-wandushou.c:69",
+          "reason": "affect is not modeled: 'qzhu_poison'"
+        },
+        {
+          "name": "xuanming-zhang",
+          "source": "kungfu/skill/xuanming-zhang.c:161",
+          "reason": "affect is not modeled: 'xuanming_poison'"
+        }
+      ]
+    },
+    {
+      "id": "wound_and_direct",
+      "count": 9,
+      "skills": [
+        "chuanyun-tui",
+        "kunlun-zhang",
+        "mantian-huayu",
+        "pidi-shenzhen",
+        "weituo-chu",
+        "xunlei-jian",
+        "yitian-jian",
+        "yuejia-qian",
+        "yuejia-qiang"
+      ],
+      "required_primitives": [
+        "receive_damage",
+        "receive_wound"
+      ],
+      "representative": "kungfu/skill/chuanyun-tui.c:126",
+      "sources": [
+        "kungfu/skill/chuanyun-tui.c:126",
+        "kungfu/skill/kunlun-zhang.c:154",
+        "kungfu/skill/mantian-huayu.c:60",
+        "kungfu/skill/pidi-shenzhen.c:64",
+        "kungfu/skill/weituo-chu.c:164",
+        "kungfu/skill/xunlei-jian.c:165",
+        "kungfu/skill/yitian-jian.c:177",
+        "kungfu/skill/yuejia-qian.c:179",
+        "kungfu/skill/yuejia-qiang.c:179"
+      ],
+      "executable": 9,
+      "executable_skills": [
+        "chuanyun-tui",
+        "kunlun-zhang",
+        "mantian-huayu",
+        "pidi-shenzhen",
+        "weituo-chu",
+        "xunlei-jian",
+        "yitian-jian",
+        "yuejia-qian",
+        "yuejia-qiang"
+      ],
+      "channels": [
+        "receive_damage",
+        "receive_wound"
+      ],
+      "shapes": {
+        "direct_with_wound": 9,
+        "wound_direct_blocked": 0
+      },
+      "subfamilies": {
+        "direct_with_wound": {
+          "count": 9,
+          "title": "receive_damage + receive_wound 双通道（可执行）"
+        },
+        "wound_direct_blocked": {
+          "count": 0,
+          "title": "含未建模对象方法/原语（不可执行）"
+        }
+      },
+      "blocked": []
+    },
+    {
+      "id": "temp_flag",
+      "count": 6,
+      "skills": [
+        "jingang-chu",
+        "kuihua-shengong",
+        "liangyi-jian.bak",
+        "mingyu-gong",
+        "xuedao-dafa",
+        "xuekui"
+      ],
+      "required_primitives": [
+        "add",
+        "add_temp",
+        "delete_temp",
+        "receive_wound",
+        "set_temp"
+      ],
+      "representative": "kungfu/skill/jingang-chu.c:107",
+      "sources": [
+        "kungfu/skill/jingang-chu.c:107",
+        "kungfu/skill/kuihua-shengong.c:344",
+        "kungfu/skill/liangyi-jian.bak.c:326",
+        "kungfu/skill/mingyu-gong.c:156",
+        "kungfu/skill/xuedao-dafa.c:163",
+        "kungfu/skill/xuekui.c:317"
+      ],
+      "executable": 0,
+      "executable_skills": [],
+      "channels": [],
+      "shapes": {
+        "temp_flag_registered": 6
+      },
+      "temp_system": {
+        "kernel_api": [
+          "query_temp",
+          "set_temp",
+          "add_temp",
+          "delete_temp"
+        ],
+        "interpreter_models": [
+          "query_temp(key) 只读白名单：action_flag, daojian-guizhen/max_pfm, hmg_dzjm, is_attacking, kongming, lianhuan, lianzhao, ly_hebi, mingyu_pfm/qiong, noauto, rock_yihua, secondary_weapon, shenghuo-ling/hit, ss_feiwu, tzzf, weapon",
+          "set_temp/add_temp/delete_temp：未建模"
+        ],
+        "verdict": "内核有 temp 系统（Combatant.temp + 四个 LPC API，映射 feature/dbase.c:106-145）。本批把 query_temp 扩展成只读白名单（weapon 走武器通道，其余键读 Combatant.temp，未置位返回 0），但仍没有 set_temp/add_temp/delete_temp 写入原语。逐键审计：xiuluo 全库无 query 读者；apply/attack、apply/damage、action_flag、mingyu_pfm/qiong 虽有真实消费点，但写它们的 body 同时调用 COMBAT_D->do_attack 或在 for 循环里反复 set_temp，不在受限子集内；hebi_hit/ly_hebi/is_attacking 只在本 body 内自消费且同样依赖 do_attack。没有一条同时满足「键有真实消费点」+「body 在受限子集内」，因此本批不实现无人调用的 set_temp 原语，只登记、不执行。"
+      },
+      "blocked": [
+        {
+          "name": "jingang-chu",
+          "source": "kungfu/skill/jingang-chu.c:107",
+          "temp_keys": [
+            "xiuluo"
+          ],
+          "reason": "unsupported method: set_temp"
+        },
+        {
+          "name": "kuihua-shengong",
+          "source": "kungfu/skill/kuihua-shengong.c:344",
+          "temp_keys": [
+            "action_flag",
+            "auto_hit",
+            "weapon"
+          ],
+          "reason": "assignment target must be a local or hit_ob parameter"
+        },
+        {
+          "name": "liangyi-jian.bak",
+          "source": "kungfu/skill/liangyi-jian.bak.c:326",
+          "temp_keys": [
+            "apply/attack",
+            "hebi_hit",
+            "ly_hebi",
+            "weapon"
+          ],
+          "reason": "query_temp key is not modeled: 'hebi_hit'"
+        },
+        {
+          "name": "mingyu-gong",
+          "source": "kungfu/skill/mingyu-gong.c:156",
+          "temp_keys": [
+            "mingyu_pfm/qiong",
+            "mingyu_pfm/qiong_hit_done",
+            "weapon"
+          ],
+          "reason": "query_temp key is not modeled: 'mingyu_pfm/qiong_hit_done'"
+        },
+        {
+          "name": "xuedao-dafa",
+          "source": "kungfu/skill/xuedao-dafa.c:163",
+          "temp_keys": [
+            "apply/attack",
+            "apply/damage",
+            "is_attacking",
+            "weapon"
+          ],
+          "reason": "unsupported method: add_temp"
+        },
+        {
+          "name": "xuekui",
+          "source": "kungfu/skill/xuekui.c:317",
+          "temp_keys": [
+            "action_flag",
+            "auto_hit",
+            "weapon"
+          ],
+          "reason": "assignment target must be a local or hit_ob parameter"
+        }
+      ]
+    },
+    {
+      "id": "receive_damage_direct",
+      "count": 1,
+      "skills": [
+        "yifeng-jian"
+      ],
+      "required_primitives": [
+        "receive_damage"
+      ],
+      "representative": "kungfu/skill/yifeng-jian.c:103",
+      "sources": [
+        "kungfu/skill/yifeng-jian.c:103"
+      ],
+      "executable": 1,
+      "executable_skills": [
+        "yifeng-jian"
+      ],
+      "channels": [
+        "receive_damage"
+      ],
+      "shapes": {
+        "direct_pure": 1,
+        "direct_blocked": 0
+      },
+      "subfamilies": {
+        "direct_pure": {
+          "count": 1,
+          "title": "纯 receive_damage（分等级/条件，可执行）"
+        },
+        "direct_blocked": {
+          "count": 0,
+          "title": "含未建模构造（不可执行）"
+        }
+      },
+      "blocked": []
+    }
+  ],
+  "selected_family": "affect_temp_resource_final",
+  "selected": {
+    "id": "affect_temp_resource_final",
+    "families": [
+      "resource_add",
+      "affect_by",
+      "temp_flag"
+    ],
+    "count": 33,
+    "executable": 18,
+    "wired": 18,
+    "counts": {
+      "resource_add": 17,
+      "affect_by": 10,
+      "temp_flag": 6
+    },
+    "executable_by_family": {
+      "resource_add": 10,
+      "affect_by": 8,
+      "temp_flag": 0
+    },
+    "skills": [
+      "bingcan-duzhang",
+      "bitao-shengong",
+      "cuixin-zhang",
+      "dafumo-quan",
+      "feixian-jian",
+      "hanbing-mianzhang",
+      "huagu-mianzhang",
+      "huashan-jian",
+      "jiasha-fumogong",
+      "jingang-chu",
+      "jiuyang-shengong",
+      "juehu-shou",
+      "kuihua-shengong",
+      "leiming-bian",
+      "liangyi-jian.bak",
+      "longxiang-gong",
+      "mingyu-gong",
+      "mingyu-shengong",
+      "ningxue-shenzhao",
+      "qianzhu-wandushou",
+      "sanwu-shou",
+      "shenzhaojing",
+      "taishang-wangqingjue",
+      "tougu-zhen",
+      "wudie-xinjing",
+      "wuying-jian",
+      "xiantian-qigong",
+      "xuanming-zhang",
+      "xuantie-jianfa",
+      "xuantie-sword",
+      "xuedao-dafa",
+      "xuekui",
+      "yinfeng-dao"
+    ],
+    "executable_skills": [
+      "bingcan-duzhang",
+      "bitao-shengong",
+      "cuixin-zhang",
+      "feixian-jian",
+      "hanbing-mianzhang",
+      "huagu-mianzhang",
+      "jiasha-fumogong",
+      "jiuyang-shengong",
+      "juehu-shou",
+      "longxiang-gong",
+      "mingyu-shengong",
+      "ningxue-shenzhao",
+      "shenzhaojing",
+      "tougu-zhen",
+      "wudie-xinjing",
+      "wuying-jian",
+      "xiantian-qigong",
+      "yinfeng-dao"
+    ],
+    "channels": [
+      "add",
+      "affect_by",
+      "receive_damage",
+      "receive_wound"
+    ],
+    "blocked": [
+      {
+        "name": "qianzhu-wandushou",
+        "source": "kungfu/skill/qianzhu-wandushou.c:69",
+        "reason": "affect is not modeled: 'qzhu_poison'"
+      },
+      {
+        "name": "xuanming-zhang",
+        "source": "kungfu/skill/xuanming-zhang.c:161",
+        "reason": "affect is not modeled: 'xuanming_poison'"
+      },
+      {
+        "name": "dafumo-quan",
+        "source": "kungfu/skill/dafumo-quan.c:125",
+        "reason": "message_vision target must be me/victim"
+      },
+      {
+        "name": "huashan-jian",
+        "source": "kungfu/skill/huashan-jian.c:137",
+        "reason": "hit_ob integer return changes damage delta"
+      },
+      {
+        "name": "leiming-bian",
+        "source": "kungfu/skill/leiming-bian.c:105",
+        "reason": "unsupported object: weap1"
+      },
+      {
+        "name": "sanwu-shou",
+        "source": "kungfu/skill/sanwu-shou.c:159",
+        "reason": "hit_ob integer return changes damage delta"
+      },
+      {
+        "name": "taishang-wangqingjue",
+        "source": "kungfu/skill/taishang-wangqingjue.c:228",
+        "reason": "unknown identifier: finger_name"
+      },
+      {
+        "name": "xuantie-jianfa",
+        "source": "kungfu/skill/xuantie-jianfa.c:42",
+        "reason": "hit_ob integer return changes damage delta"
+      },
+      {
+        "name": "xuantie-sword",
+        "source": "kungfu/skill/xuantie-sword.c:58",
+        "reason": "hit_ob integer return changes damage delta"
+      },
+      {
+        "name": "jingang-chu",
+        "source": "kungfu/skill/jingang-chu.c:107",
+        "temp_keys": [
+          "xiuluo"
+        ],
+        "reason": "unsupported method: set_temp"
+      },
+      {
+        "name": "kuihua-shengong",
+        "source": "kungfu/skill/kuihua-shengong.c:344",
+        "temp_keys": [
+          "action_flag",
+          "auto_hit",
+          "weapon"
+        ],
+        "reason": "assignment target must be a local or hit_ob parameter"
+      },
+      {
+        "name": "liangyi-jian.bak",
+        "source": "kungfu/skill/liangyi-jian.bak.c:326",
+        "temp_keys": [
+          "apply/attack",
+          "hebi_hit",
+          "ly_hebi",
+          "weapon"
+        ],
+        "reason": "query_temp key is not modeled: 'hebi_hit'"
+      },
+      {
+        "name": "mingyu-gong",
+        "source": "kungfu/skill/mingyu-gong.c:156",
+        "temp_keys": [
+          "mingyu_pfm/qiong",
+          "mingyu_pfm/qiong_hit_done",
+          "weapon"
+        ],
+        "reason": "query_temp key is not modeled: 'mingyu_pfm/qiong_hit_done'"
+      },
+      {
+        "name": "xuedao-dafa",
+        "source": "kungfu/skill/xuedao-dafa.c:163",
+        "temp_keys": [
+          "apply/attack",
+          "apply/damage",
+          "is_attacking",
+          "weapon"
+        ],
+        "reason": "unsupported method: add_temp"
+      },
+      {
+        "name": "xuekui",
+        "source": "kungfu/skill/xuekui.c:317",
+        "temp_keys": [
+          "action_flag",
+          "auto_hit",
+          "weapon"
+        ],
+        "reason": "assignment target must be a local or hit_ob parameter"
+      }
+    ],
+    "temp_system": {
+      "kernel_api": [
+        "query_temp",
+        "set_temp",
+        "add_temp",
+        "delete_temp"
+      ],
+      "interpreter_models": [
+        "query_temp(key) 只读白名单：action_flag, daojian-guizhen/max_pfm, hmg_dzjm, is_attacking, kongming, lianhuan, lianzhao, ly_hebi, mingyu_pfm/qiong, noauto, rock_yihua, secondary_weapon, shenghuo-ling/hit, ss_feiwu, tzzf, weapon",
+        "set_temp/add_temp/delete_temp：未建模"
+      ],
+      "verdict": "内核有 temp 系统（Combatant.temp + 四个 LPC API，映射 feature/dbase.c:106-145）。本批把 query_temp 扩展成只读白名单（weapon 走武器通道，其余键读 Combatant.temp，未置位返回 0），但仍没有 set_temp/add_temp/delete_temp 写入原语。逐键审计：xiuluo 全库无 query 读者；apply/attack、apply/damage、action_flag、mingyu_pfm/qiong 虽有真实消费点，但写它们的 body 同时调用 COMBAT_D->do_attack 或在 for 循环里反复 set_temp，不在受限子集内；hebi_hit/ly_hebi/is_attacking 只在本 body 内自消费且同样依赖 do_attack。没有一条同时满足「键有真实消费点」+「body 在受限子集内」，因此本批不实现无人调用的 set_temp 原语，只登记、不执行。"
+    }
+  },
+  "next_family": {
+    "id": "",
+    "count": 0,
+    "representative": "",
+    "required_primitives": []
+  },
+  "remaining_families": [
+    {
+      "id": "temp_flag",
+      "count": 6,
+      "representative": "kungfu/skill/jingang-chu.c:107",
+      "required_primitives": [
+        "add",
+        "add_temp",
+        "delete_temp",
+        "receive_wound",
+        "set_temp"
+      ],
+      "registered_only": true
+    }
+  ],
+  "out_of_scope": [
+    {
+      "skill": "kungfu/skill/douzhuan-xingyi",
+      "hook": "valid_damage",
+      "source": "kungfu/skill/douzhuan-xingyi.c:62"
+    },
+    {
+      "skill": "kungfu/skill/dugu-jiujian",
+      "hook": "valid_damage",
+      "source": "kungfu/skill/dugu-jiujian.c:292"
+    },
+    {
+      "skill": "kungfu/skill/freezing-force",
+      "hook": "force_hit_ob",
+      "source": "kungfu/skill/freezing-force.c:46"
+    },
+    {
+      "skill": "kungfu/skill/hamagong",
+      "hook": "valid_damage",
+      "source": "kungfu/skill/hamagong.c:80"
+    },
+    {
+      "skill": "kungfu/skill/lingbo-weibu",
+      "hook": "valid_damage",
+      "source": "kungfu/skill/lingbo-weibu.c:40"
+    },
+    {
+      "skill": "kungfu/skill/nine-moon-force",
+      "hook": "force_hit_ob",
+      "source": "kungfu/skill/nine-moon-force.c:28"
+    },
+    {
+      "skill": "kungfu/skill/qiankun-danuoyi",
+      "hook": "valid_damage",
+      "source": "kungfu/skill/qiankun-danuoyi.c:92"
+    },
+    {
+      "skill": "kungfu/skill/yiqiforce",
+      "hook": "force_hit_ob",
+      "source": "kungfu/skill/yiqiforce.c:25"
+    }
+  ]
+}

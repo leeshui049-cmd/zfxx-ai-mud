@@ -1,0 +1,30 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_command_tuna",
+  "description": "tuna：原服 force<10 失败提示 + 012 自身状态栏，已按 respirate.c 修复。",
+  "gap_id": "command-gap/tuna",
+  "gap_kind": "command_gap",
+  "oracle_steps": [
+    1
+  ],
+  "oracle_categories": [
+    "缺失通道"
+  ],
+  "account": {
+    "id_prefix": "reg_tuna",
+    "password": "pass123",
+    "email": "reg_tuna@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "tuna",
+      "send": "tuna",
+      "timeout": 1.5
+    }
+  ]
+}

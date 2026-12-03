@@ -1,0 +1,43 @@
+{
+  "subprotocol": "ascii",
+  "accept_ok": true,
+  "handshake_response": "HTTP/1.1 101 Switching Protocols\r\nUpgrade: WebSocket\r\nConnection: Upgrade\r\nSec-WebSocket-Accept: tJt/85OjAeayvujHKSRde/ypXBU=\r\nSec-WebSocket-Protocol: ascii\r\n\r\n",
+  "frames": [
+    {
+      "step": "greeting",
+      "opcode": 2,
+      "length": 22,
+      "payload_b64": "CnZlcjEuMDpieXowcm1wSVNFeHRRCg=="
+    },
+    {
+      "step": "version-gate",
+      "opcode": 2,
+      "length": 19,
+      "payload_b64": "54mI5pys6aqM6K+B5oiQ5YqfCg=="
+    },
+    {
+      "step": "login",
+      "opcode": 2,
+      "length": 10,
+      "payload_b64": "ChswMDAwMDA4Cg=="
+    },
+    {
+      "step": "look",
+      "opcode": 2,
+      "length": 438,
+      "payload_b64": "ChswMDIbWzI7Mzc7MG3kuK3lpK7lub/lnLobWzI7Mzc7MG0KGzAwNBtbMjszNzswbei/memHjOaYr+WfjuW4gueahOato+S4reW/g++8jOS4gOS4quW+iOWuvemYlOeahOW5v+WcuuOAguS4reWkruacieS4gOajteWkp+amleagke+8jOaNruS8oOW3suacieWNg+W5tOeahOagkem+hO+8jOaYr+i/meW6p+WfjuW4gueahOWOhuWPsuingeivgeOAguagkeW5suW6lemDqOacieS4gOS4quW+iOWkp+eahOagkea0nuOAghtbMjszNzswbQoKGzAwM2Vhc3Q65Lic5aSn6KGXJHpqI25vcnRoOuWMl+Wkp+ihlyR6aiNub3J0aGVhc3Q65Zyj6LSk5aCCJHpqI25vcnRod2VzdDrogZrkuYnljoUkemojc291dGg65Y2X5aSn6KGXJHpqI3NvdXRoZWFzdDrpu5HluIIkemojc291dGh3ZXN0OuWeg+WcvuWcuiR6aiN3ZXN0Ouilv+Wkp+ihlwrov5nph4zlj6rmnInkvaDkuIDkuKrkurrjgIIK"
+    },
+    {
+      "step": "go east",
+      "opcode": 2,
+      "length": 403,
+      "payload_b64": "5L2g5p2l5Yiw5LqGIOS4nOWkp+ihlyDjgIIKChswMDIbWzI7Mzc7MG3kuJzlpKfooZcbWzI7Mzc7MG0KGzAwNBtbMjszNzswbei/meaYr+S4gOadoeWuvemYlOeahOmdkuefs+adv+ihl+mBk+OAguS4nOi+ueS4jeaXtuWcsOS8oOadpemHkeWxnuaSnuWHu+WjsO+8jOilv+i+ueS6uuWjsOWYiOadguOAguWMl+i+ueaYr+S4gOW6p+eugOactOeahOmZouWtkO+8jOWkp+mXqOS4iuaWueWGmeedgOKAnOeZvem5v+S5pumZouKAneWbm+S4queDq+mHkeWkp+Wtl+OAguWNl+i+ueaYr+S4gOWutuadgui0p+mTuuOAghtbMjszNzswbQoKGzAwM2Vhc3Q65Lic5aSn6KGXJHpqI25vcnRoOuS5pumZoiR6aiNzb3V0aDrmnYLotKfpk7okemojd2VzdDrkuK3lpK7lub/lnLoK6L+Z6YeM5Y+q5pyJ5L2g5LiA5Liq5Lq644CCCg=="
+    },
+    {
+      "step": "exits",
+      "opcode": 2,
+      "length": 72,
+      "payload_b64": "5Ye65Y+j77yaCmVhc3Q65Lic5aSn6KGXCm5vcnRoOuS5pumZogpzb3V0aDrmnYLotKfpk7oKd2VzdDrkuK3lpK7lub/lnLoK"
+    }
+  ]
+}

@@ -1,0 +1,1692 @@
+{
+  "area": "d/lingxiao",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "northdown": "d/lingxiao/didi",
+        "out": "d/lingxiao/muwu"
+      },
+      "file": "d/lingxiao/andao.c",
+      "id": "d/lingxiao/andao",
+      "line": 6,
+      "long": "这是一条凌霄城的暗道，看来是凌霄城里什么人出入的秘密\n通道。在墙上插着的几根火把所散发出的光芒下，可以看到地下\n有一本书，不知道是哪个粗心鬼掉在这里的。",
+      "objects": [
+        {
+          "path": "d/lingxiao/obj/swordbook",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/swordbook\""
+        }
+      ],
+      "short": "暗道",
+      "source": "d/lingxiao/andao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/shiya"
+      },
+      "file": "d/lingxiao/bar.c",
+      "id": "d/lingxiao/bar",
+      "line": 6,
+      "long": "这里是雪山山路上的一间客栈，虽然店面简单朴实，平日也\n不可能有什么游客来这雪域游山玩水，但在这大雪山上，却也是\n独一无二的客栈。到了这地方，要是不想冻死在这万里冰川上，\n只怕还是得照顾一下这里的生意。所以这家店倒也是生意兴隆。",
+      "objects": [
+        {
+          "path": "d/city/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/xiaoer2\""
+        },
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "石崖客栈",
+      "source": "d/lingxiao/bar.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/lingxiao/fentianya",
+        "up": "d/lingxiao/shanya"
+      },
+      "file": "d/lingxiao/bingti.c",
+      "id": "d/lingxiao/bingti",
+      "line": 8,
+      "long": "这里是一座晶莹剔透的冰梯。此处地处万里雪山顶峰，连接\n凌霄城的天险防线分天崖。悬在这里，只觉罡风凛冽，如利刃割\n体，身侧寒云渺渺，白烟氤氲。桥下万载寒冰，在日光下闪烁生\n辉。山寒水冷，众鸟飞尽，惟有朵朵白雪，依旧飘零。这里往往\n有伤心失意人跳崖自尽。",
+      "objects": [],
+      "short": "冰梯",
+      "source": "d/lingxiao/bingti.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/weideju",
+        "south": "d/lingxiao/bridge"
+      },
+      "file": "d/lingxiao/book.c",
+      "id": "d/lingxiao/book",
+      "line": 13,
+      "long": "这里是白自在的书房，一室之内，放满了各类书籍。白自在\n虽然狂妄自大，但说到学问，却当真也是饱读诗书，学富五车。\n这里的书架，大大小小，总有十几个吧。白自在的书童正在这为\n他整理。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/su",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/su\""
+        },
+        {
+          "path": "d/lingxiao/obj/feixue-book",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/feixue-book\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "书房",
+      "source": "d/lingxiao/book.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westup": "d/lingxiao/sroad1"
+      },
+      "file": "d/lingxiao/boot.c",
+      "id": "d/lingxiao/boot",
+      "item_desc": [
+        {
+          "label": "木板",
+          "text": "\u001b[1;32m万古\u001b[1;36m凌霄\u001b[1;37m一羽毛\u001b[2;37;0m\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是一座大山的山麓，抬头仰望，山上积雪皑皑，在日光\n下映得闪烁生辉。山上云海迷茫，雪峰林立，阳光交辉在白云与\n飞雪之间，隐隐能看见有一座城在山顶。路旁有一块木板(sign)。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/lingxiao/boot.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/book",
+        "south": "d/lingxiao/houyuan2"
+      },
+      "file": "d/lingxiao/bridge.c",
+      "id": "d/lingxiao/bridge",
+      "line": 8,
+      "long": "这是一座江南园林似的小桥，桥下莲叶田田，清波荡漾，水\n滑栏碧，池鱼自得。城外虽有雪花飞舞之姿，朔风呼号之势，此\n处却得地气温暖之润，得天独厚，有如江南之景，现于西域大漠\n之地。",
+      "objects": [],
+      "short": "小桥",
+      "source": "d/lingxiao/bridge.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/iceroad3"
+      },
+      "file": "d/lingxiao/car.c",
+      "id": "d/lingxiao/car",
+      "item_desc": [
+        {
+          "label": "冰车",
+          "text": "一台以上好的红杉木所制的冰车，是凌霄弟子下山之用。\n"
+        }
+      ],
+      "line": 11,
+      "long": "这里是凌霄城的冰车（bing che）下山之处，此冰车是凌霄\n城为了能直达扬州，所特制而成，能从这雪山之巅飞速滑下，是\n从雪山去往扬州的交通工具。你可以乘坐（take）它滑往扬州。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "冰车",
+      "source": "d/lingxiao/car.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingxiao/zoulang4"
+      },
+      "file": "d/lingxiao/cheng.c",
+      "id": "d/lingxiao/cheng",
+      "line": 8,
+      "long": "这是成自学的房间。成自学虽和四位师弟一样，由白自在代\n师授艺，但在四位师兄弟中，他和白自在关系最好。同时他为人\n方正，刚严不曲，最得白自在信任，所以白自在在失踪以前，把\n凌霄城的寒玉牌交给他保管。这间屋子整洁典雅，只在桌上放着\n一卷未写完的帛卷。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/cheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cheng\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/lingxiao/cheng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/shanya"
+      },
+      "file": "d/lingxiao/cityout.c",
+      "id": "d/lingxiao/cityout",
+      "line": 6,
+      "long": "这里是凌霄城的城外，出现在你面前的是高耸的城墙，看来\n如果不从城门走，想要越墙而入，是不太可能的。凌霄城外野狼\n很多，绝对不是什么安全的地方，还是赶快进城吧。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/wolf",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/wolf\""
+        }
+      ],
+      "short": "城外",
+      "source": "d/lingxiao/cityout.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/shanya"
+      },
+      "file": "d/lingxiao/cityout1.c",
+      "id": "d/lingxiao/cityout1",
+      "line": 6,
+      "long": "这里是凌霄城的城外，出现在你面前的是高耸的城墙，看来\n如果不从城门走，想要越墙而入，是不太可能的。凌霄城外野狼\n很多，绝对不是什么安全的地方，还是赶快进城吧。",
+      "objects": [],
+      "short": "城外",
+      "source": "d/lingxiao/cityout1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/zoulang2"
+      },
+      "file": "d/lingxiao/cook.c",
+      "id": "d/lingxiao/cook",
+      "line": 6,
+      "long": "这里是凌霄城的厨房。一阵饭菜的香味充盈其间。一个凌霄\n弟子满头大汗，正在做饭。他做饭方法倒也特别，人绑在一根倒\n吊的绳子上，用一个奇大的铲子来搅动一口极大的锅。听说是白\n自在去少林寺考察回来后，要求每一个轮值做饭的弟子都要这样\n干，利于练功云云……你可以用(serve)，来获得饭菜。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/lingxiao/cook.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/fudian2",
+        "north": "d/lingxiao/qianyuan",
+        "out": "d/lingxiao/meiroad1",
+        "west": "d/lingxiao/fudian1"
+      },
+      "file": "d/lingxiao/dadian.c",
+      "id": "d/lingxiao/dadian",
+      "item_desc": [
+        {
+          "label": "【对联】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_duilian :)"
+        }
+      ],
+      "line": 10,
+      "long": "这里就是凌霄城的根本之地--凌霄殿。向来，不管凌霄城有\n何大事，掌门都会在此召集门人，发号施令。大厅北墙上，挂着\n一个老人的肖像，是当年凌霄城创派祖师的遗像。两边柱子上刻\n着一幅对联(duilian)。旁边的兵器架上放满了寒光闪闪的长剑。\n堂额挂着一张匾,上书四个大字。\n\n                       梅雪凌霄\n\n",
+      "notes": [
+        "long 原文含宏 ['HIB', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/lu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lu\""
+        },
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "凌霄殿",
+      "source": "d/lingxiao/dadian.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/lingxiao/laolang"
+      },
+      "file": "d/lingxiao/didi.c",
+      "id": "d/lingxiao/didi",
+      "item_desc": [
+        {
+          "label": "【石门】",
+          "text": "一扇厚厚的石门,怕有千斤之重，使劲推推（push），不知道会不会开。\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里按地势而言，早已深入地底，是大雪山的山腹之中了。\n四周土地潮湿，充满了一股浓浓的泥土味。墙上依然插着几支火\n把，照得四周亮堂堂的。一个腰悬利剑，神情警惕的剑士，正守\n在一扇巨大的石门（men）旁。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/shi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shi\""
+        }
+      ],
+      "short": "地底",
+      "source": "d/lingxiao/didi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/lingxiao/didi"
+      },
+      "file": "d/lingxiao/dilao.c",
+      "id": "d/lingxiao/dilao",
+      "line": 6,
+      "long": "这间地牢在监狱的最下面，但却有淡淡的阳光透入。地牢中\n间，一个身影手持铁链，傲然站在石柱旁。日光透将进来，只见\n那人满脸花白胡，身材魁梧，背脊微弓，倒似这间小小石室装不\n下他这个大身子似的，眼光耀如闪电，威猛无俦。 ",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/bai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bai\""
+        }
+      ],
+      "short": "地牢",
+      "source": "d/lingxiao/dilao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/lingxiao/huajing"
+      },
+      "file": "d/lingxiao/feihua.c",
+      "id": "d/lingxiao/feihua",
+      "line": 7,
+      "long": "这是凌霄城第六代弟子，「寒梅女侠」花万紫的居所，楼名\n飞花阁。花万紫是凌霄城六代弟子中唯一的女性，一来为避嫌，\n二来花万紫本就性喜清净，故一人独居于此。此处是花园小楼之\n上，凭窗而望，千万朵梅花迎雪飞舞，万梅飘零，纷纷而下。桌\n上放着一束五颜六色的梅花。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/hua",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hua\""
+        }
+      ],
+      "short": "飞花阁",
+      "source": "d/lingxiao/feihua.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/houyuan2"
+      },
+      "file": "d/lingxiao/fenghuo.c",
+      "id": "d/lingxiao/fenghuo",
+      "line": 8,
+      "long": "这里是凌霄双杰之一―封万里的房间。房间混乱不堪，到处\n都是刀剑砍凿的痕迹，好象被谁在这发泄过怒火似的。一名手持\n长剑，少了一臂，而偏又面带怒色的中年男子，站在屋中，凝望\n窗外，正牙关紧咬,似有无限恨事。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/feng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/feng\""
+        }
+      ],
+      "short": "风火居",
+      "source": "d/lingxiao/fenghuo.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/lingxiao/sroad6",
+        "up": "d/lingxiao/bingti"
+      },
+      "file": "d/lingxiao/fentianya.c",
+      "id": "d/lingxiao/fentianya",
+      "line": 10,
+      "long": "这里就是凌霄城的天险―分天崖。往外望去，只见万丈深谷\n上，横着一座又窄又滑的冰梯，雪花飘落，更是滑溜，在强劲的\n罡风中，给人一种摇摇欲坠的感觉。",
+      "objects": [],
+      "short": "分天崖",
+      "source": "d/lingxiao/fentianya.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/dadian",
+        "west": "d/lingxiao/lianwu1"
+      },
+      "file": "d/lingxiao/fudian1.c",
+      "id": "d/lingxiao/fudian1",
+      "line": 7,
+      "long": "这里是凌霄城的副殿之一。雪山派五代弟子，除掌门白自在\n外，共分四支。各支如果自己派系内有什么事，而又不必提到全\n派解决的，往往就在副殿商议。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 2,
+          "raw": "\"/d/lingxiao/npc/dizi\""
+        }
+      ],
+      "short": "副殿",
+      "source": "d/lingxiao/fudian1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/lianwu2",
+        "west": "d/lingxiao/dadian"
+      },
+      "file": "d/lingxiao/fudian2.c",
+      "id": "d/lingxiao/fudian2",
+      "line": 7,
+      "long": "这里是凌霄城的副殿之一。几个凌霄弟子正在一起，贼头贼\n脑地不知在干什么，鬼鬼祟祟的，准没什么好事。最近凌霄城里\n不太平，麻烦事情也挺多的，还是少理为妙。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 3,
+          "raw": "\"/d/lingxiao/npc/dizi\""
+        }
+      ],
+      "short": "副殿",
+      "source": "d/lingxiao/fudian2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/lingxiao/walle1",
+        "north": "d/lingxiao/iceroad1",
+        "westup": "d/lingxiao/wallw1"
+      },
+      "file": "d/lingxiao/gate.c",
+      "id": "d/lingxiao/gate",
+      "line": 15,
+      "long": "这里是凌霄城的城门。本来凌霄城少有外敌入侵，但由于地\n处西域，隆冬之际常有饿狼前来侵袭，故修筑此大城以做抵挡。\n向城内望去，只见人头攘攘，很是繁华，想不到在这西域雪山绝\n顶，却有着一个如此去处。\n",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "凌霄内门",
+      "source": "d/lingxiao/gate.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/iceroad1"
+      },
+      "file": "d/lingxiao/hotel.c",
+      "id": "d/lingxiao/hotel",
+      "line": 8,
+      "long": "这里是凌霄城里最大的酒楼冰雪轩，同时也是凌霄城的名迹\n之一。大凡过往旅客，不管是贩夫走卒，还是文人墨客，迁客骚\n人，都要到此一醉。当年谢烟客独闯凌霄城，在此狂饮十八坛烈\n酒之后，杀入凌霄内城。从此，凌霄城冰雪轩的大名，便是名闻\n四海。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        },
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "冰雪轩",
+      "source": "d/lingxiao/hotel.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/houyuan2",
+        "south": "d/lingxiao/zhongting"
+      },
+      "file": "d/lingxiao/houyuan1.c",
+      "id": "d/lingxiao/houyuan1",
+      "line": 8,
+      "long": "这里是凌霄派的后园。小桥流水，菏塘低阁。层台耸翠，上\n出重霄。飞阁流丹，下临无地。在这万里雪山之上，象这种温暖\n如春的地方，实不多见，也难怪当年凌霄祖师要建派于此了。菏\n塘中的一方假山上，一缕清泉汩汩流出，雾气蔼蔼，如梦如幻。",
+      "objects": [],
+      "short": "后园",
+      "source": "d/lingxiao/houyuan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/fenghuo",
+        "north": "d/lingxiao/bridge",
+        "northeast": "d/lingxiao/zoulang4",
+        "northwest": "d/lingxiao/zoulang3",
+        "south": "d/lingxiao/houyuan1",
+        "west": "d/lingxiao/qihan"
+      },
+      "file": "d/lingxiao/houyuan2.c",
+      "id": "d/lingxiao/houyuan2",
+      "line": 8,
+      "long": "这里重门叠户，是凌霄城上层人物的居所了。一般弟子要是\n没什么事，是不能随便进来的。旁边几丛绿竹，郁郁葱葱。屋柱\n上尽皆雕镂着雪花六出之形，一盆盆梅花栽种在屋廊之中。比起\n外面合围粗的各色梅树，又是别有风情，左边是白万剑的家，右\n边是封万里的住所。",
+      "objects": [
+        {
+          "path": "d/lingxiao/obj/mei",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/mei\""
+        },
+        {
+          "path": "d/lingxiao/clone/food/jitui",
+          "quantity": 2,
+          "raw": "\"clone/food/jitui\""
+        },
+        {
+          "path": "d/lingxiao/clone/food/jiudai",
+          "quantity": 2,
+          "raw": "\"clone/food/jiudai\""
+        }
+      ],
+      "short": "后园",
+      "source": "d/lingxiao/houyuan2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/qianyuan",
+        "up": "d/lingxiao/feihua"
+      },
+      "file": "d/lingxiao/huajing.c",
+      "id": "d/lingxiao/huajing",
+      "line": 7,
+      "long": "这是一条种满了各色梅花的花径。小径两边，梅花飘香，梅\n萼生寒。悠然而赏鉴，梅枝蜿蜒，梅干崎岖，古朴飘逸，兼而有\n之。梅树枝干以枯残丑拙为贵，梅花梅萼以繁密浓聚为尚，此处\n之景，可谓得矣。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/xuehe",
+          "quantity": 1,
+          "raw": "\"/d/lingxiao/npc/xuehe\""
+        },
+        {
+          "path": "d/lingxiao/obj/mei",
+          "quantity": 4,
+          "raw": "\"/d/lingxiao/obj/mei\""
+        }
+      ],
+      "short": "花径",
+      "source": "d/lingxiao/huajing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/sell",
+        "north": "d/lingxiao/iceroad2",
+        "south": "d/lingxiao/gate",
+        "west": "d/lingxiao/hotel"
+      },
+      "file": "d/lingxiao/iceroad1.c",
+      "id": "d/lingxiao/iceroad1",
+      "line": 7,
+      "long": "这里是一片冰雕玉砌的世界。走在路上，低头一看，路面是\n用万载不化的寒冰所制，晶莹剔透，足可映物，照理说走在这样\n的冰上，应该滑溜不堪，但仔细一看，每处冰道上，都雕有细细\n的花纹，而且做工精细，显然耗费了大量人力。",
+      "objects": [],
+      "short": "冰道",
+      "source": "d/lingxiao/iceroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/yaodian",
+        "north": "d/lingxiao/iceroad3",
+        "south": "d/lingxiao/iceroad1",
+        "west": "d/lingxiao/wuqi"
+      },
+      "file": "d/lingxiao/iceroad2.c",
+      "id": "d/lingxiao/iceroad2",
+      "line": 7,
+      "long": "这里是凌霄城的南街，凌霄城的弟子、亲人、家属，尽皆居\n住在城里。凌霄城自创派以来一百余年，历代先祖皆是饱学逍遥\n之士，以老子之黄庭为铭，避人间之烦嚣，享高处之清寒，是以\n凌霄弟子居此西域冷僻之地，仍能生生不息。这里人来人往，西\n面是一家刀剑铺，东边是一家药铺。",
+      "objects": [],
+      "short": "冰道",
+      "source": "d/lingxiao/iceroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/jianyuting",
+        "north": "d/lingxiao/meiroad1",
+        "south": "d/lingxiao/iceroad2",
+        "west": "d/lingxiao/car"
+      },
+      "file": "d/lingxiao/iceroad3.c",
+      "id": "d/lingxiao/iceroad3",
+      "line": 7,
+      "long": "这条冰道的两边都很安静。西边是冰车，东边是凌霄城的监\n狱。北边过去，就是凌霄城的根本之地----雪山派的总堂凌霄殿\n了，这里防守紧密，四处都是凌霄弟子。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "冰道",
+      "source": "d/lingxiao/iceroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/laolang"
+      },
+      "file": "d/lingxiao/jianyusun.c",
+      "id": "d/lingxiao/jianyusun",
+      "line": 8,
+      "long": "这是一间小小的牢房，是一间丈许见方的石室。地下高低不\n平，都是巨石。你睁大眼睛四下察看，只见左角落里略有微光透\n入，凝目看去，是个不到一尺见方的洞穴，猫儿或可出入，却连\n小狗也钻不过去，是送饭时用的小孔。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/sun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/sun\""
+        }
+      ],
+      "short": "牢房",
+      "source": "d/lingxiao/jianyusun.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/lingxiao/laolang",
+        "west": "d/lingxiao/iceroad3"
+      },
+      "file": "d/lingxiao/jianyuting.c",
+      "id": "d/lingxiao/jianyuting",
+      "line": 8,
+      "long": "这里就是凌霄城的监狱入口。凌霄城的监狱专门用来关押犯\n了门规的弟子，一些城中的作奸犯科，鸡鸣狗盗之徒也顺便收押\n在此。凌霄向来一派所成，所以门规森严，倒也少有犯事者，但\n这里是凌霄重地，防守自也严密。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/yan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yan\""
+        },
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "监狱小厅",
+      "source": "d/lingxiao/jianyuting.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/laolang"
+      },
+      "file": "d/lingxiao/jianyuzhu.c",
+      "id": "d/lingxiao/jianyuzhu",
+      "line": 8,
+      "long": "这里漆黑一片，你细细摸索。不久便摸到石门的缝隙，以肩\n头推去，石门竟绝不摇晃，不知有多重实。一个脸色苍白的年轻\n人，垂头丧气地坐在地上。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/zhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhu\""
+        }
+      ],
+      "short": "牢房",
+      "source": "d/lingxiao/jianyuzhu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/jingji/east",
+        "north": "d/lingxiao/jingji/north",
+        "south": "d/lingxiao/jingji/south",
+        "west": "d/lingxiao/jingji/west"
+      },
+      "file": "d/lingxiao/jingji/center.c",
+      "id": "d/lingxiao/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/lingxiao/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/lingxiao/jingji/north",
+        "southwest": "d/lingxiao/jingji/south",
+        "west": "d/lingxiao/jingji/center"
+      },
+      "file": "d/lingxiao/jingji/east.c",
+      "id": "d/lingxiao/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/lingxiao/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/qianyuan"
+      },
+      "file": "d/lingxiao/jingji/enter.c",
+      "id": "d/lingxiao/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/lingxiao/qianyuan（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/lingxiao/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingxiao/jingji/center",
+        "southeast": "d/lingxiao/jingji/east",
+        "southwest": "d/lingxiao/jingji/west"
+      },
+      "file": "d/lingxiao/jingji/north.c",
+      "id": "d/lingxiao/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/lingxiao/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/jingji/center",
+        "northeast": "d/lingxiao/jingji/east",
+        "northwest": "d/lingxiao/jingji/west"
+      },
+      "file": "d/lingxiao/jingji/south.c",
+      "id": "d/lingxiao/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/lingxiao/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/jingji/center",
+        "northeast": "d/lingxiao/jingji/north",
+        "southeast": "d/lingxiao/jingji/south"
+      },
+      "file": "d/lingxiao/jingji/west.c",
+      "id": "d/lingxiao/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/lingxiao/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/lingxiao/juegu.c",
+      "id": "d/lingxiao/juegu",
+      "line": 7,
+      "long": "还好，你运气好，从万丈深渊上摔下来，居然摔到厚厚的\n雪堆上，不但没断腿少胳膊，连皮都没伤到一点。但是，到了\n这绝谷之下，如何上去呢?攀攀(pan)看呢?",
+      "objects": [],
+      "short": "绝谷",
+      "source": "d/lingxiao/juegu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/lingxiao/didi",
+        "east": "d/lingxiao/jianyuzhu",
+        "up": "d/lingxiao/jianyuting",
+        "west": "d/lingxiao/jianyusun"
+      },
+      "file": "d/lingxiao/laolang.c",
+      "id": "d/lingxiao/laolang",
+      "line": 8,
+      "long": "这是凌霄城监狱的走廊，两边关的都是凌霄城犯了门规的弟\n子。此处地下高低不平，两边都是巨石筑成，一旦被关进来，就\n别想逃得出去。墙上点着一支支火把，火光照得四周墙上的影子\n象要择人而噬的怪物一样，看起来这种地方还是快走比较好。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "监狱走廊",
+      "source": "d/lingxiao/laolang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/zoulang3"
+      },
+      "file": "d/lingxiao/liang.c",
+      "id": "d/lingxiao/liang",
+      "line": 8,
+      "long": "这是梁自进的房间，他生性单纯，与廖自励正好相反。他从\n小就在凌霄城中练功习武，连大雪山也未下过一步，所以他的武\n功在五代弟子中，是仅次于白自在的。他的房间朴素自然，仅有\n一床一桌。除此之外，别无他物。 ",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/liang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liang\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/lingxiao/liang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/fudian1"
+      },
+      "file": "d/lingxiao/lianwu1.c",
+      "id": "d/lingxiao/lianwu1",
+      "line": 8,
+      "long": "这里是凌霄城的练武场。场上放着几个木人，是供凌霄弟子\n练功之用。几个凌霄弟子手持长剑，你来我往，正在场上练的起\n劲。",
+      "objects": [],
+      "short": "练武厅",
+      "source": "d/lingxiao/lianwu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/fudian2"
+      },
+      "file": "d/lingxiao/lianwu2.c",
+      "id": "d/lingxiao/lianwu2",
+      "line": 8,
+      "long": "这里是凌霄城的练武场。只见刀光剑影，目不暇接，一群凌\n霄弟子练得大汗淋漓，彼此打得难解难分。凌霄城里派系不和，\n彼此间明争暗斗，门下弟子也只得努力练功，以防不测。",
+      "objects": [],
+      "short": "练武厅",
+      "source": "d/lingxiao/lianwu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingxiao/zoulang3"
+      },
+      "file": "d/lingxiao/liao.c",
+      "id": "d/lingxiao/liao",
+      "line": 8,
+      "long": "这是廖自励的房间。四位长老中，以他最为生性多智，有人\n说若不是当年先师仙去时，他不在凌霄城内，而等他回来之时，\n大局已定，那这掌门之位必为他囊中之物。这房间内摆满了书，\n从《孙子兵法》到《史记》，尽皆是权谋争斗之书。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/liao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liao\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/lingxiao/liao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/meiroad3",
+        "enter": "d/lingxiao/dadian",
+        "south": "d/lingxiao/iceroad3",
+        "west": "d/lingxiao/meiroad2"
+      },
+      "file": "d/lingxiao/meiroad1.c",
+      "id": "d/lingxiao/meiroad1",
+      "line": 10,
+      "long": "这是一条充满了梅花清香的大道。往北就是凌霄城的大殿凌\n霄殿了。闻着满天的梅香，本以为这里种满了梅树，走近却才发\n现，这里只有两棵合围粗的白梅，开着漫天的冰凌。其实，是梅\n还是雪，已分不清了。看到这种情况，“梅须逊雪三分白，雪却\n输梅一段香”的话，是谁也不会信了。这梅、这雪，谁白，谁香，\n分得出来吗？",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        },
+        {
+          "path": "d/lingxiao/obj/ban",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/ban\""
+        }
+      ],
+      "short": "梅道",
+      "source": "d/lingxiao/meiroad1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/meiroad1",
+        "west": "d/lingxiao/stone"
+      },
+      "file": "d/lingxiao/meiroad2.c",
+      "id": "d/lingxiao/meiroad2",
+      "line": 10,
+      "long": "这也是一条充满梅花清香的小道。与殿外不同的是，这儿种\n满了梅树，而且全是如鲜血般灿烂的红梅，花瓣片片飘落，落到\n洁白的雪地上，就如一个温婉和顺的美人，在给自己的心上人刺\n绣时，不小心刺破了手指而流出的一滴血，浸到了白绢上一样。\n一只通体雪白的雪鹤在地上翩然起舞，逍遥自得。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/xuehe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xuehe\""
+        },
+        {
+          "path": "d/lingxiao/obj/ban",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/ban\""
+        }
+      ],
+      "short": "梅道",
+      "source": "d/lingxiao/meiroad2.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/ting",
+        "west": "d/lingxiao/meiroad1"
+      },
+      "file": "d/lingxiao/meiroad3.c",
+      "id": "d/lingxiao/meiroad3",
+      "line": 10,
+      "long": "这里种满了绿梅。站在这里，似乎看到了在凌霄城永远不可\n能看到的春天一样。一阵微风吹来，在绿梅的海洋中荡起一阵涟\n漪，同时将那股浸人心脾的素香，送到每个人的心中。东边就是\n凌霄城的观景胜地戏梅亭了。",
+      "objects": [
+        {
+          "path": "d/lingxiao/obj/ban",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/ban\""
+        }
+      ],
+      "short": "梅道",
+      "source": "d/lingxiao/meiroad3.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/sroad6"
+      },
+      "file": "d/lingxiao/muwu.c",
+      "id": "d/lingxiao/muwu",
+      "line": 9,
+      "long": "这是凌霄城弟子在城外巡逻护山的哨所，每天都有雪山弟子\n守卫，以保护凌霄城安全清净。不过，凭凌霄城在武林中的名头,\n一般宵小之辈也不敢来此捣乱",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/wang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wang\""
+        }
+      ],
+      "short": "木屋",
+      "source": "d/lingxiao/muwu.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/zoulang4"
+      },
+      "file": "d/lingxiao/qi.c",
+      "id": "d/lingxiao/qi",
+      "line": 8,
+      "long": "这是齐自勉的房间。齐自勉性格风雅，为人飘逸。墙上挂着\n李白的《将进酒》，是齐自勉亲手所书，字迹豪放奔放，走的是\n张旭狂草的路子，从这依稀也能看出主人武功的性情。照壁上一\n幅《雪月夜行图》，是他当年一夜奔波八百里，灭掉太行三十寨\n的荣事。桌上燃着一束檀香，散发出恬静的气息。一张焦尾琴摆\n在桌上，主人正在自斟自饮，自得其乐。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/qi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/qi\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/lingxiao/qi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/jingji/enter",
+        "north": "d/lingxiao/zhongting",
+        "south": "d/lingxiao/dadian",
+        "west": "d/lingxiao/huajing"
+      },
+      "file": "d/lingxiao/qianyuan.c",
+      "id": "d/lingxiao/qianyuan",
+      "line": 9,
+      "long": "这里是凌霄城的前院，凌霄弟子大都居住于此后。这里种了\n一棵三人合围粗的墨梅，花瓣漆黑，气味芬芳。深邃的大院里，\n高山阳光透过墨梅的花瓣射下，在雪地上映出一块块亮斑。一只\n雪鹤在树下翩翩起舞，黑白相映，互有情趣。 ",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/xuehe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xuehe\""
+        },
+        {
+          "path": "d/lingxiao/obj/ban",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/ban\""
+        }
+      ],
+      "short": "前院",
+      "source": "d/lingxiao/qianyuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/houyuan2"
+      },
+      "file": "d/lingxiao/qihan.c",
+      "id": "d/lingxiao/qihan",
+      "line": 7,
+      "long": "这里是凌霄城大弟子白万剑及其家人的住所。墙上挂着一副\n中堂，上书“气寒西北”，笔法粗犷，显是名家手迹。桌上放着\n一壶参阳玉酒，酒香四溢，一位面貌英俊的男子坐在桌旁，正悠\n闲自得地修剪桌上的一盆梅花。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/bai-wanjian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bai-wanjian\""
+        }
+      ],
+      "short": "气寒轩",
+      "source": "d/lingxiao/qihan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingxiao/zoulang1"
+      },
+      "file": "d/lingxiao/roomgeng.c",
+      "id": "d/lingxiao/roomgeng",
+      "line": 8,
+      "long": "这是一间安静的居室，是凌霄城第六代弟子耿万钟的房间。\n桌上放着一卷《冰雪心法》，墙上挂着一柄剑。束束阳光从窗\n格中射入，照在墙上，映得一副《万里江山图》分外雄伟。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/geng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/geng\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/lingxiao/roomgeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingxiao/zoulang2"
+      },
+      "file": "d/lingxiao/roomke.c",
+      "id": "d/lingxiao/roomke",
+      "line": 7,
+      "long": "这里是柯万仞的房间。柯万仞喜欢收集武器，房间四壁都挂\n满了形形色色的刀剑，从倭刀到西洋剑，应有尽有。床边还挂了\n一柄奇怪的东西，听说是前年从西域来的番人送给他的火枪。据\n说老爷子想试试这家伙的威力，结果在床上躺了一个月。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ke\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/lingxiao/roomke.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/zoulang1"
+      },
+      "file": "d/lingxiao/roomwang.c",
+      "id": "d/lingxiao/roomwang",
+      "line": 8,
+      "long": "这里与其说是一间卧室，不如说是一间练功室。地上铺满了\n浑圆的黄豆，怎么也站不住。室内立了八根梅花桩，一名身挂披\n风的男子正在上面纵跃如飞，看得人眼花缭乱。他正是凌霄城的\n六代弟子汪万翼。他的轻功卓绝，在凌霄城数一数二，甚至与白\n自在不相上下，谁也不知道他是怎么学上来的，也许可以向他问\n问这件事。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/wang-wanyi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wang-wanyi\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/lingxiao/roomwang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/zoulang2"
+      },
+      "file": "d/lingxiao/roomzhang.c",
+      "id": "d/lingxiao/roomzhang",
+      "line": 6,
+      "long": "走进这里，出现在你眼前的是大大小小的药罐。在这里住的\n是凌霄城的六代弟子张万年，他为人厚道，所以白自在放心地把\n管理凌霄城一些稀世药物的任务交给了他。不过据说他跟王万仞\n向来交好，经常把一些珍贵的药酒给那家伙喝。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/zhang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhang\""
+        },
+        {
+          "path": "d/lingxiao/obj/icesword",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/icesword\""
+        }
+      ],
+      "short": "居室",
+      "source": "d/lingxiao/roomzhang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/iceroad1"
+      },
+      "file": "d/lingxiao/sell.c",
+      "id": "d/lingxiao/sell",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "水晶招牌,童叟无欺\n\nsell        卖 \nbuy         买\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是凌霄城的大当铺--水晶当。它名叫水晶当，不仅是因\n为它的招牌是水晶所制，更重要的是它的信誉鼎然，在凌霄城中\n名声向来不错。所以人称“水晶当”。老板陈朝奉，正坐在柜台\n后，笑嘻嘻地同客人讨价还价。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/laoban",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laoban\""
+        },
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "水晶当",
+      "source": "d/lingxiao/sell.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/lingxiao/bingti",
+        "east": "d/lingxiao/cityout",
+        "west": "d/lingxiao/cityout1"
+      },
+      "file": "d/lingxiao/shanya.c",
+      "id": "d/lingxiao/shanya",
+      "item_desc": [
+        {
+          "label": "吊桥",
+          "text": "一张极大的吊桥,是凌霄城守城的一道防线。\n"
+        }
+      ],
+      "line": 8,
+      "long": "映照在阳光白云之间的，是一座巍峨之极的大城。只见城墙\n高逾三丈，墙头墙垣雪白一片，尽是冰雪。城墙上隐隐有人头晃\n动，城头树着一面在罡风中招展的大旗，上面写着三个大字：\n                      凌霄城\n城门前有一张厚厚的吊桥（bridge），正紧紧关闭着。如果想要\n进入的话，必须要请人开（open）才行。\n",
+      "notes": [
+        "long 原文含宏 ['HIW', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "山崖",
+      "source": "d/lingxiao/shanya.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/bar",
+        "northup": "d/lingxiao/sroad4",
+        "westdown": "d/lingxiao/sroad3"
+      },
+      "file": "d/lingxiao/shiya.c",
+      "id": "d/lingxiao/shiya",
+      "line": 7,
+      "long": "转过山梁，几块青石相互交搭，组成了一个避风的石崖。外\n面朔风飞扬，里面却炉火熊熊，松木流爆，传来丝丝烤肉的香味，\n凌霄弟子巡山至此，常在这里避风休憩。旁边有个小店，疲累饥\n渴时，可在里面稍事休息。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/lingxiao/shiya.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/zoulang1"
+      },
+      "file": "d/lingxiao/sleep.c",
+      "id": "d/lingxiao/sleep",
+      "line": 6,
+      "long": "这是间整洁的厢房，门窗常闭，光线昏暗。房里别无他物，\n只有两边放着几张收拾得舒舒服服的大床，看着就让人想睡觉。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/lingxiao/sleep.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/lingxiao/boot",
+        "northup": "d/lingxiao/sroad2"
+      },
+      "file": "d/lingxiao/sroad1.c",
+      "id": "d/lingxiao/sroad1",
+      "line": 7,
+      "long": "从这里开始，就是上凌宵城的山路了。抬头一望，雪峰高插\n云霄，看不见顶，自己站立之处，仅仅是在山脚高一点，却已有\n点“高处不胜寒”之感了。一路行来，虽还在山脚，却已感觉到\n寒气逼人，路旁的树上，全挂满了白雪冰凌，一阵冷风吹来，已\n让人缩头笼手。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/lingxiao/sroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/lingxiao/sroad3",
+        "southdown": "d/lingxiao/sroad1"
+      },
+      "file": "d/lingxiao/sroad2.c",
+      "id": "d/lingxiao/sroad2",
+      "line": 6,
+      "long": "这时雪更大些了，使得地上盖上了厚厚的一层。正值朝阳初\n出，从山顶倒挂下来的冰川，由于太阳光的折射和发射，整个冰\n层都变成浅蓝色的透明体，那些末曾凝结的雪花，在阳光底下，\n泛出霞辉丽彩，奇妙得难以形容。山路也渐渐不平坦起来，走一\n步跌三步，联想到古诗所说：“去时雪满天山路”，也不过如此\n吧。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/lingxiao/sroad2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/lingxiao/shiya",
+        "southdown": "d/lingxiao/sroad2"
+      },
+      "file": "d/lingxiao/sroad3.c",
+      "id": "d/lingxiao/sroad3",
+      "line": 6,
+      "long": "山行崎岖，这里已是雪山之上，朔风飞扬，黄云盖天。愈上\n愈高，山势也愈来愈险，俯览群山，片片浮白，在云气弥漫之下，\n恍如云海中星罗棋布的岛屿。这时已是正午时分，但寒气却愈来\n愈浓。四周白茫茫的一片，惟有无边飞雪，纷纷扬扬从空中撒将\n下来。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/huyan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huyan\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/lingxiao/sroad3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/lingxiao/sroad5",
+        "southdown": "d/lingxiao/shiya"
+      },
+      "file": "d/lingxiao/sroad4.c",
+      "id": "d/lingxiao/sroad4",
+      "line": 7,
+      "long": "你正站在一块晶莹剔透的万年冰川之上，只觉脚部不断传来\n一阵透骨的冰凉。雪山上北风怒号，万里愁云淡雾笼罩雪域，四\n周一片苍茫，已经看不见半点生命迹象了。片片雪花从空中鹅毛\n般飞撒而下。足底溜滑，道路更是难於辨认。可谓“雪道难，难\n于上青天”。",
+      "objects": [],
+      "short": "天风川",
+      "source": "d/lingxiao/sroad4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/sroad6",
+        "southdown": "d/lingxiao/sroad4"
+      },
+      "file": "d/lingxiao/sroad5.c",
+      "id": "d/lingxiao/sroad5",
+      "item_desc": [
+        {
+          "label": "冰柱",
+          "text": "这是一条晶莹剔透的冰柱，你可以试着扳(pick)下来看看。\n"
+        }
+      ],
+      "line": 9,
+      "long": "越往上走，寒气愈甚，霜雪漫天纷纷而下。极目远望，只见\n满天雪白，万物晶莹。不远处似乎有个湖泊，山泉瀑布奔腾入湖，\n绿树丛中馥郁的鲜花争妍斗艳，让你不由得加快脚步。路旁结满\n了一条条冰柱（ice），倒垂而下，锋利尖锐，有时凌霄弟子练剑\n之时也将其作为兵器使用。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/shipopo",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "__DIR__\"npc/shipopo\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/lingxiao/sroad5.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/muwu",
+        "northup": "d/lingxiao/fentianya",
+        "south": "d/lingxiao/sroad5",
+        "west": "d/lingxiao/water"
+      },
+      "file": "d/lingxiao/sroad6.c",
+      "id": "d/lingxiao/sroad6",
+      "line": 7,
+      "long": "走到这里，反觉暖和一些了，风仍在刮，但耳边只听到叮当\n的流水声。一道白波从岩缝中垂下，簌簌清流令人心神一爽，左\n边热气腾腾，烟雾弥漫，显然是个温泉，右边零零落落有几间木\n屋，是凌霄弟子巡山看守时住宿之地。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/lingxiao/sroad6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/meiroad2"
+      },
+      "file": "d/lingxiao/stone.c",
+      "id": "d/lingxiao/stone",
+      "item_desc": [
+        {
+          "label": "奇石",
+          "text": "这是块布满了云气花纹的大石,凝望着它，只见一团团云雾似乎在不断向前推涌，直如意欲破石飞出。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里放着一座硕大的石头。是白自在从雪山绝谷中找到的奇\n石，上面云气缭绕，布满了奇形怪状的花纹。听说在要下雨的时\n候，还会散发出不同形状的云雾，缭绕四周，经久不散，是白自\n在最喜欢来赏玩的宝物。",
+      "objects": [],
+      "short": "云海石",
+      "source": "d/lingxiao/stone.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/meiroad3"
+      },
+      "file": "d/lingxiao/ting.c",
+      "id": "d/lingxiao/ting",
+      "item_desc": [
+        {
+          "label": "诗",
+          "text": "忍把浮名,换了浅酌低唱。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是凌霄城的戏梅亭，是凌霄城主白自在平时最喜欢来的\n地方。从这里俯瞰群山，披襟当风，只觉万里江山，不如金樽一\n醉。在厅柱上刻着一句诗(poem)，是白老爷子酒后性至，仗剑所\n留。但有人却说白老爷子生平最是好名，这样说是自己打自己嘴\n巴，可也没人正直到敢在白老爷子面前讥讽半句。",
+      "objects": [
+        {
+          "path": "d/lingxiao/obj/ban",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/ban\""
+        }
+      ],
+      "short": "戏梅亭",
+      "source": "d/lingxiao/ting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/walle2",
+        "westdown": "d/lingxiao/gate"
+      },
+      "file": "d/lingxiao/walle1.c",
+      "id": "d/lingxiao/walle1",
+      "line": 7,
+      "long": "这是凌霄城的城头，从这极目远望，只见万里雪山，一片苍\n茫。黄云万丈之下，无数起伏的山脉向东奔腾而去。沉寂的雪岭\n之间，只偶尔传来一阵阵狼嗷。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "城头",
+      "source": "d/lingxiao/walle1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/walle3",
+        "west": "d/lingxiao/walle1"
+      },
+      "file": "d/lingxiao/walle2.c",
+      "id": "d/lingxiao/walle2",
+      "line": 7,
+      "long": "雪花飘飘。站在这绝高之处，独感天地之悠悠。回思历代帝\n皇，为成王图霸业，每每出兵远伐西域。山河辽阔，却是无情战\n场，江山渺渺，偏是征人坟地。此情此景，不由令人想起昔人所\n言：“可怜无定河边骨，犹是春闺梦里人。”为一人之欲，苦天\n下之人，古今同矣！",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "城头",
+      "source": "d/lingxiao/walle2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/walle2"
+      },
+      "file": "d/lingxiao/walle3.c",
+      "id": "d/lingxiao/walle3",
+      "line": 8,
+      "long": "远山渺渺，冷风萧萧。试拂铁衣，只见衣色似雪，在这凌霄\n之处，惟有雨雪连绵，以陪弋人。大漠苍苍，远空一鹰高翔，振\n翅直飞九霄，忽而又直冲而下，翱翔九天，瞬间无踪，只有白云\n千载，仍在这座孤城上悠悠飘荡。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "城头",
+      "source": "d/lingxiao/walle3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/lingxiao/gate",
+        "west": "d/lingxiao/wallw2"
+      },
+      "file": "d/lingxiao/wallw1.c",
+      "id": "d/lingxiao/wallw1",
+      "line": 8,
+      "long": "狂风吹雪，卷起千堆银屑。孤鸿翔空，拂乱万里云空。“平\n地不见雪，白沙入黄云”，正是这种情况的真实写照。远处依稀\n可见一两个在当地被称为‘海子’的湖泊，在狂风、白雪、烈日\n的映照下，挂起点点鱼鳞之浪。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "城头",
+      "source": "d/lingxiao/wallw1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/wallw1",
+        "west": "d/lingxiao/wallw3"
+      },
+      "file": "d/lingxiao/wallw2.c",
+      "id": "d/lingxiao/wallw2",
+      "line": 7,
+      "long": "高处不胜寒。不只是雪，连霜也纷纷而下。头天晚上还是石\n城木垛，一下子就霜雪漫天，万物俱白。古诗云‘天涯霜雪霁寒\n霄’。大概也就是这个意思吧。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "城头",
+      "source": "d/lingxiao/wallw2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/wallw2"
+      },
+      "file": "d/lingxiao/wallw3.c",
+      "id": "d/lingxiao/wallw3",
+      "line": 7,
+      "long": "“大漠孤烟直，长河落日圆”。也只有在这种绝域寒地，方\n有此种豪迈奇景现世。日薄西山，余辉满世，在这寂静无声的大\n漠之上，往往有烟气直升九霄，蔚为奇观。视野尽处，一道横贯\n大漠的长河，遮掩住了红火的落日。天色愈暗，直到那最后一道\n余辉逝去，短短一柱香的时间内，让人的灵魂，也为之震撼。 ",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "城头",
+      "source": "d/lingxiao/wallw3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/sroad6"
+      },
+      "file": "d/lingxiao/water.c",
+      "id": "d/lingxiao/water",
+      "line": 8,
+      "long": "这里是两个山道盆地之间，有一股喷泉正在嘶嘶喷水，灼热\n的水花被风吹散，在月光下形成一团团白色的花环。在这雪山之\n上，居然还有此等令人惬意之处，亦不由让人感叹造物之神奇。\n碧波绿水中，飘荡着朵朵雪莲花瓣，片片雪花飘然而下，离水面\n有数寸，便即纷纷化为白雾而散。在这生命绝迹的大雪山之上，\n惟有这里，才有绿树、红花、青草。一个少女在温泉畔凝望落花，\n似有无限心事。",
+      "notes": [
+        "long 原文含宏 ['NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/a-xiu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/a-xiu\""
+        }
+      ],
+      "short": "雪山温泉",
+      "source": "d/lingxiao/water.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/lingxiao/wave2"
+      },
+      "file": "d/lingxiao/wave.c",
+      "id": "d/lingxiao/wave",
+      "line": 7,
+      "long": "蛇！一条足有水桶粗的白蛇，正横卧在冰洞正中，望见有人\n进来，呼地一声直立起来，吐出血红的信子，径直扑了过来。带\n过来一股腥臭的味道。旁边一面冰壁很薄，隐约可见里面有什么\n东西。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/snake",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/snake\""
+        }
+      ],
+      "short": "冰洞",
+      "source": "d/lingxiao/wave.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/lingxiao/water",
+        "west": "d/lingxiao/wave2"
+      },
+      "file": "d/lingxiao/wave1.c",
+      "id": "d/lingxiao/wave1",
+      "line": 7,
+      "long": "这是一个巨大的天然冰洞。做梦也没想到，这温泉水潭下，\n竟然有这样一个天造地设的洞天福地。站在这里，仿佛置身于水\n晶宝库一般，四周全是晶莹剔透的冰块，四面八方都是自己的倒\n影，清可鉴发。",
+      "objects": [
+        {
+          "path": "quest/skills2/wakuang/kuang/kuangmai",
+          "quantity": 3,
+          "raw": "\"/quest/skills2/wakuang/kuang/kuangmai\""
+        }
+      ],
+      "short": "冰洞",
+      "source": "d/lingxiao/wave1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/wave1",
+        "enter": "d/lingxiao/wave"
+      },
+      "file": "d/lingxiao/wave2.c",
+      "id": "d/lingxiao/wave2",
+      "line": 7,
+      "long": "这里又是一个冰洞，但从这里往上望，居然可以透过冰壁看\n到外面的万里群山。原来这外面的墙壁是悬崖上的冰层，月光射\n进冰洞，照得满洞生辉，银光闪闪，让人想起‘冰簟银床梦不成，\n碧天如水夜云轻’的意境。",
+      "objects": [],
+      "short": "冰洞",
+      "source": "d/lingxiao/wave2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/book"
+      },
+      "file": "d/lingxiao/weideju.c",
+      "id": "d/lingxiao/weideju",
+      "line": 8,
+      "long": "这是白自在的寝室，家具屋饰，极尽豪华，谓金碧辉煌，桂\n殿兰宫。但现在白自在已不知去向，只剩他的一个妾室，还在这\n里抽抽噎噎地哭。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/yaoniang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yaoniang\""
+        }
+      ],
+      "short": "威德居",
+      "source": "d/lingxiao/weideju.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/iceroad2"
+      },
+      "file": "d/lingxiao/wuqi.c",
+      "id": "d/lingxiao/wuqi",
+      "line": 8,
+      "long": "这就是凌霄城的刀剑铺。走进这里，寒气侵体，好象比外面\n还要冷。仔细一看，墙上挂满了大大小小、形形色色的刀剑，一\n柄柄寒光闪闪，全是上品。店主轩辕苍翼看到有人进来，立刻殷\n勤地迎上前来。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/xuanyuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xuanyuan\""
+        }
+      ],
+      "short": "刀剑铺",
+      "source": "d/lingxiao/wuqi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingxiao/iceroad2"
+      },
+      "file": "d/lingxiao/yaodian.c",
+      "id": "d/lingxiao/yaodian",
+      "item_desc": [
+        {
+          "label": "条幅",
+          "text": "华佗再世,扁雀重生。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这就是凌霄城中医术最高明的戴大夫所开的回春居，一进这\n里，就闻到一股刺鼻的药味，只见房中摆满了大大小小的箱笼药,\n柜。一名须发皆白的老人坐在桌旁，正在替一人把脉。旁边墙上\n贴着一张张条幅(tiaofu)，都是被戴大夫治好了的病人送的。",
+      "objects": [
+        {
+          "path": "d/lingxiao/npc/daifu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/daifu\""
+        }
+      ],
+      "short": "回春居",
+      "source": "d/lingxiao/yaodian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/shanya",
+        "south": "d/lingxiao/bingqiao"
+      },
+      "file": "d/lingxiao/yuan.c",
+      "id": "d/lingxiao/yuan",
+      "item_desc": [
+        {
+          "label": "bridge",
+          "text": "这是一座洁白晶莹的冰桥。\n"
+        }
+      ],
+      "line": 9,
+      "long": "过了分天崖，回头望望，白云寥寥，云气弥漫，想想还有点\n后怕，但毕竟过来了。往前看，就是凌霄城了，这座武林中传说\n的名城，终于出现在你面前了，赶快进去看看吧。  ",
+      "objects": [],
+      "short": "分天渊侧",
+      "source": "d/lingxiao/yuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/lingxiao/wave"
+      },
+      "file": "d/lingxiao/yudong.c",
+      "id": "d/lingxiao/yudong",
+      "line": 6,
+      "long": "如果说外面的冰洞象梦幻的世界一样，那么，这里就是真正\n的天堂。整个洞内，无论洞壁洞顶，全是墨绿的玉石。玉质温润\n细滑，竟是和田之玉。就算在权贵之家，和田玉也是了不起的财\n富。一块手掌般大的和田玉，就够一户中等人家过上一辈子。但\n是，这里最吸引人的，还是中间的玉台上天然所生的一块珠子，\n它散发出幽幽光泽，照的满室皆绿。",
+      "objects": [
+        {
+          "path": "d/lingxiao/obj/yujing",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/yujing\""
+        }
+      ],
+      "short": "玉洞",
+      "source": "d/lingxiao/yudong.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/zoulang2",
+        "north": "d/lingxiao/houyuan1",
+        "south": "d/lingxiao/qianyuan",
+        "west": "d/lingxiao/zoulang1"
+      },
+      "file": "d/lingxiao/zhongting.c",
+      "id": "d/lingxiao/zhongting",
+      "line": 8,
+      "long": "这里是凌霄城的中庭，左右都是凌霄弟子的住所。白自在对\n诸弟子要求严厉。所以凌霄弟子平时除练剑习武外，无事之时往\n往便在房中研读剑经拳谱，不敢稍有懈怠。 ",
+      "objects": [],
+      "short": "中庭",
+      "source": "d/lingxiao/zhongting.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/zhongting",
+        "north": "d/lingxiao/roomgeng",
+        "south": "d/lingxiao/roomwang",
+        "west": "d/lingxiao/sleep"
+      },
+      "file": "d/lingxiao/zoulang1.c",
+      "id": "d/lingxiao/zoulang1",
+      "line": 7,
+      "long": "这是一条安静的走廊。上下都是凌霄弟子的居所，北边是耿\n钟的居室，听说他目前正在广收门徒。南边是汪万翼的房间。西\n边是一个安静的小间，可以在那睡觉休息。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/lingxiao/zoulang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingxiao/cook",
+        "north": "d/lingxiao/roomke",
+        "south": "d/lingxiao/roomzhang",
+        "west": "d/lingxiao/zhongting"
+      },
+      "file": "d/lingxiao/zoulang2.c",
+      "id": "d/lingxiao/zoulang2",
+      "line": 7,
+      "long": "这是一条安静的走廊。上下都是凌霄弟子的居所，北边是柯\n万仞的居室，最近似乎忙着收徒弟。南边是凌霄城的物资室，由\n张万年主管。东边是个厨房，飘来一阵阵饭菜的香味。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/lingxiao/zoulang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/liao",
+        "south": "d/lingxiao/liang",
+        "southeast": "d/lingxiao/houyuan2"
+      },
+      "file": "d/lingxiao/zoulang3.c",
+      "id": "d/lingxiao/zoulang3",
+      "line": 7,
+      "long": "这是一条安静的走廊，少有闲人走动，凌霄城四位五代长老\n就居住在此周围。四老不喜花雪，是以深居此处。但听说由于六\n代弟子中白万剑最为出色，甚至隐隐有压倒四位长老之势。四老\n心中不喜，已不收弟子。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/lingxiao/zoulang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingxiao/cheng",
+        "south": "d/lingxiao/qi",
+        "southwest": "d/lingxiao/houyuan2"
+      },
+      "file": "d/lingxiao/zoulang4.c",
+      "id": "d/lingxiao/zoulang4",
+      "line": 8,
+      "long": "这是一条安静的走廊，北面是齐自勉的居室，南面是成自学\n的房间。长老们向来除了授徒传艺，少有外出，这里一向少有人\n来，只有凌霄弟子每日前来打扫。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/lingxiao/zoulang4.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/lingxiao/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 167,
+    "exits_dynamic": 0,
+    "exits_resolved": 167,
+    "exits_static": 167,
+    "exits_unresolved": 0,
+    "object_ref_entries": 69,
+    "rooms": 85,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 54,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

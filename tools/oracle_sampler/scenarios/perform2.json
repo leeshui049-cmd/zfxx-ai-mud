@@ -1,0 +1,1396 @@
+{
+  "name": "perform2",
+  "description": "第二批 perform 运行期采样：蓝砂手帝王长相忆(10段/busy5/580内力)、拳腿双绝(5段/busy2/200)、九头龙闪(9段/busy3/500)、北斗七星(7段/随机busy/140)、狂风剑(3或7段/剑气附伤/60)、冰雪纷飞(5段/随机busy/100)；每样本两发 + busy 探针 + 前后 qi/内力",
+  "default_timeout": 8.0,
+  "steps": [
+    {
+      "note": "第二批 perform 采样：蓝砂手/拳腿双绝/九头龙闪/北斗七星/狂风二十一剑/冰雪纷飞"
+    },
+    {
+      "send": "goto d/city/wuguan/liangong",
+      "expect": "练功房",
+      "timeout": 10
+    },
+    {
+      "send": "update here",
+      "expect": "成功",
+      "timeout": 8
+    },
+    {
+      "send": "call /d/city/wuguan/liangong->delete(\"no_fight\")",
+      "expect": "delete",
+      "timeout": 6
+    },
+    {
+      "note": "关闭玩家自动平砍，使目标气血差只反映 perform"
+    },
+    {
+      "send": "call me->set_temp(\"fight_team\",1)",
+      "expect": "= 1",
+      "timeout": 6
+    },
+    {
+      "note": "技能统一抬高：基础 200、刀 300、各专精过门槛"
+    },
+    {
+      "send": "call me->set_skill(\"force\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"dodge\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"parry\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"sword\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"blade\",300)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"staff\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"hand\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"unarmed\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"cuff\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"lansha-shou\",300)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"chuanyun-tui\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"zhentian-quan\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"feitian-yujianliu\",300)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"shayi-xinfa\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"murong-sword\",300)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"kuang-jian\",350)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_skill(\"tianshan-zhang\",200)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "note": "气血/内力拉高；set_skill 之后设置，避免 max_qi 被内功重算"
+    },
+    {
+      "send": "call me->set(\"max_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"max_neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "克隆木人靶并抬高气血"
+    },
+    {
+      "send": "clone d/city/wuguan/npc/muren",
+      "expect": "复制成功",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"max_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "note": "样本 1：perform:lansha-shou/xiangyi"
+    },
+    {
+      "note": "蓝砂手：enable hand + 空手（新登录默认无武器）"
+    },
+    {
+      "send": "enable hand lansha-shou",
+      "expect_any": [
+        "特殊技能",
+        "正激发这种技能"
+      ],
+      "timeout": 6
+    },
+    {
+      "note": "样本 1 开战前数值复位"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "note": "开战；木人 accept_fight 复制玩家技能，随后把 dodge/parry 清零"
+    },
+    {
+      "send": "fight muren",
+      "expect": "领教",
+      "timeout": 8
+    },
+    {
+      "send": "call muren->set_skill(\"dodge\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"parry\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "note": "样本 1 第一发出手前：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "perform hand.xiangyi",
+      "expect_any": [
+        "帝王长相忆"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 1 第一发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "note": "样本 1 busy 探针：立刻再放一次，记录忙乱拦截/ CD 回显"
+    },
+    {
+      "send": "perform hand.xiangyi",
+      "idle": 0.5,
+      "timeout": 8
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 1 清忙乱后第二发"
+    },
+    {
+      "send": "perform hand.xiangyi",
+      "expect_any": [
+        "帝王长相忆"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 1 第二发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "halt",
+      "expect": "跳出战圈",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "note": "样本 2：perform:chuanyun-tui/shuangjue"
+    },
+    {
+      "note": "拳腿双绝：enable unarmed + enable cuff，空手"
+    },
+    {
+      "send": "enable unarmed chuanyun-tui",
+      "expect_any": [
+        "特殊技能",
+        "正激发这种技能"
+      ],
+      "timeout": 6
+    },
+    {
+      "send": "enable cuff zhentian-quan",
+      "expect_any": [
+        "特殊技能",
+        "正激发这种技能"
+      ],
+      "timeout": 6
+    },
+    {
+      "note": "样本 2 开战前数值复位"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "note": "开战；木人 accept_fight 复制玩家技能，随后把 dodge/parry 清零"
+    },
+    {
+      "send": "fight muren",
+      "expect": "领教",
+      "timeout": 8
+    },
+    {
+      "send": "call muren->set_skill(\"dodge\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"parry\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "note": "样本 2 第一发出手前：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "perform unarmed.shuangjue",
+      "expect_any": [
+        "拳腿双绝"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 2 第一发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "note": "样本 2 busy 探针：立刻再放一次，记录忙乱拦截/ CD 回显"
+    },
+    {
+      "send": "perform unarmed.shuangjue",
+      "idle": 0.5,
+      "timeout": 8
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 2 清忙乱后第二发"
+    },
+    {
+      "send": "perform unarmed.shuangjue",
+      "expect_any": [
+        "拳腿双绝"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 2 第二发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "halt",
+      "expect": "跳出战圈",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "note": "样本 3：perform:feitian-yujianliu/jiu"
+    },
+    {
+      "note": "九头龙闪：clone 钢刀 + wield blade + enable blade"
+    },
+    {
+      "send": "clone d/city/obj/gangdao",
+      "expect": "复制成功",
+      "timeout": 6
+    },
+    {
+      "send": "wield blade",
+      "idle": 0.6
+    },
+    {
+      "send": "enable blade feitian-yujianliu",
+      "expect_any": [
+        "特殊技能",
+        "正激发这种技能"
+      ],
+      "timeout": 6
+    },
+    {
+      "note": "样本 3 开战前数值复位"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "note": "开战；木人 accept_fight 复制玩家技能，随后把 dodge/parry 清零"
+    },
+    {
+      "send": "fight muren",
+      "expect": "领教",
+      "timeout": 8
+    },
+    {
+      "send": "call muren->set_skill(\"dodge\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"parry\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "note": "样本 3 第一发出手前：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "perform blade.jiu",
+      "expect_any": [
+        "九个方"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 3 第一发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "note": "样本 3 busy 探针：立刻再放一次，记录忙乱拦截/ CD 回显"
+    },
+    {
+      "send": "perform blade.jiu",
+      "idle": 0.5,
+      "timeout": 8
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 3 清忙乱后第二发"
+    },
+    {
+      "send": "perform blade.jiu",
+      "expect_any": [
+        "九个方"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 3 第二发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "halt",
+      "expect": "跳出战圈",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "note": "样本 4：perform:murong-sword/qixing"
+    },
+    {
+      "note": "北斗七星：先卸刀，clone 长剑 + wield jian + enable sword"
+    },
+    {
+      "send": "unwield blade",
+      "idle": 0.6
+    },
+    {
+      "send": "clone d/city/obj/changjian",
+      "expect": "复制成功",
+      "timeout": 6
+    },
+    {
+      "send": "wield jian",
+      "idle": 0.6
+    },
+    {
+      "send": "enable sword murong-sword",
+      "expect_any": [
+        "特殊技能",
+        "正激发这种技能"
+      ],
+      "timeout": 6
+    },
+    {
+      "note": "样本 4 开战前数值复位"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "note": "开战；木人 accept_fight 复制玩家技能，随后把 dodge/parry 清零"
+    },
+    {
+      "send": "fight muren",
+      "expect": "领教",
+      "timeout": 8
+    },
+    {
+      "send": "call muren->set_skill(\"dodge\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"parry\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "note": "样本 4 第一发出手前：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "perform sword.qixing",
+      "expect_any": [
+        "北斗七星"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 4 第一发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "note": "样本 4 busy 探针：立刻再放一次，记录忙乱拦截/ CD 回显"
+    },
+    {
+      "send": "perform sword.qixing",
+      "idle": 0.5,
+      "timeout": 8
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 4 清忙乱后第二发"
+    },
+    {
+      "send": "perform sword.qixing",
+      "expect_any": [
+        "北斗七星"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 4 第二发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "halt",
+      "expect": "跳出战圈",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "note": "样本 5：perform:kuang-jian/kuang"
+    },
+    {
+      "note": "狂风剑版：沿用长剑，enable sword kuang-jian（350 级触 7 刀）"
+    },
+    {
+      "send": "enable sword kuang-jian",
+      "expect_any": [
+        "特殊技能",
+        "正激发这种技能"
+      ],
+      "timeout": 6
+    },
+    {
+      "note": "样本 5 开战前数值复位"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "note": "开战；木人 accept_fight 复制玩家技能，随后把 dodge/parry 清零"
+    },
+    {
+      "send": "fight muren",
+      "expect": "领教",
+      "timeout": 8
+    },
+    {
+      "send": "call muren->set_skill(\"dodge\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"parry\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "note": "样本 5 第一发出手前：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "perform sword.kuang",
+      "expect_any": [
+        "劈出数剑"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 5 第一发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "note": "样本 5 busy 探针：立刻再放一次，记录忙乱拦截/ CD 回显"
+    },
+    {
+      "send": "perform sword.kuang",
+      "idle": 0.5,
+      "timeout": 8
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 5 清忙乱后第二发"
+    },
+    {
+      "send": "perform sword.kuang",
+      "expect_any": [
+        "劈出数剑"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 5 第二发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "halt",
+      "expect": "跳出战圈",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "note": "样本 6：perform:tianshan-zhang/xue"
+    },
+    {
+      "note": "冰雪纷飞：先卸剑，clone 木棍 + wield gun + enable staff"
+    },
+    {
+      "send": "unwield jian",
+      "idle": 0.6
+    },
+    {
+      "send": "clone d/xueshan/obj/mugun",
+      "expect": "复制成功",
+      "timeout": 6
+    },
+    {
+      "send": "wield gun",
+      "idle": 0.6
+    },
+    {
+      "send": "enable staff tianshan-zhang",
+      "expect_any": [
+        "特殊技能",
+        "正激发这种技能"
+      ],
+      "timeout": 6
+    },
+    {
+      "note": "样本 6 开战前数值复位"
+    },
+    {
+      "send": "call me->set(\"neili\",100000)",
+      "expect": "= 100000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set(\"eff_qi\",5000000)",
+      "expect": "= 5000000",
+      "timeout": 6
+    },
+    {
+      "note": "开战；木人 accept_fight 复制玩家技能，随后把 dodge/parry 清零"
+    },
+    {
+      "send": "fight muren",
+      "expect": "领教",
+      "timeout": 8
+    },
+    {
+      "send": "call muren->set_skill(\"dodge\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->set_skill(\"parry\",0)",
+      "expect": "set_skill",
+      "timeout": 6
+    },
+    {
+      "note": "样本 6 第一发出手前：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "perform staff.xue",
+      "expect_any": [
+        "冰雪纷飞"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 6 第一发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "note": "样本 6 busy 探针：立刻再放一次，记录忙乱拦截/ CD 回显"
+    },
+    {
+      "send": "perform staff.xue",
+      "idle": 0.5,
+      "timeout": 8
+    },
+    {
+      "sleep": 0.3
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "note": "样本 6 清忙乱后第二发"
+    },
+    {
+      "send": "perform staff.xue",
+      "expect_any": [
+        "冰雪纷飞"
+      ],
+      "timeout": 12
+    },
+    {
+      "sleep": 0.8
+    },
+    {
+      "note": "样本 6 第二发出手后：目标 qi/eff_qi、自身 neili/qi/eff_qi"
+    },
+    {
+      "send": "call muren->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call muren->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"neili\")",
+      "expect": "query(\"neili\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"qi\")",
+      "expect": "query(\"qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "call me->query(\"eff_qi\")",
+      "expect": "query(\"eff_qi\")",
+      "timeout": 6
+    },
+    {
+      "send": "halt",
+      "expect": "跳出战圈",
+      "timeout": 6
+    },
+    {
+      "send": "call me->set_busy(0)",
+      "expect": "set_busy",
+      "timeout": 6
+    },
+    {
+      "sleep": 0.3
+    }
+  ]
+}

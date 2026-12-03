@@ -1,0 +1,95 @@
+{
+  "area": "cmds/bz",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "west": "cmds/bz/zhong"
+      },
+      "file": "cmds/bz/east.c",
+      "id": "cmds/bz/east",
+      "line": 5,
+      "long": "这里是东部资源点，如果活动开始并且你的帮派报名了，你在此即可为自己帮派增加资源点！",
+      "objects": [],
+      "short": "东部资源",
+      "source": "cmds/bz/east.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "cmds/bz/zhong"
+      },
+      "file": "cmds/bz/north.c",
+      "id": "cmds/bz/north",
+      "line": 6,
+      "long": "这里是北部资源点，如果活动开始并且你的帮派报名了，你在此即可为自己帮派增加资源点！",
+      "objects": [],
+      "short": "北部资源",
+      "source": "cmds/bz/north.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "cmds/bz/zhong"
+      },
+      "file": "cmds/bz/south.c",
+      "id": "cmds/bz/south",
+      "line": 5,
+      "long": "这里是南部资源点，如果活动开始并且你的帮派报名了，你在此即可为自己帮派增加资源点！",
+      "objects": [],
+      "short": "南部资源",
+      "source": "cmds/bz/south.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "cmds/bz/zhong"
+      },
+      "file": "cmds/bz/west.c",
+      "id": "cmds/bz/west",
+      "line": 5,
+      "long": "这里是西部资源点，如果活动开始并且你的帮派报名了，你在此即可为自己帮派增加资源点！",
+      "objects": [],
+      "short": "西部资源",
+      "source": "cmds/bz/west.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "cmds/bz/east",
+        "north": "cmds/bz/north",
+        "south": "cmds/bz/south",
+        "southwest": "d/city/beidajie1",
+        "west": "cmds/bz/west"
+      },
+      "file": "cmds/bz/zhong.c",
+      "id": "cmds/bz/zhong",
+      "line": 11,
+      "long": "这里是帮战之巅，每当晚上9点25-29分各个帮派成员均会聚集于此，只为争夺帮派之首。",
+      "notes": [
+        "short 原文含宏 ['HIC', 'HIW', 'HIY', 'HIG', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "帮派之巅",
+      "source": "cmds/bz/zhong.c:11",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "cmds/bz/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 9,
+    "exits_dynamic": 0,
+    "exits_resolved": 9,
+    "exits_static": 9,
+    "exits_unresolved": 0,
+    "object_ref_entries": 0,
+    "rooms": 5,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

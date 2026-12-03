@@ -1,0 +1,1179 @@
+{
+  "area": "d/lingjiu",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "south": "d/lingjiu/men3"
+      },
+      "file": "d/lingjiu/biguan.c",
+      "id": "d/lingjiu/biguan",
+      "line": 5,
+      "long": "这是当年天山童姥闭关修练的地方。",
+      "objects": [],
+      "short": "闭关室",
+      "source": "d/lingjiu/biguan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingjiu/changl10"
+      },
+      "file": "d/lingjiu/caifeng.c",
+      "id": "d/lingjiu/caifeng",
+      "line": 7,
+      "long": "这是『灵鹫宫』的裁缝室。几个女子围坐在一块，飞针走线，苦练女\n红，难道她们是为了以后找一个好婆家吗？ ",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/fumy",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fumy\""
+        }
+      ],
+      "short": "潇湘馆",
+      "source": "d/lingjiu/caifeng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/huayuan",
+        "west": "d/lingjiu/changl5"
+      },
+      "file": "d/lingjiu/changl1.c",
+      "id": "d/lingjiu/changl1",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。一阵阵花香从东边\n传来。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl14",
+        "north": "d/lingjiu/caifeng",
+        "south": "d/lingjiu/changl3",
+        "west": "d/lingjiu/changl13"
+      },
+      "file": "d/lingjiu/changl10.c",
+      "id": "d/lingjiu/changl10",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl10.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl9",
+        "west": "d/lingjiu/men1"
+      },
+      "file": "d/lingjiu/changl11.c",
+      "id": "d/lingjiu/changl11",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。西面是天山童姥关\n押犯人的地方，那里是本派禁地，没有童姥的许可，谁也不能进去。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl11.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/men2",
+        "west": "d/lingjiu/changl9"
+      },
+      "file": "d/lingjiu/changl12.c",
+      "id": "d/lingjiu/changl12",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。走廊东面通往书房。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl12.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl10",
+        "west": "d/lingjiu/xuanbing"
+      },
+      "file": "d/lingjiu/changl13.c",
+      "id": "d/lingjiu/changl13",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。走廊西面通往本派\n的练功宝地--『玄冰室』！",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl13.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/daban",
+        "west": "d/lingjiu/changl10"
+      },
+      "file": "d/lingjiu/changl14.c",
+      "id": "d/lingjiu/changl14",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。走廊东面通往梳妆\n楼。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl14.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl8",
+        "north": "d/lingjiu/huayuan",
+        "south": "d/lingjiu/dating",
+        "west": "d/lingjiu/changl7"
+      },
+      "file": "d/lingjiu/changl15.c",
+      "id": "d/lingjiu/changl15",
+      "line": 8,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。一阵阵花香从北边\n传来。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl15.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl3",
+        "west": "d/lingjiu/huayuan"
+      },
+      "file": "d/lingjiu/changl2.c",
+      "id": "d/lingjiu/changl2",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。一阵阵花香从西边\n传来。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/restroom",
+        "north": "d/lingjiu/changl10",
+        "south": "d/lingjiu/changl4",
+        "west": "d/lingjiu/changl2"
+      },
+      "file": "d/lingjiu/changl3.c",
+      "id": "d/lingjiu/changl3",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。走廊东面是憩凤阁\n，是灵鹫宫弟子休息的地方。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/liangong",
+        "north": "d/lingjiu/changl3",
+        "west": "d/lingjiu/changl8"
+      },
+      "file": "d/lingjiu/changl4.c",
+      "id": "d/lingjiu/changl4",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。走廊东面是一间房\n间，里面不时传出几声女子的娇叱。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl1",
+        "north": "d/lingjiu/changl9",
+        "south": "d/lingjiu/changl6",
+        "west": "d/lingjiu/wuqiku"
+      },
+      "file": "d/lingjiu/changl5.c",
+      "id": "d/lingjiu/changl5",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。走廊西面是兵器库。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl7",
+        "north": "d/lingjiu/changl5",
+        "west": "d/lingjiu/chufang"
+      },
+      "file": "d/lingjiu/changl6.c",
+      "id": "d/lingjiu/changl6",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl15",
+        "west": "d/lingjiu/changl6"
+      },
+      "file": "d/lingjiu/changl7.c",
+      "id": "d/lingjiu/changl7",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。东边通向大厅。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl4",
+        "west": "d/lingjiu/changl15"
+      },
+      "file": "d/lingjiu/changl8.c",
+      "id": "d/lingjiu/changl8",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。西边通向大厅。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl8.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl12",
+        "south": "d/lingjiu/changl5",
+        "west": "d/lingjiu/changl11"
+      },
+      "file": "d/lingjiu/changl9.c",
+      "id": "d/lingjiu/changl9",
+      "line": 6,
+      "long": "这是一条非常精美的长廊，柱子和栏杆是用华贵的紫檀木制成，上面\n雕饰着美丽的图画，画工精巧，美不胜收。地板不知是用什么材料做的，\n走在上面毫无声息，你只感到脚下软软的，非常舒服。",
+      "objects": [],
+      "short": "画廊",
+      "source": "d/lingjiu/changl9.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl6"
+      },
+      "file": "d/lingjiu/chufang.c",
+      "id": "d/lingjiu/chufang",
+      "line": 6,
+      "long": "这是间厨房，浓郁的饭菜香味一个劲地钻进你的鼻子， 你仿佛听到\n“咕咕”的响声，环顾四周不知来源。原来是你的肚子作怪。",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/lisao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lisao\""
+        },
+        {
+          "path": "d/lingjiu/obj/suanmei",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/suanmei\""
+        },
+        {
+          "path": "d/lingjiu/obj/gao",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/gao\""
+        }
+      ],
+      "short": "藕香榭",
+      "source": "d/lingjiu/chufang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingjiu/changl14"
+      },
+      "file": "d/lingjiu/daban.c",
+      "id": "d/lingjiu/daban",
+      "item_desc": [
+        {
+          "label": "【铜镜】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_jingzi :)"
+        }
+      ],
+      "line": 8,
+      "long": "这是日常梳妆打扮的地方，放着一张红木梳妆台 ， 正对着你的是一\n面光润的铜镜(jingzi)，梳妆台上散落着一些胭脂花粉。台旁摆着斗大的\n一个汝瓷花囊，插着满满的水晶球儿般的白菊。",
+      "objects": [],
+      "short": "缀锦阁",
+      "source": "d/lingjiu/daban.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/dadao2",
+        "westdown": "d/lingjiu/xianchou"
+      },
+      "file": "d/lingjiu/dadao1.c",
+      "id": "d/lingjiu/dadao1",
+      "line": 6,
+      "long": "这是一条青石铺成的宽敞大道，每块青石都是长约八尺，宽约三尺，\n甚是整齐，堪称巧夺天工。道旁是郁郁葱葱的松树林，不时可以看到一\n两只松鼠蹦蹦跳跳地跃向树林深处。往北望去，一座巨大的石堡巍然耸\n立。",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/songshu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/songshu\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/lingjiu/dadao1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/damen",
+        "south": "d/lingjiu/dadao1"
+      },
+      "file": "d/lingjiu/dadao2.c",
+      "id": "d/lingjiu/dadao2",
+      "line": 6,
+      "long": "这是一条青石铺成的宽敞大道，每块青石都是长约八尺，宽约三尺，\n甚是整齐，堪称巧夺天工。道旁是郁郁葱葱的松树林，不时可以看到一\n两只松鼠蹦蹦跳跳地跃向树林深处。往北望去，一座巨大的石堡巍然耸\n立。",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/songshu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/songshu\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/lingjiu/dadao2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/dating",
+        "south": "d/lingjiu/dadao2"
+      },
+      "file": "d/lingjiu/damen.c",
+      "id": "d/lingjiu/damen",
+      "line": 7,
+      "long": "这就是通向『灵鹫宫』独尊厅的大门。大门左右各有一头石雕的猛鹫\n，高达三丈有余，尖喙巨爪，神骏非凡，栩栩如生，似乎随时要腾空而去。",
+      "objects": [
+        {
+          "path": "kungfu/class/lingjiu/meijian",
+          "quantity": 1,
+          "raw": "CLASS_D(\"lingjiu\") + \"/meijian\""
+        },
+        {
+          "path": "d/lingjiu/npc/lanjian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lanjian\""
+        }
+      ],
+      "short": "独尊厅大门",
+      "source": "d/lingjiu/damen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/changl15",
+        "south": "d/lingjiu/damen"
+      },
+      "file": "d/lingjiu/dating.c",
+      "id": "d/lingjiu/dating",
+      "line": 7,
+      "long": "这就是『灵鹫宫』独尊厅。大厅全是以巨石砌成，石块之间竟无半点\n缝隙，令人称奇。厅内矗立着四根石柱，皆为坚硬的花岗石所制。",
+      "objects": [
+        {
+          "path": "kungfu/class/lingjiu/xuzhu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"lingjiu\")+\"/xuzhu\""
+        }
+      ],
+      "short": "独尊厅",
+      "source": "d/lingjiu/dating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl2",
+        "north": "d/lingjiu/xiaodao1",
+        "south": "d/lingjiu/changl15",
+        "west": "d/lingjiu/changl1"
+      },
+      "file": "d/lingjiu/huayuan.c",
+      "id": "d/lingjiu/huayuan",
+      "item_desc": [
+        {
+          "label": "【假山】",
+          "text": "这座假山看起来不算太大，你应该可以搬动(move)它。\n\u001b009搬动:move jiashan\n"
+        }
+      ],
+      "line": 9,
+      "long": "你的眼前出现了一个美丽的花园，花园里种着一些花，花从中隐约可\n见飘渺的倩影，那是宫中的姐妹们在玩耍。花园中央有一座假山(jiashan)。\n花园的东西两头是长廊，北边有一条小道通向天山童姥修练之处。",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/lu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lu\""
+        },
+        {
+          "path": "d/lingjiu/npc/zhang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhang\""
+        }
+      ],
+      "short": "花园",
+      "source": "d/lingjiu/huayuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/jingji/enter",
+        "southdown": "d/lingjiu/yan"
+      },
+      "file": "d/lingjiu/jian.c",
+      "id": "d/lingjiu/jian",
+      "item_desc": [
+        {
+          "label": "【石碑】",
+          "text": "\u001b[1;31m『灵鹫宫』重地，擅入者死！\u001b[2;37;0m\n"
+        },
+        {
+          "label": "【铁索】",
+          "text": "这是通往对面的“接天桥”，你也许可以走过(zou)去。\n\u001b009通过:zou tiesuo\n"
+        }
+      ],
+      "line": 10,
+      "long": "山道到此突然消失，在你面前是一条山涧，山涧之中云雾缭绕，你根\n本无法看清对面。一条铁索(tiesuo)深入云中，旁边有一块石碑(bei)。",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/yupopo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yupopo\""
+        }
+      ],
+      "short": "百丈涧",
+      "source": "d/lingjiu/jian.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/jingji/east",
+        "north": "d/lingjiu/jingji/north",
+        "south": "d/lingjiu/jingji/south",
+        "west": "d/lingjiu/jingji/west"
+      },
+      "file": "d/lingjiu/jingji/center.c",
+      "id": "d/lingjiu/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/lingjiu/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/lingjiu/jingji/north",
+        "southwest": "d/lingjiu/jingji/south",
+        "west": "d/lingjiu/jingji/center"
+      },
+      "file": "d/lingjiu/jingji/east.c",
+      "id": "d/lingjiu/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/lingjiu/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingjiu/jian"
+      },
+      "file": "d/lingjiu/jingji/enter.c",
+      "id": "d/lingjiu/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/lingjiu/jian（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/lingjiu/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingjiu/jingji/center",
+        "southeast": "d/lingjiu/jingji/east",
+        "southwest": "d/lingjiu/jingji/west"
+      },
+      "file": "d/lingjiu/jingji/north.c",
+      "id": "d/lingjiu/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/lingjiu/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/jingji/center",
+        "northeast": "d/lingjiu/jingji/east",
+        "northwest": "d/lingjiu/jingji/west"
+      },
+      "file": "d/lingjiu/jingji/south.c",
+      "id": "d/lingjiu/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/lingjiu/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/jingji/center",
+        "northeast": "d/lingjiu/jingji/north",
+        "southeast": "d/lingjiu/jingji/south"
+      },
+      "file": "d/lingjiu/jingji/west.c",
+      "id": "d/lingjiu/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/lingjiu/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/lingjiu/liangong2",
+        "west": "d/lingjiu/changl4"
+      },
+      "file": "d/lingjiu/liangong.c",
+      "id": "d/lingjiu/liangong",
+      "line": 7,
+      "long": "这里是灵鹫宫弟子练功的地方。有几个妙龄女子正在专心致致地练武，\n有几个手持竹剑，在互相拆招，身法灵动，犹如穿花蝴蝶一般，你不禁看\n花了眼，别的人则坐在地上的蒲团上苦练内力。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "戏凤阁",
+      "source": "d/lingjiu/liangong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/lingjiu/liangong",
+        "up": "d/lingjiu/liangong3"
+      },
+      "file": "d/lingjiu/liangong2.c",
+      "id": "d/lingjiu/liangong2",
+      "line": 7,
+      "long": "这里是灵鹫宫弟子练功的地方。有几个妙龄女子正在专心致致地练武，\n有几个手持竹剑，在互相拆招，身法灵动，犹如穿花蝴蝶一般，你看了也\n忍不住跃跃欲试。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "戏凤阁二楼",
+      "source": "d/lingjiu/liangong2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/lingjiu/liangong2"
+      },
+      "file": "d/lingjiu/liangong3.c",
+      "id": "d/lingjiu/liangong3",
+      "line": 7,
+      "long": "这里是三楼，人比楼下的少多了，只听见楼下隐隐约约的传来阵阵娇咤，\n不那么真切。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "戏凤阁三楼",
+      "source": "d/lingjiu/liangong3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl11",
+        "west": "d/lingjiu/qiushi"
+      },
+      "file": "d/lingjiu/men1.c",
+      "id": "d/lingjiu/men1",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_door :)"
+        }
+      ],
+      "line": 8,
+      "long": "这是囚室东边,西面有一扇紧闭的大门(door)。\n",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/jujian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jujian\""
+        }
+      ],
+      "short": "囚室大门",
+      "source": "d/lingjiu/men1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/shufang",
+        "west": "d/lingjiu/changl12"
+      },
+      "file": "d/lingjiu/men2.c",
+      "id": "d/lingjiu/men2",
+      "item_desc": [
+        {
+          "label": "【对联】",
+          "text": "行到水穷处，坐看云起时.\n"
+        },
+        {
+          "label": "【匾】",
+          "text": "\u001b[1;36m任我逍遥\u001b[2;37;0m\n"
+        }
+      ],
+      "line": 8,
+      "long": "这是书房门口，只看见大门两旁贴着一副对联(duilian)，抬头上望。\n门楣上一块大匾(bian)上写着几个大字。",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/zhujian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhujian\""
+        }
+      ],
+      "short": "书房大门",
+      "source": "d/lingjiu/men2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/biguan",
+        "south": "d/lingjiu/xiaodao2"
+      },
+      "file": "d/lingjiu/men3.c",
+      "id": "d/lingjiu/men3",
+      "line": 5,
+      "long": "这是闭关室南边，北面有一扇大门。\n",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/shisao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shisao\""
+        }
+      ],
+      "short": "闭关室大门",
+      "source": "d/lingjiu/men3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/lingjiu/midao2",
+        "up": "d/lingjiu/huayuan"
+      },
+      "file": "d/lingjiu/midao1.c",
+      "id": "d/lingjiu/midao1",
+      "line": 6,
+      "long": "你的眼前是一条用汉白玉铺成的台阶，一直向下延伸，两边的墙壁都\n是花岗岩，墙上隔十来步就有一盏油灯，使你能看清周围。",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/nvlang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nvlang\""
+        }
+      ],
+      "short": "密道",
+      "source": "d/lingjiu/midao1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao13",
+        "north": "d/lingjiu/midao11",
+        "south": "d/lingjiu/midao13",
+        "west": "d/lingjiu/midao14"
+      },
+      "file": "d/lingjiu/midao10.c",
+      "id": "d/lingjiu/midao10",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao10.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao14",
+        "north": "d/lingjiu/midao12",
+        "south": "d/lingjiu/midao13",
+        "west": "d/lingjiu/mishi"
+      },
+      "file": "d/lingjiu/midao11.c",
+      "id": "d/lingjiu/midao11",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao11.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao14",
+        "north": "d/lingjiu/midao14",
+        "south": "d/lingjiu/midao13",
+        "west": "d/lingjiu/mishi1"
+      },
+      "file": "d/lingjiu/midao12.c",
+      "id": "d/lingjiu/midao12",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao12.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao13",
+        "north": "d/lingjiu/midao13",
+        "south": "d/lingjiu/midao13",
+        "west": "d/lingjiu/midao5"
+      },
+      "file": "d/lingjiu/midao13.c",
+      "id": "d/lingjiu/midao13",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/lingjiu/midao13（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/lingjiu/midao13（原文 '\"north\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/lingjiu/midao13（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao13.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao5",
+        "north": "d/lingjiu/midao14",
+        "south": "d/lingjiu/midao14",
+        "west": "d/lingjiu/midao14"
+      },
+      "file": "d/lingjiu/midao14.c",
+      "id": "d/lingjiu/midao14",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/lingjiu/midao14（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/lingjiu/midao14（原文 '\"north\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/lingjiu/midao14（原文 '\"west\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao14.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/lingjiu/midao3",
+        "southup": "d/lingjiu/midao1"
+      },
+      "file": "d/lingjiu/midao2.c",
+      "id": "d/lingjiu/midao2",
+      "line": 6,
+      "long": "你的眼前是一条用汉白玉铺成的台阶，一直向下延伸，两边的墙壁都\n是花岗岩，墙上隔十来步就有一盏油灯，使你能看清周围。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/lingjiu/midao4",
+        "southup": "d/lingjiu/midao2"
+      },
+      "file": "d/lingjiu/midao3.c",
+      "id": "d/lingjiu/midao3",
+      "line": 6,
+      "long": "你的眼前是一条用汉白玉铺成的台阶，一直向下延伸，两边的墙壁都\n是花岗岩，墙上隔十来步就有一盏油灯，使你能看清周围。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/midao5",
+        "westup": "d/lingjiu/midao3"
+      },
+      "file": "d/lingjiu/midao4.c",
+      "id": "d/lingjiu/midao4",
+      "line": 6,
+      "long": "台阶终于走到了头，眼前是一间小小的石室，周围墙壁上插着几盏油\n灯，照得石室里一片昏黄。北边有一条通道。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao13",
+        "north": "d/lingjiu/midao6",
+        "south": "d/lingjiu/midao5",
+        "west": "d/lingjiu/midao14"
+      },
+      "file": "d/lingjiu/midao5.c",
+      "id": "d/lingjiu/midao5",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/lingjiu/midao5（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao13",
+        "north": "d/lingjiu/midao7",
+        "south": "d/lingjiu/midao5",
+        "west": "d/lingjiu/midao14"
+      },
+      "file": "d/lingjiu/midao6.c",
+      "id": "d/lingjiu/midao6",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao13",
+        "north": "d/lingjiu/midao8",
+        "south": "d/lingjiu/midao13",
+        "west": "d/lingjiu/midao14"
+      },
+      "file": "d/lingjiu/midao7.c",
+      "id": "d/lingjiu/midao7",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao13",
+        "north": "d/lingjiu/midao9",
+        "south": "d/lingjiu/midao13",
+        "west": "d/lingjiu/midao14"
+      },
+      "file": "d/lingjiu/midao8.c",
+      "id": "d/lingjiu/midao8",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao8.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao10",
+        "north": "d/lingjiu/midao14",
+        "south": "d/lingjiu/midao13",
+        "west": "d/lingjiu/midao14"
+      },
+      "file": "d/lingjiu/midao9.c",
+      "id": "d/lingjiu/midao9",
+      "line": 6,
+      "long": "你走着走着，突然发现你迷失了方向，你往回走的时候却发现那已不\n是你来的道路了，你不禁心中一阵发麻。突然你在昏黄的灯光下，隐约发\n现两边的汉白玉墙壁上刻着一些奇形怪状的符号(fuhao)。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/lingjiu/midao9.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/lingjiu/huayuan"
+      },
+      "file": "d/lingjiu/mishi.c",
+      "id": "d/lingjiu/mishi",
+      "line": 6,
+      "long": "这是个阴暗的密室，墙上的油灯发出昏暗的黄光。",
+      "objects": [
+        {
+          "path": "clone/book/zhemei_book1",
+          "quantity": 1,
+          "raw": "\"/clone/book/zhemei_book1\""
+        },
+        {
+          "path": "clone/book/zhemei_book2",
+          "quantity": 1,
+          "raw": "\"/clone/book/zhemei_book2\""
+        },
+        {
+          "path": "clone/book/liuyang_book1",
+          "quantity": 1,
+          "raw": "\"/clone/book/liuyang_book1\""
+        },
+        {
+          "path": "clone/book/liuyang_book2",
+          "quantity": 1,
+          "raw": "\"/clone/book/liuyang_book2\""
+        },
+        {
+          "path": "clone/book/qijianpu",
+          "quantity": 1,
+          "raw": "\"/clone/book/qijianpu\""
+        }
+      ],
+      "short": "密室",
+      "source": "d/lingjiu/mishi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/midao14",
+        "north": "d/lingjiu/midao14",
+        "south": "d/lingjiu/midao13",
+        "up": "d/lingjiu/huayuan"
+      },
+      "file": "d/lingjiu/mishi1.c",
+      "id": "d/lingjiu/mishi1",
+      "line": 6,
+      "long": "这是个阴暗的密室，墙上的油灯发出昏暗的黄光。",
+      "objects": [],
+      "short": "密室",
+      "source": "d/lingjiu/mishi1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/men1"
+      },
+      "file": "d/lingjiu/qiushi.c",
+      "id": "d/lingjiu/qiushi",
+      "line": 6,
+      "long": "这是『灵鹫宫』关押犯人的地方，屋中光线昏暗，气味难闻。",
+      "objects": [],
+      "short": "囚室",
+      "source": "d/lingjiu/qiushi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingjiu/changl3"
+      },
+      "file": "d/lingjiu/restroom.c",
+      "id": "d/lingjiu/restroom",
+      "line": 6,
+      "long": "这里是灵鹫宫弟子睡觉的地方，一进门就闻到一阵悠悠的香气，只见\n房中点了一支大红烛,照的满室生春,床上珠罗纱的帐子，白色缎被上绣着\n一只黄色的凤凰，壁上挂着一幅工笔仕女图。西首一张几上供着一盆兰花，\n架子上停着一只白鹦鹉。",
+      "objects": [],
+      "short": "憩凤阁",
+      "source": "d/lingjiu/restroom.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/xingxiu/tianroad2",
+        "westup": "d/lingjiu/ya"
+      },
+      "file": "d/lingjiu/shanjiao.c",
+      "id": "d/lingjiu/shanjiao",
+      "line": 5,
+      "long": "这里是缥缈峰山脚, 抬头上望, 缥缈峰耸入云天, 峰顶白云缭绕, 宛\n若仙境. 白云深处隐约可见琼楼玉宇, 那就是令江湖人物闻名丧胆的『灵\n鹫宫』。听说宫中住着一些武艺高强的女侠, 而且只收女弟子为徒。",
+      "objects": [
+        {
+          "path": "d/lingjiu/npc/jiuyi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiuyi\""
+        }
+      ],
+      "short": "缥缈峰山脚",
+      "source": "d/lingjiu/shanjiao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingjiu/men2"
+      },
+      "file": "d/lingjiu/shufang.c",
+      "id": "d/lingjiu/shufang",
+      "line": 7,
+      "long": "这是『灵鹫宫』的书房，靠墙摆放着一溜书架，上面整齐地排列着各\n种书籍。屋子正中是一张墨色小几，几上的香炉冒出缕缕轻烟，几前有个\n蒲团可供你盘坐而读，除此之外别无他物。你不由低呼：“好一个雅静所\n在！”",
+      "objects": [],
+      "short": "沁芳轩",
+      "source": "d/lingjiu/shufang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl5"
+      },
+      "file": "d/lingjiu/wuqiku.c",
+      "id": "d/lingjiu/wuqiku",
+      "line": 7,
+      "long": "这是『灵鹫宫』弟子的兵器库，你环顾四周，发现墙上嵌满了各式兵\n器，仔细一看，原来满墙满壁竟随依各般兵器之形抠出槽子，兵刃就悬于\n槽内。你不由暗赞：“好精致的想头！”",
+      "objects": [
+        {
+          "path": "d/village/obj/zhujian",
+          "quantity": 4,
+          "raw": "\"/d/village/obj/zhujian\""
+        }
+      ],
+      "short": "蓼风轩",
+      "source": "d/lingjiu/wuqiku.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/lingjiu/dadao1",
+        "southdown": "d/lingjiu/jian"
+      },
+      "file": "d/lingjiu/xianchou.c",
+      "id": "d/lingjiu/xianchou",
+      "line": 6,
+      "long": "这里就快到缥缈峰绝顶了，越往上走，山势越高，缭绕在你身边的白\n雾愈来愈浓，往南则是下山的路。沿着山道没走几步，在你眼前出现一个\n石坊，上书『仙愁门』三个大字，盖因上山之艰辛吧。",
+      "objects": [],
+      "short": "仙愁门",
+      "source": "d/lingjiu/xianchou.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/xiaodao2",
+        "south": "d/lingjiu/huayuan"
+      },
+      "file": "d/lingjiu/xiaodao1.c",
+      "id": "d/lingjiu/xiaodao1",
+      "line": 7,
+      "long": "一条小道蜿延曲折地通向远方, 两旁是郁郁葱葱的树林，微风吹过，\n树叶发出奚索的声音。",
+      "objects": [
+        {
+          "path": "d/baituo/npc/cungu",
+          "quantity": 1,
+          "raw": "\"/d/baituo/npc/cungu\""
+        }
+      ],
+      "short": "小道",
+      "source": "d/lingjiu/xiaodao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingjiu/men3",
+        "south": "d/lingjiu/xiaodao1"
+      },
+      "file": "d/lingjiu/xiaodao2.c",
+      "id": "d/lingjiu/xiaodao2",
+      "line": 7,
+      "long": "一条小道蜿延曲折地通向远方, 两旁是郁郁葱葱的树林，微风吹过，\n树叶发出奚索的声音. ",
+      "objects": [
+        {
+          "path": "d/baituo/npc/cungu",
+          "quantity": 2,
+          "raw": "\"/d/baituo/npc/cungu\""
+        }
+      ],
+      "short": "小道",
+      "source": "d/lingjiu/xiaodao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingjiu/changl13"
+      },
+      "file": "d/lingjiu/xuanbing.c",
+      "id": "d/lingjiu/xuanbing",
+      "item_desc": [
+        {
+          "label": "【玄冰】",
+          "text": "这是一块采自天山之巅的千年玄冰，奇寒无比。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这是修练内功的地方。 屋子正中有一块千年玄冰(ice)，冰上冒出丝\n丝寒气， 屋里因此寒气逼人，你不由得打了一个寒颤。",
+      "objects": [],
+      "short": "玄冰室",
+      "source": "d/lingjiu/xuanbing.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/lingjiu/shanjiao",
+        "westup": "d/lingjiu/yan"
+      },
+      "file": "d/lingjiu/ya.c",
+      "id": "d/lingjiu/ya",
+      "line": 6,
+      "long": "这是通向[灵鹫宫]的必经之路，一条小道蜿蜒曲折地通向缥缈峰顶。\n路的右侧是一条陡峭的山崖，一阵山风吹过，你似乎听见从下面传来几声\n惨号，你心中一凛，不禁加快脚步赶紧离开这里。",
+      "objects": [],
+      "short": "断魂崖",
+      "source": "d/lingjiu/ya.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/lingjiu/ya",
+        "northup": "d/lingjiu/jian"
+      },
+      "file": "d/lingjiu/yan.c",
+      "id": "d/lingjiu/yan",
+      "line": 6,
+      "long": "这是通向『灵鹫宫』的必经之路，山道被一块如鹰喙突出的巨岩截断\n，巨岩光可鉴人，只有中间凿出了一条窄窄的石阶通向山道的那一头。你\n小心翼翼地试着踏了上去，心想：我能过去吧。",
+      "objects": [
+        {
+          "path": "kungfu/class/lingjiu/zhuo",
+          "quantity": 1,
+          "raw": "CLASS_D(\"lingjiu\")+\"/zhuo\""
+        }
+      ],
+      "short": "失足岩",
+      "source": "d/lingjiu/yan.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/lingjiu/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 157,
+    "exits_dynamic": 0,
+    "exits_resolved": 157,
+    "exits_static": 157,
+    "exits_unresolved": 0,
+    "object_ref_entries": 29,
+    "rooms": 64,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 21,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

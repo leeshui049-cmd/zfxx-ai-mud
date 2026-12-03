@@ -1,0 +1,436 @@
+{
+  "area": "d/room",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/room/caihong/woshi",
+        "north": "d/room/caihong/houyuan",
+        "south": "d/room/caihong/xiaoyuan"
+      },
+      "file": "d/room/caihong/dating.c",
+      "id": "d/room/caihong/dating",
+      "line": 10,
+      "long": "这就是彩虹居主人迎送客人的地方，正中有一些桌椅，侧面是屏风，\n厅堂中挂着两个条幅。不过上面居然什么都没有写。东面是主人的房间。",
+      "objects": [],
+      "short": "大厅",
+      "source": "d/room/caihong/dating.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/room/caihong/dating"
+      },
+      "file": "d/room/caihong/houyuan.c",
+      "id": "d/room/caihong/houyuan",
+      "line": 8,
+      "long": "这是彩虹居的后院，种着一些花草，大部分是都不知名的野生花草。\n不过花儿开起来也看上去也非常漂亮。主人如果读书练武疲倦了，就可\n以到这里稍作休息，院角放着一张藤椅。",
+      "objects": [],
+      "short": "后院",
+      "source": "d/room/caihong/houyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/room/caihong/dating"
+      },
+      "file": "d/room/caihong/woshi.c",
+      "id": "d/room/caihong/woshi",
+      "line": 10,
+      "long": "这是主人的卧室，收拾得井井有条。南窗下是一张大床，床边有一个\n柜子，还有一个书架。整间屋子虽然朴素，但是可以说是样样俱全，并不\n缺少什么东西。",
+      "objects": [],
+      "short": "卧室",
+      "source": "d/room/caihong/woshi.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/room/caihong/dating",
+        "out": "d/room/xiaoyuan"
+      },
+      "file": "d/room/caihong/xiaoyuan.c",
+      "id": "d/room/caihong/xiaoyuan",
+      "line": 8,
+      "long": "这里是一个四四方方的院子，院墙都是用红砖砌成，不算高，但是非\n常清爽利落。院中几棵古木成荫，隐然有一种世外桃源的感觉。穿过院子\n有一扇木门。",
+      "objects": [],
+      "short": "小院",
+      "source": "d/room/caihong/xiaoyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/room/dule/xiaoyuan"
+      },
+      "file": "d/room/dule/dulewu.c",
+      "id": "d/room/dule/dulewu",
+      "line": 8,
+      "long": "屋子不大，靠窗的地方摆了一张床，屋中一张桌，几只椅，非常简单。\n恐怕只有甘于寂寞的人才住得了这种简朴的屋子。",
+      "objects": [],
+      "short": "小屋",
+      "source": "d/room/dule/dulewu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/room/dule/dulewu",
+        "out": "d/room/xiaoyuan"
+      },
+      "file": "d/room/dule/xiaoyuan.c",
+      "id": "d/room/dule/xiaoyuan",
+      "line": 8,
+      "long": "这里是一个不大的院子，角落里栽了几棵树，地上零零散散有一些碎\n落叶片。院门虚掩，穿过院子就是一个小屋，非常精致。",
+      "objects": [],
+      "short": "小院",
+      "source": "d/room/dule/xiaoyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/room/panlong/yingke"
+      },
+      "file": "d/room/panlong/chashi.c",
+      "id": "d/room/panlong/chashi",
+      "line": 10,
+      "long": "这是一个玲珑小巧的茶室，很是显得精致。正中有一茶几。",
+      "objects": [],
+      "short": "茶室",
+      "source": "d/room/panlong/chashi.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/houyuan"
+      },
+      "file": "d/room/panlong/chufang.c",
+      "id": "d/room/panlong/chufang",
+      "line": 19,
+      "long": "此处便是盘龙居的厨房，武功再高终究也不能辟谷，饭总是要吃的。",
+      "objects": [],
+      "short": "厨房",
+      "source": "d/room/panlong/chufang.c:19",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/room/panlong/qianting",
+        "out": "d/room/xiaoyuan"
+      },
+      "file": "d/room/panlong/dayuan.c",
+      "id": "d/room/panlong/dayuan",
+      "line": 8,
+      "long": "这是一个宽阔的院落，种着各种树木，阳光照下来透过树荫投下层层\n影子。有一条大路通向里面。",
+      "objects": [],
+      "short": "大院",
+      "source": "d/room/panlong/dayuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/lianwu",
+        "north": "d/room/panlong/huayuan",
+        "south": "d/room/panlong/zhongting",
+        "west": "d/room/panlong/chufang"
+      },
+      "file": "d/room/panlong/houyuan.c",
+      "id": "d/room/panlong/houyuan",
+      "line": 8,
+      "long": "这是盘龙居的后院，正中一个假山，傲然而立、非常雄伟。下有\n一水池，环山而走，悠然不息。东面乃是练武之处，西面是佣人们准\n备食物的厨房。",
+      "objects": [],
+      "short": "后院",
+      "source": "d/room/panlong/houyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/zhulin",
+        "south": "d/room/panlong/houyuan",
+        "west": "d/room/panlong/jusuo"
+      },
+      "file": "d/room/panlong/huayuan.c",
+      "id": "d/room/panlong/huayuan",
+      "line": 8,
+      "long": "这是盘龙居的后花园，种着一些采自五湖四海，名山大川的奇花\n异草，美丽非常。主人有时读书练武疲倦了，就到这里稍作休息，观\n赏花草以怡情自乐，或许能突发灵感，有所领悟。西面就是通往主人\n居所的铁门，东面则是一片竹林。",
+      "objects": [],
+      "short": "后花园",
+      "source": "d/room/panlong/huayuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/huayuan",
+        "up": "d/room/panlong/woshi",
+        "west": "d/room/panlong/shufang"
+      },
+      "file": "d/room/panlong/jusuo.c",
+      "id": "d/room/panlong/jusuo",
+      "line": 10,
+      "long": "这就是盘龙居主人休息，读书的地方。楼上就是主人的卧室，西面则\n是书房。",
+      "objects": [],
+      "short": "居所",
+      "source": "d/room/panlong/jusuo.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/room/panlong/houyuan"
+      },
+      "file": "d/room/panlong/lianwu.c",
+      "id": "d/room/panlong/lianwu",
+      "line": 8,
+      "long": "此处便是盘龙居的练武场，人在江湖，武功万万不可荒废。",
+      "objects": [],
+      "short": "练武场",
+      "source": "d/room/panlong/lianwu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/zuowei",
+        "south": "d/room/panlong/dayuan",
+        "west": "d/room/panlong/youwei"
+      },
+      "file": "d/room/panlong/qianting.c",
+      "id": "d/room/panlong/qianting",
+      "line": 10,
+      "long": "这里似乎非常安静，倒是时不时听见鸟儿唧唧喳喳的叫。院中不少树\n木已然有遮天之势，肃穆非常。",
+      "objects": [],
+      "short": "前庭",
+      "source": "d/room/panlong/qianting.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/jusuo"
+      },
+      "file": "d/room/panlong/shufang.c",
+      "id": "d/room/panlong/shufang",
+      "line": 10,
+      "long": "这里是盘龙居的主人读书写字的地方，干净明亮。文房四宝整整齐齐\n的摆在桌子上面。有时主人也在这里签发一些邀请客人的请柬。",
+      "notes": [
+        "long 定义了 2 次"
+      ],
+      "objects": [],
+      "short": "书房",
+      "source": "d/room/panlong/shufang.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/room/panlong/zhulin"
+      },
+      "file": "d/room/panlong/tingtao.c",
+      "id": "d/room/panlong/tingtao",
+      "line": 8,
+      "long": "这是竹林一角的听涛阁，在这里风吹竹叶的阵阵涛声听的非常真\n切，真是让人心旷神怡。实在是一个参悟武功的好去处。",
+      "objects": [],
+      "short": "听涛阁",
+      "source": "d/room/panlong/tingtao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/room/panlong/jusuo"
+      },
+      "file": "d/room/panlong/woshi.c",
+      "id": "d/room/panlong/woshi",
+      "line": 11,
+      "long": "这是主人的卧室，收拾得井井有条。南窗下是一张大床，床边有\n一个柜子。推开窗户可以看到下面的花园，还可嗅到阵阵花香，非常\n惬意。远处是一大片竹林。\n",
+      "objects": [],
+      "short": "卧室",
+      "source": "d/room/panlong/woshi.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/room/panlong/yishiting"
+      },
+      "file": "d/room/panlong/yanwu1.c",
+      "id": "d/room/panlong/yanwu1",
+      "line": 8,
+      "long": "这是盘龙居的演武厅，有时有些江湖朋友来会，想一试身手，就\n在这里比武较量。",
+      "objects": [],
+      "short": "演武厅",
+      "source": "d/room/panlong/yanwu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/yishiting"
+      },
+      "file": "d/room/panlong/yanwu2.c",
+      "id": "d/room/panlong/yanwu2",
+      "line": 8,
+      "long": "这是盘龙居的演武厅，有时有些江湖朋友来会，想一试身手，就\n在这里比武较量。",
+      "objects": [],
+      "short": "演武厅",
+      "source": "d/room/panlong/yanwu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/chashi",
+        "north": "d/room/panlong/yishiting",
+        "south": "d/room/panlong/zoudao"
+      },
+      "file": "d/room/panlong/yingke.c",
+      "id": "d/room/panlong/yingke",
+      "line": 10,
+      "long": "这里是盘龙居的主人迎接八方来客的地方。大凡客人来拜见主人，少\n不得在这里寒暄叙话，了尽仰慕之情。东面通往一个茶室，是主人陪同客\n人品尝天下名茶之处。",
+      "objects": [],
+      "short": "迎客厅",
+      "source": "d/room/panlong/yingke.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/yanwu1",
+        "north": "d/room/panlong/zhongting",
+        "south": "d/room/panlong/yingke",
+        "west": "d/room/panlong/yanwu2"
+      },
+      "file": "d/room/panlong/yishiting.c",
+      "id": "d/room/panlong/yishiting",
+      "line": 10,
+      "long": "这就是盘龙居主人和重要人物商量大事之处，正中有不少桌椅，侧\n面是屏风，厅堂中挂着两个条幅，两旁通往演武厅。",
+      "objects": [],
+      "short": "议事厅",
+      "source": "d/room/panlong/yishiting.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/qianting"
+      },
+      "file": "d/room/panlong/youwei.c",
+      "id": "d/room/panlong/youwei",
+      "line": 10,
+      "long": "这里是右卫舍，是看护大门的家丁放哨的地方。当然现在是空空\n荡荡，没有一个人。",
+      "objects": [],
+      "short": "右卫舍",
+      "source": "d/room/panlong/youwei.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/zhongting"
+      },
+      "file": "d/room/panlong/youxiang.c",
+      "id": "d/room/panlong/youxiang",
+      "line": 10,
+      "long": "这是盘龙居的右厢房，是客人居住的地方。",
+      "objects": [],
+      "short": "右厢房",
+      "source": "d/room/panlong/youxiang.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/zuoxiang",
+        "north": "d/room/panlong/houyuan",
+        "south": "d/room/panlong/yishiting",
+        "west": "d/room/panlong/youxiang"
+      },
+      "file": "d/room/panlong/zhongting.c",
+      "id": "d/room/panlong/zhongting",
+      "line": 12,
+      "long": "这是盘龙居之腰：中庭，两旁便是客人居住的厢房，后面通往后\n花园和主人居所，前面则是议事厅，一直通往大院。",
+      "objects": [],
+      "short": "中庭",
+      "source": "d/room/panlong/zhongting.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/panlong/tingtao",
+        "west": "d/room/panlong/huayuan"
+      },
+      "file": "d/room/panlong/zhulin.c",
+      "id": "d/room/panlong/zhulin",
+      "line": 8,
+      "long": "这里种着好大一片竹林，非常幽静。风一起就听竹叶沙沙的响。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/room/panlong/zhulin.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/room/panlong/yingke",
+        "south": "d/room/panlong/qianting"
+      },
+      "file": "d/room/panlong/zoudao.c",
+      "id": "d/room/panlong/zoudao",
+      "line": 10,
+      "long": "这是连接正厅和大门的一条走道，两旁都是木制墙板，前面就是\n迎客厅。",
+      "objects": [],
+      "short": "走道",
+      "source": "d/room/panlong/zoudao.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/room/panlong/qianting"
+      },
+      "file": "d/room/panlong/zuowei.c",
+      "id": "d/room/panlong/zuowei",
+      "line": 10,
+      "long": "这里是左卫舍，是看护大门的家丁放哨的地方。当然现在是空空\n荡荡，没有一个人。",
+      "objects": [],
+      "short": "左卫舍",
+      "source": "d/room/panlong/zuowei.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/room/panlong/zhongting"
+      },
+      "file": "d/room/panlong/zuoxiang.c",
+      "id": "d/room/panlong/zuoxiang",
+      "line": 10,
+      "long": "这是盘龙居的左厢房，是客人居住的地方。",
+      "objects": [],
+      "short": "左厢房",
+      "source": "d/room/panlong/zuoxiang.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "caihong": "d/room/caihong/xiaoyuan",
+        "dule": "d/room/dule/xiaoyuan",
+        "panlong": "d/room/panlong/dayuan",
+        "west": "d/shaolin/yidao2"
+      },
+      "file": "d/room/xiaoyuan.c",
+      "id": "d/room/xiaoyuan",
+      "line": 15,
+      "long": "这里是一个不大的院子，到处摆放着木料砖瓦。院中坐着一个人，丰\n神飘洒，颇具宗匠之风。四周围着几个弟子，专心致志的在老师听课。院\n角的一棵树上挂着一个牌子，上书：代建各种房屋，有意者敬请与鲁班洽\n谈。",
+      "objects": [
+        {
+          "path": "d/room/npc/jinlin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jinlin\""
+        }
+      ],
+      "short": "小院",
+      "source": "d/room/xiaoyuan.c:15",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/room/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 56,
+    "exits_dynamic": 0,
+    "exits_resolved": 56,
+    "exits_static": 56,
+    "exits_unresolved": 0,
+    "object_ref_entries": 1,
+    "rooms": 29,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 1,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

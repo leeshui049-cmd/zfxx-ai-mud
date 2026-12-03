@@ -1,0 +1,41 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_missing_frame_008_youxun",
+  "description": "look youxun：原服 007→008→009，已接线 npc_panel 的询问/动作面板。",
+  "gap_id": "missing-frame/008",
+  "gap_kind": "missing_frame",
+  "oracle_steps": [
+    2,
+    7
+  ],
+  "oracle_categories": [
+    "缺失通道"
+  ],
+  "account": {
+    "id_prefix": "reg_npc008",
+    "password": "pass123",
+    "email": "reg_npc008@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "move_north",
+      "send": "north",
+      "timeout": 2.0
+    },
+    {
+      "name": "move_east",
+      "send": "east",
+      "timeout": 2.0
+    },
+    {
+      "name": "look_youxun",
+      "send": "look youxun",
+      "timeout": 2.5
+    }
+  ]
+}

@@ -1,0 +1,1147 @@
+{
+  "area": "d/kunlun",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "southwest": "d/kunlun/fufengshan"
+      },
+      "file": "d/kunlun/bainiushan.c",
+      "id": "d/kunlun/bainiushan",
+      "item_desc": [
+        {
+          "label": "巨石",
+          "text": "\u001b[37m这块巨石很大，可以卧(wo)下一个人。巨石的表面十分平整光滑，似乎常有人摩挲一般。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 7,
+      "long": "这座山因终年覆盖白雪，且形状远望如一头正在吃草的牛\n而得名。这里寒风呼啸，凛冽刺骨，你不禁打了个寒颤。山顶\n有一处平地，放有一块青色的巨石(stone)。",
+      "objects": [],
+      "short": "白牛山",
+      "source": "d/kunlun/bainiushan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/kunlun/shanlu2",
+        "west": "d/kunlun/kekexili"
+      },
+      "file": "d/kunlun/bayankala.c",
+      "id": "d/kunlun/bayankala",
+      "line": 5,
+      "long": "巴颜喀拉山山势低平，西接昆仑山垭口，又与通天河支流\n德曲相隔，沼泽遍布。在山脚下放眼望去，随处可见一处处沼\n泽草甸，乃是放牧各类牲畜的好地方。远处散布着一顶顶牧民\n的蒙古包。",
+      "objects": [
+        {
+          "path": "d/kunlun/obj/da-shitou",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/da-shitou\""
+        }
+      ],
+      "short": "巴颜喀拉山",
+      "source": "d/kunlun/bayankala.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/kunlun/xiuxishi",
+        "west": "d/kunlun/liangong"
+      },
+      "file": "d/kunlun/chufang.c",
+      "id": "d/kunlun/chufang",
+      "line": 5,
+      "long": "这里是昆仑派弟子用餐的地方。由于天长日久，墙壁都被\n烟熏黑了。屋里摆着几张桌椅，几位昆仑派的弟子正在这里大\n吃大喝，行酒猜拳。",
+      "objects": [
+        {
+          "path": "d/kunlun/npc/puren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/puren\""
+        },
+        {
+          "path": "d/kunlun/obj/rice",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/rice\""
+        },
+        {
+          "path": "d/kunlun/obj/xiangcha",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/xiangcha\""
+        },
+        {
+          "path": "d/kunlun/obj/kaoya",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/kaoya\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/kunlun/chufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "south": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"shanlin\" + (random(5) + 1)"
+        }
+      },
+      "exits": {},
+      "file": "d/kunlun/conglinggu.c",
+      "id": "d/kunlun/conglinggu",
+      "line": 5,
+      "long": "你的眼前突然为之一亮，只见一条象被一刀劈开的峡谷岩\n石间，高山的雪水泻落到千丈以下的山涧里去，溅起的密密的\n飞沫激起一种惊心动魄的震憾。就在这深山野谷的溪流边，却\n长满了各种各样的花草树木，春天繁花开遍峡谷秋天果实压满\n山腰，人迹罕至，正是鸟兽们的乐园。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shanlin\" + (random(5) + 1)'"
+      ],
+      "objects": [
+        {
+          "path": "clone/herb/huangqi",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/herb/huangqi\""
+        },
+        {
+          "path": "clone/herb/chongcao",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/herb/chongcao\""
+        },
+        {
+          "path": "clone/herb/qianjinzi",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/herb/qianjinzi\""
+        },
+        {
+          "path": "clone/herb/fuzi",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/herb/fuzi\""
+        },
+        {
+          "path": "clone/herb/renshen",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/herb/renshen\""
+        },
+        {
+          "path": "clone/herb/mahuang",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/herb/mahuang\""
+        }
+      ],
+      "short": "葱岭谷",
+      "source": "d/kunlun/conglinggu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/keting1",
+        "west": "d/kunlun/qianting"
+      },
+      "file": "d/kunlun/elang01.c",
+      "id": "d/kunlun/elang01",
+      "line": 8,
+      "long": "这是一条长廊，连接前厅和客房，不断看见各种打扮的江\n湖人士走过，看过廊外，是一片青色的树林，幽静雅致，只听\n见不断传来的鸟鸣声。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/kunlun/elang01.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/kunlun/houyuan",
+        "northeast": "d/kunlun/bainiushan"
+      },
+      "file": "d/kunlun/fufengshan.c",
+      "id": "d/kunlun/fufengshan",
+      "item_desc": [
+        {
+          "label": "山壁",
+          "text": "扶峰山山壁很是陡峭，看样子要攀爬(climb)上去并不容易。\n"
+        }
+      ],
+      "line": 7,
+      "long": "扶峰山的山壁 (cliff)极高且十分陡峭，山腰以上尽没入\n茫茫云海，峰顶终年积雪，山腰以下却是郁郁苍苍，林木茂密\n花团锦簇，春意烂漫。",
+      "objects": [],
+      "short": "扶峰山",
+      "source": "d/kunlun/fufengshan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/guangchange",
+        "north": "d/kunlun/shanlu04",
+        "south": "d/kunlun/pingfeng",
+        "west": "d/kunlun/guangchangw"
+      },
+      "file": "d/kunlun/guangchang.c",
+      "id": "d/kunlun/guangchang",
+      "line": 8,
+      "long": "这里是一个平平开阔的大广场，广场上有昆仑派的弟子在\n习武，前面不远处是一个巨大的石屏风，后面就是昆仑派的前\n厅了，西面和东面仍然是广场。",
+      "objects": [
+        {
+          "path": "kungfu/class/kunlun/gaozecheng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"kunlun\") + \"/gaozecheng\""
+        },
+        {
+          "path": "d/kunlun/npc/kl-dizi2",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/kl-dizi2\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/kunlun/guangchang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/kunlun/shanlu04",
+        "west": "d/kunlun/guangchang"
+      },
+      "file": "d/kunlun/guangchange.c",
+      "id": "d/kunlun/guangchange",
+      "line": 8,
+      "long": "这里是一个平平开阔的大广场，广场上有昆仑派的弟子在\n习武，西面是仍然是广场，东面过去就是悬崖了，北面便是下\n昆仑山的小路。",
+      "objects": [
+        {
+          "path": "kungfu/class/kunlun/weisiniang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"kunlun\") + \"/weisiniang\""
+        },
+        {
+          "path": "d/kunlun/npc/kl-dizi3",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/kl-dizi3\""
+        }
+      ],
+      "short": "广场东",
+      "source": "d/kunlun/guangchange.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/guangchang",
+        "northeast": "d/kunlun/shanlu04"
+      },
+      "file": "d/kunlun/guangchangw.c",
+      "id": "d/kunlun/guangchangw",
+      "line": 8,
+      "long": "这里是一个平平开阔的大广场，广场上有昆仑派的弟子在\n习武，东面是仍然是广场，西面过去就是悬崖了，北面便是下\n昆仑山的小路。",
+      "objects": [
+        {
+          "path": "kungfu/class/kunlun/zhanchun",
+          "quantity": 1,
+          "raw": "CLASS_D(\"kunlun\") + \"/zhanchun\""
+        },
+        {
+          "path": "d/kunlun/npc/kl-dizi3",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kl-dizi3\""
+        }
+      ],
+      "short": "广场西",
+      "source": "d/kunlun/guangchangw.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/kunlun/fufengshan",
+        "south": "d/kunlun/shanlin2"
+      },
+      "file": "d/kunlun/houyuan.c",
+      "id": "d/kunlun/houyuan",
+      "line": 8,
+      "long": "由于这里一向少有人来，渐渐被人忘记，也就很久没有被\n打扫过了。落叶满地，踩上去软绵绵的。墙壁已有些残破，檐\n下结满了蜘蛛网，角落里的一扇小门因为日晒雨淋，开始朽烂。",
+      "objects": [],
+      "short": "后院",
+      "source": "d/kunlun/houyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/kunlun/shilu1",
+        "south": "d/kunlun/lang2"
+      },
+      "file": "d/kunlun/huayuan1.c",
+      "id": "d/kunlun/huayuan1",
+      "line": 8,
+      "long": "这是一条铺的十分平整的石板路，路面被打扫的干干净净\n南面过去是个花圆，传来阵阵花香，西面是静修室，东面传来\n些读书声，看来那里是书房了。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/kunlun/huayuan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/jingji/east",
+        "north": "d/kunlun/jingji/north",
+        "south": "d/kunlun/jingji/south",
+        "west": "d/kunlun/jingji/west"
+      },
+      "file": "d/kunlun/jingji/center.c",
+      "id": "d/kunlun/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/kunlun/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/kunlun/jingji/north",
+        "southwest": "d/kunlun/jingji/south",
+        "west": "d/kunlun/jingji/center"
+      },
+      "file": "d/kunlun/jingji/east.c",
+      "id": "d/kunlun/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/kunlun/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/kunlun/shanlu01"
+      },
+      "file": "d/kunlun/jingji/enter.c",
+      "id": "d/kunlun/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/kunlun/shanlu01（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/kunlun/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/kunlun/jingji/center",
+        "southeast": "d/kunlun/jingji/east",
+        "southwest": "d/kunlun/jingji/west"
+      },
+      "file": "d/kunlun/jingji/north.c",
+      "id": "d/kunlun/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/kunlun/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/kunlun/jingji/center",
+        "northeast": "d/kunlun/jingji/east",
+        "northwest": "d/kunlun/jingji/west"
+      },
+      "file": "d/kunlun/jingji/south.c",
+      "id": "d/kunlun/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/kunlun/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/jingji/center",
+        "northeast": "d/kunlun/jingji/north",
+        "southeast": "d/kunlun/jingji/south"
+      },
+      "file": "d/kunlun/jingji/west.c",
+      "id": "d/kunlun/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/kunlun/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/kunlun/sanshengao"
+      },
+      "file": "d/kunlun/jingshenfeng.c",
+      "id": "d/kunlun/jingshenfeng",
+      "line": 8,
+      "long": "你折而向北，又过了一岭，只见古柏三把百余章，皆挺直\n端秀，凌霄托根树旁，作花柏顶，灿若云荼。走出十余丈，只\n听得琴声之中杂有着无数鸟语，细细的听来，琴声竟似和鸟语\n互相应答，间间关关，宛转啼鸣。只见三株大松树下一个白衣\n男子背向而坐，膝上放这一张焦尾琴，整自弹奏。他身周树木\n上停满了鸟雀，黄莺，杜鹃，喜鹊，八哥，还有许多不知其名\n的，和琴声或一问一答，或齐声和唱。",
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": "kungfu/class/kunlun/hezudao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"kunlun\") + \"/hezudao\""
+        }
+      ],
+      "short": "惊神峰",
+      "source": "d/kunlun/jingshenfeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/shilu1"
+      },
+      "file": "d/kunlun/jingxiushi.c",
+      "id": "d/kunlun/jingxiushi",
+      "line": 5,
+      "long": "这里是静修室，地下顺序地放着几个蒲团，正中烧着几柱\n香，轻烟袅袅升起。几位昆仑派弟子正盘膝坐在上面打坐静修。",
+      "objects": [],
+      "short": "静修室",
+      "source": "d/kunlun/jingxiushi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/sanshengtang",
+        "west": "d/kunlun/tieqinju"
+      },
+      "file": "d/kunlun/jiuqulang1.c",
+      "id": "d/kunlun/jiuqulang1",
+      "line": 8,
+      "long": "九曲廊前后共有九进，曲曲折折地盘旋在水面。一路穿花\n度柳，抚石依泉，落花浮荡，水色溶溶。两边垂柳杂着桃杏藤\n蔓绕柱。白石为栏，飞楼插空，转折处皆由小亭相接。",
+      "objects": [],
+      "short": "九曲廊",
+      "source": "d/kunlun/jiuqulang1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/kunlun/shanlin1",
+        "southeast": "d/kunlun/sanshengtang"
+      },
+      "file": "d/kunlun/jiuqulang2.c",
+      "id": "d/kunlun/jiuqulang2",
+      "line": 8,
+      "long": "九曲廊前后共有九进，曲曲折折地盘旋在水面。一路穿花\n度柳，抚石依泉，落花浮荡，水色溶溶。两边垂柳杂着桃杏藤\n蔓绕柱。白石为栏，飞楼插空，转折处皆由小亭相接。",
+      "objects": [],
+      "short": "九曲廊",
+      "source": "d/kunlun/jiuqulang2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/kunlun/elang01"
+      },
+      "file": "d/kunlun/keding1.c",
+      "id": "d/kunlun/keding1",
+      "line": 5,
+      "long": "这里是客厅，里面简单，只有一些椅子和桌子，桌子上摆\n着写茶和点心供客人食用。不少的江湖人士不远千里来到这里\n往往先到这里歇息片刻，恢复一下。",
+      "objects": [],
+      "short": "客厅",
+      "source": "d/kunlun/keding1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/bayankala",
+        "northwest": "d/kunlun/shankou"
+      },
+      "file": "d/kunlun/kekexili.c",
+      "id": "d/kunlun/kekexili",
+      "line": 5,
+      "long": "可可西里山又称可可稀立山，蒙古语意为「青山」的意思。\n西起木孜塔格峰，东接巴颜喀拉山，山势平缓，冻土广布，高\n处少永久性积雪与冰川。除北侧有淡水湖钦马湖外，其余南北\n星罗棋布的湖泊均为咸水湖。草木稀疏，人烟极少。",
+      "objects": [],
+      "short": "可可西里山",
+      "source": "d/kunlun/kekexili.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/kunlun/elang01"
+      },
+      "file": "d/kunlun/keting1.c",
+      "id": "d/kunlun/keting1",
+      "line": 5,
+      "long": "这里是客厅，里面简单，只有一些椅子和桌子，桌子上摆\n着写茶和点心供客人食用。不少的江湖人士不远千里来到这里\n往往先到这里歇息片刻，恢复一下。",
+      "objects": [],
+      "short": "客厅",
+      "source": "d/kunlun/keting1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/wlang01"
+      },
+      "file": "d/kunlun/keting2.c",
+      "id": "d/kunlun/keting2",
+      "line": 5,
+      "long": "这里是客厅，里面简单，只有几张床，供疲惫的客人们歇\n息，屋子里烤着火，暖烘烘的。",
+      "objects": [],
+      "short": "客厅",
+      "source": "d/kunlun/keting2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/shankou",
+        "northup": "d/kunlun/shanmen",
+        "southwest": "d/shenfeng/kunlun7"
+      },
+      "file": "d/kunlun/klshanlu.c",
+      "id": "d/kunlun/klshanlu",
+      "line": 5,
+      "long": "整个昆仑山脉雪山连绵，冰河垂悬。远望昆仑，有如横卧\n云彩间的银色玉龙。每年春天以后，冰雪融化，汇成一股股清\n澈溪流，流入长江，黄河。",
+      "objects": [
+        {
+          "path": "d/kunlun/npc/wzl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wzl\""
+        }
+      ],
+      "short": "昆仑山麓",
+      "source": "d/kunlun/klshanlu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/kunlun/shanlin1",
+        "up": "d/kunlun/kuhanlou2"
+      },
+      "file": "d/kunlun/kuhanlou1.c",
+      "id": "d/kunlun/kuhanlou1",
+      "line": 5,
+      "long": "这里是苦寒楼的底层。苦寒楼结构简单，四周为浓密的云\n杉包围。取名自“梅花香自苦寒来”之意，乃是昆仑派前辈为\n了激励后进昆仑派弟子而建的，往上看，长长的木楼梯盘绕而\n上，似乎永无尽头。青砖地相当洁净，看来经常有人打扫。",
+      "objects": [],
+      "short": "苦寒楼一层",
+      "source": "d/kunlun/kuhanlou1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/kunlun/kuhanlou1",
+        "up": "d/kunlun/kuhanlou3"
+      },
+      "file": "d/kunlun/kuhanlou2.c",
+      "id": "d/kunlun/kuhanlou2",
+      "line": 5,
+      "long": "每个楼层上都铺设了结实的木楼板，八角形的墙身上则开\n了四扇大窗。四周墙壁贴着昆仑派历代掌门和高手的画像，并\n有专门的文字记载着他们的事迹。从这里往外眺望，只能看到\n围绕塔周的密密匝匝的云杉林，正是通过这种忍饥耐寒，清心\n寡欲的办法以求得对武学孜孜不倦的追求。",
+      "objects": [],
+      "short": "苦寒楼二层",
+      "source": "d/kunlun/kuhanlou2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/kunlun/kuhanlou2"
+      },
+      "file": "d/kunlun/kuhanlou3.c",
+      "id": "d/kunlun/kuhanlou3",
+      "line": 5,
+      "long": "很快就到了苦寒楼顶层。这里可以看到山门以及北边的诸\n多昆仑山峰，四周的杉林随风摇摆，发出「哗哗哗哗」的声音。\n山风夹着隐隐寒气，远处的景色单调而苍凉，你心里顿时生出\n一种莫名寂寞的感觉。房间里的布置十分简单。往外看，有个\n很大的红木窗台。",
+      "objects": [],
+      "short": "苦寒楼三层",
+      "source": "d/kunlun/kuhanlou3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/kunlun/huayuan1",
+        "southup": "d/kunlun/sanshengtang"
+      },
+      "file": "d/kunlun/lang2.c",
+      "id": "d/kunlun/lang2",
+      "line": 5,
+      "long": "这是一条长廊，连接三圣堂和花园，不断看见各种打扮的\n江湖人士走过，看过廊外，是一片青色的树林，幽静雅致，只\n听见不断传来的鸟鸣声。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/kunlun/lang2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/chufang",
+        "north": "d/kunlun/xiuxishi",
+        "west": "d/kunlun/sanshengtang"
+      },
+      "file": "d/kunlun/liangong.c",
+      "id": "d/kunlun/liangong",
+      "line": 5,
+      "long": "这里是练功房，地下凌乱地放着几个蒲团，正中烧着几柱\n香，轻烟袅袅升起。几位昆仑派弟子正盘膝坐在上面打坐。",
+      "objects": [
+        {
+          "path": "d/village/obj/zhujian",
+          "quantity": 2,
+          "raw": "\"/d/village/obj/zhujian\""
+        }
+      ],
+      "short": "练功房",
+      "source": "d/kunlun/liangong.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/kunlun/guangchang",
+        "south": "d/kunlun/qianting"
+      },
+      "file": "d/kunlun/pingfeng.c",
+      "id": "d/kunlun/pingfeng",
+      "line": 5,
+      "long": "这是一个巨大的屏风，用昆仑山特产的汗白玉雕成，屏风\n上的图案是昆仑派的师祖昆仑三圣何足道挑战少林的风姿，英\n姿挺拔，颇有一派宗师之象。屏风后面就是昆仑派的前厅了。",
+      "objects": [],
+      "short": "石屏风",
+      "source": "d/kunlun/pingfeng.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/elang01",
+        "north": "d/kunlun/pingfeng",
+        "south": "d/kunlun/shilu1",
+        "west": "d/kunlun/wlang01"
+      },
+      "file": "d/kunlun/qianting.c",
+      "id": "d/kunlun/qianting",
+      "line": 5,
+      "long": "这里是座大厅，高檐大瓦，十分的简朴壮阔，厅内摆几张\n高背方椅，一张八仙桌，看来是接待客人的地方，西面和东面\n也是客厅，供客人歇息，南面一条长廊通向后面。",
+      "objects": [
+        {
+          "path": "kungfu/class/kunlun/xihuazi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"kunlun\") + \"/xihuazi\""
+        }
+      ],
+      "short": "前厅",
+      "source": "d/kunlun/qianting.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/kunlun/fufengshan",
+        "north": "d/kunlun/jingshenfeng"
+      },
+      "file": "d/kunlun/sanshengao.c",
+      "id": "d/kunlun/sanshengao",
+      "line": 5,
+      "long": "但见遍地绿草如锦，到处果树香花。原来那三圣坳四周都\n是插天高山，挡住了寒气。昆仑派历代掌门人曾花了极大力气\n整顿这个山坳，派遣弟子东至江南，西至天竺，搬移奇花异树\n前来种植。忽听得山坳后隐隐传出一阵琴声。",
+      "objects": [],
+      "short": "三圣坳",
+      "source": "d/kunlun/sanshengao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/liangong",
+        "north": "d/kunlun/lang2",
+        "northwest": "d/kunlun/jiuqulang2",
+        "west": "d/kunlun/jiuqulang1"
+      },
+      "file": "d/kunlun/sanshengtang.c",
+      "id": "d/kunlun/sanshengtang",
+      "line": 5,
+      "long": "昆仑山三圣堂乃“昆仑三圣”何足道所建，原为了修身养\n性，读书练功。随着昆仑派日益壮大，名声远播，这里便成了\n昆仑派聚众议事，接待各路江湖英雄的地方。「昆仑三圣」也\n只好另觅安静所在了。",
+      "objects": [
+        {
+          "path": "kungfu/class/kunlun/banshuxian",
+          "quantity": 1,
+          "raw": "CLASS_D(\"kunlun\") + \"/banshuxian\""
+        }
+      ],
+      "short": "三圣堂",
+      "source": "d/kunlun/sanshengtang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/kunlun/kekexili",
+        "west": "d/kunlun/klshanlu"
+      },
+      "file": "d/kunlun/shankou.c",
+      "id": "d/kunlun/shankou",
+      "line": 5,
+      "long": "这是位于两山之间的一个小山口。只见昆仑山脉绵延千里，\n群山复叠，山上的树木并不多，还不时露出光秃秃的山面和石\n头，山腰以上均为冰雪覆盖，冰峰雄峙，高插云霄。",
+      "objects": [],
+      "short": "昆仑山垭口",
+      "source": "d/kunlun/shankou.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/kunlun/kuhanlou1",
+        "northeast": "d/kunlun/shanlin3",
+        "southeast": "d/kunlun/jiuqulang2",
+        "west": "d/kunlun/shanlin2"
+      },
+      "file": "d/kunlun/shanlin1.c",
+      "id": "d/kunlun/shanlin1",
+      "line": 5,
+      "long": "这里是一片蜿蜒无尽的翠绿的树林，密密的云杉像撑天的\n巨伞，重重叠叠的枝丫，只漏下斑斑点点细碎的日影。林子里\n十分幽静，连鸟雀也少飞来，只偶尔能听到远处的几声鸟鸣。",
+      "objects": [],
+      "short": "云杉林",
+      "source": "d/kunlun/shanlin1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "south": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"shanlin\" + (random(5) + 1)"
+        },
+        "west": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shanlin\" + (random(5) + 1)"
+        }
+      },
+      "exits": {
+        "east": "d/kunlun/shanlin1",
+        "north": "d/kunlun/houyuan"
+      },
+      "file": "d/kunlun/shanlin2.c",
+      "id": "d/kunlun/shanlin2",
+      "line": 5,
+      "long": "这里是一片蜿蜒无尽的翠绿的树林，密密的云杉像撑天的\n巨伞，重重叠叠的枝丫，只漏下斑斑点点细碎的日影。林子里\n十分幽静，连鸟雀也少飞来，只偶尔能听到远处的几声鸟鸣。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shanlin\" + (random(5) + 1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shanlin\" + (random(5) + 1)'"
+      ],
+      "objects": [],
+      "short": "云杉林",
+      "source": "d/kunlun/shanlin2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"shanlin\" + (random(5) + 1)"
+        },
+        "south": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"shanlin\" + (random(5) + 1)"
+        },
+        "west": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shanlin\" + (random(5) + 1)"
+        }
+      },
+      "exits": {
+        "east": "d/kunlun/shanlin4"
+      },
+      "file": "d/kunlun/shanlin3.c",
+      "id": "d/kunlun/shanlin3",
+      "line": 5,
+      "long": "这里是一片蜿蜒无尽的翠绿的树林，密密的云杉像撑天的\n巨伞，重重叠叠的枝丫，只漏下斑斑点点细碎的日影。林子里\n十分幽静，连鸟雀也少飞来，只偶尔能听到远处的几声鸟鸣。",
+      "notes": [
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shanlin\" + (random(5) + 1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shanlin\" + (random(5) + 1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shanlin\" + (random(5) + 1)'"
+      ],
+      "objects": [],
+      "short": "云杉林",
+      "source": "d/kunlun/shanlin3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shanlin\" + (random(5) + 1)"
+        },
+        "north": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"shanlin\" + (random(5) + 1)"
+        },
+        "west": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shanlin\" + (random(5) + 1)"
+        }
+      },
+      "exits": {
+        "south": "d/kunlun/shanlin5"
+      },
+      "file": "d/kunlun/shanlin4.c",
+      "id": "d/kunlun/shanlin4",
+      "line": 5,
+      "long": "这里是一片蜿蜒无尽的翠绿的树林，密密的云杉像撑天的\n巨伞，重重叠叠的枝丫，只漏下斑斑点点细碎的日影。林子里\n十分幽静，连鸟雀也少飞来，只偶尔能听到远处的几声鸟鸣。",
+      "notes": [
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shanlin\" + (random(5) + 1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shanlin\" + (random(5) + 1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shanlin\" + (random(5) + 1)'"
+      ],
+      "objects": [],
+      "short": "云杉林",
+      "source": "d/kunlun/shanlin4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shanlin\" + (random(5) + 1)"
+        },
+        "south": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"shanlin\" + (random(5) + 1)"
+        }
+      },
+      "exits": {
+        "north": "d/kunlun/conglinggu",
+        "west": "d/kunlun/shanlin6"
+      },
+      "file": "d/kunlun/shanlin5.c",
+      "id": "d/kunlun/shanlin5",
+      "line": 5,
+      "long": "这里是一片蜿蜒无尽的翠绿的树林，密密的云杉像撑天的\n巨伞，重重叠叠的枝丫，只漏下斑斑点点细碎的日影。林子里\n十分幽静，连鸟雀也少飞来，只偶尔能听到远处的几声鸟鸣。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shanlin\" + (random(5) + 1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shanlin\" + (random(5) + 1)'"
+      ],
+      "objects": [],
+      "short": "云杉林",
+      "source": "d/kunlun/shanlin5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"shanlin\" + (random(5) + 1)"
+        },
+        "south": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"shanlin\" + (random(5) + 1)"
+        },
+        "west": {
+          "base": "d/kunlun/shanlin",
+          "count": 5,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shanlin\" + (random(5) + 1)"
+        }
+      },
+      "exits": {
+        "east": "d/kunlun/kuhanlou1"
+      },
+      "file": "d/kunlun/shanlin6.c",
+      "id": "d/kunlun/shanlin6",
+      "line": 5,
+      "long": "这里是一片蜿蜒无尽的翠绿的树林，密密的云杉像撑天的\n巨伞，重重叠叠的枝丫，只漏下斑斑点点细碎的日影。林子里\n十分幽静，连鸟雀也少飞来，只偶尔能听到远处的几声鸟鸣。",
+      "notes": [
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shanlin\" + (random(5) + 1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shanlin\" + (random(5) + 1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shanlin\" + (random(5) + 1)'"
+      ],
+      "objects": [],
+      "short": "云杉林",
+      "source": "d/kunlun/shanlin6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/zhenyuanqiao",
+        "west": "d/kunlun/shanlu1"
+      },
+      "file": "d/kunlun/shanlu.c",
+      "id": "d/kunlun/shanlu",
+      "line": 5,
+      "long": "渐行渐西，天气一天冷似一天，西域昆仑派势力雄强，沿\n途倒并无什么强盗，只是黄沙扑面，寒风透骨，却也着实难熬。",
+      "objects": [],
+      "short": "西域山路",
+      "source": "d/kunlun/shanlu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/kunlun/jingji/enter",
+        "southup": "d/kunlun/shanlu02",
+        "westdown": "d/kunlun/shanmen"
+      },
+      "file": "d/kunlun/shanlu01.c",
+      "id": "d/kunlun/shanlu01",
+      "line": 5,
+      "long": "这里已经是昆仑派的地方了，路边花草满地，就算是寒冬\n季节，这里却仍然生机勃勃，到处传来鸟兽的叫声，前面山上\n就是昆仑派的居所了，北面是来的时候的山门。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/kunlun/shanlu01.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/kunlun/shanlu01",
+        "southup": "d/kunlun/shanlu03"
+      },
+      "file": "d/kunlun/shanlu02.c",
+      "id": "d/kunlun/shanlu02",
+      "line": 5,
+      "long": "这是一条盘山的路，路边花草满地，路面似乎很久没有修\n整了，显得有些破旧，但是从遗留的痕迹依稀可以看出当年的\n辉煌。北面是山下，南面山上是昆仑派的所在。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/kunlun/shanlu02.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/kunlun/shanlu02",
+        "southup": "d/kunlun/shanlu04"
+      },
+      "file": "d/kunlun/shanlu03.c",
+      "id": "d/kunlun/shanlu03",
+      "line": 5,
+      "long": "这是一条盘山的路，山间穿来鸟鸣兽叫，路面似乎很久没\n有修整了，显得有些破旧，但是从遗留的痕迹依稀可以看出当\n年的辉煌。北面是山下，南面山上是昆仑派的所在。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/kunlun/shanlu03.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/kunlun/shanlu03",
+        "south": "d/kunlun/guangchang",
+        "southeast": "d/kunlun/guangchange",
+        "southwest": "d/kunlun/guangchangw"
+      },
+      "file": "d/kunlun/shanlu04.c",
+      "id": "d/kunlun/shanlu04",
+      "line": 5,
+      "long": "前面传来刀剑相碰的声音，快到了，你不由得加快了脚步，\n远远望去，似乎是个大广场，围着不少人在练武。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/kunlun/shanlu04.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/shanlu",
+        "westup": "d/kunlun/shanlu2"
+      },
+      "file": "d/kunlun/shanlu1.c",
+      "id": "d/kunlun/shanlu1",
+      "line": 5,
+      "long": "渐行渐西，天气一天冷似一天，西域昆仑派势力雄强，沿\n途倒并无什么强盗，只是黄沙扑面，寒风透骨，却也着实难熬。",
+      "objects": [
+        {
+          "path": "d/kunlun/npc/seller",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/seller\""
+        }
+      ],
+      "short": "西域山路",
+      "source": "d/kunlun/shanlu1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/kunlun/shanlu1",
+        "southup": "d/kunlun/bayankala"
+      },
+      "file": "d/kunlun/shanlu2.c",
+      "id": "d/kunlun/shanlu2",
+      "line": 5,
+      "long": "渐行渐西，天气一天冷似一天，西域昆仑派势力雄强，沿\n途倒并无什么强盗，只是黄沙扑面，寒风透骨，却也着实难熬。",
+      "objects": [],
+      "short": "西域山路",
+      "source": "d/kunlun/shanlu2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/kunlun/shanlu01",
+        "southdown": "d/kunlun/klshanlu"
+      },
+      "file": "d/kunlun/shanmen.c",
+      "id": "d/kunlun/shanmen",
+      "line": 10,
+      "long": "你一路走来，饱受大风黄沙之苦，渐渐树木多了起来，不时可听见\n枝叶中传来的鸟鸣，路边草丛偶尔也能发现一些开着的野花。到得这里，\n已是绿树红花，十分茂盛，你万万没想到深山中却有如此所在，精神大\n为一振。前面是一座山门，写着“昆仑派”三个大字。",
+      "objects": [
+        {
+          "path": "kungfu/class/kunlun/jiangtao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"kunlun\")+\"/jiangtao\""
+        },
+        {
+          "path": "d/kunlun/npc/kl-dizi1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kl-dizi1\""
+        },
+        {
+          "path": "d/kunlun/npc/kl-dizi2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kl-dizi2\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "昆仑派山门",
+      "source": "d/kunlun/shanmen.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/shufang",
+        "north": "d/kunlun/qianting",
+        "south": "d/kunlun/huayuan1",
+        "west": "d/kunlun/jingxiushi"
+      },
+      "file": "d/kunlun/shilu1.c",
+      "id": "d/kunlun/shilu1",
+      "line": 5,
+      "long": "这是一条铺的十分平整的石板路，路面被打扫得干干净净，\n南面过去是个花圆，传来阵阵花香，西面是静修室，东面传来\n些读书声，想必那里是书房了。",
+      "objects": [],
+      "short": "石路",
+      "source": "d/kunlun/shilu1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/kunlun/shilu1"
+      },
+      "file": "d/kunlun/shufang.c",
+      "id": "d/kunlun/shufang",
+      "line": 5,
+      "long": "这里是书房，靠墙一排大书架，摆放着很多的书籍，昆仑\n三圣何足道以琴棋剑而号称以「三圣」，故昆仑派一直引以为\n荣，鼓励弟子学琴棋艺。",
+      "objects": [],
+      "short": "书房",
+      "source": "d/kunlun/shufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/tieqinju"
+      },
+      "file": "d/kunlun/sleeproom.c",
+      "id": "d/kunlun/sleeproom",
+      "line": 6,
+      "long": "这里是何太冲最宠爱的第五小妾五姑的卧房。刚一进房扑\n鼻便是一股药气，里面还能闻到一股十分古怪的气息，过了片\n刻，更觉得这气息忽浓忽淡，甚是奇特。床上躺着一个人，这\n人面向帐里，喘气甚急，象是扯着风箱。窗子都是紧紧关着。",
+      "objects": [],
+      "short": "卧室",
+      "source": "d/kunlun/sleeproom.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/jiuqulang1",
+        "west": "d/kunlun/sleeproom"
+      },
+      "file": "d/kunlun/tieqinju.c",
+      "id": "d/kunlun/tieqinju",
+      "line": 6,
+      "long": "这儿便是“铁琴先生”何太冲的居处。房间陈设颇为精巧，\n物品与中土所见别是不同。几个昆仑派弟子守在这里，个个深\n有忧色。东边通往三圣堂，西边通往卧室。",
+      "objects": [
+        {
+          "path": "kungfu/class/kunlun/hetaichong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"kunlun\") + \"/hetaichong\""
+        },
+        {
+          "path": "d/kunlun/npc/kl-dizi2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kl-dizi2\""
+        },
+        {
+          "path": "d/kunlun/npc/kl-dizi4",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kl-dizi4\""
+        }
+      ],
+      "short": "铁琴居",
+      "source": "d/kunlun/tieqinju.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/kunlun/qianting",
+        "west": "d/kunlun/keting2"
+      },
+      "file": "d/kunlun/wlang01.c",
+      "id": "d/kunlun/wlang01",
+      "line": 5,
+      "long": "这是一条长廊，连接前厅和客房，不断看见各种打扮的江\n湖人士走过，看过廊外，是一片青色的树林，幽静雅致，只听\n见不断传来的鸟鸣声。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/kunlun/wlang01.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/kunlun/liangong",
+        "southeast": "d/kunlun/chufang"
+      },
+      "file": "d/kunlun/xiuxishi.c",
+      "id": "d/kunlun/xiuxishi",
+      "line": 5,
+      "long": "这是间整洁的厢房，因门窗常闭着，光线很昏暗。房里放\n着几张收拾得舒舒服服的木床，看着就让人想睡觉。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/kunlun/xiuxishi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/kunlun/shanlu"
+      },
+      "file": "d/kunlun/zhenyuanqiao.c",
+      "id": "d/kunlun/zhenyuanqiao",
+      "line": 5,
+      "long": "这座桥号称“天下黄河第一桥”，气势极为雄伟，扼守西\n域，东往中原。黄河水从桥底倾泻而过，轰隆作响。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/wujiang\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 3,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "镇远桥",
+      "source": "d/kunlun/zhenyuanqiao.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/kunlun/**/*.c",
+  "stats": {
+    "dynamic_exits": 14,
+    "exit_entries": 133,
+    "exits_dynamic": 14,
+    "exits_resolved": 133,
+    "exits_static": 119,
+    "exits_unresolved": 0,
+    "object_ref_entries": 32,
+    "rooms": 57,
+    "rooms_with_dynamic_exits": 6,
+    "rooms_with_objects": 15,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

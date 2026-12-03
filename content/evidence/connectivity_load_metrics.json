@@ -1,0 +1,61 @@
+{
+  "schema": "zfxx-connectivity-load-metrics/1",
+  "generated_at": "2026-11-22T10:23:03+0800",
+  "repeats": 3,
+  "metrics": {
+    "city": {
+      "state": "ok",
+      "path": ".\\content\\data\\city_rooms.json",
+      "size_bytes": 173452,
+      "rooms": 217,
+      "load_ms_runs": [
+        35.218,
+        32.185,
+        32.945
+      ],
+      "load_ms_median": 32.945,
+      "total_ms_median": 258.951,
+      "peak_bytes_max": 2534199,
+      "log": [
+        "边界短名 sidecar 已载入：.\\content\\data\\border_shorts.json（命中 15 / 缺失原文 5）"
+      ]
+    },
+    "districts": {
+      "state": "ok",
+      "path": ".\\content\\data\\world_rooms.json",
+      "size_bytes": 595133,
+      "rooms": 908,
+      "load_ms_runs": [
+        65.718,
+        64.627,
+        67.558
+      ],
+      "load_ms_median": 65.718,
+      "total_ms_median": 290.219,
+      "peak_bytes_max": 3751244,
+      "log": [
+        "边界短名 sidecar 已载入：.\\content\\data\\world_border_shorts.json（命中 37 / 缺失原文 10）"
+      ]
+    },
+    "connected": {
+      "state": "ok",
+      "path": ".\\content\\data\\world_connected.json",
+      "size_bytes": 673,
+      "rooms": 955,
+      "load_ms_runs": [
+        80.379,
+        78.498,
+        83.303
+      ],
+      "load_ms_median": 80.379,
+      "total_ms_median": 304.63,
+      "peak_bytes_max": 3153197,
+      "log": [
+        "边界短名 sidecar 已载入：.\\content\\data\\world_border_shorts.json（命中 37 / 缺失原文 10）",
+        "边界短名 sidecar 已载入：.\\content\\data\\world_bridge_rooms_border_shorts.json（命中 35 / 缺失原文 2）",
+        "出口投影：应用 6 条（动态出口的静态投影，见房间 notes）",
+        "边界短名 sidecar 已载入：.\\content\\data\\world_border_shorts.json（命中 37 / 缺失原文 10）"
+      ]
+    }
+  }
+}

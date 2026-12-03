@@ -1,0 +1,2992 @@
+{
+  "area": "d/xiangyang",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/toby2",
+        "northup": "d/xiangyang/12gong/by2jn1"
+      },
+      "file": "d/xiangyang/12gong/baiyang.c",
+      "id": "d/xiangyang/12gong/baiyang",
+      "line": 7,
+      "long": "    :iW$$$$Wi:          :uWW$$$WWx\n  :W$$$####$$$$W:    :i$$$$*###*$$$x\n  $$$?      ~#$$$X  :$$$#~      ~$$$\n  $$$          $$$X:$$$~         8$$!\n  #$$i  ~      ~$$$$$$!   :   ~ x$$$\n   #$$$WWi$$    ?$$$$$    8$WiW$$$#\n     ~\"\"\"\"      ~$$$$!      \"\"\"\"\"\n                 $$$$~  菲利塞斯(Phrixus)乃奈波勒(Nepele)之子，\n                 $$$$~蒙上奸污碧雅蒂□ (Biadice)的不白之冤，而被判处死刑，\n                 $$$$:临刑之前一只金色的公羊及时将他和妹妹海□(Helle) 一\n                 $$$$~起背走不幸的是，妹妹因不胜颠簸，一时眼花落下羊背，\n                ~$$$$ 菲利塞斯则安然获救，他将公羊献给宙斯当祭礼，宙斯将\n                 ?$$? 它的形象化为天上的星座。后来杰生为了夺取这金羊的羊\n                      毛，还展开了一段精彩的冒险故事。",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/baiyang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baiyang\""
+        }
+      ],
+      "short": "第一宫：白羊宫",
+      "source": "d/xiangyang/12gong/baiyang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/xiangyang/12gong/bp2sy1",
+        "westdown": "d/xiangyang/12gong/mj2bp2"
+      },
+      "file": "d/xiangyang/12gong/baoping.c",
+      "id": "d/xiangyang/12gong/baoping",
+      "line": 7,
+      "long": " :i$$$$Wx     xoW$$$$$Wu:      xi$$$$$Wx:     :ui:\n \"#*$$$$$$WW$$$*#\"#$$$$$$$$WW$$$**$$$$$$$$WeW$$*#\n  : ~ #$$$$$*\"~     ~#$$$$$$#\"~    \"#$$$$$$*#\"\n                       ~                        ~\n :xW$$Wi      :xiW$$$Wi::       iW$$$Wu:       :u:\n !$$$$$$$Wooo$$$*#$$$$$$$$Wooo$$$$$$$$$$$iuooW$$#\n     \"*$$$$$$#~     \"*$$$$$$$#\"   ~\"*$$$$$$$*\"~\n        ~\"~            ~~\"~           ~~~\n            特洛伊的王子干尼梅德是个黄金般的美少年，有一天他在牧羊时，\n        突然被宙斯变成的老鹰捉到奥林帕斯，负责嫁给海克力斯的西碧公主    \n        原所担任的斟酒工作。在古代的罗马，当太阳的位置在这个星座的第\n        一个月为雨季，所以定名为水瓶。",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/baoping",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baoping\""
+        }
+      ],
+      "short": "第十一宫宝瓶座",
+      "source": "d/xiangyang/12gong/baoping.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/baoping",
+        "westup": "d/xiangyang/12gong/bp2sy2"
+      },
+      "file": "d/xiangyang/12gong/bp2sy1.c",
+      "id": "d/xiangyang/12gong/bp2sy1",
+      "line": 7,
+      "long": "这是走向双鱼宫的路上，只见前面可以看到美丽的双鱼宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的宝瓶宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/bp2sy1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/bp2sy1",
+        "northup": "d/xiangyang/12gong/shuangyu"
+      },
+      "file": "d/xiangyang/12gong/bp2sy2.c",
+      "id": "d/xiangyang/12gong/bp2sy2",
+      "line": 7,
+      "long": "这是走向双鱼宫的路上，只见前面可以看到美丽的双鱼宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的宝瓶宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/bp2sy2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/12gong/by2jn2",
+        "southdown": "d/xiangyang/12gong/baiyang"
+      },
+      "file": "d/xiangyang/12gong/by2jn1.c",
+      "id": "d/xiangyang/12gong/by2jn1",
+      "line": 7,
+      "long": "这是走向金牛宫的路上，只见前面可以看到美丽的金牛宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的白羊宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/by2jn1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/xiangyang/12gong/jinniu",
+        "westdown": "d/xiangyang/12gong/by2jn1"
+      },
+      "file": "d/xiangyang/12gong/by2jn2.c",
+      "id": "d/xiangyang/12gong/by2jn2",
+      "line": 7,
+      "long": "这是走向金牛宫的路上，只见前面可以看到美丽的金牛宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的白羊宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/by2jn2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/by2jn2",
+        "westup": "d/xiangyang/12gong/jn2sz1"
+      },
+      "file": "d/xiangyang/12gong/jinniu.c",
+      "id": "d/xiangyang/12gong/jinniu",
+      "line": 7,
+      "long": "   uiWW!             !WWu:\n     :W$$#~             ~\"*$$X\n   :W$$#                   ~$$$!\n   $$$!                      #$$!\n  !$$#                       ~$$$\n  $$$!                        $$$\n  !$$W                       :$$$\n   $$$W                     :W$$T  □  □经希腊哈莫尼亚地方的贝纳斯河，国王贝\n   ~#$$$W: ::WWWWWWWWWX  :uW$$$#~ 纳斯有位美丽的公主赫洛蓓，有一天，，公主和\n     ?$$$$$$$$*#*#*#*$$$$$$$$#~ 侍女们到野外摘花，玩耍，突然出现一只如雪花般\n       ~\"*$$$$~      #$$$*#\"~ 洁白的牛，以级温柔的眼光望著赫洛蓓，其实这只牛\n          W$$~        #$$~: 是仰慕公主美色的宙斯变的。一开始公主的确大吃一惊，\n         !$$R         ~$$! 但仍走向温驯的牛只身旁，轻轻抚摸它。由于公牛显得\n          #$$!        W$$  非常乖巧而温驯，于是公主就放心的爬到牛背上试骑，忽\n           #$$W :   :$$$~ 然间牛奔跑了起来，最后跳进爱琴海。公主紧抱著牛，海\n            ~$$W   :$$# 里生物皆出来向宙斯行礼，公主终于知道牛是宙斯的化身，\n             ~#$$WW$$# 到了克里特岛后，就和宙斯举行婚礼，化身为牛的宙斯和赫\n               \"###?~ 洛蓓公主过著幸福的日子。",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/jinniu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jinniu\""
+        }
+      ],
+      "short": "第二宫金牛座",
+      "source": "d/xiangyang/12gong/jinniu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/jinniu",
+        "northup": "d/xiangyang/12gong/jn2sz2"
+      },
+      "file": "d/xiangyang/12gong/jn2sz1.c",
+      "id": "d/xiangyang/12gong/jn2sz1",
+      "line": 7,
+      "long": "这是走向双子宫的路上，只见前面可以看到美丽的双子宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的金牛宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/jn2sz1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/12gong/shuangzi",
+        "southdown": "d/xiangyang/12gong/jn2sz1"
+      },
+      "file": "d/xiangyang/12gong/jn2sz2.c",
+      "id": "d/xiangyang/12gong/jn2sz2",
+      "line": 7,
+      "long": "这是走向双子宫的路上，只见前面可以看到美丽的双子宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的金牛宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/jn2sz2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/12gong/jx2sz1",
+        "southdown": "d/xiangyang/12gong/sz2jx2"
+      },
+      "file": "d/xiangyang/12gong/juxie.c",
+      "id": "d/xiangyang/12gong/juxie",
+      "line": 7,
+      "long": "               :XxuxuX:::\n        :uWW$$$$$$$$$$$$$$$Wix:\n     :U$$$$$#\"\"~~      ~~\"\"##$$$ix      宇宙之神爱上了狩猎女神後\n   !W$$$$$$$$$Wi:             ~~#*$W::  终日和她追逐於森林之中\n  !$$*\"~    ~\"T$$$:                ~#8: 当狩猎女神生下一女儿\n  $$?          ~$$$          :          神之后相当愤怒\n !$$            X$$    XWW$$$$$$$Wu:    派九头巨蟹去杀害母女两人\n !$$:       :  ~8$$  !$$$?~     ~?*$W:  狩猎女神为了保护自己的女儿\n  ?$$X        !W$$! !$$!           #$8  勇敢的和巨蟹抟斗因而受伤\n   ~T*$$WWW$$$$*!~  !$$            !$$  神之后被她的母爱所感动\n       ~~\"~!~       !$$X  :        W$$  让小女孩升空成了巨蟹星座 ......\n !W::                ?$$Wx:     :!W$$!\n  ~#$WU::             ~#*$$$WWW$$$$#~\n     \"#$$$Wxx::          ::W$$$$$#~\n        ~\"#$$$$$$$$$$$$$$$$$$#\"~",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/juxie",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/juxie\""
+        }
+      ],
+      "short": "第四宫巨蟹座",
+      "source": "d/xiangyang/12gong/juxie.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/xiangyang/12gong/jx2sz2",
+        "westdown": "d/xiangyang/12gong/juxie"
+      },
+      "file": "d/xiangyang/12gong/jx2sz1.c",
+      "id": "d/xiangyang/12gong/jx2sz1",
+      "line": 7,
+      "long": "这是走向狮子宫的路上，只见前面可以看到美丽的狮子宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的巨蟹宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/jx2sz1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/jx2sz1",
+        "westup": "d/xiangyang/12gong/shizi"
+      },
+      "file": "d/xiangyang/12gong/jx2sz2.c",
+      "id": "d/xiangyang/12gong/jx2sz2",
+      "line": 7,
+      "long": "这是走向狮子宫的路上，只见前面可以看到美丽的狮子宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的巨蟹宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/jx2sz2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/mojie",
+        "northup": "d/xiangyang/12gong/mj2bp2"
+      },
+      "file": "d/xiangyang/12gong/mj2bp1.c",
+      "id": "d/xiangyang/12gong/mj2bp1",
+      "line": 7,
+      "long": "这是走向宝瓶宫的路上，只见前面可以看到美丽的宝瓶宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的魔羯宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/mj2bp1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/12gong/baoping",
+        "southdown": "d/xiangyang/12gong/mj2bp1"
+      },
+      "file": "d/xiangyang/12gong/mj2bp2.c",
+      "id": "d/xiangyang/12gong/mj2bp2",
+      "line": 7,
+      "long": "这是走向宝瓶宫的路上，只见前面可以看到美丽的宝瓶宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的魔羯宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/mj2bp2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/rm2mj2",
+        "westup": "d/xiangyang/12gong/mj2bp1"
+      },
+      "file": "d/xiangyang/12gong/mojie.c",
+      "id": "d/xiangyang/12gong/mojie",
+      "line": 7,
+      "long": "        :W$$!\n        $$$$X        :i$W\n      i$$$$$$i:   xo$$$#~\n   WW$$*\"#$$$$$$$$$$#~          汉密斯的儿子潘恩是半神之一，半神虽不如天神 \n  ~*#\"    ~\"#*$$$*\"             ,但却仍远比人类卓越。牧神潘恩的丑，是连亲 \n            x$$$~               娘也嫌的，人头上长有山羊的耳朵和犄角，上半 \n           X$$#     : ::        身是长毛的人形，下半身却是山羊的姿态，他最 \n          !$$$ :xWW$$$$$$WX:    喜欢音乐，经常吹奏自己所制的苇笛。 \n         !$$$!X$$$$#\"##$$$$$X\n         H$$$$$$#~      !$$$$!  有一次，诸神在尼罗河岸设酒宴时，突然出现了   \n         M$$$$#~         !$$$M  一个怪物，诸天神都大惊失色，变成各种形态逃\n         ?$$$$!          !$$$M  进河中，潘恩也急忙跳进水中避难，但由於过度 \n          R$$$$          $$$$~  惊慌失措，而无法完全变成一条鱼 ....这就是「摩 \n           $$$$$Wx::::uW$$$*!   羯星座」的由来。 \n          :M$$*$$$$$$$$$$#!\n           ?$$! ~~\"\"\"~~\n            ~~                           ",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/mojie",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mojie\""
+        }
+      ],
+      "short": "第十宫摩羯座",
+      "source": "d/xiangyang/12gong/mojie.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/xiangyang/12gong/topalace3"
+      },
+      "file": "d/xiangyang/12gong/palace.c",
+      "id": "d/xiangyang/12gong/palace",
+      "line": 7,
+      "long": "     p                  p         p\n    /\\     p      p    /\\        /\\\n   /__\\   /\\_____/\\   /__\\      /__\\\n   |. |_=_|. . . .|_=_=_=_=_=_=_|. |\n   |. |. .|  ___  |. . . . . . .|. |    雅典娜与此执法。\n   |. |   | |   | |             |. |\n __|__|___|_|___|_|_____________|__|__\n/          /   /                      \\",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/ydn",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ydn\""
+        }
+      ],
+      "short": "黄金圣殿",
+      "source": "d/xiangyang/12gong/palace.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/tx2rm2",
+        "northup": "d/xiangyang/12gong/rm2mj1"
+      },
+      "file": "d/xiangyang/12gong/renma.c",
+      "id": "d/xiangyang/12gong/renma",
+      "line": 7,
+      "long": "                         :$?\n                          :X$$?\n                       :uW$$$M\n                    :!M$#$$$$~ 射手座呈现的是半人半马的型态，具有动物和人类\n                       :W$M$? 双重面目，是个着名的先知、  医生和学者。他是希\n                     :X$# ~R~ 腊着名大英雄杰生 (Jason)、亚齐里斯 (Achilles)和\n                    :W$\"   ~ 亚尼斯   (Aeneas)的抚养者。传说他是卡罗拉斯(Cron\n                   x$M  us)和斐莱拉 (Philyra)之子 ,也是宙斯的父亲。他是在受惊\n                 :H$\"  吓後，把自己变为马身，其母斐莱拉受不了儿子半人半马的\n                x$$~   怪模样，便变成了一棵菩提树。\n    :::: :: : :W$?:: : :\n    $$$$$$$$$$$$$$$$$$$$?\n    M$$$$$$$$$$$$$$$$$$$?~\n    ~ ~ ~ :$$~ ~  ~    ~\n         X$?~\n         ~~~                                 ",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/renma",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/renma\""
+        }
+      ],
+      "short": "第九宫人马座",
+      "source": "d/xiangyang/12gong/renma.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/12gong/rm2mj2",
+        "southdown": "d/xiangyang/12gong/renma"
+      },
+      "file": "d/xiangyang/12gong/rm2mj1.c",
+      "id": "d/xiangyang/12gong/rm2mj1",
+      "line": 7,
+      "long": "这是走向魔羯宫的路上，只见前面可以看到美丽的魔羯宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的人马宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/rm2mj1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/xiangyang/12gong/mojie",
+        "westdown": "d/xiangyang/12gong/rm2mj1"
+      },
+      "file": "d/xiangyang/12gong/rm2mj2.c",
+      "id": "d/xiangyang/12gong/rm2mj2",
+      "line": 7,
+      "long": "这是走向人马宫的路上，只见前面可以看到美丽的人马宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天蝎宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/rm2mj2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/sz2sn2",
+        "westup": "d/xiangyang/12gong/sn2tc1"
+      },
+      "file": "d/xiangyang/12gong/shinu.c",
+      "id": "d/xiangyang/12gong/shinu",
+      "line": 7,
+      "long": "   !$$$$$!:i$$$$$W: :W$$$$Wu:  uWW$WWu\n    ~$$$$W$*\" ~$$$$W$#~ !$$$$W$$#*$$$$:\n     $$$$$~    $$$$$~    $$$$$?~  !$$$\n     $$$$!     $$$$$     $$$$!    W$#\n    ~$$$$!     $$$$!     $$$$~  u$*~      根据罗马神话，处女座又名艾思翠诗\n     $$$$!     $$$$!     $$$$ :W$\"   (Astraes)，为天神丘比特和希蜜丝女神的\n     $$$$~     $$$$H     $$$$W$#~  女儿，是正义女神。黄金时代末期，人类触犯\n     $$$$      $$$$!     $$$$#~ 了她，於是大怒之下回到天庭。\n    ~$$$$!     $$$$H    :$$$$\n    !$$$$!     $$$$!  :W$$$$$\n    !$$$$!    !$$$$R i$$~$$$$\n   ~**###*~  ~#**#*#W$#  $$$!\n                    $$  X$$!\n                    $W:W$$~\n                    *$$*#",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/shinu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shinu\""
+        }
+      ],
+      "short": "第六宫室女座",
+      "source": "d/xiangyang/12gong/shinu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/jx2sz2",
+        "northup": "d/xiangyang/12gong/sz2sn1"
+      },
+      "file": "d/xiangyang/12gong/shizi.c",
+      "id": "d/xiangyang/12gong/shizi",
+      "line": 7,
+      "long": "                ::::\n           :uW$$$$$$$$Wx:\n         :W$##\"\"\"\"#R$$$$$X\n        X$?          \"$$$$X\n       X$?             #$$$:\n       $$!              M$$\n       R$8:             !$$     传说中和这星座有关的表徵是位於希腊之尼米安\n       ~$$$W:           !$?  (Nimean)谷地的一头狮子，在一次搏斗中被海克\n      :X$$$$$W:         MM   利思打没。\n    :H$$###R$$$X:      :$!\n   :$$\"      ?$$W      HM\n   $$!        ?$$:     $$\n  !$$         !$$      $$X\n   R$W:      :8$!      M$$WxX!\n    #$$WuxxxW$$?        R$$$\"\n      \"#R$$$#\"           \"#R",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/shizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shizi\""
+        }
+      ],
+      "short": "第五宫狮子座",
+      "source": "d/xiangyang/12gong/shizi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/12gong/topalace1",
+        "southdown": "d/xiangyang/12gong/bp2sy2"
+      },
+      "file": "d/xiangyang/12gong/shuangyu.c",
+      "id": "d/xiangyang/12gong/shuangyu",
+      "line": 7,
+      "long": "   ~?$$$$W:                x$$$$#\n      ?$$$$u :           :$$$$#\n        \"$$$W           :$$$#~\n          #$$$:        W$$$~\n           #$$$       !$$$!                                             \n            $$$X      $$$!   维纳斯和丘比特有一次被巨人泰峰（ Typhon）所\n            M$$$:: ::H$$$  追逐，双双跳入幼发拉底河中，化身为鱼逃走。蜜妮\n            !$$$$$$$$$$$$  华（ Mineave，雅典娜的别名）将鱼化为星辰置於天\n            !$$$\"#\"\"\"$$$8  上，以纪念这件事。\n            H$$$     ?$$$\n            $$$?     ~$$$!\n           W$$$       M$$$:\n          W$$$~        #$$$:\n        :$$$#           ?$$$x:\n      xW$$$?             \"$$$$u\n    !R$$$#                 \"*$$$!",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/shuangyu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shuangyu\""
+        }
+      ],
+      "short": "第十二宫双鱼座",
+      "source": "d/xiangyang/12gong/shuangyu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/xiangyang/12gong/sz2jx1",
+        "westdown": "d/xiangyang/12gong/jn2sz2"
+      },
+      "file": "d/xiangyang/12gong/shuangzi.c",
+      "id": "d/xiangyang/12gong/shuangzi",
+      "line": 7,
+      "long": "  W$$Wu                :uW$$W\n  $$ \"*$i             W$#~ $$\n   #$x ~$W:          $$~ x$#\n    ~*$W$$$:       !$$$i$*~\n       !$$$$WWiWiWW$$$$~\n        $$$$$~~~~~$$$$W~\n        $$$$$!   !$$$$8     神话故事中几乎找不到和双子星座有关的传说。在埃及\n        $$$$$W   8$$$$8  它的名称为「孪子星」，是以这星座中最明亮的两颗星卡\n        $$$$$$  ~$$$$$$  斯达 (Castor)和波利克斯 (Pollux)命名，这两颗星另外还\n        $$$$$$   $$$$$8  有两组名称，分别为海克利斯 (Hecules)、阿波罗 (Apollo)\n        $$$$$$   $$$$$8  ，崔特勒玛 (Tritolemus)、艾逊 (Iasion)。埃及人观念中\n        $$$$$M   $$$$$8  的孪子座为幼童，而非一般常见的成人形象。\n        $$$$$!   !$$$$8\n        $$$$$xuuu:$$$$8\n      :u$$$$*######$$$$u:\n    x$$#$$$~       ~$$$#$W::\n  :$$~ x$#           *$: ~$W\n !$$ uW$\"             \"$iu $$\n ~#**#~~               ~~#**#",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/shuangzi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shuangzi\""
+        }
+      ],
+      "short": "第三宫双子座",
+      "source": "d/xiangyang/12gong/shuangzi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/shinu",
+        "northup": "d/xiangyang/12gong/sn2tc2"
+      },
+      "file": "d/xiangyang/12gong/sn2tc1.c",
+      "id": "d/xiangyang/12gong/sn2tc1",
+      "line": 7,
+      "long": "这是走向天称宫的路上，只见前面可以看到美丽的天称宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的室女宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/sn2tc1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/12gong/tianchen",
+        "southdown": "d/xiangyang/12gong/sn2tc1"
+      },
+      "file": "d/xiangyang/12gong/sn2tc2.c",
+      "id": "d/xiangyang/12gong/sn2tc2",
+      "line": 7,
+      "long": "这是走向天称宫的路上，只见前面可以看到美丽的天称宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的室女宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/sn2tc2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/shuangzi",
+        "westup": "d/xiangyang/12gong/sz2jx2"
+      },
+      "file": "d/xiangyang/12gong/sz2jx1.c",
+      "id": "d/xiangyang/12gong/sz2jx1",
+      "line": 7,
+      "long": "这是走向巨蟹宫的路上，只见前面可以看到美丽的巨蟹宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的双子宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/sz2jx1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/sz2jx1",
+        "northup": "d/xiangyang/12gong/juxie"
+      },
+      "file": "d/xiangyang/12gong/sz2jx2.c",
+      "id": "d/xiangyang/12gong/sz2jx2",
+      "line": 7,
+      "long": "这是走向巨蟹宫的路上，只见前面可以看到美丽的巨蟹宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的双子宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/sz2jx2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/12gong/sz2sn2",
+        "southdown": "d/xiangyang/12gong/shizi"
+      },
+      "file": "d/xiangyang/12gong/sz2sn1.c",
+      "id": "d/xiangyang/12gong/sz2sn1",
+      "line": 7,
+      "long": "这是走向室女宫的路上，只见前面可以看到美丽的室女宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的狮子宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/sz2sn1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/xiangyang/12gong/shinu",
+        "westdown": "d/xiangyang/12gong/sz2sn1"
+      },
+      "file": "d/xiangyang/12gong/sz2sn2.c",
+      "id": "d/xiangyang/12gong/sz2sn2",
+      "line": 7,
+      "long": "这是走向室女宫的路上，只见前面可以看到美丽的室女宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的狮子宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/sz2sn2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/tianchen",
+        "westup": "d/xiangyang/12gong/tc2tx2"
+      },
+      "file": "d/xiangyang/12gong/tc2tx1.c",
+      "id": "d/xiangyang/12gong/tc2tx1",
+      "line": 7,
+      "long": "这是走向天蝎宫的路上，只见前面可以看到美丽的天蝎宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天称宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/tc2tx1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/12gong/tc2tx1",
+        "northup": "d/xiangyang/12gong/tianxie"
+      },
+      "file": "d/xiangyang/12gong/tc2tx2.c",
+      "id": "d/xiangyang/12gong/tc2tx2",
+      "line": 7,
+      "long": "这是走向天蝎宫的路上，只见前面可以看到美丽的天蝎宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天称宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/tc2tx2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/xiangyang/12gong/tc2tx1",
+        "westdown": "d/xiangyang/12gong/sn2tc2"
+      },
+      "file": "d/xiangyang/12gong/tianchen.c",
+      "id": "d/xiangyang/12gong/tianchen",
+      "line": 7,
+      "long": "              :X88$8W!:\n                  X8$$$R$$$H:\n                 X$$R~~ ~#$$M:\n  ~MWx!::::::::::M$$!     M$$X:::::::::::i8!\n   H$$$$$$$$$$$$$$$$      !$$$$$$$$$$$$$$$$\n  :H$##############M      ~##########M###R$!\n\n   MHxx:x::x::X::x::x::x::x::x::x::x:::x:i8!\n   !$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$\n   H$#M##################################R$!\n\n                是希腊神话里女祭司手中那个掌管善恶的天平飞\n                到天上而变成的。大约西元前二０００年此星座\n                和巴比伦宗教主宰生死的审判有关，天平是用来\n                衡量灵魂的善恶之用。",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/tianchen",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tianchen\""
+        }
+      ],
+      "short": "第七宫天秤座",
+      "source": "d/xiangyang/12gong/tianchen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/12gong/tx2rm1",
+        "southdown": "d/xiangyang/12gong/tc2tx2"
+      },
+      "file": "d/xiangyang/12gong/tianxie.c",
+      "id": "d/xiangyang/12gong/tianxie",
+      "line": 7,
+      "long": "      iWWW:  :W$WW   :xW$Wx\n     W$$$$ :$$$$$$X u$$$$$$\n    W$$$$$W$#~$$$$$$$?~$$$$!       天后朱娜命天蝎从阴暗的地底爬出来，攻击欧立\n   X$?$$$$$?  M$$$$#   $$$$~ 安（ Orion,戴安娜所锺情的猎人，後化为猎户星\n  H$! $$$$!   8$$$$    $$$$! 座）。另外一次，天蝎施放毒气攻击正驾着太阳\n  ~~  $$$$    8$$$8    $$$$~ 神马车经过的菲顿，而使丘比特有机会发射雷电\n      $$$$~   8$$$8    $$$$! ，将奔跑中的太阳车击毁。\n      $$$$    M$$$8    $$$$!\n      $$$$    8$$$8    $$$$~\n      $$$$    M$$$8    $$$$!       Xi\n      $$$$    8$$$8    $$$$!      X$R\n      $$$$    R$$$8    $$$$~    xW$$!\n      $$$$    #$$$M    $$$$   W$$$$$\n                       $$$$     $$$8\n                       $$$$!  :$$  $\n                       ~#$$$oW$#",
+      "objects": [
+        {
+          "path": "d/xiangyang/12gong/npc/tianxie",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tianxie\""
+        }
+      ],
+      "short": "第八宫天蝎座",
+      "source": "d/xiangyang/12gong/tianxie.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/12gong/toby2",
+        "west": "d/xiangyang/caodi3"
+      },
+      "file": "d/xiangyang/12gong/toby1.c",
+      "id": "d/xiangyang/12gong/toby1",
+      "line": 7,
+      "long": "这是一条通向，迷宫出口的山路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/toby1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/toby1",
+        "westup": "d/xiangyang/12gong/baiyang"
+      },
+      "file": "d/xiangyang/12gong/toby2.c",
+      "id": "d/xiangyang/12gong/toby2",
+      "line": 7,
+      "long": "这是走向白羊宫的路上，只见前面可以看到美丽的白羊宫耸立在奥林\n匹亚峰上！",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/toby2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xiangyang/12gong/topalace2",
+        "south": "d/xiangyang/12gong/shuangyu"
+      },
+      "file": "d/xiangyang/12gong/topalace1.c",
+      "id": "d/xiangyang/12gong/topalace1",
+      "line": 7,
+      "long": "你抬头看见雅典娜神庙在阳光发出金色的光芒，禁不住虔诚地向雅典\n娜女神祷告！再回头时发现十二宫已经隐没在云海之中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/topalace1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/xiangyang/12gong/topalace1",
+        "up": "d/xiangyang/12gong/topalace3"
+      },
+      "file": "d/xiangyang/12gong/topalace2.c",
+      "id": "d/xiangyang/12gong/topalace2",
+      "line": 7,
+      "long": "你抬头看见雅典娜神庙在阳光发出金色的光芒，禁不住虔诚地向雅典\n娜女神祷告！再回头时发现十二宫已经隐没在云海之中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/topalace2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/xiangyang/12gong/topalace2",
+        "up": "d/xiangyang/12gong/palace"
+      },
+      "file": "d/xiangyang/12gong/topalace3.c",
+      "id": "d/xiangyang/12gong/topalace3",
+      "line": 7,
+      "long": "你抬头看见雅典娜神庙在阳光发出金色的光芒，禁不住虔诚地向雅典\n娜女神祷告！再回头时发现十二宫已经隐没在云海之中。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/topalace3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/xiangyang/12gong/tx2rm2",
+        "westdown": "d/xiangyang/12gong/tianxie"
+      },
+      "file": "d/xiangyang/12gong/tx2rm1.c",
+      "id": "d/xiangyang/12gong/tx2rm1",
+      "line": 7,
+      "long": "这是走向人马宫的路上，只见前面可以看到美丽的人马宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天蝎宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/tx2rm1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/12gong/tx2rm1",
+        "westup": "d/xiangyang/12gong/renma"
+      },
+      "file": "d/xiangyang/12gong/tx2rm2.c",
+      "id": "d/xiangyang/12gong/tx2rm2",
+      "line": 7,
+      "long": "这是走向人马宫的路上，只见前面可以看到美丽的人马宫耸立在奥林\n匹亚峰上！云雾中隐隐约约还可以看见山下的天蝎宫。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiangyang/12gong/tx2rm2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/anfupailou"
+      },
+      "file": "d/xiangyang/anfugate.c",
+      "id": "d/xiangyang/anfugate",
+      "line": 6,
+      "long": "这是安抚使衙门的大门，铜皮包门似乎极为沉重，上面有\n两个明晃晃的铜环；大门紧闭，里面却传出一阵阵嬉笑声，和\n门口的肃杀很不协调。想来这个安抚使大人的日子还是过得蛮\n滋润的。",
+      "objects": [],
+      "short": "安抚使衙门",
+      "source": "d/xiangyang/anfugate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/anfugate",
+        "south": "d/xiangyang/guangchang"
+      },
+      "file": "d/xiangyang/anfupailou.c",
+      "id": "d/xiangyang/anfupailou",
+      "line": 8,
+      "long": "这里是安抚使府前的一座牌楼，高达二丈，由黄玉制成，\n和东面的将军府屋顶的琉璃瓦在阳光的照耀下黄白掩映，金碧\n辉煌，令人目为之眩，感觉分外巍峨庄严。你抬头望去，但见\n牌楼上四个大金字“安抚使府”。牌楼下站着两派手那刀枪的\n宋兵，紧紧盯着每一个靠近这儿的人。北面就是安抚府大院了。\n南面就是襄阳的中央广场。",
+      "objects": [],
+      "short": "安抚府牌楼",
+      "source": "d/xiangyang/anfupailou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/eastroad1"
+      },
+      "file": "d/xiangyang/biaoju.c",
+      "id": "d/xiangyang/biaoju",
+      "line": 8,
+      "long": "你来到一座结构宏伟的建筑前，左右石坛上各插着一根两\n丈多高的旗杆，杆上青旗飘扬。右首旗子用金线绣着一头张牙\n舞爪的狮子，狮子上头有一只蝙蝠飞翔。左首旗子上写着“福\n威镖局襄阳分号”八个黑字，银钩铁划，刚劲非凡。入口排着\n两条长凳，几名镖头坐着把守。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/biaotou",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/biaotou\""
+        }
+      ],
+      "short": "福威镖局",
+      "source": "d/xiangyang/biaoju.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/northjie"
+      },
+      "file": "d/xiangyang/bingying1.c",
+      "id": "d/xiangyang/bingying1",
+      "item_desc": [
+        {
+          "label": "洞",
+          "text": "\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是兵营，密密麻麻到处都是官兵，有的在武将的指挥\n下列队操练，有的独自在练功，有的坐着、躺着正在休息。南\n墙下坐着主帅，不动声色地寻视着四周。看到你进来，他们全\n都向你瞪大眼睛盯着你。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pian\""
+        },
+        {
+          "path": "d/xiangyang/npc/zuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zuo\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "兵营",
+      "source": "d/xiangyang/bingying1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/eastjie3"
+      },
+      "file": "d/xiangyang/bingying2.c",
+      "id": "d/xiangyang/bingying2",
+      "item_desc": [
+        {
+          "label": "dong",
+          "text": "\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是兵营，密密麻麻到处都是官兵，有的在武将的指挥\n下列队操练，有的独自在练功，有的坐着、躺着正在休息。南\n墙下坐着主帅，不动声色地寻视着四周。看到你进来，他们全\n都向你瞪大眼睛盯着你。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pian\""
+        },
+        {
+          "path": "d/xiangyang/npc/zuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zuo\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "兵营",
+      "source": "d/xiangyang/bingying2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/southjie3"
+      },
+      "file": "d/xiangyang/bingying3.c",
+      "id": "d/xiangyang/bingying3",
+      "item_desc": [
+        {
+          "label": "dong",
+          "text": "\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是兵营，密密麻麻到处都是官兵，有的在武将的指挥\n下列队操练，有的独自在练功，有的坐着、躺着正在休息。南\n墙下坐着主帅，不动声色地寻视着四周。看到你进来，他们全\n都向你瞪大眼睛盯着你。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pian\""
+        },
+        {
+          "path": "d/xiangyang/npc/zuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zuo\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "兵营",
+      "source": "d/xiangyang/bingying3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/westjie3"
+      },
+      "file": "d/xiangyang/bingying4.c",
+      "id": "d/xiangyang/bingying4",
+      "item_desc": [
+        {
+          "label": "dong",
+          "text": "\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是兵营，密密麻麻到处都是官兵，有的在武将的指挥\n下列队操练，有的独自在练功，有的坐着、躺着正在休息。南\n墙下坐着主帅，不动声色地寻视着四周。看到你进来，他们全\n都向你瞪大眼睛盯着你。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pian\""
+        },
+        {
+          "path": "d/xiangyang/npc/zuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zuo\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "兵营",
+      "source": "d/xiangyang/bingying4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/northgate2"
+      },
+      "file": "d/xiangyang/caodi1.c",
+      "id": "d/xiangyang/caodi1",
+      "line": 7,
+      "long": "这是襄阳城外的草地。蒙古兵进犯以来，这里的百姓全进\n城了，蒙古兵驰骋来去，以为牧场，尘土飞扬，甚是嚣张。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/tuolei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tuolei\""
+        },
+        {
+          "path": "d/xiangyang/npc/menggubing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/menggubing\""
+        }
+      ],
+      "short": "草地",
+      "source": "d/xiangyang/caodi1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/northgate2"
+      },
+      "file": "d/xiangyang/caodi2.c",
+      "id": "d/xiangyang/caodi2",
+      "line": 9,
+      "long": "这是襄阳城外的草地。蒙古兵进犯以来，这里的百姓全进\n城了，蒙古兵驰骋来去，以为牧场，尘土飞扬，甚是嚣张。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/menggubing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/menggubing\""
+        }
+      ],
+      "short": "草地",
+      "source": "d/xiangyang/caodi2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/migong/12gong/toby1",
+        "north": "d/changan/hanguguan",
+        "south": "d/xiangyang/northgate2",
+        "west": "d/migong/migong1"
+      },
+      "file": "d/xiangyang/caodi3.c",
+      "id": "d/xiangyang/caodi3",
+      "line": 10,
+      "long": "这是襄阳城外的草地。蒙古兵进犯以来，这里的百姓全进\n城了，蒙古兵驰骋来去，以为牧场，尘土飞扬，甚是嚣张。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/menggubing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/menggubing\""
+        }
+      ],
+      "short": "草地",
+      "source": "d/xiangyang/caodi3.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/huapu",
+        "west": "d/xiangyang/southgate2"
+      },
+      "file": "d/xiangyang/caodi4.c",
+      "id": "d/xiangyang/caodi4",
+      "line": 9,
+      "long": "这是襄阳城外的草地。蒙古兵进犯以来，这里的百姓全进\n城了，这里几十里都没了人烟。",
+      "objects": [],
+      "short": "草地",
+      "source": "d/xiangyang/caodi4.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/southgate2"
+      },
+      "file": "d/xiangyang/caodi5.c",
+      "id": "d/xiangyang/caodi5",
+      "line": 9,
+      "long": "这是襄阳城外的草地。蒙古兵进犯以来，这里的百姓全进\n城了，这里几十里都没了人烟。",
+      "objects": [],
+      "short": "草地",
+      "source": "d/xiangyang/caodi5.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/southgate2",
+        "south": "d/wudang/wdroad5"
+      },
+      "file": "d/xiangyang/caodi6.c",
+      "id": "d/xiangyang/caodi6",
+      "line": 8,
+      "long": "这是襄阳城外的草地。蒙古兵进犯以来，这里的百姓全进\n城了，虽然蒙古兵没来到南门，但肃杀氛围丝毫不减。",
+      "objects": [],
+      "short": "草地",
+      "source": "d/xiangyang/caodi6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/northjie"
+      },
+      "file": "d/xiangyang/chaguan.c",
+      "id": "d/xiangyang/chaguan",
+      "line": 8,
+      "long": "你一走进来，就闻到一股茶香沁入心脾，精神为之一爽。\n几张八仙桌一字排开，坐满了客人，或高声谈论战局，或交头\n接耳元兵势大。你要想打听什么，恐怕不是时候。",
+      "objects": [],
+      "short": "茶馆",
+      "source": "d/xiangyang/chaguan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/westjie3"
+      },
+      "file": "d/xiangyang/dajiaochang.c",
+      "id": "d/xiangyang/dajiaochang",
+      "line": 8,
+      "long": "这是襄阳守军用来校阅军士的地方。只见校场正中巍巍搭\n着一座高台，台南排列着千余张椅子板凳。台前竖着两根旗杆，\n旗杆顶上有着硕大的旗斗。校场里聚集着数百个四袋以上的丐\n帮弟子。他们都是来竞选新任丐帮帮主的。",
+      "objects": [],
+      "short": "大校场",
+      "source": "d/xiangyang/dajiaochang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/westjie1"
+      },
+      "file": "d/xiangyang/dangpu.c",
+      "id": "d/xiangyang/dangpu",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "你情我愿，概不赊欠。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是家远近闻名的当铺，三开间的门面，一块写着『邱航\n当铺』四个金字的黑匾，足足七尺高的紫檀木的柜台被磨得光\n可照人，你一进去就有一种压抑和悲怅的感觉，柜台后的老板\n邱航头也不抬的只顾拨拉着算盘，柜台上方挂着一块花木牌子\n。据街坊们说铁面当铺给的价还不算最坏，并且从不\n问货的来处，除了活人什么都收，所以生意很不错。",
+      "objects": [],
+      "short": "当铺",
+      "source": "d/xiangyang/dangpu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/northroad2",
+        "north": "d/xiangyang/northjie",
+        "west": "d/xiangyang/northroad1"
+      },
+      "file": "d/xiangyang/dingzi.c",
+      "id": "d/xiangyang/dingzi",
+      "line": 8,
+      "long": "这里是襄阳城北部的丁字街口。向北一直通向玄武门，东\n面和西面是一条笔直的青石大街，通向城内。南面是一堵上盖\n红色琉璃瓦的高墙，里面是襄阳安抚使吕文德的府邸。",
+      "objects": [],
+      "short": "丁字街口",
+      "source": "d/xiangyang/dingzi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/southjie2"
+      },
+      "file": "d/xiangyang/duchang.c",
+      "id": "d/xiangyang/duchang",
+      "line": 8,
+      "long": "这里本是襄阳最大的玩场。可是大战当前，为免守军军心\n动摇、军纪败坏，郭大侠早已下令关闭了玩场。门可罗雀的大\n院，可以想象当时的规模，闲置破败的玩具，也不知道在无声\n地诉说什么。",
+      "objects": [],
+      "short": "玩场",
+      "source": "d/xiangyang/duchang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/eastgate2",
+        "northup": "d/xiangyang/walle2",
+        "southup": "d/xiangyang/walle1",
+        "west": "d/xiangyang/eastjie3"
+      },
+      "file": "d/xiangyang/eastgate1.c",
+      "id": "d/xiangyang/eastgate1",
+      "line": 7,
+      "long": "这里是襄阳城的东城门的内城门，只见城门上方是三个大\n字。\n\n\t\t      青龙门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是上城头的石阶，向西进入\n城区。\n",
+      "notes": [
+        "long 原文含宏 ['HIG', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "青龙内门",
+      "source": "d/xiangyang/eastgate1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/eastgate1"
+      },
+      "file": "d/xiangyang/eastgate2.c",
+      "id": "d/xiangyang/eastgate2",
+      "line": 7,
+      "long": "这里是襄阳城的东城门，只见城门上方是三个大字。\n\t\t      青龙门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是很大的草地。\n",
+      "notes": [
+        "long 原文含宏 ['HIG', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "青龙外门",
+      "source": "d/xiangyang/eastgate2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/eastjie2",
+        "north": "d/xiangyang/jiangjungate",
+        "south": "d/xiangyang/yaopu",
+        "west": "d/xiangyang/guangchang"
+      },
+      "file": "d/xiangyang/eastjie1.c",
+      "id": "d/xiangyang/eastjie1",
+      "line": 8,
+      "long": "这是一条宽阔的青石板街道，向东西两头延伸。东边是一\n个大十字街口。西面是襄阳的中央广场，北边是襄阳守城大将\n王坚的府邸大门，只见那儿守备森严，闲杂人等一般是不能接\n近的。南面飘来一缕缕的药香，噢，原来是一家药铺。",
+      "objects": [],
+      "short": "东大街",
+      "source": "d/xiangyang/eastjie1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/eastjie3",
+        "north": "d/xiangyang/eastroad1",
+        "south": "d/xiangyang/jiedao",
+        "west": "d/xiangyang/eastjie1"
+      },
+      "file": "d/xiangyang/eastjie2.c",
+      "id": "d/xiangyang/eastjie2",
+      "line": 8,
+      "long": "这儿是很大的十字街口，北边是东内大街，南面是一条街\n道，听说有钱人一般都住在里面，东面通向襄阳城的青龙门，\n向西可到达中央广场。",
+      "objects": [],
+      "short": "东大街",
+      "source": "d/xiangyang/eastjie2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/eastgate1",
+        "north": "d/xiangyang/bingying2",
+        "south": "d/xiangyang/mujiang",
+        "west": "d/xiangyang/eastjie2"
+      },
+      "file": "d/xiangyang/eastjie3.c",
+      "id": "d/xiangyang/eastjie3",
+      "line": 8,
+      "long": "这是一条宽阔的青石街道，向东西两头延伸。东面是青龙\n内门，南边是木匠铺，锯木声、刨木声声声入耳。北面是襄阳\n城的东兵营，隐隐能听见里面传来宋兵的操练声。西边是一个\n十字街口，只见人来人往、络绎不绝。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "东大街",
+      "source": "d/xiangyang/eastjie3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/biaoju",
+        "north": "d/xiangyang/eastroad2",
+        "south": "d/xiangyang/eastjie2"
+      },
+      "file": "d/xiangyang/eastroad1.c",
+      "id": "d/xiangyang/eastroad1",
+      "line": 8,
+      "long": "这是一条青石铺就的大街。西面是一堵盖着红色琉璃瓦的\n高墙，里面是襄阳守城大将王坚的府邸大院。东面是是一座镖\n局，北面是用青石铺的大街道。南面是一个大的十字街道，只\n见人来人往，非常热闹。",
+      "objects": [],
+      "short": "东内大街",
+      "source": "d/xiangyang/eastroad1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/zhonglie",
+        "north": "d/xiangyang/jiekou2",
+        "south": "d/xiangyang/eastroad1"
+      },
+      "file": "d/xiangyang/eastroad2.c",
+      "id": "d/xiangyang/eastroad2",
+      "line": 8,
+      "long": "这是一条青石铺就的大街。西面是一堵盖着红色琉璃瓦的\n高墙，里面是襄阳守城大将王坚的府邸大院。东面是忠烈祠，\n因为十余年来，为保卫襄阳、抵抗蒙古军的侵略而牺牲的人特\n别多，前往上香祭奠的人络绎不绝。北面是一个十字街道，只\n见人来人往，非常热闹，南面是用青石铺的街道。",
+      "objects": [],
+      "short": "东内大街",
+      "source": "d/xiangyang/eastroad2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/eastjie1",
+        "north": "d/xiangyang/anfupailou",
+        "south": "d/xiangyang/southjie1",
+        "west": "d/xiangyang/westjie1"
+      },
+      "file": "d/xiangyang/guangchang.c",
+      "id": "d/xiangyang/guangchang",
+      "item_desc": [
+        {
+          "label": "洞",
+          "text": "\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是襄阳的中央广场，铺着青石地面。东面通向青龙门，\n西面通向白虎门，南面直达朱雀门，远远地你可看到北面是襄\n阳安抚使衙门。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pian\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "中央广场",
+      "source": "d/xiangyang/guangchang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/guofuyuan",
+        "south": "d/xiangyang/westjie1"
+      },
+      "file": "d/xiangyang/guofugate.c",
+      "id": "d/xiangyang/guofugate",
+      "line": 8,
+      "long": "一座建筑古朴的大宅院出现在你的眼前。只见门楼高挑，\n上书两个大字\n\t\t     郭   府\n\n    全真教第二代弟子耶律齐和几个家丁站在门前接待前来保\n卫襄阳的各方义士。\n",
+      "notes": [
+        "long 原文含宏 ['HIY', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/yelvqi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yelvqi\""
+        },
+        {
+          "path": "d/xiangyang/npc/jiading",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/jiading\""
+        }
+      ],
+      "short": "郭府大门",
+      "source": "d/xiangyang/guofugate.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/guofuwoshi",
+        "north": "d/xiangyang/guofushufang",
+        "south": "d/xiangyang/guofuting",
+        "west": "d/xiangyang/guofukefang"
+      },
+      "file": "d/xiangyang/guofuhuayuan.c",
+      "id": "d/xiangyang/guofuhuayuan",
+      "line": 8,
+      "long": "这里是郭府的后花园，园内假山林立，西边种着一些青竹，\n东边是几棵枝叶茂盛的木笔花树。你一走进来，就闻到一阵阵\n清新的、淡淡的花香。",
+      "objects": [
+        {
+          "path": "kungfu/class/taohua/rong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"taohua\") + \"/rong\""
+        }
+      ],
+      "short": "郭府后花园",
+      "source": "d/xiangyang/guofuhuayuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/guofuhuayuan"
+      },
+      "file": "d/xiangyang/guofukefang.c",
+      "id": "d/xiangyang/guofukefang",
+      "line": 8,
+      "long": "这里是郭府客人们的住处，整整齐齐的一排平房。门的左\n右两边各是一张床，床上的被褥被叠得整整齐齐。床头正对的\n地方摆着一张桌子，旁边还放着一张椅子。桌上整齐地放着文\n房四宝，旁边还放着几本书。地上摆着一盆牡丹花，一丝清香\n萦绕房中。因为郭靖是当今的大英雄，所以江湖上有不少豪杰\n每年都来拜访他。",
+      "objects": [],
+      "short": "客房",
+      "source": "d/xiangyang/guofukefang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/guofuhuayuan"
+      },
+      "file": "d/xiangyang/guofushufang.c",
+      "id": "d/xiangyang/guofushufang",
+      "line": 8,
+      "long": "这是郭靖的书房。右边是书架，上面陈列着道家和儒家的\n一些典籍，却没有一本与武学有关的书。左边靠窗的地方摆着\n一张木桌，上面放着笔墨纸砚，边上放着几本书，摆放得整整\n齐齐，搽拭得一尘不染，阁里到处被打扫得一尘不染，窗明几\n净，可以看到外面松竹掩映，时有微风入户，门后桌上还燃着\n一炉檀香，氲氲的香气轻轻横散，使人俗念尽消，心情完全平\n静下来。",
+      "objects": [],
+      "short": "书房",
+      "source": "d/xiangyang/guofushufang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/guofuhuayuan",
+        "south": "d/xiangyang/guofuyuan"
+      },
+      "file": "d/xiangyang/guofuting.c",
+      "id": "d/xiangyang/guofuting",
+      "line": 8,
+      "long": "这里是郭府的客厅。厅虽不大，却布置的挺雅致。东壁悬\n挂着四幅屏条，绘的是梅兰菊竹四种花卉；西壁悬挂的是春夏\n秋冬。内厅居中的是一张八仙桌。桌上端放着一套茶具，两旁\n摆放着四张檀香椅，显得极为古朴。厅角各摆放着一盆牡丹花，\n似乎给这里带来一丝暖意。北壁内墙的神龛供奉岳飞的画像，\n上面是一条横幅，上书“还我河山”。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/guo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guo\""
+        }
+      ],
+      "short": "郭府客厅",
+      "source": "d/xiangyang/guofuting.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/guofuhuayuan"
+      },
+      "file": "d/xiangyang/guofuwoshi.c",
+      "id": "d/xiangyang/guofuwoshi",
+      "line": 8,
+      "long": "这里就是郭靖和黄蓉的卧室。屋子里的陈设很简单。门的\n左边有一张软床。床上的被褥被叠得整整齐齐。床头正对的地\n方摆着一张梳妆台。桌上摆着一个光亮的铜镜，铜镜旁边的花\n瓶里，有一束百合花，正在散发出淡淡的幽香。里边放着两张\n木椅，中间是一茶几，上面摆着一盆山茶花。",
+      "objects": [],
+      "short": "卧室",
+      "source": "d/xiangyang/guofuwoshi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/guofuting",
+        "south": "d/xiangyang/guofugate"
+      },
+      "file": "d/xiangyang/guofuyuan.c",
+      "id": "d/xiangyang/guofuyuan",
+      "line": 8,
+      "long": "这里是郭府的大院，当面一堵宽阔的白玉照壁，上书“忠\n心报国”四个大字，地下是一色的青砖铺地，四周种了几棵大\n树，有几个仆役正在院中洒扫，北面是郭府的客厅,。",
+      "objects": [],
+      "short": "郭府大院",
+      "source": "d/xiangyang/guofuyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/maoshe"
+      },
+      "file": "d/xiangyang/huafang.c",
+      "id": "d/xiangyang/huafang",
+      "line": 9,
+      "long": "这是培植花草的花房，种着各种各样的花草。花草虽美，香味虽浓，\n但慑于药王的威名，令人始终不敢乱动。靠窗口的桌子上放着几个花盆，\n看上去有几个花盆还没播种，正好可以用来种花（zhonghua）。",
+      "objects": [
+        {
+          "path": "d/xiangyang/obj/tihuxiang",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/tihuxiang\""
+        },
+        {
+          "path": "d/xiangyang/obj/shuitong",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shuitong\""
+        }
+      ],
+      "short": "花房",
+      "source": "d/xiangyang/huafang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/maoshe",
+        "north": "d/xiangyang/xibian",
+        "south": "d/xiangyang/huapu2",
+        "west": "d/xiangyang/caodi4"
+      },
+      "file": "d/xiangyang/huapu.c",
+      "id": "d/xiangyang/huapu",
+      "item_desc": [
+        {
+          "label": "lan hua",
+          "text": "此花幽香淡淡，花朵色作深蓝，形状奇特，每朵花便像是一只鞋子。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这是大路边数十丈处的大花圃，花圃之后有几间茅舍，放眼远望，四\n下别无人烟。一个身穿青布衫子的村女弯着腰在整理花草，圃中的蓝花香\n气馥郁，每逢夕阳落到山坳，金光反照， 射在一大片蓝花（lan hua）之\n上，辉煌灿烂，甚是华美。",
+      "objects": [
+        {
+          "path": "kungfu/class/hu/cheng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"hu\") + \"/cheng\""
+        }
+      ],
+      "short": "花圃",
+      "source": "d/xiangyang/huapu.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/huapu"
+      },
+      "file": "d/xiangyang/huapu2.c",
+      "id": "d/xiangyang/huapu2",
+      "item_desc": [
+        {
+          "label": "fenchi",
+          "text": "粪池旁有个粪勺，可以用来装粪浇(jiao)花。\n"
+        }
+      ],
+      "line": 10,
+      "long": "顺着花圃间的小路向南走几步，只见在东南角有个粪池（fenchi），\n隐隐飘来些粪便的味道。粪池里面的粪便用水稀释过，看来可以直接用于\n浇花施肥。",
+      "objects": [],
+      "short": "花圃",
+      "source": "d/xiangyang/huapu2.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/jiekou1"
+      },
+      "file": "d/xiangyang/hutong1.c",
+      "id": "d/xiangyang/hutong1",
+      "line": 8,
+      "long": "这里是襄阳城内老百姓的居住区。只见胡同两边是有些小\n店面，有米行、小杂货铺等。一些居民从这里进进出出。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/kid",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kid\""
+        },
+        {
+          "path": "d/xiangyang/npc/boy",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boy\""
+        }
+      ],
+      "short": "胡同",
+      "source": "d/xiangyang/hutong1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/jiekou1"
+      },
+      "file": "d/xiangyang/hutong2.c",
+      "id": "d/xiangyang/hutong2",
+      "line": 8,
+      "long": "这里是襄阳城内老百姓的居住区。只见胡同两边是有些小\n店面，有米行、小杂货铺等。一些居民从这里进进出出。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/girl",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/girl\""
+        }
+      ],
+      "short": "胡同",
+      "source": "d/xiangyang/hutong2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/jiangjunyuan",
+        "south": "d/xiangyang/eastjie1"
+      },
+      "file": "d/xiangyang/jiangjungate.c",
+      "id": "d/xiangyang/jiangjungate",
+      "line": 8,
+      "long": "这是将军府的大门，门板不知是以什么材料制成，看上去\n黝黑一片，似乎极为沉重，上面有两个擦得晶亮的铜环；在大\n门的正上面有个夹着一个高大的木牌坊，上书「将军府」三个\n大字，字迹娟秀飘逸，只是有些模糊了，想必是岁月留下的痕\n迹。门内有一株老柏，生得苍劲挺拔，枝叶茂密。门前东西两\n边各肃立着两个腰配大刀的宋兵。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "将军府大门",
+      "source": "d/xiangyang/jiangjungate.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/jiangjunyuan"
+      },
+      "file": "d/xiangyang/jiangjuntang.c",
+      "id": "d/xiangyang/jiangjuntang",
+      "line": 8,
+      "long": "这里是将军府的大堂，公案后端坐着一个威猛的将军，但\n一脸疲惫，看来征战刚归的模样。大堂两边摆着兵器架，架上\n锋刃仍留血迹，映着架后的战旗，分外耀眼。两班将佐，虽征\n尘未洗，但斗志昂扬，甚是雄壮。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/wang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wang\""
+        },
+        {
+          "path": "d/xiangyang/npc/zuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zuo\""
+        },
+        {
+          "path": "d/xiangyang/npc/pian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pian\""
+        },
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        }
+      ],
+      "short": "将军府大堂",
+      "source": "d/xiangyang/jiangjuntang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/jiangjuntang",
+        "south": "d/xiangyang/jiangjungate"
+      },
+      "file": "d/xiangyang/jiangjunyuan.c",
+      "id": "d/xiangyang/jiangjunyuan",
+      "line": 8,
+      "long": "这里是将军府的大院，只见大理石铺就的地面一尘不染，\n两个衣着光鲜的小丫鬟认真的在擦洗两边的栏杆和柱子，不时\n有值班的卫士走过来。向里望去，可以看到将军府的大堂。",
+      "objects": [],
+      "short": "将军府大院",
+      "source": "d/xiangyang/jiangjunyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/minju1",
+        "north": "d/xiangyang/eastjie2",
+        "west": "d/xiangyang/minju2"
+      },
+      "file": "d/xiangyang/jiedao.c",
+      "id": "d/xiangyang/jiedao",
+      "line": 8,
+      "long": "这里是襄阳城内有钱人的居住区。街道两旁是一些豪华的\n住宅，虽然襄阳历经战乱，但还有许多有钱人没搬走，为坚守\n襄阳城出钱出力。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/poorman",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/poorman\""
+        }
+      ],
+      "short": "街道",
+      "source": "d/xiangyang/jiedao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/northroad1",
+        "north": "d/xiangyang/hutong2",
+        "south": "d/xiangyang/westroad2",
+        "west": "d/xiangyang/hutong1"
+      },
+      "file": "d/xiangyang/jiekou1.c",
+      "id": "d/xiangyang/jiekou1",
+      "line": 8,
+      "long": "因为这儿是十字街口，所以非常热闹。小商小贩们在向行\n人吆喝着，兜售他们的商品。虽然襄阳饱受蒙古军侵扰，但这\n儿看不出人们有丝毫的紧张，好象他们已司空见惯、习以为常\n了。北面和西面是胡同，许多襄阳城的老百姓住在里面，东面\n和南面是青石铺就的大街。",
+      "objects": [
+        {
+          "path": "d/village/npc/seller",
+          "quantity": 1,
+          "raw": "\"/d/village/npc/seller\""
+        }
+      ],
+      "short": "大街口",
+      "source": "d/xiangyang/jiekou1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/xiaorong1",
+        "north": "d/xiangyang/xiaorong2",
+        "south": "d/xiangyang/eastroad2",
+        "west": "d/xiangyang/northroad2"
+      },
+      "file": "d/xiangyang/jiekou2.c",
+      "id": "d/xiangyang/jiekou2",
+      "line": 8,
+      "long": "因为这儿是十字街口，所以非常热闹。小商小贩们在向行\n人吆喝着，兜售他们的商品。虽然襄阳饱受蒙古军侵扰，但这\n儿看不出人们有丝毫的紧张，好象他们已司空见惯、习以为常\n了。北面和东面是小弄，许多襄阳城的老百姓住在里面，南面\n和西面是青石铺就的大街。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/kid",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kid\""
+        },
+        {
+          "path": "d/village/npc/seller",
+          "quantity": 1,
+          "raw": "\"/d/village/npc/seller\""
+        }
+      ],
+      "short": "大街口",
+      "source": "d/xiangyang/jiekou2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/juyihuayuan"
+      },
+      "file": "d/xiangyang/juyichufang.c",
+      "id": "d/xiangyang/juyichufang",
+      "line": 8,
+      "long": "这儿是聚义馆的厨房，一般只有白天有几个烧饭师傅在烧\n火做饭，供应（serve）伙食，到了晚上就看你的运气了。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/shaofanshifu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shaofanshifu\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/xiangyang/juyichufang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/juyihuayuan"
+      },
+      "file": "d/xiangyang/juyifemale.c",
+      "id": "d/xiangyang/juyifemale",
+      "line": 8,
+      "long": "这是间整洁的厢房，因门窗常闭着，光线很昏暗。房里别\n无他物，只有两边放着几张收拾得舒舒服服的大床，看着就让\n人想睡觉。",
+      "objects": [],
+      "short": "女客房",
+      "source": "d/xiangyang/juyifemale.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/juyifemale",
+        "north": "d/xiangyang/juyilang",
+        "south": "d/xiangyang/juyichufang",
+        "southeast": "d/xiangyang/juyiwupin",
+        "west": "d/xiangyang/juyimale"
+      },
+      "file": "d/xiangyang/juyihuayuan.c",
+      "id": "d/xiangyang/juyihuayuan",
+      "line": 8,
+      "long": "这是聚义馆的大花园。园内种着各种各样的花草，清风吹\n来，你能闻到股股花香。园内东西两侧各有一排厢房，北面是\n一湖池水，水上架着走廊，直通西大街。南面是馆内厨房，东\n南方向有一间物品房。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/guofu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guofu\""
+        }
+      ],
+      "short": "花园",
+      "source": "d/xiangyang/juyihuayuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/juyiyuan",
+        "south": "d/xiangyang/juyihuayuan"
+      },
+      "file": "d/xiangyang/juyilang.c",
+      "id": "d/xiangyang/juyilang",
+      "line": 8,
+      "long": "这时一条笔直的走廊，廊下是一湖池水。湖水映着长长垂\n柳，碧绿清澈，你能看见一些鱼在游来游去。南面就是一个大\n花园，圆内东西两侧各有一排厢房。",
+      "objects": [],
+      "short": "水上走廊",
+      "source": "d/xiangyang/juyilang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/juyiyuan"
+      },
+      "file": "d/xiangyang/juyilianwu1.c",
+      "id": "d/xiangyang/juyilianwu1",
+      "line": 8,
+      "long": "这里是聚义馆中用来练功的地方。有几个人正在专心致致\n地练武，有几个手持兵器，在互相拆招。身法灵动，犹如穿花\n蝴蝶一般，你不禁看花了眼，别的人则坐在地上的蒲团上苦练\n内力。",
+      "objects": [
+        {
+          "path": "clone/npc/tong-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/tong-ren\""
+        }
+      ],
+      "short": "练功场",
+      "source": "d/xiangyang/juyilianwu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/juyiyuan"
+      },
+      "file": "d/xiangyang/juyilianwu2.c",
+      "id": "d/xiangyang/juyilianwu2",
+      "line": 8,
+      "long": "这里是聚义馆中用来练功的地方。有几个人正在专心致致\n地练武，有几个手持兵器，在互相拆招。身法灵动，犹如穿花\n蝴蝶一般，你不禁看花了眼，别的人则坐在地上的蒲团上苦练\n内力。",
+      "objects": [
+        {
+          "path": "clone/npc/tong-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/tong-ren\""
+        }
+      ],
+      "short": "练功场",
+      "source": "d/xiangyang/juyilianwu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/juyihuayuan"
+      },
+      "file": "d/xiangyang/juyimale.c",
+      "id": "d/xiangyang/juyimale",
+      "line": 8,
+      "long": "这是间整洁的厢房，因门窗常闭着，光线很昏暗。房里别\n无他物，只有两边放着几张收拾得舒舒服服的大床，看着就让\n人想睡觉。",
+      "objects": [],
+      "short": "男客房",
+      "source": "d/xiangyang/juyimale.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xiangyang/juyihuayuan"
+      },
+      "file": "d/xiangyang/juyiwupin.c",
+      "id": "d/xiangyang/juyiwupin",
+      "line": 8,
+      "long": "这是聚义馆的堆放各种各样物品的房间。郭靖的二弟子武\n修文正在这儿负责向有任务的新手分发各种物品。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/wuxiuwen",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wuxiuwen\""
+        }
+      ],
+      "short": "物品房",
+      "source": "d/xiangyang/juyiwupin.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/juyilianwu1",
+        "north": "d/xiangyang/westjie2",
+        "south": "d/xiangyang/juyilang",
+        "west": "d/xiangyang/juyilianwu2"
+      },
+      "file": "d/xiangyang/juyiyuan.c",
+      "id": "d/xiangyang/juyiyuan",
+      "line": 8,
+      "long": "这里是襄阳安抚使按照郭靖、黄蓉的意思建的用来安置各\n地前来效力的义士的地方。南面是一条长长的通廊，东西两边\n是练武场。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/zhuziliu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhuziliu\""
+        }
+      ],
+      "short": "大院",
+      "source": "d/xiangyang/juyiyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/westroad1"
+      },
+      "file": "d/xiangyang/kedian.c",
+      "id": "d/xiangyang/kedian",
+      "line": 6,
+      "long": "这是一家对江湖人士来说很有名气的客栈。人们到襄阳来\n一般都住在这里，一是便宜，二能听到江湖上的许多事情。近\n年来，襄阳退敌数十次，南来北往的人们经过襄阳更是打尖在\n这儿，顺便拜访一下郭靖等侠衣之士。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/wudunru",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wudunru\""
+        }
+      ],
+      "short": "襄阳客栈",
+      "source": "d/xiangyang/kedian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/maoshe"
+      },
+      "file": "d/xiangyang/liwu.c",
+      "id": "d/xiangyang/liwu",
+      "line": 18,
+      "long": "这里是一间密封的小屋，看上去象是收藏珍贵物品的地方。靠北墙处\n摆放着一张木橱，仔细看去，里面居然有很多药材和无数小瓷瓶。但是都\n没有贴标签，必须要有较高深的医药知识才可能分辨清楚各种药名，找出\n有用的丹药（zhao yao）。",
+      "objects": [],
+      "short": "里屋",
+      "source": "d/xiangyang/liwu.c:18",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/northroad2"
+      },
+      "file": "d/xiangyang/majiu.c",
+      "id": "d/xiangyang/majiu",
+      "line": 6,
+      "long": "这里是襄阳城内唯一一家车马行。你可花钱租辆马车到各\n个地方去，能节约不少体力。近来因为郭夫人----黄蓉正在组\n织人力四处搜集防城材料，马夫积极响应，免费提供推车来运\n送各种防城材料。\n    西边马厩雨檐下的烂木柱上钉着一块破木牌。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/xiangyang/majiu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/liwu",
+        "south": "d/xiangyang/huafang",
+        "west": "d/xiangyang/huapu"
+      },
+      "file": "d/xiangyang/maoshe.c",
+      "id": "d/xiangyang/maoshe",
+      "item_desc": [
+        {
+          "label": "door",
+          "text": "这是一扇木门。\n"
+        }
+      ],
+      "line": 13,
+      "long": "这是一间茅舍，屋中木桌木凳，屋角有个放日常用具的木架，陈设跟\n寻常农家无异，只是纤尘不染，干净得过了份，甚至连墙脚之下，板壁缝\n中，也冲洗得没留下半点灰土，令人心中隐隐不安。木桌的抽屉是打开着\n的，好象刚刚有人在里面寻找（find）过什么。北面是里屋，有一扇小木\n门（door）隔着。",
+      "objects": [],
+      "short": "茅舍",
+      "source": "d/xiangyang/maoshe.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/jiedao"
+      },
+      "file": "d/xiangyang/minju1.c",
+      "id": "d/xiangyang/minju1",
+      "line": 8,
+      "long": "这是一家比较有钱人的住房，房子主人正在家里忙这忙那，\n看见你进来，急忙站起身向你打招呼。",
+      "objects": [],
+      "short": "民居",
+      "source": "d/xiangyang/minju1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/jiedao"
+      },
+      "file": "d/xiangyang/minju2.c",
+      "id": "d/xiangyang/minju2",
+      "line": 8,
+      "long": "这是一家比较有钱人的住房，房子主人正在家里忙这忙那，\n看见你进来，急忙站起身向你打招呼。",
+      "objects": [],
+      "short": "民居",
+      "source": "d/xiangyang/minju2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/eastjie3"
+      },
+      "file": "d/xiangyang/mujiang.c",
+      "id": "d/xiangyang/mujiang",
+      "line": 8,
+      "long": "这是一家简陋的木匠铺，一个中年木匠正蹲在地上钉东西。\n值此乱世，木匠们也只好制作些刀枪棍棒什么的以养家糊口。\n地上和墙角凌乱地堆放着一些木剑，木刀，木棍什么的，还有\n几件象锯子，刨子一类的木匠工具。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/mujiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mujiang\""
+        }
+      ],
+      "short": "木匠铺",
+      "source": "d/xiangyang/mujiang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/southjie2"
+      },
+      "file": "d/xiangyang/nixianglou.c",
+      "id": "d/xiangyang/nixianglou",
+      "line": 8,
+      "long": "襄阳城里没有不知道“觅香楼”的。虽是抗战时期，来往\n公务却多，饭后谈资也富，生意反见兴隆。楼下布置简易，顾\n客多是匆匆的行人，买点包子、鸡腿、米酒就赶路去了。楼上\n是雅座。抗战期间，厉行节约，不许挥霍，就没啥生意，只好\n关了。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "觅香楼",
+      "source": "d/xiangyang/nixianglou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/walln1",
+        "north": "d/xiangyang/northgate2",
+        "south": "d/xiangyang/northjie",
+        "westup": "d/xiangyang/walln2"
+      },
+      "file": "d/xiangyang/northgate1.c",
+      "id": "d/xiangyang/northgate1",
+      "line": 9,
+      "long": "这里是襄阳城的北城门的内城门，只见城门上方是三个大\n字。\n\n\t\t      玄武门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是上城头的石阶，向南进入\n城区。\n",
+      "notes": [
+        "long 原文含宏 ['HIB', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "玄武内门",
+      "source": "d/xiangyang/northgate1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/caodi1",
+        "north": "d/xiangyang/caodi3",
+        "south": "d/xiangyang/northgate1",
+        "west": "d/xiangyang/caodi2"
+      },
+      "file": "d/xiangyang/northgate2.c",
+      "id": "d/xiangyang/northgate2",
+      "line": 7,
+      "long": "这里是襄阳城的北城门，只见城门上方是三个大字。\n\n\t\t      玄武门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是很大的草地。\n",
+      "notes": [
+        "long 原文含宏 ['HIB', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "玄武外门",
+      "source": "d/xiangyang/northgate2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/chaguan",
+        "north": "d/xiangyang/northgate1",
+        "south": "d/xiangyang/dingzi",
+        "west": "d/xiangyang/bingying1"
+      },
+      "file": "d/xiangyang/northjie.c",
+      "id": "d/xiangyang/northjie",
+      "line": 8,
+      "long": "这是一条宽阔的青石街道，向南北两头延伸。北面是玄武\n内门，南边显得很繁忙。东边是一茶馆，一面上书“茶”的招\n幡在风中轻轻地摇曳着，一股股茶香扑面而来。西面是襄阳城\n的北兵营，隐隐能听见里面传来的操练声。",
+      "objects": [],
+      "short": "北大街",
+      "source": "d/xiangyang/northjie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/dingzi",
+        "north": "d/xiangyang/xinluofang",
+        "west": "d/xiangyang/jiekou1"
+      },
+      "file": "d/xiangyang/northroad1.c",
+      "id": "d/xiangyang/northroad1",
+      "line": 8,
+      "long": "这是一条用青石铺就的大道。只见北面是一条铺面很大的\n杂货铺，听说里面能买到许多东西。向东就是丁字街口，西面\n也是一个大街口，你好象看到一条大街通向南面。南面是一堵\n上盖红色琉璃瓦的高墙，里面是襄阳安抚使吕文德安排给他的\n布衣客卿、人称郭大侠郭靖的府邸。",
+      "objects": [],
+      "short": "北内大街",
+      "source": "d/xiangyang/northroad1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/jiekou2",
+        "north": "d/xiangyang/majiu",
+        "west": "d/xiangyang/dingzi"
+      },
+      "file": "d/xiangyang/northroad2.c",
+      "id": "d/xiangyang/northroad2",
+      "line": 8,
+      "long": "这是一条用青石铺就的大道。只见北面不时的有马车飞奔\n而出，噢，北面是车行。向西就是丁字街口，东面也是一个大\n街口，你好象看到一条大街通向南面。南面是一堵上盖红色琉\n璃瓦的高墙，里面是襄阳守城大将王坚的府邸。",
+      "objects": [],
+      "short": "北内大街",
+      "source": "d/xiangyang/northroad2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/southjie1"
+      },
+      "file": "d/xiangyang/qianzhuang.c",
+      "id": "d/xiangyang/qianzhuang",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "本钱庄提供以下服务：\n\u001b009$3,3,8,30#存钱:cun$zj#取钱:qu$zj#查账:check\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是襄阳的钱庄，因为这里商业相当发达，各地的商号\n都和这里有银钱来往。钱庄里有很多人在存取钱，也有人在兑\n换银两。看着这么多的钱财滚来滚去，真是让人眼馋啊。但眼\n下大敌当前，全城一致抵御元兵。钱庄的业务由华山弟子接管，\n支援大侠郭靖和郭夫人。墙上贴着一个牌子。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/huangzhen",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huangzhen\""
+        }
+      ],
+      "short": "钱庄",
+      "source": "d/xiangyang/qianzhuang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/westroad2"
+      },
+      "file": "d/xiangyang/shudian.c",
+      "id": "d/xiangyang/shudian",
+      "line": 8,
+      "long": "这里的老板刚从南阳搬来，听说以前他曾在嵩山少林寺出\n过家，后不知什么原因又还了俗，专门卖书为生。只见书店面\n积很大，以前曾是一座勾栏。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/shudianboss",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shudianboss\""
+        }
+      ],
+      "short": "书店",
+      "source": "d/xiangyang/shudian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/walls2",
+        "north": "d/xiangyang/southjie3",
+        "south": "d/xiangyang/southgate2",
+        "westup": "d/xiangyang/walls1"
+      },
+      "file": "d/xiangyang/southgate1.c",
+      "id": "d/xiangyang/southgate1",
+      "line": 7,
+      "long": "这里是襄阳城的南城门的内城门，只见城门上方是三个大\n字。\n\n\t\t      朱雀门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是上城头的石阶，向北进入\n城区。\n",
+      "notes": [
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "朱雀内门",
+      "source": "d/xiangyang/southgate1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/caodi4",
+        "north": "d/xiangyang/southgate1",
+        "south": "d/xiangyang/caodi6",
+        "west": "d/xiangyang/caodi5"
+      },
+      "file": "d/xiangyang/southgate2.c",
+      "id": "d/xiangyang/southgate2",
+      "line": 7,
+      "long": "这里是襄阳城的南城门，只见城门上方是三个大字。\n\n\t\t      朱雀门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是很大的草地。\n",
+      "notes": [
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "朱雀外门",
+      "source": "d/xiangyang/southgate2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/xuetang",
+        "north": "d/xiangyang/guangchang",
+        "south": "d/xiangyang/southjie2",
+        "west": "d/xiangyang/qianzhuang"
+      },
+      "file": "d/xiangyang/southjie1.c",
+      "id": "d/xiangyang/southjie1",
+      "line": 8,
+      "long": "这是一条宽阔的青石板街道，向南北两头延伸。南边就是\n朱雀门，北面是中央广场，西面是钱庄，东面是襄阳城内的唯\n一一家学堂。虽然襄阳战火不断，你仍能听到学堂里传来学生\n们朗朗地读书声。",
+      "objects": [],
+      "short": "南大街",
+      "source": "d/xiangyang/southjie1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/nixianglou",
+        "north": "d/xiangyang/southjie1",
+        "south": "d/xiangyang/southjie3",
+        "west": "d/xiangyang/duchang"
+      },
+      "file": "d/xiangyang/southjie2.c",
+      "id": "d/xiangyang/southjie2",
+      "line": 8,
+      "long": "这里是襄阳城里的繁华地段，虽然久经战火，但在郭靖等\n人的保卫下，襄阳的老百姓过着非常安安稳稳的生活。西边是\n襄阳城内最大的一家玩场。东边是一座两层的楼阁，挂着“酒”\n的招帘，门额上悬挂一方横匾，上书“觅香楼”三字。一阵阵\n酒肉香味扑鼻而来。",
+      "objects": [
+        {
+          "path": "d/city/npc/liumang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/liumang\""
+        }
+      ],
+      "short": "南大街",
+      "source": "d/xiangyang/southjie2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/tiejiangpu",
+        "north": "d/xiangyang/southjie2",
+        "south": "d/xiangyang/southgate1",
+        "west": "d/xiangyang/bingying3"
+      },
+      "file": "d/xiangyang/southjie3.c",
+      "id": "d/xiangyang/southjie3",
+      "line": 8,
+      "long": "这里是襄阳城南大街的南头。南面就是朱雀内门，北边非\n常热闹。东边是为襄阳城守军打制铠甲武器的兵器铺。十余年\n来，由于蒙古军的侵犯，叮叮当当的打铁声音就一直响个不停。\n西面是襄阳城的南兵营，隐隐能听见里面传来的兵士们的操练\n声。",
+      "objects": [],
+      "short": "南大街",
+      "source": "d/xiangyang/southjie3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/southjie3"
+      },
+      "file": "d/xiangyang/tiejiangpu.c",
+      "id": "d/xiangyang/tiejiangpu",
+      "line": 8,
+      "long": "这里原来是一家极其简陋的铁匠铺。近年来蒙古大军屡次\n进犯襄阳，这家铁匠铺被官府征用，作为官办作坊。目前规模\n很大，一般用来为襄阳守军打造铠甲、兵器等，近来因襄阳需\n筹备守城物资，奉郭夫人之命也生产一些铁钎、铁锤、伐木斧\n头等。只见几十个铁匠正叮叮当当地忙个不停。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/smith",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/smith\""
+        }
+      ],
+      "short": "兵器铺",
+      "source": "d/xiangyang/tiejiangpu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/eastgate1",
+        "southup": "d/xiangyang/walle3"
+      },
+      "file": "d/xiangyang/walle1.c",
+      "id": "d/xiangyang/walle1",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walle1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xiangyang/walle4",
+        "southdown": "d/xiangyang/eastgate1"
+      },
+      "file": "d/xiangyang/walle2.c",
+      "id": "d/xiangyang/walle2",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walle2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/walle1",
+        "southup": "d/xiangyang/walle5"
+      },
+      "file": "d/xiangyang/walle3.c",
+      "id": "d/xiangyang/walle3",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walle3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xiangyang/walle6",
+        "southdown": "d/xiangyang/walle2"
+      },
+      "file": "d/xiangyang/walle4.c",
+      "id": "d/xiangyang/walle4",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walle4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/walle3",
+        "southup": "d/xiangyang/walle7"
+      },
+      "file": "d/xiangyang/walle5.c",
+      "id": "d/xiangyang/walle5",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walle5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xiangyang/walle8",
+        "southdown": "d/xiangyang/walle4"
+      },
+      "file": "d/xiangyang/walle6.c",
+      "id": "d/xiangyang/walle6",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walle6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/walle5",
+        "southwest": "d/xiangyang/walls8"
+      },
+      "file": "d/xiangyang/walle7.c",
+      "id": "d/xiangyang/walle7",
+      "line": 8,
+      "long": "这里是襄阳的东城头。一些宋兵正在城头巡逻，一个牙将\n正在这儿负责接受各种守城材料，一些弓箭手正拈弓搭箭紧盯\n着城下的动静。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "东城头",
+      "source": "d/xiangyang/walle7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xiangyang/walln7",
+        "southdown": "d/xiangyang/walle6"
+      },
+      "file": "d/xiangyang/walle8.c",
+      "id": "d/xiangyang/walle8",
+      "line": 8,
+      "long": "这里是襄阳的东城头。一些宋兵正在城头巡逻，一个牙将\n正在这儿负责接受各种守城材料，一些弓箭手正拈弓搭箭紧盯\n着城下的动静。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "东城头",
+      "source": "d/xiangyang/walle8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/walln3",
+        "westdown": "d/xiangyang/northgate1"
+      },
+      "file": "d/xiangyang/walln1.c",
+      "id": "d/xiangyang/walln1",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walln1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/northgate1",
+        "westup": "d/xiangyang/walln4"
+      },
+      "file": "d/xiangyang/walln2.c",
+      "id": "d/xiangyang/walln2",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walln2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/walln5",
+        "westdown": "d/xiangyang/walln1"
+      },
+      "file": "d/xiangyang/walln3.c",
+      "id": "d/xiangyang/walln3",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walln3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/walln2",
+        "westup": "d/xiangyang/walln6"
+      },
+      "file": "d/xiangyang/walln4.c",
+      "id": "d/xiangyang/walln4",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walln4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/walln7",
+        "westdown": "d/xiangyang/walln3"
+      },
+      "file": "d/xiangyang/walln5.c",
+      "id": "d/xiangyang/walln5",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walln5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/walln4",
+        "westup": "d/xiangyang/walln8"
+      },
+      "file": "d/xiangyang/walln6.c",
+      "id": "d/xiangyang/walln6",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walln6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/xiangyang/walle8",
+        "westdown": "d/xiangyang/walln5"
+      },
+      "file": "d/xiangyang/walln7.c",
+      "id": "d/xiangyang/walln7",
+      "line": 8,
+      "long": "这里是襄阳的北城头。一些宋兵正在城头巡逻，一个牙将\n正在这儿负责接受各种守城材料，一些弓箭手正拈弓搭箭紧盯\n着城下的动静。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "北城头",
+      "source": "d/xiangyang/walln7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/walln6",
+        "southwest": "d/xiangyang/wallw7"
+      },
+      "file": "d/xiangyang/walln8.c",
+      "id": "d/xiangyang/walln8",
+      "line": 8,
+      "long": "这里是襄阳的北城头。一些宋兵正在城头巡逻，一个牙将\n正在这儿负责接受各种守城材料，一些弓箭手正拈弓搭箭紧盯\n着城下的动静。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "北城头",
+      "source": "d/xiangyang/walln8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/southgate1",
+        "westup": "d/xiangyang/walls3"
+      },
+      "file": "d/xiangyang/walls1.c",
+      "id": "d/xiangyang/walls1",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walls1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/walls4",
+        "westdown": "d/xiangyang/southgate1"
+      },
+      "file": "d/xiangyang/walls2.c",
+      "id": "d/xiangyang/walls2",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walls2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/walls1",
+        "westup": "d/xiangyang/walls5"
+      },
+      "file": "d/xiangyang/walls3.c",
+      "id": "d/xiangyang/walls3",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walls3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/walls6",
+        "westdown": "d/xiangyang/walls2"
+      },
+      "file": "d/xiangyang/walls4.c",
+      "id": "d/xiangyang/walls4",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walls4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/walls3",
+        "westup": "d/xiangyang/walls7"
+      },
+      "file": "d/xiangyang/walls5.c",
+      "id": "d/xiangyang/walls5",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walls5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xiangyang/walls8",
+        "westdown": "d/xiangyang/walls4"
+      },
+      "file": "d/xiangyang/walls6.c",
+      "id": "d/xiangyang/walls6",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/walls6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xiangyang/walls5",
+        "northwest": "d/xiangyang/wallw8"
+      },
+      "file": "d/xiangyang/walls7.c",
+      "id": "d/xiangyang/walls7",
+      "line": 8,
+      "long": "这里是襄阳的南城头。一些宋兵正在城头巡逻，一个牙将\n正在这儿负责接受各种守城材料，一些弓箭手正拈弓搭箭紧盯\n着城下的动静。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "南城头",
+      "source": "d/xiangyang/walls7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/xiangyang/walle7",
+        "westdown": "d/xiangyang/walls6"
+      },
+      "file": "d/xiangyang/walls8.c",
+      "id": "d/xiangyang/walls8",
+      "line": 8,
+      "long": "这里是襄阳的南城头。一些宋兵正在城头巡逻，一个牙将\n正在这儿负责接受各种守城材料，一些弓箭手正拈弓搭箭紧盯\n着城下的动静。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "南城头",
+      "source": "d/xiangyang/walls8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xiangyang/wallw3",
+        "southdown": "d/xiangyang/westgate1"
+      },
+      "file": "d/xiangyang/wallw1.c",
+      "id": "d/xiangyang/wallw1",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/wallw1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/westgate1",
+        "southup": "d/xiangyang/wallw4"
+      },
+      "file": "d/xiangyang/wallw2.c",
+      "id": "d/xiangyang/wallw2",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/wallw2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xiangyang/wallw5",
+        "southdown": "d/xiangyang/wallw1"
+      },
+      "file": "d/xiangyang/wallw3.c",
+      "id": "d/xiangyang/wallw3",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/wallw3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/wallw2",
+        "southup": "d/xiangyang/wallw6"
+      },
+      "file": "d/xiangyang/wallw4.c",
+      "id": "d/xiangyang/wallw4",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/wallw4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/xiangyang/wallw7",
+        "southdown": "d/xiangyang/wallw3"
+      },
+      "file": "d/xiangyang/wallw5.c",
+      "id": "d/xiangyang/wallw5",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/wallw5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/wallw4",
+        "southup": "d/xiangyang/wallw8"
+      },
+      "file": "d/xiangyang/wallw6.c",
+      "id": "d/xiangyang/wallw6",
+      "line": 8,
+      "long": "这是登向城头的石阶，因为城墙很高，所以很陡。石阶两\n侧有可供拉车上下的斜坡道。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/xiangyang/wallw6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/xiangyang/walln8",
+        "southdown": "d/xiangyang/wallw5"
+      },
+      "file": "d/xiangyang/wallw7.c",
+      "id": "d/xiangyang/wallw7",
+      "line": 8,
+      "long": "这里是襄阳的西城头。一些宋兵正在城头巡逻，一个牙将\n正在这儿负责接受各种守城材料，一些弓箭手正拈弓搭箭紧盯\n着城下的动静。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "西城头",
+      "source": "d/xiangyang/wallw7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiangyang/wallw6",
+        "southeast": "d/xiangyang/walls7"
+      },
+      "file": "d/xiangyang/wallw8.c",
+      "id": "d/xiangyang/wallw8",
+      "line": 8,
+      "long": "这里是襄阳的西城头。一些宋兵正在城头巡逻，一个牙将\n正在这儿负责接受各种守城材料，一些弓箭手正拈弓搭箭紧盯\n着城下的动静。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/ya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ya\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "西城头",
+      "source": "d/xiangyang/wallw8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/westjie3",
+        "northup": "d/xiangyang/wallw1",
+        "southup": "d/xiangyang/wallw2",
+        "west": "d/xiangyang/westgate2"
+      },
+      "file": "d/xiangyang/westgate1.c",
+      "id": "d/xiangyang/westgate1",
+      "line": 7,
+      "long": "这里是襄阳城的西城门的内城门，只见城门上方是三个大\n字。\n\n\t\t      白虎门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是上城头的石阶，向东进入\n城区。\n",
+      "notes": [
+        "long 原文含宏 ['HIW', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "白虎内门",
+      "source": "d/xiangyang/westgate1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/westgate1"
+      },
+      "file": "d/xiangyang/westgate2.c",
+      "id": "d/xiangyang/westgate2",
+      "line": 7,
+      "long": "这里是襄阳城的西城门，只见城门上方是三个大字。\n\n\t\t      白虎门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是很大的草地。\n",
+      "notes": [
+        "long 原文含宏 ['HIW', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/pi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pi\""
+        },
+        {
+          "path": "d/xiangyang/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "白虎外门",
+      "source": "d/xiangyang/westgate2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/guangchang",
+        "north": "d/xiangyang/guofugate",
+        "south": "d/xiangyang/dangpu",
+        "west": "d/xiangyang/westjie2"
+      },
+      "file": "d/xiangyang/westjie1.c",
+      "id": "d/xiangyang/westjie1",
+      "line": 8,
+      "long": "这是一条宽阔的青石板街道，向东西两头延伸。西边是一\n个大十字街口。东面是襄阳的中央广场，北边是人称郭大侠郭\n靖的府邸大门，不时地有人从那里进进出出。南面是一家当铺，\n听说里面常能买到你所需的东西。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/poorman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/poorman\""
+        }
+      ],
+      "short": "西大街",
+      "source": "d/xiangyang/westjie1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/westjie1",
+        "north": "d/xiangyang/westroad1",
+        "south": "d/xiangyang/juyiyuan",
+        "west": "d/xiangyang/westjie3"
+      },
+      "file": "d/xiangyang/westjie2.c",
+      "id": "d/xiangyang/westjie2",
+      "line": 8,
+      "long": "这儿是很大的十字街口，北边是西内大街，南面是一座彩\n楼，楼前高高的挂着一方大匾，上面用正楷写着“聚义馆”，\n落款“朱子柳”。东边通向中央广场，西面可达白虎门。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/wusantong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wusantong\""
+        }
+      ],
+      "short": "西大街",
+      "source": "d/xiangyang/westjie2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiangyang/westjie2",
+        "north": "d/xiangyang/bingying4",
+        "south": "d/xiangyang/dajiaochang",
+        "west": "d/xiangyang/westgate1"
+      },
+      "file": "d/xiangyang/westjie3.c",
+      "id": "d/xiangyang/westjie3",
+      "line": 8,
+      "long": "这是一条宽阔的青石街道，向东西两头延伸。西面是白虎\n内门，东边是一个大十字街口，只见人来人往，络绎不绝。南\n边是大校场。北面是襄阳城的西兵营，隐隐能听见里面传来的\n宋兵的操练声。",
+      "objects": [],
+      "short": "西大街",
+      "source": "d/xiangyang/westjie3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/westroad2",
+        "south": "d/xiangyang/westjie2",
+        "west": "d/xiangyang/kedian"
+      },
+      "file": "d/xiangyang/westroad1.c",
+      "id": "d/xiangyang/westroad1",
+      "line": 8,
+      "long": "这是一条青石铺就的大街。隐隐地能望见南面是一座很高\n的彩楼，东面是一堵盖着红色琉璃瓦的高墙，里面是郭府大院。\n西面是襄阳城老字号的客店，北面是青石铺的大街。",
+      "objects": [],
+      "short": "西内大街",
+      "source": "d/xiangyang/westroad1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/jiekou1",
+        "south": "d/xiangyang/westroad1",
+        "west": "d/xiangyang/shudian"
+      },
+      "file": "d/xiangyang/westroad2.c",
+      "id": "d/xiangyang/westroad2",
+      "line": 8,
+      "long": "这是一条青石铺就的大街。北面是十字街口。隐隐地能望\n见南面是一座很高的彩楼，东面是一堵盖着红色琉璃瓦的高墙，\n里面是郭府大院。西面是襄阳城内新开的一家书店，听说里面\n能买到很好的书。",
+      "objects": [],
+      "short": "西内大街",
+      "source": "d/xiangyang/westroad2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/jiekou2"
+      },
+      "file": "d/xiangyang/xiaorong1.c",
+      "id": "d/xiangyang/xiaorong1",
+      "line": 8,
+      "long": "这里是襄阳城内老百姓的居住区。只见小弄两边是有些小\n店面，有米行、小杂货铺等。一些居民从这里进进出出。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/kid",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "胡同",
+      "source": "d/xiangyang/xiaorong1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/jiekou2"
+      },
+      "file": "d/xiangyang/xiaorong2.c",
+      "id": "d/xiangyang/xiaorong2",
+      "line": 8,
+      "long": "这里是襄阳城内老百姓的居住区。只见小弄两边是有些小\n店面，有米行、小杂货铺等。一些居民从这里进进出出。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/boy",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boy\""
+        },
+        {
+          "path": "d/xiangyang/npc/girl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girl\""
+        }
+      ],
+      "short": "胡同",
+      "source": "d/xiangyang/xiaorong2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/huapu"
+      },
+      "file": "d/xiangyang/xibian.c",
+      "id": "d/xiangyang/xibian",
+      "item_desc": [
+        {
+          "label": "xiaoxi",
+          "text": "这是一条小溪，溪水清澈透底，可以在这里舀水(yao shui)浇花。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是大路边数十丈处的田埂，有一条清澈的小溪（xiaoxi）蜿蜒盘\n桓。此处方圆数里四下少有人烟，田地也有些荒芜。只是南边有几间茅舍\n和一大片清香四溢的花圃，跟这边的冷清形成了鲜明对比。",
+      "notes": [
+        "long 定义了 2 次"
+      ],
+      "objects": [],
+      "short": "溪边",
+      "source": "d/xiangyang/xibian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiangyang/northroad1"
+      },
+      "file": "d/xiangyang/xinluofang.c",
+      "id": "d/xiangyang/xinluofang",
+      "line": 8,
+      "long": "新罗坊，顾名思义是给新罗人住的地方，不过其实现在新\n罗已经被高丽所灭掉，这里应该叫做高丽坊的。可是大家已经\n习惯了，于是便还这么叫。这里住着许多高丽商人，也有些高\n丽的使臣进东京城路过襄阳，便也住在这里。这里的高丽商人\n总有很多很好的货物，大家都喜欢来买，于是这里就非常的热\n闹了。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/gaoli",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gaoli\""
+        }
+      ],
+      "short": "新罗坊",
+      "source": "d/xiangyang/xinluofang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/southjie1"
+      },
+      "file": "d/xiangyang/xuetang.c",
+      "id": "d/xiangyang/xuetang",
+      "line": 8,
+      "long": "这里是襄阳的学堂，窗明几净，一尘不染。一位庄重严肃\n的老先生坐在太师椅上讲学。在他的两侧坐满了求学的学生。\n一张古意盎然的书案放在老先生的前面，案上摆着几本翻开了\n的线装书籍。",
+      "objects": [
+        {
+          "path": "d/xiangyang/npc/laoxiansheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laoxiansheng\""
+        }
+      ],
+      "short": "学堂",
+      "source": "d/xiangyang/xuetang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiangyang/eastjie1"
+      },
+      "file": "d/xiangyang/yaopu.c",
+      "id": "d/xiangyang/yaopu",
+      "line": 8,
+      "long": "药铺不大，却异常的整洁；正面是柜台，柜台后面是个大\n柜子几百个小抽屉上一一用红纸标着药材的名称；靠近屋顶的\n墙上悬着一块黑底金字的匾额，写着“妙手回春”。地下几个\n伙计正在分拣刚刚收购来的草药。东边一张小矮桌儿，上面放\n着笔墨纸砚，桌后坐着一位老郎中。一股刺鼻药味充满了整个\n房间。",
+      "objects": [
+        {
+          "path": "d/city/npc/huoji",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/huoji\""
+        }
+      ],
+      "short": "药铺",
+      "source": "d/xiangyang/yaopu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiangyang/eastroad2"
+      },
+      "file": "d/xiangyang/zhonglie.c",
+      "id": "d/xiangyang/zhonglie",
+      "line": 8,
+      "long": "这里是襄阳城的忠烈祠，十余年来为保卫襄阳而牺牲的烈\n士遗骨都安葬在这里，每个有爱国心的好汉到这都会来祭奠一\n下忠魂。",
+      "objects": [],
+      "short": "忠烈祠",
+      "source": "d/xiangyang/zhonglie.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/xiangyang/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 331,
+    "exits_dynamic": 0,
+    "exits_resolved": 331,
+    "exits_static": 331,
+    "exits_unresolved": 0,
+    "object_ref_entries": 110,
+    "rooms": 160,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 72,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

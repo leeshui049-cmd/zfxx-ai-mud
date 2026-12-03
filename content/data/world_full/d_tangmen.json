@@ -1,0 +1,1548 @@
+{
+  "area": "d/tangmen",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/tangmen/xiaoxiao-lou",
+        "north": "d/tangmen/changlang4",
+        "west": "d/tangmen/xingtang"
+      },
+      "file": "d/tangmen/bingqiku.c",
+      "id": "d/tangmen/bingqiku",
+      "line": 8,
+      "long": "\t这里是唐门的兵器库，里面整整齐齐堆放着各种各样的暗器及刀剑，唐门弟子\n可以在这儿取用。库里还有火炉和铁锤，可以自己升火打造(da)钢镖。",
+      "objects": [
+        {
+          "path": "d/tangmen/obj/gangbiao1",
+          "quantity": 15,
+          "raw": "\"/d/tangmen/obj/gangbiao1\""
+        }
+      ],
+      "short": "兵器库",
+      "source": "d/tangmen/bingqiku.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/xinyitang",
+        "south": "d/tangmen/changlang2"
+      },
+      "file": "d/tangmen/changlang1.c",
+      "id": "d/tangmen/changlang1",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往北就是心意堂。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/jizuting",
+        "south": "d/tangmen/changlang11"
+      },
+      "file": "d/tangmen/changlang10.c",
+      "id": "d/tangmen/changlang10",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往北就是祭祖厅。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang10",
+        "south": "d/tangmen/guajiantang"
+      },
+      "file": "d/tangmen/changlang11.c",
+      "id": "d/tangmen/changlang11",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往南是挂剑堂。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/xiaoxiao-lou",
+        "south": "d/tangmen/changlang13"
+      },
+      "file": "d/tangmen/changlang12.c",
+      "id": "d/tangmen/changlang12",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往北是潇潇暮雨楼。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang12",
+        "south": "d/tangmen/zhanmeige"
+      },
+      "file": "d/tangmen/changlang13.c",
+      "id": "d/tangmen/changlang13",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往南就是展梅阁。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/zhanmeige",
+        "south": "d/tangmen/changlang15"
+      },
+      "file": "d/tangmen/changlang14.c",
+      "id": "d/tangmen/changlang14",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往北就是展梅阁。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang14",
+        "south": "d/tangmen/wumiange"
+      },
+      "file": "d/tangmen/changlang15.c",
+      "id": "d/tangmen/changlang15",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往南就是无眠阁。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/duanmuting",
+        "west": "d/tangmen/zhawujian"
+      },
+      "file": "d/tangmen/changlang16.c",
+      "id": "d/tangmen/changlang16",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/changlang18",
+        "west": "d/tangmen/guajiantang"
+      },
+      "file": "d/tangmen/changlang17.c",
+      "id": "d/tangmen/changlang17",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。东面是挂剑堂。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang17.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/changlang19",
+        "north": "d/tangmen/lianwuchang",
+        "west": "d/tangmen/changlang17"
+      },
+      "file": "d/tangmen/changlang18.c",
+      "id": "d/tangmen/changlang18",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往北是练武场。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang18.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/wumiange",
+        "west": "d/tangmen/changlang18"
+      },
+      "file": "d/tangmen/changlang19.c",
+      "id": "d/tangmen/changlang19",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往东就是无眠阁。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang19.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang1",
+        "south": "d/tangmen/dating"
+      },
+      "file": "d/tangmen/changlang2.c",
+      "id": "d/tangmen/changlang2",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往南是议事大厅。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/tianxingting",
+        "south": "d/tangmen/xiaoxiao-lou"
+      },
+      "file": "d/tangmen/changlang20.c",
+      "id": "d/tangmen/changlang20",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往北就是天星厅。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang20.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang22",
+        "south": "d/tangmen/tianxingting"
+      },
+      "file": "d/tangmen/changlang21.c",
+      "id": "d/tangmen/changlang21",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往南就是天星厅。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang21.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/huayuan8",
+        "south": "d/tangmen/changlang21"
+      },
+      "file": "d/tangmen/changlang22.c",
+      "id": "d/tangmen/changlang22",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang22.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/huayuan9",
+        "south": "d/tangmen/changlang4"
+      },
+      "file": "d/tangmen/changlang3.c",
+      "id": "d/tangmen/changlang3",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang3",
+        "south": "d/tangmen/bingqiku"
+      },
+      "file": "d/tangmen/changlang4.c",
+      "id": "d/tangmen/changlang4",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往南是兵器库。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/dating",
+        "south": "d/tangmen/changlang9"
+      },
+      "file": "d/tangmen/changlang8.c",
+      "id": "d/tangmen/changlang8",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。这里往北就是议事大厅。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang8",
+        "south": "d/tangmen/jizuting"
+      },
+      "file": "d/tangmen/changlang9.c",
+      "id": "d/tangmen/changlang9",
+      "line": 7,
+      "long": "这里一段长廊，两旁是红木廊柱，顶上有很漂亮的漆画和书法。每一段长廊的\n书画恰好都组成了一个故事或是一个久远的传说。南面是祭祖厅。\n",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/tangmen/changlang9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/tanggate",
+        "south": "d/tangmen/zhulin"
+      },
+      "file": "d/tangmen/chapu.c",
+      "id": "d/tangmen/chapu",
+      "line": 11,
+      "long": "\t这是路旁一个简陋的茶铺，周围满是竹林环绕，环境倒是清幽，简单的几张竹\n桌.竹椅，时不时有人坐着歇歇脚，喝两口茉莉花茶。茶铺的主人是个十五.六岁的小姑\n娘，可爱伶俐，来这儿就算是不喝茶，看看她也是很开心的事儿。南边有一道竹门虚掩着。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tangtian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tangtian\""
+        }
+      ],
+      "short": "茶铺",
+      "source": "d/tangmen/chapu.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/kefang",
+        "southeast": "d/tangmen/huayuan9"
+      },
+      "file": "d/tangmen/chashi.c",
+      "id": "d/tangmen/chashi",
+      "item_desc": [
+        {
+          "label": "檀香木桌",
+          "text": "一张精致的檀香木桌，上面放着水果盘和饮茶器具。\n"
+        },
+        {
+          "label": "竹椅",
+          "text": "一只青竹打制的靠椅，躺上去摇摇晃晃，非常惬意！\n"
+        },
+        {
+          "label": "檀香雕花窗",
+          "text": "可以看得见大片繁茂的花丛,五颜六色，很是喜人。\n"
+        }
+      ],
+      "line": 14,
+      "long": "    这是唐门待客的茶室。满屋茶香、果香四溢，茶、果都是唐门“百果山庄”自\n产的精品。室内摆设很雅致，有几张精致的檀香木桌(table),以及几把竹椅(chair)四\n面是檀香雕花窗(window),可以望见窗外的花园。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tangjing",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tangjing\""
+        },
+        {
+          "path": "d/tangmen/obj/shuimitao",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/shuimitao\""
+        },
+        {
+          "path": "d/tangmen/obj/tea",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/tea\""
+        },
+        {
+          "path": "d/tangmen/obj/dawancha",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/dawancha\""
+        }
+      ],
+      "short": "茶室",
+      "source": "d/tangmen/chashi.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tangmen/duanmuting"
+      },
+      "file": "d/tangmen/chufang.c",
+      "id": "d/tangmen/chufang",
+      "line": 7,
+      "long": "     这里是唐门的厨房。阵阵川菜独特的香味扑鼻而来，让人竟不住口水都快流\n到下巴了。据说唐门的厨师当年还进过御厨，专为皇帝老儿煮川菜。房中挂着串串辣\n椒，这是川菜最重要的调味品。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/wangsao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wangsao\""
+        },
+        {
+          "path": "d/tangmen/obj/shan",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shan\""
+        },
+        {
+          "path": "d/tangmen/obj/roupian",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/roupian\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/tangmen/chufang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tangmen/zhaobi",
+        "west": "d/tangmen/jingji/enter"
+      },
+      "file": "d/tangmen/damen.c",
+      "id": "d/tangmen/damen",
+      "item_desc": [
+        {
+          "label": "【画舫】",
+          "text": "近岸处有一座画舫，也许喊(yell)一声船家就能听见。\n\u001b009叫船:yell boat\n"
+        },
+        {
+          "label": "对联",
+          "text": "\u001b[1;33m\n百\t\t\t一\n\n年\t\t\t腔\n\n世\t\t\t热\n\n家\t\t\t血\n\n传\t\t\t可\n\n千\t\t\t快\n\n古\t\t\t意\n\n风\t\t\t恩\n\n流\t\t\t仇\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 17,
+      "long": "下了画舫，抬头一望，赫然见到“唐家堡”三个大字。你已经来到了神秘而声名显赫\n声名显赫的唐门。高大的门让你不由得不仰视，大门口是两个威武雄壮的铜狮，两旁是笔\n力遒劲的对联(distich)。\n",
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIY', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tang_buping",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tang_buping\""
+        },
+        {
+          "path": "d/tangmen/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "唐家堡",
+      "source": "d/tangmen/damen.c:17",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/huayuan2",
+        "south": "d/tangmen/mochi"
+      },
+      "file": "d/tangmen/danqingge.c",
+      "id": "d/tangmen/danqingge",
+      "line": 6,
+      "long": "\t这是花园中一座雅致的阁楼。唐门中颇多喜好舞文弄墨的弟子，常常聚在丹\n青阁中交流书法、画技。阁中挂着许多画卷、书法作品。往南走是一汪池水。",
+      "objects": [],
+      "short": "丹青阁",
+      "source": "d/tangmen/danqingge.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/xingtang",
+        "north": "d/tangmen/changlang2",
+        "south": "d/tangmen/changlang8",
+        "west": "d/tangmen/jingyitang"
+      },
+      "file": "d/tangmen/dating.c",
+      "id": "d/tangmen/dating",
+      "item_desc": [
+        {
+          "label": "八卦图",
+          "text": "\u001b[1;33m很奇怪的八卦图，不知道唐门为什么要在这儿刻上它。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 8,
+      "long": "这里是唐门的议事大厅。平时一般不使用，只有在唐门发生重大事情的时\n候，唐门的长辈才在这儿聚集商量。整个大厅建筑得很奇怪，四周有八根朱红大柱\n地面黝黑发亮，是唐门平时冶炼暗器所剩的铁屑溶制成的整块。正中是一个很大的\n八卦图(bagua)。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/dizi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "议事大厅",
+      "source": "d/tangmen/dating.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/guajiantang",
+        "north": "d/tangmen/chufang",
+        "west": "d/tangmen/changlang16"
+      },
+      "file": "d/tangmen/duanmuting.c",
+      "id": "d/tangmen/duanmuting",
+      "line": 7,
+      "long": "\t这里是断木亭。堆放了许多粗大的树干，有几个唐门弟子居然在用手掌劈木\n柴，累得满头大汗。往北走就是厨房，有一阵阵饭菜的香气传来。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tang_meng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tang_meng\""
+        }
+      ],
+      "short": "断木亭",
+      "source": "d/tangmen/duanmuting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/fufeng",
+        "northwest": "d/tangmen/zhulin"
+      },
+      "file": "d/tangmen/feicui.c",
+      "id": "d/tangmen/feicui",
+      "line": 7,
+      "long": "\t你仍然身处竹林中，这一段竹林全部是高大的楠竹，青石路两旁的竹子遮天闭\n日，只是偶尔有点点光亮泄在路上，青青的竹林裹着小路，犹如翡翠做的一般，所以这\n儿叫做“翡翠长廊”。",
+      "objects": [],
+      "short": "翡翠长廊",
+      "source": "d/tangmen/feicui.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/tangmen/feicui"
+      },
+      "file": "d/tangmen/fufeng.c",
+      "id": "d/tangmen/fufeng",
+      "item_desc": [
+        {
+          "label": "【画舫】",
+          "text": "近岸处有一座画舫，也许喊(yell)一声船家就能听见。\n\u001b009叫船:yell boat\n"
+        }
+      ],
+      "line": 17,
+      "long": "    出了竹林，面前是一片平静的湖面(lake)，微风拂过，水面泛起鳞鳞波纹。远\n远望去，湖中水雾蒙蒙，隐约有一个小岛的影子。水域很宽望不到对岸。",
+      "objects": [],
+      "short": "扶风湖",
+      "source": "d/tangmen/fufeng.c:17",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/changlang17",
+        "north": "d/tangmen/changlang11",
+        "up": "d/tangmen/jiaolou6",
+        "west": "d/tangmen/duanmuting"
+      },
+      "file": "d/tangmen/guajiantang.c",
+      "id": "d/tangmen/guajiantang",
+      "line": 8,
+      "long": "\t这里是挂剑堂。唐门是武林世家，当然有很多喜好收集兵器的人。剑是兵器\n之王，经过历代的收集，已经有不少神兵利器陈列在挂剑堂中。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/dizi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "挂剑堂",
+      "source": "d/tangmen/guajiantang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/tangmen/huafang.c",
+      "id": "d/tangmen/huafang",
+      "line": 7,
+      "long": "        一座画舫，是唐门平时接送弟子出入的工具，有时也用来游湖。舫上的雕\n花护栏、蜀绣窗帘皆是精美之物。撑船的是个二十几岁的姑娘--唐门弟子唐菱，看起来\n很柔弱，臂力却是惊人。在她的掌握下，画舫飞快得向湖心驶去。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "画舫",
+      "source": "d/tangmen/huafang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/jizhuting",
+        "west": "d/tangmen/qianliju"
+      },
+      "file": "d/tangmen/huayuan.c",
+      "id": "d/tangmen/huayuan",
+      "line": 8,
+      "long": "\t.......",
+      "objects": [],
+      "short": "»¨Ô°",
+      "source": "d/tangmen/huayuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/liujiantang",
+        "west": "d/tangmen/huayuan2"
+      },
+      "file": "d/tangmen/huayuan1.c",
+      "id": "d/tangmen/huayuan1",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/yahuan",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/yahuan\""
+        }
+      ],
+      "short": "花园",
+      "source": "d/tangmen/huayuan1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/kuixinlou",
+        "south": "d/tangmen/huayuan11"
+      },
+      "file": "d/tangmen/huayuan10.c",
+      "id": "d/tangmen/huayuan10",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan10.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/huayuan10",
+        "south": "d/tangmen/zhawujian"
+      },
+      "file": "d/tangmen/huayuan11.c",
+      "id": "d/tangmen/huayuan11",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan11.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/jizuting",
+        "west": "d/tangmen/qianliju"
+      },
+      "file": "d/tangmen/huayuan12.c",
+      "id": "d/tangmen/huayuan12",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan12.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/huayuan1",
+        "south": "d/tangmen/danqingge",
+        "west": "d/tangmen/huayuan3"
+      },
+      "file": "d/tangmen/huayuan2.c",
+      "id": "d/tangmen/huayuan2",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/huayuan2",
+        "west": "d/tangmen/huayuan4"
+      },
+      "file": "d/tangmen/huayuan3.c",
+      "id": "d/tangmen/huayuan3",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/huayuan3",
+        "south": "d/tangmen/huayuan5",
+        "westup": "d/tangmen/jiaolou1"
+      },
+      "file": "d/tangmen/huayuan4.c",
+      "id": "d/tangmen/huayuan4",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/yahuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yahuan\""
+        }
+      ],
+      "short": "花园",
+      "source": "d/tangmen/huayuan4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/huayuan4",
+        "south": "d/tangmen/paifang"
+      },
+      "file": "d/tangmen/huayuan5.c",
+      "id": "d/tangmen/huayuan5",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。往南是一座牌坊。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/kefang",
+        "west": "d/tangmen/liujiantang"
+      },
+      "file": "d/tangmen/huayuan6.c",
+      "id": "d/tangmen/huayuan6",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/huayuan8",
+        "west": "d/tangmen/kefang"
+      },
+      "file": "d/tangmen/huayuan7.c",
+      "id": "d/tangmen/huayuan7",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/tangmen/jiaolou2",
+        "south": "d/tangmen/changlang22",
+        "west": "d/tangmen/huayuan7"
+      },
+      "file": "d/tangmen/huayuan8.c",
+      "id": "d/tangmen/huayuan8",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan8.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/tangmen/chashi",
+        "south": "d/tangmen/changlang3"
+      },
+      "file": "d/tangmen/huayuan9.c",
+      "id": "d/tangmen/huayuan9",
+      "line": 6,
+      "long": "\t这是一大片花园。唐门地处蜀南,占地广阔，气候适宜花草生长。加上唐门弟\n练功之余，皆喜欢侍弄花草，所以整个花园品种繁多，终年花团锦簇,非常漂亮。花从\n中很多罕见珍贵的花草，不单可以让人欣赏玩味，还有不少妙用。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/tangmen/huayuan9.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/tangmen/huayuan4"
+      },
+      "file": "d/tangmen/jiaolou1.c",
+      "id": "d/tangmen/jiaolou1",
+      "line": 7,
+      "long": "这是唐家堡的了望角楼。唐门虽声名显赫，势力庞大，但是也树敌不少。\n为防外敌突袭，所以四周都有这样的角楼。有一队武士在这儿巡逻。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/longzuwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/longzuwushi\""
+        }
+      ],
+      "short": "西北角楼",
+      "source": "d/tangmen/jiaolou1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/tangmen/huayuan8"
+      },
+      "file": "d/tangmen/jiaolou2.c",
+      "id": "d/tangmen/jiaolou2",
+      "line": 7,
+      "long": "这是唐家堡的了望角楼。唐门虽声名显赫，势力庞大，但是也树敌不少。\n为防外敌突袭，所以四周都有这样的角楼。有一队武士在这儿巡逻。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/huzuwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/huzuwushi\""
+        }
+      ],
+      "short": "东北角楼",
+      "source": "d/tangmen/jiaolou2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/tangmen/qulang3"
+      },
+      "file": "d/tangmen/jiaolou3.c",
+      "id": "d/tangmen/jiaolou3",
+      "line": 7,
+      "long": "这是唐家堡的了望角楼。唐门虽声名显赫，势力庞大，但是也树敌不少。\n为防外敌突袭，所以四周都有这样的角楼。有一队武士在这儿巡逻。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/baozuwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/baozuwushi\""
+        }
+      ],
+      "short": "西角楼",
+      "source": "d/tangmen/jiaolou3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/tangmen/xiaoxiao-lou"
+      },
+      "file": "d/tangmen/jiaolou4.c",
+      "id": "d/tangmen/jiaolou4",
+      "line": 7,
+      "long": "这是唐家堡的了望角楼。唐门虽声名显赫，势力庞大，但是也树敌不少。\n为防外敌突袭，所以四周都有这样的角楼。有一队武士在这儿巡逻。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/yingzuwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/yingzuwushi\""
+        }
+      ],
+      "short": "东角楼",
+      "source": "d/tangmen/jiaolou4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/tangmen/zhawujian"
+      },
+      "file": "d/tangmen/jiaolou5.c",
+      "id": "d/tangmen/jiaolou5",
+      "line": 7,
+      "long": "这是唐家堡的了望角楼。唐门虽声名显赫，势力庞大，但是也树敌不少。\n为防外敌突袭，所以四周都有这样的角楼。有一队武士在这儿巡逻。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/yaozuwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/yaozuwushi\""
+        }
+      ],
+      "short": "西南角楼",
+      "source": "d/tangmen/jiaolou5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tangmen/guajiantang"
+      },
+      "file": "d/tangmen/jiaolou6.c",
+      "id": "d/tangmen/jiaolou6",
+      "line": 7,
+      "long": "这是唐家堡的了望角楼。唐门虽声名显赫，势力庞大，但是也树敌不少。\n为防外敌突袭，所以四周都有这样的角楼。有一队武士在这儿巡逻。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/quanzuwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/quanzuwushi\""
+        }
+      ],
+      "short": "南角楼",
+      "source": "d/tangmen/jiaolou6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/tangmen/wumiange"
+      },
+      "file": "d/tangmen/jiaolou7.c",
+      "id": "d/tangmen/jiaolou7",
+      "line": 7,
+      "long": "这是唐家堡的了望角楼。唐门虽声名显赫，势力庞大，但是也树敌不少。\n为防外敌突袭，所以四周都有这样的角楼。有一队武士在这儿巡逻。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/jiuzuwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiuzuwushi\""
+        }
+      ],
+      "short": "东南角楼",
+      "source": "d/tangmen/jiaolou7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/jingji/east",
+        "north": "d/tangmen/jingji/north",
+        "south": "d/tangmen/jingji/south",
+        "west": "d/tangmen/jingji/west"
+      },
+      "file": "d/tangmen/jingji/center.c",
+      "id": "d/tangmen/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/tangmen/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/tangmen/jingji/north",
+        "southwest": "d/tangmen/jingji/south",
+        "west": "d/tangmen/jingji/center"
+      },
+      "file": "d/tangmen/jingji/east.c",
+      "id": "d/tangmen/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/tangmen/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/damen"
+      },
+      "file": "d/tangmen/jingji/enter.c",
+      "id": "d/tangmen/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 east 经静态展开解析为 d/tangmen/damen（原文 '\"east\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/tangmen/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/tangmen/jingji/center",
+        "southeast": "d/tangmen/jingji/east",
+        "southwest": "d/tangmen/jingji/west"
+      },
+      "file": "d/tangmen/jingji/north.c",
+      "id": "d/tangmen/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/tangmen/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/jingji/center",
+        "northeast": "d/tangmen/jingji/east",
+        "northwest": "d/tangmen/jingji/west"
+      },
+      "file": "d/tangmen/jingji/south.c",
+      "id": "d/tangmen/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/tangmen/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/jingji/center",
+        "northeast": "d/tangmen/jingji/north",
+        "southeast": "d/tangmen/jingji/south"
+      },
+      "file": "d/tangmen/jingji/west.c",
+      "id": "d/tangmen/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/tangmen/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/dating",
+        "west": "d/tangmen/qulang4"
+      },
+      "file": "d/tangmen/jingyitang.c",
+      "id": "d/tangmen/jingyitang",
+      "line": 7,
+      "long": "\t精益堂是唐门弟子武功到了一定境界之后，精进勤修的地方。精益堂主唐亮\n是唐门第一高手，江湖号称“千手千眼”，暗器功夫已入化境。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tang_liang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tang_liang\""
+        }
+      ],
+      "short": "精益堂",
+      "source": "d/tangmen/jingyitang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang9",
+        "south": "d/tangmen/changlang10",
+        "west": "d/tangmen/huayuan12"
+      },
+      "file": "d/tangmen/jizuting.c",
+      "id": "d/tangmen/jizuting",
+      "item_desc": [
+        {
+          "label": "【匾】",
+          "text": "匾上是大大的几个字：万古流芳。再仔细看，匾后露出一个角，好象有什么东西。\n"
+        }
+      ],
+      "line": 7,
+      "long": "\t这里是唐门供奉先人的大厅，厅内挂满了历代唐门先祖的画像。正中是一个\n很大的供桌，有一些果品、香烛。供桌顶上有一块匾(bian)。",
+      "objects": [],
+      "short": "祭祖厅",
+      "source": "d/tangmen/jizuting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/huayuan7",
+        "south": "d/tangmen/chashi",
+        "west": "d/tangmen/huayuan6"
+      },
+      "file": "d/tangmen/kefang.c",
+      "id": "d/tangmen/kefang",
+      "line": 7,
+      "long": "  这里是唐门供访客住宿休息的地方。处在花园之中，推窗往外望,便能看见满园\n鲜花灿烂，闻到阵阵幽香，甚是心旷神怡。",
+      "objects": [],
+      "short": "客房",
+      "source": "d/tangmen/kefang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/tangmen/qulang6",
+        "south": "d/tangmen/huayuan10",
+        "up": "d/tangmen/kuixinlou2"
+      },
+      "file": "d/tangmen/kuixinlou.c",
+      "id": "d/tangmen/kuixinlou",
+      "line": 7,
+      "long": "\t这里是藕香湖的南端，矗立着高大的魁星楼。魁星乃是天上专门管理文运的\n神。唐门文风历代很盛，所以楼中塑有魁星像。楼分三层，如果上得第三层，便可总\n整个藕香湖的美景。进得魁星楼，迎面便是左手书，右手笔，神情威猛的魁星。往上\n是红木扶梯，可以到第二层。",
+      "objects": [],
+      "short": "魁星楼",
+      "source": "d/tangmen/kuixinlou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tangmen/kuixinlou",
+        "up": "d/tangmen/kuixinlou3"
+      },
+      "file": "d/tangmen/kuixinlou2.c",
+      "id": "d/tangmen/kuixinlou2",
+      "line": 7,
+      "long": "\t这里魁星楼的第二层,四周整整齐齐摆放着茶几、桌椅，一尘不染。看来每\n天都有人来打扫。再往上走就是第三层了。",
+      "objects": [],
+      "short": "魁星楼二楼",
+      "source": "d/tangmen/kuixinlou2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tangmen/kuixinlou2"
+      },
+      "file": "d/tangmen/kuixinlou3.c",
+      "id": "d/tangmen/kuixinlou3",
+      "line": 7,
+      "long": "\t这是魁星楼的最高处，虽然只有三楼，极目望去，十里平湖，点点翠绿，尽\n收眼底。清风徐拂，头上是郎郎晴空。站在这儿，深吸一口气，不禁就要溶入这悠悠\n美景中。",
+      "objects": [],
+      "short": "魁星楼三楼",
+      "source": "d/tangmen/kuixinlou3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/xiouxishi",
+        "south": "d/tangmen/changlang18"
+      },
+      "file": "d/tangmen/lianwuchang.c",
+      "id": "d/tangmen/lianwuchang",
+      "line": 7,
+      "long": "\t这里是唐门的练武场。放着些唐门的能工巧匠编制出的机关竹人,几个唐门\n弟子正在打竹人勤练武功。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/zhuren",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/zhuren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/tangmen/lianwuchang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/huayuan6",
+        "northeast": "d/tangmen/zhaobi",
+        "northwest": "d/tangmen/zhaobi",
+        "south": "d/tangmen/tianjing",
+        "west": "d/tangmen/huayuan1"
+      },
+      "file": "d/tangmen/liujiantang.c",
+      "id": "d/tangmen/liujiantang",
+      "line": 7,
+      "long": "\t“留剑堂”，顾名思义，凡是来唐门的访客，过这儿都要解下兵器，否则不允\n许再深入唐门。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tang_wuhuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tang_wuhuo\""
+        },
+        {
+          "path": "d/tangmen/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "留剑堂",
+      "source": "d/tangmen/liujiantang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/meiyuan2",
+        "south": "d/tangmen/xiouxishi"
+      },
+      "file": "d/tangmen/meiyuan1.c",
+      "id": "d/tangmen/meiyuan1",
+      "line": 8,
+      "long": "\t这是唐门中的一大片梅林，每逢满园梅花绽放，幽香袭人，令人觉得神清气\n爽。堪称唐门一大美景。",
+      "objects": [],
+      "short": "梅园",
+      "source": "d/tangmen/meiyuan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/zhanmeige",
+        "west": "d/tangmen/meiyuan1"
+      },
+      "file": "d/tangmen/meiyuan2.c",
+      "id": "d/tangmen/meiyuan2",
+      "line": 7,
+      "long": "\t这是唐门中的一大片梅林，每逢满园梅花绽放，幽香袭人，令人觉得神清气\n爽。园中有一排梅树的断桩，也组成梅花状。桩顶十分平滑，好象常有人在上面跳跃\n(tiao)。",
+      "objects": [],
+      "short": "梅园",
+      "source": "d/tangmen/meiyuan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/danqingge"
+      },
+      "file": "d/tangmen/mochi.c",
+      "id": "d/tangmen/mochi",
+      "line": 7,
+      "long": "\t一汪黑色的池水，还没走进就闻到一股浓浓的墨香。看来是有人常常在此清\n洗笔砚，日积月累，整池的碧水就变成了一池墨水。",
+      "objects": [],
+      "short": "墨池",
+      "source": "d/tangmen/mochi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/tangmen/jizuting"
+      },
+      "file": "d/tangmen/mubian.c",
+      "id": "d/tangmen/mubian",
+      "line": 7,
+      "long": "这里匾的后面，集满了许多灰尘。你用袖子掸了掸，发现好象有什么东西。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/obj/anqibook",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/anqibook\""
+        }
+      ],
+      "short": "匾后",
+      "source": "d/tangmen/mubian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/qulang4",
+        "northeast": "d/tangmen/qulang2",
+        "southeast": "d/tangmen/qulang5",
+        "west": "d/tangmen/qulang3"
+      },
+      "file": "d/tangmen/ouxiang.c",
+      "id": "d/tangmen/ouxiang",
+      "line": 8,
+      "long": "\t这是藕香湖中一间雅致的小榭，四面皆有雕花小窗，窗上挂有暗花丝帘。中\n间有一琴台，台上有焦尾古琴，青铜小鼎中正焚着檀香。一抹憔悴的身影，纤纤玉指\n拨弄着琴弦。原来你刚才听到的忧郁琴音，正是从这儿传出的。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tang_fang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tang_fang\""
+        },
+        {
+          "path": "d/tangmen/npc/yahuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yahuan\""
+        }
+      ],
+      "short": "藕香小榭",
+      "source": "d/tangmen/ouxiang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/huayuan5",
+        "south": "d/tangmen/qulang1"
+      },
+      "file": "d/tangmen/paifang.c",
+      "id": "d/tangmen/paifang",
+      "line": 8,
+      "long": "\t这是一座高大的牌坊，全部由大理石砌成，顶部几个苍劲有力的大字“藕香\n湖”。两边是云边儿和雕花。往南就是唐家堡内的藕香湖，随风阵阵飘来淡淡荷香。\t\t\t\t\t\t\t\t\t ",
+      "objects": [],
+      "short": "藕香湖牌坊",
+      "source": "d/tangmen/paifang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/huayuan12"
+      },
+      "file": "d/tangmen/qianliju.c",
+      "id": "d/tangmen/qianliju",
+      "line": 8,
+      "long": "    这是一间独立的竹屋，掩映在一片梅花中。屋旁清泉淙淙，鸟语花香，环境\n极其幽雅。细看屋中各种物件，均为竹制，竹子经过特殊的处理，色泽淡黄，摸上去\n手感很舒适。这里就是唐门当家唐老太太的居室。时不时有唐门弟子来向老太太请教\n问题。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tang\""
+        }
+      ],
+      "short": "千里居",
+      "source": "d/tangmen/qianliju.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/tangmen/qiushi.c",
+      "id": "d/tangmen/qiushi",
+      "line": 7,
+      "long": "这里四面一片漆黑，你借着刚刚打开的出口一点点亮光，发现里面竟然有一个\n人。这个人被精钢镣铐锁着，不能动弹，蓬头垢面，但仍然看得出气度不凡。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/xiao_qiushui",
+          "quantity": 1,
+          "raw": "\"/d/tangmen/npc/xiao_qiushui\""
+        }
+      ],
+      "short": "囚室",
+      "source": "d/tangmen/qiushi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/paifang",
+        "southeast": "d/tangmen/qulang2"
+      },
+      "file": "d/tangmen/qulang1.c",
+      "id": "d/tangmen/qulang1",
+      "line": 6,
+      "long": "\t弯弯曲曲的回廊，廊下就是藕香湖水，湖面满是翠绿的荷叶，中间点缀着朵\n朵粉色荷花，偶尔可以看到几条鱼儿在荷间游弋。远处飘来时断时续的忧郁琴音，听\n着让人黯然神伤。",
+      "objects": [],
+      "short": "曲廊",
+      "source": "d/tangmen/qulang1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/tangmen/qulang1",
+        "southwest": "d/tangmen/ouxiang"
+      },
+      "file": "d/tangmen/qulang2.c",
+      "id": "d/tangmen/qulang2",
+      "line": 6,
+      "long": "\t弯弯曲曲的回廊，廊下就是藕香湖水，湖面满是翠绿的荷叶，中间点缀着朵\n朵粉色荷花，偶尔可以看到几条鱼儿在荷间游弋。刚才的琴音渐渐清晰，好象就在前\n面不远处。",
+      "objects": [],
+      "short": "曲廊",
+      "source": "d/tangmen/qulang2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/ouxiang",
+        "westup": "d/tangmen/jiaolou3"
+      },
+      "file": "d/tangmen/qulang3.c",
+      "id": "d/tangmen/qulang3",
+      "line": 6,
+      "long": "\t弯弯曲曲的回廊，廊下就是藕香湖水，湖面满是翠绿的荷叶，中间点缀着朵\n朵粉色荷花，偶尔可以看到几条鱼儿在荷间游弋。远处飘来时断时续的忧郁琴音，听\n着让人黯然神伤。",
+      "objects": [],
+      "short": "曲廊",
+      "source": "d/tangmen/qulang3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/jingyitang",
+        "west": "d/tangmen/ouxiang"
+      },
+      "file": "d/tangmen/qulang4.c",
+      "id": "d/tangmen/qulang4",
+      "line": 6,
+      "long": "\t弯弯曲曲的回廊，廊下就是藕香湖水，湖面满是翠绿的荷叶，中间点缀着朵\n朵粉色荷花，偶尔可以看到几条鱼儿在荷间游弋。远处飘来时断时续的忧郁琴音，听\n着让人黯然神伤。",
+      "objects": [],
+      "short": "曲廊",
+      "source": "d/tangmen/qulang4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/tangmen/ouxiang",
+        "southwest": "d/tangmen/qulang6"
+      },
+      "file": "d/tangmen/qulang5.c",
+      "id": "d/tangmen/qulang5",
+      "line": 6,
+      "long": "\t弯弯曲曲的回廊，廊下就是藕香湖水，湖面满是翠绿的荷叶，中间点缀着朵\n朵粉色荷花，偶尔可以看到几条鱼儿在荷间游弋。远处飘来时断时续的忧郁琴音，听\n着让人黯然神伤。",
+      "objects": [],
+      "short": "曲廊",
+      "source": "d/tangmen/qulang5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/tangmen/qulang5",
+        "southeast": "d/tangmen/kuixinlou"
+      },
+      "file": "d/tangmen/qulang6.c",
+      "id": "d/tangmen/qulang6",
+      "line": 6,
+      "long": "\t弯弯曲曲的回廊，廊下就是藕香湖水，湖面满是翠绿的荷叶，中间点缀着朵\n朵粉色荷花，偶尔可以看到几条鱼儿在荷间游弋。远处飘来时断时续的忧郁琴音，听\n着让人黯然神伤。",
+      "objects": [],
+      "short": "曲廊",
+      "source": "d/tangmen/qulang6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/liujiantang",
+        "south": "d/tangmen/xinyitang"
+      },
+      "file": "d/tangmen/tianjing.c",
+      "id": "d/tangmen/tianjing",
+      "line": 8,
+      "long": "这里是天井，一大片开阔的空旷地，有几个练功用的竹人。往北走是\n留剑堂，往南是心意堂。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/zhuren",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/zhuren\""
+        }
+      ],
+      "short": "天井",
+      "source": "d/tangmen/tianjing.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang21",
+        "south": "d/tangmen/changlang20"
+      },
+      "file": "d/tangmen/tianxingting.c",
+      "id": "d/tangmen/tianxingting",
+      "line": 7,
+      "long": "这是一座八角亭，亭内四面有大理石园桌和条凳，供人休息。\n",
+      "objects": [],
+      "short": "天星亭",
+      "source": "d/tangmen/tianxingting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/tangmen/jiaolou7",
+        "north": "d/tangmen/changlang15",
+        "west": "d/tangmen/changlang19"
+      },
+      "file": "d/tangmen/wumiange.c",
+      "id": "d/tangmen/wumiange",
+      "line": 8,
+      "long": "\t“转朱阁，低倚户，照无眠”，这座阁楼正是取词中意境命名。阁中挂有不\n少灯笼，是唐门弟子晚上聚会，闲聊的好地方。",
+      "objects": [],
+      "short": "无眠阁",
+      "source": "d/tangmen/wumiange.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/tangmen/jiaolou4",
+        "north": "d/tangmen/changlang20",
+        "south": "d/tangmen/changlang12",
+        "west": "d/tangmen/bingqiku"
+      },
+      "file": "d/tangmen/xiaoxiao-lou.c",
+      "id": "d/tangmen/xiaoxiao-lou",
+      "line": 8,
+      "long": "\t潇潇暮雨楼虽然称作楼，但是却只有一层。这可能是唐门内最具特色的建筑\n楼中有螺旋状悬梯延四周盘旋而上，足足有十几丈高，登上最高处，甚至可以看见远\n处烟雨朦胧的长江江面。正是“潇潇暮雨洒江天”的美景。",
+      "objects": [],
+      "short": "潇潇暮雨楼",
+      "source": "d/tangmen/xiaoxiao-lou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/bingqiku",
+        "west": "d/tangmen/dating"
+      },
+      "file": "d/tangmen/xingtang.c",
+      "id": "d/tangmen/xingtang",
+      "line": 7,
+      "long": "\t这里是唐门的刑堂。唐老太太门规森严，对于擅闯唐门的人和犯错的门下弟\n子从来就不轻饶。刑堂堂主唐无情是江湖上有名的煞星，对于折磨人更是有独到的心\n得，如果落在他手上，必定是生不如死。",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/tang_wuqing",
+          "quantity": 1,
+          "raw": "\"/d/tangmen/npc/tang_wuqing\""
+        }
+      ],
+      "short": "刑堂",
+      "source": "d/tangmen/xingtang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/tianjing",
+        "south": "d/tangmen/changlang1"
+      },
+      "file": "d/tangmen/xinyitang.c",
+      "id": "d/tangmen/xinyitang",
+      "line": 7,
+      "long": "  这里是心意堂。堂前最明显的就是一幅气势逼人的猛虎下山图，据说是当年江\n南四大才子之一唐寅所赠。",
+      "objects": [],
+      "short": "心意堂",
+      "source": "d/tangmen/xinyitang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/meiyuan1",
+        "south": "d/tangmen/lianwuchang"
+      },
+      "file": "d/tangmen/xiouxishi.c",
+      "id": "d/tangmen/xiouxishi",
+      "line": 8,
+      "long": "    这是一间很大的休息室，陈设也很简单。靠墙放了十几张竹床。几个唐门弟\n子正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的,你蹑手蹑脚地走了过去",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/tangmen/xiouxishi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/changlang13",
+        "south": "d/tangmen/changlang14",
+        "west": "d/tangmen/meiyuan2"
+      },
+      "file": "d/tangmen/zhanmeige.c",
+      "id": "d/tangmen/zhanmeige",
+      "line": 8,
+      "long": "\t这里是展梅阁，由于附近便是一大片梅圆，每每梅花吐蕊，朵朵绽放，淡淡\n幽香就飘至阁中，满屋生香，甚是惬意。",
+      "objects": [],
+      "short": "展梅阁",
+      "source": "d/tangmen/zhanmeige.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/damen",
+        "southeast": "d/tangmen/liujiantang",
+        "southwest": "d/tangmen/liujiantang"
+      },
+      "file": "d/tangmen/zhaobi.c",
+      "id": "d/tangmen/zhaobi",
+      "line": 6,
+      "long": "\t这是一面宽阔的照壁，上面雕有瑞兽麒麟，活灵活现，仿佛要破壁而出。两旁\n各有一通道。绕过照壁，就可以进入“留剑堂”。",
+      "objects": [],
+      "short": "照壁",
+      "source": "d/tangmen/zhaobi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/tangmen/changlang16",
+        "north": "d/tangmen/huayuan11",
+        "westup": "d/tangmen/jiaolou5"
+      },
+      "file": "d/tangmen/zhawujian.c",
+      "id": "d/tangmen/zhawujian",
+      "line": 7,
+      "long": "这里是唐门的杂物间。屋内散乱的堆放着许多不知道是什么的东东。\n",
+      "objects": [
+        {
+          "path": "d/tangmen/npc/puren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/puren\""
+        }
+      ],
+      "short": "杂物间",
+      "source": "d/tangmen/zhawujian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/tangmen/chapu",
+        "southeast": "d/tangmen/feicui"
+      },
+      "file": "d/tangmen/zhulin.c",
+      "id": "d/tangmen/zhulin",
+      "line": 8,
+      "long": "\t这是一片郁郁葱葱的竹林，蜀中水土很适合竹类的生长，这片竹林中竹子种类\n繁多，细细看来，有状若罗汉肚的罗汉竹，有隐隐红点的湘妃竹，有笔直粗壮的楠竹..\n竹叶的清香，令人置其中，心旷神怡。竹林东南，有一条青石砌成的小路。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/tangmen/zhulin.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/tangmen/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 192,
+    "exits_dynamic": 0,
+    "exits_resolved": 192,
+    "exits_static": 192,
+    "exits_unresolved": 0,
+    "object_ref_entries": 35,
+    "rooms": 90,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 27,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 2
+  },
+  "strict_exits": false
+}

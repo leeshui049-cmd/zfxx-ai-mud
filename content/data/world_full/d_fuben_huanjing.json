@@ -1,0 +1,65 @@
+{
+  "area": "d/fuben_huanjing",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {},
+      "file": "d/fuben_huanjing/huanjing.c",
+      "id": "d/fuben_huanjing/huanjing",
+      "line": 33,
+      "long": null,
+      "notes": [
+        "short 原文含宏 ['x', 'y']，已保留宏后的字面量",
+        "未找到 set(\"long\", ...)",
+        "exits 不是 mapping 字面量，未解析"
+      ],
+      "objects": [],
+      "short": "房间(,)",
+      "source": "d/fuben_huanjing/huanjing.c:33",
+      "unresolved_exits": [
+        {
+          "direction": "",
+          "raw": "exits",
+          "reason": "not-a-mapping-literal"
+        }
+      ]
+    },
+    {
+      "exits": {},
+      "file": "d/fuben_huanjing/room.c",
+      "id": "d/fuben_huanjing/room",
+      "item_desc": [
+        {
+          "label": "牌子",
+          "text": "千万不要飞出去，要不然你会死得很惨。\n"
+        }
+      ],
+      "line": 5,
+      "long": "测试房间。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "测试房间",
+      "source": "d/fuben_huanjing/room.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/fuben_huanjing/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 1,
+    "exits_dynamic": 0,
+    "exits_resolved": 0,
+    "exits_static": 0,
+    "exits_unresolved": 1,
+    "object_ref_entries": 0,
+    "rooms": 2,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 0,
+    "rooms_with_unresolved_exits": 1,
+    "rooms_without_exits": 2
+  },
+  "strict_exits": false
+}

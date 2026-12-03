@@ -1,0 +1,1481 @@
+{
+  "area": "d/hainan",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/hainan/jingtang",
+        "south": "d/hainan/road3"
+      },
+      "file": "d/hainan/baiyunan.c",
+      "id": "d/hainan/baiyunan",
+      "line": 6,
+      "long": "在茫茫苍苍的绿树环绕中,一座小尼庵掩映其中,显得分外淡雅清幽\n走近看,门楣上挂的一块木匾已经很破旧了,但还能看出'白云'两字.尼庵\n并无一点装饰,就连寻常寺庙的铁马铜铃都没挂,确显得更加飘然出尘.",
+      "objects": [],
+      "short": "白云庵",
+      "source": "d/hainan/baiyunan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hainan/baiyunshan"
+      },
+      "file": "d/hainan/baiyuncheng.c",
+      "id": "d/hainan/baiyuncheng",
+      "item_desc": [
+        {
+          "label": "白衣剑神",
+          "text": "一尊陶瓷的白衣剑神，高不见顶，直入云颠之间。左手背后，右手握剑斜向右下角，其容貌秀丽端正，其神情冷傲孤寂。"
+        }
+      ],
+      "line": 7,
+      "long": "    黄河远上白云间，一片孤城万仞山。白云城坐落在群山之间，凌驾于白云之上。 \n城中心树立一座白衣剑神雕像，高耸入云。任何人站立在此处，感觉渺小无比。城\n中白云飘渺，常年笼罩的云雾之中。 ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/yegucheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yegucheng.c\""
+        }
+      ],
+      "short": "白云城",
+      "source": "d/hainan/baiyuncheng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {
+        "north": "d/hainan/baiyuncheng"
+      },
+      "file": "d/hainan/baiyunshan.c",
+      "id": "d/hainan/baiyunshan",
+      "line": 7,
+      "long": "    白云山位于南海之宾，为九连山的支脉，常年白云缭绕，故名白云山。\n山有三十二峰，于波涛汹涌之间，丹崖石柱耸立，松香阵阵。千华胜境脉\n相连，路转峰回别有天。身在浮岚空翠里，尘心清绝半生仙。 ",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [
+        {
+          "path": "d/hainan/npc/yeqingrou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yeqingrou.c\""
+        }
+      ],
+      "short": "白云山",
+      "source": "d/hainan/baiyunshan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/road1",
+        "southwest": "d/hainan/outtree2"
+      },
+      "file": "d/hainan/caodi.c",
+      "id": "d/hainan/caodi",
+      "line": 7,
+      "long": "一骗青青草地,露珠芬芳,时有白色小兔从你脚下蹿过.彩蝶纷飞,微 \n风轻送,眼前美景无限.前面不远的地方有一条小路. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/hudie",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/hudie.c\""
+        }
+      ],
+      "short": "草地",
+      "source": "d/hainan/caodi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hainan/cave1",
+        "out": "d/hainan/ontree"
+      },
+      "file": "d/hainan/cave.c",
+      "id": "d/hainan/cave",
+      "item_desc": [
+        {
+          "label": "洞口",
+          "text": "这个洞口明显比你刚进来的那个要小得多,如果你不把身上的衣物都脱下的化,很可能进不去.\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是一个小小的山洞,四壁的岩石因为海风的吹袭,变得十分光滑.\n靠里面的内壁上有一个更小的洞口,里面显得很黑暗.从此向外看,风景\n十分美丽.偶尔有巨大的鲸鱼喷出高达几十丈高的水柱.",
+      "objects": [],
+      "short": "小山洞",
+      "source": "d/hainan/cave.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/hainan/cave3",
+        "southup": "d/hainan/cave"
+      },
+      "file": "d/hainan/cave1.c",
+      "id": "d/hainan/cave1",
+      "line": 7,
+      "long": "四边的岩石嶙峋不平,身后的光线已经给你的身形完全遮住了.眼前 \n是漆黑的一片.通道十分狭窄,你只能小心地摸着岩石前进. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/mouse",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mouse.c\""
+        }
+      ],
+      "short": "小山洞",
+      "source": "d/hainan/cave1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hainan/cave4",
+        "southeast": "d/hainan/cave1"
+      },
+      "file": "d/hainan/cave3.c",
+      "id": "d/hainan/cave3",
+      "item_desc": [
+        {
+          "label": "泉水",
+          "text": "看不到水的源头,似乎直接从石笔中渗出来,看来十分清澈,不妨喝几口(drink water)\n"
+        }
+      ],
+      "line": 6,
+      "long": "眼前的地形突然开阔起来,你直起腰,发现自己在一个数丈高的山洞\n中,岩壁垂直,石黑发亮,从洞顶垂下两条石头,形状酷似大号毛笔,从笔端\n不断有泉水渗而漏下.",
+      "objects": [],
+      "short": "落笔洞",
+      "source": "d/hainan/cave3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hainan/cave5",
+        "southup": "d/hainan/cave3"
+      },
+      "file": "d/hainan/cave4.c",
+      "id": "d/hainan/cave4",
+      "line": 7,
+      "long": "从落笔洞壁旁的一个小洞钻下来,你真怀疑自己走错了地方,这个洞\n口只能勉强容人通过,连转身都有所不能,洞中十分黑暗潮湿,时有滑溜溜\n的动物从身边挤过.",
+      "objects": [],
+      "short": "小山洞",
+      "source": "d/hainan/cave4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hainan/outcave",
+        "southwest": "d/hainan/cave4"
+      },
+      "file": "d/hainan/cave5.c",
+      "id": "d/hainan/cave5",
+      "item_desc": [
+        {
+          "label": "石头",
+          "text": "这块石头跟旁边的都有所不同,你仔细看了看,似乎是有人经常摩挲的原因,不知道能不能推开(push stone).\n"
+        }
+      ],
+      "line": 6,
+      "long": "好不容易从小洞中爬出来,这个地方总算开阔了点.头顶的石壁上有\n个小小的正圆天窗,阳光便从这天窗中射进来,在正下面,有一块莲花形状\n的石头,显得分外光滑.",
+      "objects": [],
+      "short": "小洞天",
+      "source": "d/hainan/cave5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/hainan/shutang"
+      },
+      "file": "d/hainan/chucang.c",
+      "id": "d/hainan/chucang",
+      "line": 7,
+      "long": "用青石垒起来的一间储藏室.靠左边墙角有张床.....因为开了透气窗\n的原因,所以一点都不显得气闷.",
+      "objects": [
+        {
+          "path": "d/hainan/obj/roujing_sword",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/roujing_sword.c\""
+        }
+      ],
+      "short": "白云庵储藏室",
+      "source": "d/hainan/chucang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hainan/road2"
+      },
+      "file": "d/hainan/dilao.c",
+      "id": "d/hainan/dilao",
+      "line": 6,
+      "long": "黑暗的地牢,用粗糙的花岗岩堆砌而成.在一边的墙角上挂了一盏油 \n灯,发出暗蒙蒙的光.靠近牢顶的石壁开了个小天窗,上面还加了粗大铁条. \n整个地牢发出一股霉味,想逃出去是不可能的. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/mengyun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mengyun.c\""
+        }
+      ],
+      "short": "地牢",
+      "source": "d/hainan/dilao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hainan/underhill3"
+      },
+      "file": "d/hainan/dong.c",
+      "id": "d/hainan/dong",
+      "line": 7,
+      "long": "这是一间什麽也没有的空房间。",
+      "objects": [
+        {
+          "path": "d/hainan/npc/xiaoyi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoyi\""
+        }
+      ],
+      "short": "秘密山洞",
+      "source": "d/hainan/dong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hainan/outtree",
+        "southup": "d/hainan/outcave"
+      },
+      "file": "d/hainan/dtotree.c",
+      "id": "d/hainan/dtotree",
+      "line": 7,
+      "long": "一条小小的山路,已经快被路边的野草遮住了,看来很久以来就没人走\n过了,不过只要翻开草叶,你还是能发现这条小路居然是用纯白的云母铺成\n的,当初所化的人力物力定是不少.",
+      "objects": [],
+      "short": "小山路",
+      "source": "d/hainan/dtotree.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/hainan/duchuan.c",
+      "id": "d/hainan/duchuan",
+      "line": 6,
+      "long": "一艘单桅小渔船,覆盖了一些简单的草蓬,船舱中摆了张小桌子.\n上面有个茶壶,犹带余温,船尾有个小炉子,上面不知炖着些什么,发出\n扑鼻香味.旁边还半倾着个红色葫芦,看来装满了好酒.",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "小渔船",
+      "source": "d/hainan/duchuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/hainan/duchuan2.c",
+      "id": "d/hainan/duchuan2",
+      "line": 6,
+      "long": "一艘单桅小渔船,覆盖了一些简单的草蓬,船舱中摆了张小桌子.\n上面有个茶壶,犹带余温,船尾有个小炉子,上面不知炖着些什么,发出\n扑鼻香味.旁边还半倾着个红色葫芦,看来装满了好酒.",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "小渔船",
+      "source": "d/hainan/duchuan2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hainan/shatan"
+      },
+      "file": "d/hainan/haibian.c",
+      "id": "d/hainan/haibian",
+      "line": 7,
+      "long": "眼前就是一望无际的大海,身后是陡峭壁立的石壁.不远处的海水\n中,一块巨石特别引人注目,上面刻了'天涯海角'四字.",
+      "objects": [
+        {
+          "path": "d/hainan/npc/yuwen",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yuwen.c\""
+        }
+      ],
+      "short": "海边",
+      "source": "d/hainan/haibian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/tohaitan"
+      },
+      "file": "d/hainan/haitan.c",
+      "id": "d/hainan/haitan",
+      "line": 6,
+      "long": "海浪拍打着岸边的岩石,洁白的沙滩上几只海蟹正努力地向大海爬去.\n远处海面上飞鱼越水而出,在海面上滑翔.远远的,你能看到在海中有一片淡\n淡的影子,那就是海南岛.",
+      "objects": [
+        {
+          "path": "d/hainan/npc/yuwen2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yuwen2\""
+        }
+      ],
+      "short": "海滩",
+      "source": "d/hainan/haitan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hainan/jingji/east",
+        "north": "d/hainan/jingji/north",
+        "south": "d/hainan/jingji/south",
+        "west": "d/hainan/jingji/west"
+      },
+      "file": "d/hainan/jingji/center.c",
+      "id": "d/hainan/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/hainan/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/hainan/jingji/north",
+        "southwest": "d/hainan/jingji/south",
+        "west": "d/hainan/jingji/center"
+      },
+      "file": "d/hainan/jingji/east.c",
+      "id": "d/hainan/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/hainan/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hainan/road3"
+      },
+      "file": "d/hainan/jingji/enter.c",
+      "id": "d/hainan/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 east 经静态展开解析为 d/hainan/road3（原文 '\"east\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/hainan/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hainan/jingji/center",
+        "southeast": "d/hainan/jingji/east",
+        "southwest": "d/hainan/jingji/west"
+      },
+      "file": "d/hainan/jingji/north.c",
+      "id": "d/hainan/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/hainan/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/jingji/center",
+        "northeast": "d/hainan/jingji/east",
+        "northwest": "d/hainan/jingji/west"
+      },
+      "file": "d/hainan/jingji/south.c",
+      "id": "d/hainan/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/hainan/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hainan/jingji/center",
+        "northeast": "d/hainan/jingji/north",
+        "southeast": "d/hainan/jingji/south"
+      },
+      "file": "d/hainan/jingji/west.c",
+      "id": "d/hainan/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/hainan/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hainan/baiyunan",
+        "west": "d/hainan/shutang"
+      },
+      "file": "d/hainan/jingtang.c",
+      "id": "d/hainan/jingtang",
+      "item_desc": [
+        {
+          "label": "白衣观音",
+          "text": "一尊陶瓷的白衣观音,高二尺许.左手端托净瓶,右手斜向右 \n下角,拇指中指暗扣宝瓶印. \n"
+        }
+      ],
+      "line": 7,
+      "long": "白云庵的佛殿,只在正中的供桌上摆了一座白衣观音.下面的水磨石 \n地上摆了个蒲团.旁边是一个小小的木鱼.此外一无所有,自然有一种威严 \n气氛.想不到武林传中的圣地居然是这样子的. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/master",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/master.c\""
+        }
+      ],
+      "short": "观音堂",
+      "source": "d/hainan/jingtang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/hainan/road5"
+      },
+      "file": "d/hainan/jueqinya.c",
+      "id": "d/hainan/jueqinya",
+      "line": 6,
+      "long": "绝情崖是一座悬崖,从崖边向下望,片片白云,阵阵迷雾,只能听到海\n涛拍岸声.据说以前有个痴情的女子,因为爱人落海而死,就从此地跳了下\n去,从此人们把这地方就叫作'绝情崖',你不会也想跳(jump down)下去吧?",
+      "objects": [],
+      "short": "绝情崖",
+      "source": "d/hainan/jueqinya.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/hainan/kongzhong.c",
+      "id": "d/hainan/kongzhong",
+      "line": 7,
+      "long": "天空中的景色美么？ 你可别下来呀,要不然就死了.",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "天空中",
+      "source": "d/hainan/kongzhong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/hainan/midao1",
+        "westdown": "d/hainan/xuanya"
+      },
+      "file": "d/hainan/midao.c",
+      "id": "d/hainan/midao",
+      "item_desc": [
+        {
+          "label": "花纹",
+          "text": "一中奇怪的花纹,互相缠绕,看久了使人发晕.\n"
+        },
+        {
+          "label": "山壁",
+          "text": "山壁上画有一些花纹.\n"
+        }
+      ],
+      "line": 7,
+      "long": "山腹中的一条密道,十分陡峭,一路上的碎石很容易划破衣服,但相隔\n不多远,在洞壁上就有一颗明珠,照亮通道,所以并不显的黑暗.在有些山壁\n上画着些花纹,不过实在看不清是些什么!",
+      "objects": [],
+      "short": "密道",
+      "source": "d/hainan/midao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/hainan/midao2",
+        "southdown": "d/hainan/midao"
+      },
+      "file": "d/hainan/midao1.c",
+      "id": "d/hainan/midao1",
+      "line": 7,
+      "long": "山腹中的一条密道,十分陡斜,头顶的山石似乎就压到了脑袋上,脚下\n是在山石上凿成的石阶,不知道是谁在山腹中开凿了这条山道.",
+      "objects": [],
+      "short": "密道",
+      "source": "d/hainan/midao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hainan/cave5",
+        "southdown": "d/hainan/midao1"
+      },
+      "file": "d/hainan/midao2.c",
+      "id": "d/hainan/midao2",
+      "item_desc": [
+        {
+          "label": "石头",
+          "text": "这是一块莲花形状的山石,由于经常给人搬动的原因,显得十分光滑,与四周的山石很不一致,不知道你能不能搬动它(push stone).\n"
+        }
+      ],
+      "line": 7,
+      "long": "山腹中的一条密道,十分陡峭,在两边的山壁上时常能看到一些手印.\n不知道是谁能在这样坚硬的石头上刻上手印,你十分惊奇.在山道的一头\n有一块莲花形状的石头,看来十分光滑.",
+      "objects": [],
+      "short": "密道",
+      "source": "d/hainan/midao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/hainan/chucang"
+      },
+      "file": "d/hainan/mishi.c",
+      "id": "d/hainan/mishi",
+      "line": 7,
+      "long": "这是一间阴暗的小屋，很潮湿。",
+      "objects": [],
+      "short": "密室",
+      "source": "d/hainan/mishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hainan/obj/quicksand4",
+        "east": "d/hainan/obj/desert3",
+        "north": "d/hainan/obj/desert7",
+        "south": "d/hainan/obj/desert8",
+        "west": "d/hainan/obj/desert1"
+      },
+      "file": "d/hainan/obj/liusha.c",
+      "id": "d/hainan/obj/liusha",
+      "line": 8,
+      "long": "你现在处在酷热如烘炉的沙漠中，热的令人连气都透不出。除了满耳呼呼\n的风声，你什么也听不见；除了满眼滚滚的飞沙，你什么也看不见；天地间\n仿佛只剩下你一个人。你脚下缓缓而动的流沙给你如旅薄冰的感觉。",
+      "objects": [],
+      "short": "大漠风沙",
+      "source": "d/hainan/obj/liusha.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hainan/underhill2",
+        "enter": "d/hainan/cave"
+      },
+      "file": "d/hainan/ontree.c",
+      "id": "d/hainan/ontree",
+      "item_desc": [
+        {
+          "label": "小树",
+          "text": "小树由于承受不了你的体重,快要断了,如果你\n不想进去的话,还是赶快爬(climb)下去吧!\n"
+        }
+      ],
+      "line": 7,
+      "long": "这棵小树显然不能够完全承担你的重量.它靠着山崖一边的小树根\n已经在不断爆裂.泥石簌簌的掉下去,你的面前是一个小山洞.需要人弯\n着腰才能进去.",
+      "objects": [
+        {
+          "path": "d/wudang/npc/monkey",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/monkey.c\""
+        }
+      ],
+      "short": "小树上",
+      "source": "d/hainan/ontree.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/hainan/cave5",
+        "northdown": "d/hainan/dtotree"
+      },
+      "file": "d/hainan/outcave.c",
+      "id": "d/hainan/outcave",
+      "line": 7,
+      "long": "身在洞外,眼前的景色令人陶醉,头上是白云飘过,眼前是花红草绿.\n身后一堆高高的青草丛中是你刚爬出来的洞口.前方不远是一片令人心\n醉的桃花林.",
+      "objects": [],
+      "short": "山洞外",
+      "source": "d/hainan/outcave.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/taotree1",
+        "southwest": "d/hainan/dtotree"
+      },
+      "file": "d/hainan/outtree.c",
+      "id": "d/hainan/outtree",
+      "item_desc": [
+        {
+          "label": "木板",
+          "text": "从其腐烂程度来看,已经躺在这好久了,上面依稀能看到用指力划出的几个字'外人止步,禁止进入',在另一面,刻着'谢绝参观',指力雄劲,显然与前面柔婉的笔法不同.\n"
+        }
+      ],
+      "line": 7,
+      "long": "眼前是一片桃花林,粉色的花瓣和翠绿的树叶使人浮想联翩,斑驳的\n树皮,虬曲的树枝,无不显示出这片林子的年久,在林边的乱草丛中,你发现\n一块快腐烂了的木板.",
+      "objects": [],
+      "short": "桃花林外",
+      "source": "d/hainan/outtree.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hainan/caodi",
+        "south": "d/hainan/taotree1"
+      },
+      "file": "d/hainan/outtree2.c",
+      "id": "d/hainan/outtree2",
+      "line": 7,
+      "long": "眼前就是一片绚烂的桃花林,一眼望去,只能看到一片淡淡浅浅的粉\n红,宛如天地间只剩下这种颜色,这种景象只能在梦境中看到.耳边传来百\n灵的鸣叫,此地非人间.",
+      "objects": [],
+      "short": "桃花林外",
+      "source": "d/hainan/outtree2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/hainan/road5",
+        "west": "d/hainan/road4"
+      },
+      "file": "d/hainan/pubu.c",
+      "id": "d/hainan/pubu",
+      "item_desc": [
+        {
+          "label": "瀑布",
+          "text": "你仔细观察瀑布,似乎在它后面发现些什么,但水势太大,你实在看不清楚.\n"
+        }
+      ],
+      "line": 5,
+      "long": "瀑布宛如一条巨龙从天而降,冲入你脚下的一个深渊,发出隆窿的\n巨声,把你脚下的土地震得发抖.丝丝水花被风吹来,飘拂在你身上,远\n处的山川变得分外清晰起来!",
+      "objects": [],
+      "short": "瀑布",
+      "source": "d/hainan/pubu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hainan/pubu"
+      },
+      "file": "d/hainan/pubuhou.c",
+      "id": "d/hainan/pubuhou",
+      "item_desc": [
+        {
+          "label": "铁链",
+          "text": "一条粗大的铁链,显出暗红的光.看来不是凡铁所铸. \n"
+        }
+      ],
+      "line": 6,
+      "long": "这是一个挺大的山洞,想不到瀑布后面会有这么个山洞,真是令人觉得 \n别有洞天.由于外面的水声太大,在这里就算闹翻了天外面也听不见.正面的 \n石壁上有条粗大的铁链.拴到一个胡子灰白的老人身上. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/luhai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/luhai.c\""
+        },
+        {
+          "path": "d/hainan/obj/tielian",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/tielian.c\""
+        }
+      ],
+      "short": "瀑布后",
+      "source": "d/hainan/pubuhou.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/road2",
+        "south": "d/hainan/caodi"
+      },
+      "file": "d/hainan/road1.c",
+      "id": "d/hainan/road1",
+      "line": 7,
+      "long": "鹅卵石铺成的一条小径,两边是各种花草,有许多你都没见过.彩蝶在\n花中飞舞.空气十分的清新!",
+      "objects": [],
+      "short": "小路",
+      "source": "d/hainan/road1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/hainan/road4",
+        "northwest": "d/hainan/road3",
+        "south": "d/hainan/road1"
+      },
+      "file": "d/hainan/road2.c",
+      "id": "d/hainan/road2",
+      "line": 7,
+      "long": "鹅卵石铺成的一条小径,两边的花草都整理得十分别致.远处山川历\n历在目,风中隐隐传来隆窿的水声.",
+      "objects": [],
+      "short": "小路",
+      "source": "d/hainan/road2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/baiyunan",
+        "southeast": "d/hainan/road2",
+        "west": "d/hainan/jingji/enter"
+      },
+      "file": "d/hainan/road3.c",
+      "id": "d/hainan/road3",
+      "line": 7,
+      "long": "鹅卵石铺成的一条小径,路的尽头是个小小的尼庵,阵阵木鱼声从庵 \n中传来.使这地方充满一片详和气氛.路边有个老尼在慢慢地扫地. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/laonigu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laonigu.c\""
+        }
+      ],
+      "short": "小路",
+      "source": "d/hainan/road3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hainan/pubu",
+        "westdown": "d/hainan/road2"
+      },
+      "file": "d/hainan/road4.c",
+      "id": "d/hainan/road4",
+      "line": 6,
+      "long": "陡峭的山路,有许多地方是从岩石中凿了洞,从树林中弯曲蜿蜒而出. \n两边是苍茫的黑松林.黑咕窿冬的,什么都看不清. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi.c\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/hainan/road4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/hainan/jueqinya",
+        "southdown": "d/hainan/pubu"
+      },
+      "file": "d/hainan/road5.c",
+      "id": "d/hainan/road5",
+      "line": 7,
+      "long": "一条陡峭的山路,许多时候你不得不抓着山藤才能爬上去,这时候,\n你才真正体会什么是'难于上青天了',脚下的山壁显得有些松动,如果\n稍不注意,就会......",
+      "objects": [],
+      "short": "山路",
+      "source": "d/hainan/road5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/haibian",
+        "south": "d/hainan/shatan1",
+        "west": "d/hainan/underhill"
+      },
+      "file": "d/hainan/shatan.c",
+      "id": "d/hainan/shatan",
+      "line": 7,
+      "long": "洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/girl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girl.c\""
+        },
+        {
+          "path": "d/hainan/obj/hailuo",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/hailuo.c\""
+        },
+        {
+          "path": "d/hainan/obj/beike1",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/beike1.c\""
+        }
+      ],
+      "short": "沙滩",
+      "source": "d/hainan/shatan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan1.c",
+      "id": "d/hainan/shatan1",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {
+        "up": "d/hainan/baiyunshan"
+      },
+      "file": "d/hainan/shatan10.c",
+      "id": "d/hainan/shatan10",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶，从这里往上可以爬到白云山。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan2.c",
+      "id": "d/hainan/shatan2",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan3.c",
+      "id": "d/hainan/shatan3",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan4.c",
+      "id": "d/hainan/shatan4",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan5.c",
+      "id": "d/hainan/shatan5",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan6.c",
+      "id": "d/hainan/shatan6",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan7.c",
+      "id": "d/hainan/shatan7",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan8.c",
+      "id": "d/hainan/shatan8",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"east\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "north": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"north\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "south": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"south\"  : __DIR__\"shatan\"+(1+random(10))"
+        },
+        "west": {
+          "base": "d/hainan/shatan",
+          "count": 10,
+          "offset": 1,
+          "raw": "\"west\"  : __DIR__\"shatan\"+(1+random(10))"
+        }
+      },
+      "exits": {},
+      "file": "d/hainan/shatan9.c",
+      "id": "d/hainan/shatan9",
+      "line": 7,
+      "long": "    洁白的细沙宛如一匹纯色的丝绸,从你的脚下流过.一边是波涛阵阵 \n的大海,微咸的海风中有海燕在飞翔.另一边就是嶙峋的岩石,由于亿万年 \n来的海水冲刷,已经变得十分光滑。远处就是风景秀丽的白云山，传闻中\n的白云城就在山顶。 ",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\"  : __DIR__\"shatan\"+(1+random(10))'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\"  : __DIR__\"shatan\"+(1+random(10))'"
+      ],
+      "objects": [],
+      "short": "沙滩",
+      "source": "d/hainan/shatan9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hainan/chucang",
+        "east": "d/hainan/jingtang"
+      },
+      "file": "d/hainan/shutang.c",
+      "id": "d/hainan/shutang",
+      "line": 7,
+      "long": "这间房间的四周摆了几个放经书的架子,上面摆满了书,不过就是比 \n起一般的寺庙也是远远不如.但你如果拿起一本来看的话,就会发现,这里 \n保存的都是武林各门派的武功秘籍. ",
+      "objects": [
+        {
+          "path": "d/hainan/obj/jinggui",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/jinggui.c\""
+        }
+      ],
+      "short": "白云庵藏经堂",
+      "source": "d/hainan/shutang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hainan/taotree1",
+        "north": "d/hainan/taotree1",
+        "south": "d/hainan/outtree",
+        "west": "d/hainan/taotree2"
+      },
+      "file": "d/hainan/taotree1.c",
+      "id": "d/hainan/taotree1",
+      "line": 7,
+      "long": "绚烂的桃花开得正艳,你却再也看不清回去的路了.眼前只是一片粉\n红色的花海.听天由命吧,走到哪算哪了......",
+      "objects": [],
+      "short": "桃花林",
+      "source": "d/hainan/taotree1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hainan/taotree1",
+        "north": "d/hainan/taotree3",
+        "south": "d/hainan/taotree1",
+        "west": "d/hainan/taotree1"
+      },
+      "file": "d/hainan/taotree2.c",
+      "id": "d/hainan/taotree2",
+      "line": 7,
+      "long": "绚烂的桃花开得正艳,你却再也看不清回去的路了.眼前只是一片粉 \n红色的花海.听天由命吧,走到哪算哪了......咦,你好象听到哪儿传来一 \n阵女子的嬉笑声. ",
+      "objects": [
+        {
+          "path": "d/hainan/obj/huaban",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/huaban.c\""
+        }
+      ],
+      "short": "桃花林",
+      "source": "d/hainan/taotree2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/outtree2",
+        "south": "d/hainan/taotree1"
+      },
+      "file": "d/hainan/taotree3.c",
+      "id": "d/hainan/taotree3",
+      "item_desc": [
+        {
+          "label": "温泉",
+          "text": "蒙蒙的雾气笼罩着温泉水池,看来洗个澡是个好主意!\n想着,你都快忍不住要跳下去了(jump down)!\n"
+        }
+      ],
+      "line": 7,
+      "long": "一片绚烂的桃花林,正中有一个大理石砌成的水池,四边是绿茵草地, \n白色的蒸汽从水池中冒出来,把这地方弄得蒙蒙胧胧,看来是温泉了,在白 \n雾中,似乎有几个窈窕身影. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/ziyun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ziyun.c\""
+        }
+      ],
+      "short": "桃花林",
+      "source": "d/hainan/taotree3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/hainan/mishi"
+      },
+      "file": "d/hainan/taoyuan.c",
+      "id": "d/hainan/taoyuan",
+      "line": 7,
+      "long": "这里的景色实在是太美了，到处都是野花野草，阵阵花香\n飘来。你不禁想倒在地上睡一小会儿。。。那边有只仙鹤在叫\n着，好象在招呼你。",
+      "objects": [
+        {
+          "path": "d/hainan/npc/xianhe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xianhe\""
+        }
+      ],
+      "short": "空房间",
+      "source": "d/hainan/taoyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhou/zhulin",
+        "south": "d/hainan/haitan"
+      },
+      "file": "d/hainan/tohaitan.c",
+      "id": "d/hainan/tohaitan",
+      "line": 6,
+      "long": "一条碎石子小路,南边直通向大海,阵阵波涛声随风吹来,路边开始\n出现大片的黑色岩石,几只海鸟在你视线中掠过.",
+      "objects": [],
+      "short": "石路",
+      "source": "d/hainan/tohaitan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hainan/shatan",
+        "south": "d/hainan/underhill2"
+      },
+      "file": "d/hainan/underhill.c",
+      "id": "d/hainan/underhill",
+      "item_desc": [
+        {
+          "label": "山壁",
+          "text": "别看了,这种地方是不可能爬上去的.\n"
+        }
+      ],
+      "line": 7,
+      "long": "海鸟声声,从你的头顶掠过.一座悬崖绝壁横亘在面前.广秃的山壁寸\n草不生.即使猿猴也无法攀登.山壁到了下面向内微凹,形成一个终年不见\n阳光的背阴地带.",
+      "objects": [],
+      "short": "琼崖下",
+      "source": "d/hainan/underhill.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hainan/underhill",
+        "northwest": "d/wudie/shanlu",
+        "southwest": "d/hainan/underhill3"
+      },
+      "file": "d/hainan/underhill2.c",
+      "id": "d/hainan/underhill2",
+      "item_desc": [
+        {
+          "label": "小树",
+          "text": "一棵歪脖子树,斜生在峭壁上.看来能从这爬(climb)上去."
+        }
+      ],
+      "line": 6,
+      "long": "陡峭的山崖到这里突然拐了个弯,形成一个突出的凸角,在离你头顶 \n不远的地方,有棵歪脖子小树从山壁上伸出来.看来有希望.头顶上白云悠 \n悠飘过,你的心情好了起来. ",
+      "objects": [
+        {
+          "path": "d/hainan/obj/shuzhi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shuzhi.c\""
+        }
+      ],
+      "short": "琼崖下",
+      "source": "d/hainan/underhill2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hainan/underhill2"
+      },
+      "file": "d/hainan/underhill3.c",
+      "id": "d/hainan/underhill3",
+      "line": 7,
+      "long": "转过山脚,前面的沙滩与山壁逐渐融合在一起,消失在波涛汹涌的海\n水中,海涛裂岸,发出轰轰隆隆的巨响.前面已是无路可通了.",
+      "objects": [],
+      "short": "琼崖下",
+      "source": "d/hainan/underhill3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/hainan/taotree3"
+      },
+      "file": "d/hainan/wenquan.c",
+      "id": "d/hainan/wenquan",
+      "line": 6,
+      "long": "四面腾起的雾气遮住了你的视线.从身边传来的泼水声能听出池\n中还有另外的几个人.你只能偶然看到她们的身影.温度适中的泉水泡\n得人暖暖的.水面上飘浮着桃花的花瓣.",
+      "objects": [],
+      "short": "温泉中",
+      "source": "d/hainan/wenquan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/hainan/xialuo.c",
+      "id": "d/hainan/xialuo",
+      "line": 7,
+      "long": "四边白雾一片,呼啸而生的罡风吹得人眼睛都睁不开来.眼前的景物\n飞快的掠过,你只能感觉到自己在快速的下降中.",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "下落中",
+      "source": "d/hainan/xialuo.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/hainan/midao"
+      },
+      "file": "d/hainan/xuanya.c",
+      "id": "d/hainan/xuanya",
+      "item_desc": [
+        {
+          "label": "植物",
+          "text": "一种叶子成雪花六出型的植物,上面结满了红色的果子,不知道 \n摘(pick 果子)下来后味道怎样! \n"
+        },
+        {
+          "label": "夜明珠",
+          "text": "一颗名贵的夜明珠,既使在暗黑的地方,也能发出明洁的广茫. \n"
+        }
+      ],
+      "line": 6,
+      "long": "隐藏在悬崖间的一个山洞,洞口的山石经过人为的清理,显得十分别 \n致.洞壁有许多裂缝,一种不知名的植物从裂缝中生长出来,把岩壁染成一 \n片绿色.洞顶的一块莲花形的岩石中间,镶了一颗夜明珠. ",
+      "objects": [
+        {
+          "path": "d/hainan/npc/zhonglin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhonglin.c\""
+        }
+      ],
+      "short": "悬崖秘洞",
+      "source": "d/hainan/xuanya.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/hainan/**/*.c",
+  "stats": {
+    "dynamic_exits": 41,
+    "exit_entries": 146,
+    "exits_dynamic": 41,
+    "exits_resolved": 146,
+    "exits_static": 105,
+    "exits_unresolved": 0,
+    "object_ref_entries": 24,
+    "rooms": 65,
+    "rooms_with_dynamic_exits": 11,
+    "rooms_with_objects": 21,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 4
+  },
+  "strict_exits": false
+}

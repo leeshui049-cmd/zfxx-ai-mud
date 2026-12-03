@@ -1,0 +1,6915 @@
+{
+  "area": "d/city",
+  "source": "d/city/**/*.c",
+  "generator": "content/tools/extract_objects.py",
+  "stats": {
+    "rooms_scanned": 217,
+    "room_files": 217,
+    "rooms_objects_text_mentions": 139,
+    "rooms_objects_commented_only": 2,
+    "rooms_empty_mapping": 47,
+    "rooms_with_objects_key": 90,
+    "rooms_with_objects": 90,
+    "rooms_with_item_desc": 43,
+    "object_refs": 144,
+    "object_refs_resolved": 144,
+    "object_refs_unresolved": 0,
+    "distinct_object_paths": 117,
+    "npc_paths": 106,
+    "item_paths": 11,
+    "unknown_kind_paths": 0,
+    "objects_found": 117,
+    "missing_object_files": 0,
+    "object_aliases_applied": 3,
+    "objects_with_name": 117,
+    "objects_with_long": 105,
+    "quantity_unresolved": 0,
+    "item_desc_entries": 56,
+    "item_desc_unresolved": 13
+  },
+  "rooms": {
+    "d/city/beidajie1": {
+      "file": "d/city/beidajie1.c",
+      "objects": [
+        {
+          "path": "kungfu/class/ouyang/ouyangke",
+          "raw": "CLASS_D(\"ouyang\") + \"/ouyangke\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/beimen": {
+      "file": "d/city/beimen.c",
+      "objects": [
+        {
+          "path": "kungfu/class/yunlong/ma",
+          "raw": "\"/kungfu/class/yunlong/ma\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/wujiang",
+          "raw": "__DIR__\"npc/wujiang\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/bing",
+          "raw": "__DIR__\"npc/bing\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": null,
+          "text_raw": "(:look_gaoshi:)",
+          "text_kind": "function"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(:look_gaoshi:)"
+      ]
+    },
+    "d/city/bgss": {
+      "file": "d/city/bgss.c",
+      "objects": [
+        {
+          "path": "d/city/npc/qiantaiyuan",
+          "raw": "__DIR__\"npc/qiantaiyuan\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/bingyin": {
+      "file": "d/city/bingyin.c",
+      "objects": [
+        {
+          "path": "d/city/npc/shi",
+          "raw": "__DIR__\"npc/shi\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/wujiang",
+          "raw": "__DIR__\"npc/wujiang\"",
+          "quantity": 2
+        },
+        {
+          "path": "d/city/npc/bing",
+          "raw": "__DIR__\"npc/bing\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "门",
+          "text": "这是一扇极厚的铁门。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/bingyindamen": {
+      "file": "d/city/bingyindamen.c",
+      "objects": [
+        {
+          "path": "d/city/npc/bing",
+          "raw": "__DIR__\"npc/bing\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/bocai": {
+      "file": "d/city/bocai.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "牌子",
+          "text": "请注意(news)中当前各项比赛的情况，然后于当值巫师联系，由当值巫师收下后在留言版上注明情况，以及内容。礼物请联系当值巫师，查明后即发放。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/caizhu": {
+      "file": "d/city/caizhu.c",
+      "objects": [
+        {
+          "path": "d/city/npc/wolfdog",
+          "raw": "__DIR__\"npc/wolfdog\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/cangku": {
+      "file": "d/city/cangku.c",
+      "objects": [
+        {
+          "path": "d/city/obj/jitui",
+          "raw": "__DIR__\"obj/jitui\"",
+          "quantity": 3
+        },
+        {
+          "path": "d/city/obj/jiudai",
+          "raw": "__DIR__\"obj/jiudai\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/chaguan": {
+      "file": "d/city/chaguan.c",
+      "objects": [
+        {
+          "path": "d/city/npc/aqingsao",
+          "raw": "__DIR__\"npc/aqingsao\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/chufang": {
+      "file": "d/city/chufang.c",
+      "objects": [
+        {
+          "path": "d/city/npc/chuniang",
+          "raw": "__DIR__\"npc/chuniang\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/dangpu": {
+      "file": "d/city/dangpu.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "公平交易\n\nsell\t卖 \nbuy\t 买\nredeem      赎\nvalue       估价\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/datiepu": {
+      "file": "d/city/datiepu.c",
+      "objects": [
+        {
+          "path": "d/city/npc/smith",
+          "raw": "__DIR__\"npc/smith\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/daxiao": {
+      "file": "d/city/daxiao.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "本大小房新开放玩「大小」。\n「大小」玩法：\n共用三粒色子撒在一只碗里，色子点数总和：\n       四 至 十 为「小」，\n       十一 至 十七 为「大」，\n       三粒色子点数相同，则大小通吃。\n\n开大赔大，开小赔小，一赔一。\n\n本大小房接受各种货币为玩注。\n\n码注为五十到五百。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/dayuan": {
+      "file": "d/city/dayuan.c",
+      "objects": [
+        {
+          "path": "d/city/npc/guanjia",
+          "raw": "__DIR__\"npc/guanjia\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/jiading",
+          "raw": "__DIR__\"npc/jiading\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/dongmen": {
+      "file": "d/city/dongmen.c",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "raw": "__DIR__\"npc/wujiang\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/bing",
+          "raw": "__DIR__\"npc/bing\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": null,
+          "text_raw": "(: look_gaoshi :)",
+          "text_kind": "function"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(: look_gaoshi :)"
+      ]
+    },
+    "d/city/dongxiang": {
+      "file": "d/city/dongxiang.c",
+      "objects": [
+        {
+          "path": "d/city/npc/hongniang",
+          "raw": "__DIR__\"npc/hongniang\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/duchang": {
+      "file": "d/city/duchang.c",
+      "objects": [
+        {
+          "path": "kungfu/class/shenlong/pang",
+          "raw": "CLASS_D(\"shenlong\")+\"/pang\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "二楼的拱猪房正处于测试阶段。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/eproom": {
+      "file": "d/city/eproom.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "拱猪桌",
+          "text": null,
+          "text_raw": "(: look_table :)",
+          "text_kind": "function"
+        },
+        {
+          "label": "记分簿",
+          "text": null,
+          "text_raw": "(: look_scoreboard :)",
+          "text_kind": "function"
+        },
+        {
+          "label": "纸",
+          "text": "请务必读 help pig_cmds 和 help pig_rules。\n"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(: look_table :)",
+        "item_desc 值不是字符串常量，未解析：(: look_scoreboard :)"
+      ]
+    },
+    "d/city/furong": {
+      "file": "d/city/furong.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "menu",
+          "text": "承办各式酒席, 欢迎惠顾：\n\n\torder birthday: 祝寿宴\t(2两黄金)\n\n\torder marry:    订婚宴\t(3两黄金)\n\n\torder player:   群豪宴\t(5两黄金)\n\n\torder end:      结  束"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/fxqroom": {
+      "file": "d/city/fxqroom.c",
+      "objects": [
+        {
+          "path": "clone/game/fxq",
+          "raw": "\"/clone/game/fxq\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/fxqroom1": {
+      "file": "d/city/fxqroom1.c",
+      "objects": [
+        {
+          "path": "clone/game/dhs",
+          "raw": "\"/clone/game/dhs\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/fxqroom2": {
+      "file": "d/city/fxqroom2.c",
+      "objects": [
+        {
+          "path": "clone/game/pai21",
+          "raw": "\"/clone/game/pai21\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/fxqroom3": {
+      "file": "d/city/fxqroom3.c",
+      "objects": [
+        {
+          "path": "clone/game/seaf",
+          "raw": "\"/clone/game/seaf\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/garments": {
+      "file": "d/city/garments.c",
+      "objects": [
+        {
+          "path": "d/city/npc/zeng",
+          "raw": "__DIR__\"npc/zeng\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/garments2": {
+      "file": "d/city/garments2.c",
+      "objects": [
+        {
+          "path": "d/city/npc/lanlan",
+          "raw": "__DIR__\"npc/lanlan\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/gbandao": {
+      "file": "d/city/gbandao.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/jian",
+          "raw": "CLASS_D(\"gaibang\") + \"/jian\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/gbxiaowu": {
+      "file": "d/city/gbxiaowu.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/hong",
+          "raw": "CLASS_D(\"gaibang\") + \"/hong\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/zhubang",
+          "raw": "__DIR__\"obj/zhubang\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/gourou",
+          "raw": "__DIR__\"obj/gourou\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/jiudai",
+          "raw": "__DIR__\"obj/jiudai\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/jitui",
+          "raw": "__DIR__\"obj/jitui\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/guangchang": {
+      "file": "d/city/guangchang.c",
+      "objects": [
+        {
+          "path": "d/city/npc/liapo",
+          "raw": "__DIR__\"npc/liapo\"",
+          "quantity": 1
+        },
+        {
+          "path": "adm/npc/tiaoz",
+          "raw": "\"/adm/npc/tiaoz\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【树洞】",
+          "text": "这是一个黑不溜湫的大洞，里面不知道有些什么古怪。\n\u001b009钻洞:enter dong\n"
+        },
+        {
+          "label": "武林楷模",
+          "text": "这上面的便是站在武林之巅的圣人！\n\u001b009武林楷模:lunsword\n"
+        },
+        {
+          "label": "悬赏栏",
+          "text": "这是悬赏公告栏，你可以在这里查看悬赏信息。\n可以花金子悬赏玩家，包括自己。\n只有在线的玩家才可以被悬赏。\n\u001b009悬赏信息:look_board$zj#悬赏玩家:xuanshang\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/heishi": {
+      "file": "d/city/heishi.c",
+      "objects": [
+        {
+          "path": "adm/npc/qingyangzi",
+          "raw": "\"/adm/npc/qingyangzi\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/shenyi",
+          "raw": "\"/d/city/npc/shenyi\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "多次 set(\"objects\")，取最后一次赋值（LPC 覆盖语义）"
+      ]
+    },
+    "d/city/houyuan": {
+      "file": "d/city/houyuan.c",
+      "objects": [
+        {
+          "path": "d/city/npc/cui",
+          "raw": "__DIR__\"npc/cui\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "门",
+          "text": "这扇门似乎通向一间密室。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/huafang": {
+      "file": "d/city/huafang.c",
+      "objects": [
+        {
+          "path": "d/city/npc/huanong",
+          "raw": "__DIR__\"npc/huanong\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/huodong": {
+      "file": "d/city/huodong.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "〖活动〗",
+          "text": "『泡温泉』，每天8点开启，8点半结束！\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/jiaowai10": {
+      "file": "d/city/jiaowai10.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/jiang-sy",
+          "raw": "CLASS_D(\"gaibang\")+\"/jiang-sy\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/shuzhi",
+          "raw": "__DIR__\"obj/shuzhi\"",
+          "quantity": 2
+        },
+        {
+          "path": "d/city/obj/shitou",
+          "raw": "__DIR__\"obj/shitou\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai11": {
+      "file": "d/city/jiaowai11.c",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "raw": "\"/clone/beast/dushe\"",
+          "quantity": 2
+        },
+        {
+          "path": "d/city/obj/shitou",
+          "raw": "__DIR__\"obj/shitou\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai12": {
+      "file": "d/city/jiaowai12.c",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "raw": "\"/clone/beast/dushe\"",
+          "quantity": 2
+        },
+        {
+          "path": "d/city/obj/shuzhi",
+          "raw": "__DIR__\"obj/shuzhi\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai13": {
+      "file": "d/city/jiaowai13.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/mo-bu",
+          "raw": "CLASS_D(\"gaibang\")+\"/mo-bu\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/shuzhi",
+          "raw": "__DIR__\"obj/shuzhi\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai2": {
+      "file": "d/city/jiaowai2.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/qiu-wanjia",
+          "raw": "CLASS_D(\"gaibang\")+\"/qiu-wanjia\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/shuzhi",
+          "raw": "__DIR__\"obj/shuzhi\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/shitou",
+          "raw": "__DIR__\"obj/shitou\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai3": {
+      "file": "d/city/jiaowai3.c",
+      "objects": [
+        {
+          "path": "d/city/obj/shitou",
+          "raw": "__DIR__\"obj/shitou\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai4": {
+      "file": "d/city/jiaowai4.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/zhao-gouer",
+          "raw": "CLASS_D(\"gaibang\")+\"/zhao-gouer\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/shuzhi",
+          "raw": "__DIR__\"obj/shuzhi\"",
+          "quantity": 2
+        },
+        {
+          "path": "d/city/obj/shitou",
+          "raw": "__DIR__\"obj/shitou\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai5": {
+      "file": "d/city/jiaowai5.c",
+      "objects": [
+        {
+          "path": "d/city/obj/shuzhi",
+          "raw": "__DIR__\"obj/shuzhi\"",
+          "quantity": 2
+        },
+        {
+          "path": "clone/beast/dushe",
+          "raw": "\"/clone/beast/dushe\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai6": {
+      "file": "d/city/jiaowai6.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/kuai-huosan",
+          "raw": "CLASS_D(\"gaibang\")+\"/kuai-huosan\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/obj/shitou",
+          "raw": "__DIR__\"obj/shitou\"",
+          "quantity": 2
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/jiaowai9": {
+      "file": "d/city/jiaowai9.c",
+      "objects": [
+        {
+          "path": "d/city/obj/shuzhi",
+          "raw": "__DIR__\"obj/shuzhi\"",
+          "quantity": 2
+        },
+        {
+          "path": "clone/beast/dushe",
+          "raw": "\"/clone/beast/dushe\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/kedian": {
+      "file": "d/city/kedian.c",
+      "objects": [
+        {
+          "path": "d/city/npc/xiaoer",
+          "raw": "__DIR__\"npc/xiaoer\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/baozang",
+          "raw": "__DIR__\"npc/baozang\"",
+          "quantity": 1
+        },
+        {
+          "path": "adm/npc/shizhe",
+          "raw": "\"/adm/npc/shizhe\"",
+          "quantity": 1
+        },
+        {
+          "path": "adm/npc/youxun",
+          "raw": "\"/adm/npc/youxun\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "楼上雅房，每夜十两白银，如果你想上二楼休息，你需要交给小二足够的银子。\n\u001b009$2,3,9,28#付钱住店:give 10 silver to xiao er\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/kedian2": {
+      "file": "d/city/kedian2.c",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xingzhe",
+          "raw": "CLASS_D(\"shaolin\") + \"/xingzhe\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/kedian3": {
+      "file": "d/city/kedian3.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "【木床】",
+          "text": "靠墙而放的一些小木床，有些客人正在床上休息。\n\u001b008休息:sleep\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/leitai": {
+      "file": "d/city/leitai.c",
+      "objects": [
+        {
+          "path": "adm/npc/referee",
+          "raw": "\"/adm/npc/referee\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【条幅】",
+          "text": null,
+          "text_raw": "(: look_tiaofu :)",
+          "text_kind": "function"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(: look_tiaofu :)"
+      ]
+    },
+    "d/city/liaotian": {
+      "file": "d/city/liaotian.c",
+      "objects": [
+        {
+          "path": "d/city/npc/qi",
+          "raw": "__DIR__\"npc/qi\"",
+          "quantity": 1
+        },
+        {
+          "path": "adm/npc/bao",
+          "raw": "\"/adm/npc/bao\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/lichunyuan": {
+      "file": "d/city/lichunyuan.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/kongkong",
+          "raw": "CLASS_D(\"gaibang\") + \"/kongkong\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/wei",
+          "raw": "__DIR__\"npc/wei\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/mao18",
+          "raw": "__DIR__\"npc/mao18\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/lichunyuan2": {
+      "file": "d/city/lichunyuan2.c",
+      "objects": [
+        {
+          "path": "d/city/npc/guigong",
+          "raw": "__DIR__\"npc/guigong\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/majiu": {
+      "file": "d/city/majiu.c",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "raw": "\"/clone/horse/zaohongma\"",
+          "quantity": 1
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "raw": "\"/clone/horse/huangbiaoma\"",
+          "quantity": 1
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "raw": "\"/clone/horse/ziliuma\"",
+          "quantity": 1
+        },
+        {
+          "path": "clone/npc/mafu",
+          "raw": "\"/clone/npc/mafu\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/meigui": {
+      "file": "d/city/meigui.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "menu",
+          "text": "承办各式酒席, 欢迎惠顾：\n\n\torder birthday: 祝寿宴\t(2两黄金)\n\n\torder marry:    订婚宴\t(3两黄金)\n\n\torder player:   群豪宴\t(5两黄金)\n\n\torder end:      结  束"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/menpai-jieyin": {
+      "file": "d/city/menpai-jieyin.c",
+      "objects": [
+        {
+          "path": "d/city/npc/jieyin-shi",
+          "raw": "__DIR__\"npc/jieyin-shi\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/mudan": {
+      "file": "d/city/mudan.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "menu",
+          "text": "承办各式酒席, 欢迎惠顾：\n\n\torder birthday: 祝寿宴\t(2两黄金)\n\n\torder marry:    订婚宴\t(3两黄金)\n\n\torder player:   群豪宴\t(5两黄金)\n\n\torder end:      结  束"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/nandajie1": {
+      "file": "d/city/nandajie1.c",
+      "objects": [
+        {
+          "path": "d/city/npc/hunhun",
+          "raw": "__DIR__\"npc/hunhun\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/liumang",
+          "raw": "__DIR__\"npc/liumang\"",
+          "quantity": 2
+        },
+        {
+          "path": "d/city/npc/liumangtou",
+          "raw": "__DIR__\"npc/liumangtou\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/nandajie2": {
+      "file": "d/city/nandajie2.c",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/tuoboseng",
+          "raw": "CLASS_D(\"shaolin\") + \"/tuoboseng\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/liumang",
+          "raw": "__DIR__\"npc/liumang\"",
+          "quantity": 2
+        },
+        {
+          "path": "clone/npc/walker",
+          "raw": "\"/clone/npc/walker\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/nanmen": {
+      "file": "d/city/nanmen.c",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "raw": "__DIR__\"npc/wujiang\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/bing",
+          "raw": "__DIR__\"npc/bing\"",
+          "quantity": 2
+        },
+        {
+          "path": "d/city/npc/shisong",
+          "raw": "__DIR__\"npc/shisong\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": null,
+          "text_raw": "(: look_gaoshi :)",
+          "text_kind": "function"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(: look_gaoshi :)"
+      ]
+    },
+    "d/city/neizhai": {
+      "file": "d/city/neizhai.c",
+      "objects": [
+        {
+          "path": "d/city/npc/yuhuan",
+          "raw": "__DIR__\"npc/yuhuan\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/nproom": {
+      "file": "d/city/nproom.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "拱猪桌",
+          "text": null,
+          "text_raw": "(: look_table :)",
+          "text_kind": "function"
+        },
+        {
+          "label": "记分簿",
+          "text": null,
+          "text_raw": "(: look_scoreboard :)",
+          "text_kind": "function"
+        },
+        {
+          "label": "纸",
+          "text": "请务必读 help pig_cmds 和 help pig_rules。\n"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(: look_table :)",
+        "item_desc 值不是字符串常量，未解析：(: look_scoreboard :)"
+      ]
+    },
+    "d/city/pomiao": {
+      "file": "d/city/pomiao.c",
+      "objects": [
+        {
+          "path": "kungfu/class/gaibang/lu",
+          "raw": "CLASS_D(\"gaibang\") + \"/lu\"",
+          "quantity": 1
+        },
+        {
+          "path": "kungfu/class/gaibang/peng",
+          "raw": "CLASS_D(\"gaibang\") + \"/peng\"",
+          "quantity": 1
+        },
+        {
+          "path": "kungfu/class/gaibang/xi",
+          "raw": "CLASS_D(\"gaibang\") + \"/xi\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/postofficer": {
+      "file": "d/city/postofficer.c",
+      "objects": [
+        {
+          "path": "d/city/npc/post_officer",
+          "raw": "__DIR__\"npc/post_officer\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "奉扬州知府之命，为整顿信件收发混乱，方便我方百姓，\n所有邮件一律免费收发。（看信请ask officer about mail）\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/qianzhuang": {
+      "file": "d/city/qianzhuang.c",
+      "objects": [
+        {
+          "path": "d/city/npc/qian",
+          "raw": "__DIR__\"npc/qian\"",
+          "quantity": 1
+        },
+        {
+          "path": "adm/npc/licai",
+          "raw": "\"adm/npc/licai\"",
+          "quantity": 1,
+          "alias_from": "d/city/adm/npc/licai"
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "本钱庄提供以下服务：\n\u001b009$3,3,8,30#存钱:cun$zj#取钱:qu$zj#查账:check\n"
+        }
+      ],
+      "notes": [
+        "objects 引用 d/city/adm/npc/licai 原解析失败；命中路径别名，修正为 adm/npc/licai（content/data/path_aliases.json）"
+      ]
+    },
+    "d/city/shiji": {
+      "file": "d/city/shiji.c",
+      "objects": [
+        {
+          "path": "adm/npc/beastseller",
+          "raw": "\"adm/npc/beastseller\"",
+          "quantity": 1,
+          "alias_from": "d/city/adm/npc/beastseller"
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "zhaopai",
+          "text": "只卖有缘人\n"
+        }
+      ],
+      "notes": [
+        "objects 引用 d/city/adm/npc/beastseller 原解析失败；命中路径别名，修正为 adm/npc/beastseller（content/data/path_aliases.json）"
+      ]
+    },
+    "d/city/shuyuan": {
+      "file": "d/city/shuyuan.c",
+      "objects": [
+        {
+          "path": "d/city/npc/zhu",
+          "raw": "__DIR__\"npc/zhu\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【学规】",
+          "text": "\n\n  日讲经书三起，日看纲目数页。\n  通晓时务物理，参读古文诗赋。\n  读书必须过笔，会课按时蚤完。\n  夜读仍戒晏起，疑误定要力争。\n\n  求学需缴学费纹银二十两。\n\u001b009$3,3,9,28#求学:give 20 silver to zhu xi\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/shuyuan2": {
+      "file": "d/city/shuyuan2.c",
+      "objects": [
+        {
+          "path": "d/city/npc/shutong",
+          "raw": "__DIR__\"npc/shutong\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【书架】",
+          "text": "上面一尘不染，全是诸子百家的书。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/sproom": {
+      "file": "d/city/sproom.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "拱猪桌",
+          "text": null,
+          "text_raw": "(: look_table :)",
+          "text_kind": "function"
+        },
+        {
+          "label": "记分簿",
+          "text": null,
+          "text_raw": "(: look_scoreboard :)",
+          "text_kind": "function"
+        },
+        {
+          "label": "纸",
+          "text": "请务必读 help pig_cmds 和 help pig_rules。\n"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(: look_table :)",
+        "item_desc 值不是字符串常量，未解析：(: look_scoreboard :)"
+      ]
+    },
+    "d/city/wanan": {
+      "file": "d/city/wanan.c",
+      "objects": [
+        {
+          "path": "clone/fuben/wanansi/npc/kutoutuo",
+          "raw": "\"/clone/fuben/wanansi/npc/kutoutuo\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/work1": {
+      "file": "d/city/work1.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": "现在正人手紧缺，急需雇佣一批短工来干活。赶紧work，开始工作吧！\n\u001b009开始打工:work auto\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/work2": {
+      "file": "d/city/work2.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": "现在正人手紧缺，急需雇佣一批短工来干活。赶紧work，开始工作吧！\n\u001b009开始打工:work auto\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wproom": {
+      "file": "d/city/wproom.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "拱猪桌",
+          "text": null,
+          "text_raw": "(: look_table :)",
+          "text_kind": "function"
+        },
+        {
+          "label": "记分簿",
+          "text": null,
+          "text_raw": "(: look_scoreboard :)",
+          "text_kind": "function"
+        },
+        {
+          "label": "纸",
+          "text": "请务必读 help pig_cmds 和 help pig_rules。\n"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(: look_table :)",
+        "item_desc 值不是字符串常量，未解析：(: look_scoreboard :)"
+      ]
+    },
+    "d/city/wuguan": {
+      "file": "d/city/wuguan.c",
+      "objects": [
+        {
+          "path": "d/city/npc/chen",
+          "raw": "__DIR__\"npc/chen\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "tiezi",
+          "text": "扬州武馆敬启者：不须把所有的基本武功学全。必要的基本武功是：\n\n㈠ 基本内功\n㈡ 基本轻功\n㈢ 基本招架\n㈣ 基本拳脚：由基本爪法、基本手法、基本掌法、基本指法、基\n\t     本爪法以及基本拳法任选一种。\n㈤ 基本兵器：由基本刀法、基本棍法、基本剑法、基本杖法、基\n\t     本棒法以及基本暗器任选一种。\n\n─────────────────────────────\n「扬州武馆」所传授基本武功\n─────────────────────────────\n１）基本轻功 (dodge)\t    ８）  基本拳法 (cuff)\n２）基本内功 (force)\t    ９）  基本刀法 (blade)\n３）基本招架 (parry)\t    １０）基本棒法 (stick)\n４）基本爪法 (claw)\t     １１）基本棍法 (club)\n５）基本手法 (hand)\t     １２）基本杖法 (staff)\n６）基本掌法 (strike)\t   １３）基本剑法 (sword)\n７）基本指法 (finger)\t   １４）基本暗器 (throwing)\n─────────────────────────────\n学习命令是: xue 师傅名 武功技能 "
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/bingqiku": {
+      "file": "d/city/wuguan/bingqiku.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/obj/jia",
+          "raw": "__DIR__\"obj/jia\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/caidi": {
+      "file": "d/city/wuguan/caidi.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/guanjia5",
+          "raw": "__DIR__\"npc/guanjia5\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/caiyuan": {
+      "file": "d/city/wuguan/caiyuan.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/guanjia6",
+          "raw": "__DIR__\"npc/guanjia6\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/chaifang": {
+      "file": "d/city/wuguan/chaifang.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/guanjia1",
+          "raw": "__DIR__\"npc/guanjia1\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/dating": {
+      "file": "d/city/wuguan/dating.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/dizi1",
+          "raw": "__DIR__\"npc/dizi1\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/liangong": {
+      "file": "d/city/wuguan/liangong.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/dizi8",
+          "raw": "__DIR__\"npc/dizi8\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/mafang": {
+      "file": "d/city/wuguan/mafang.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/guanjia3",
+          "raw": "__DIR__\"npc/guanjia3\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/menlang": {
+      "file": "d/city/wuguan/menlang.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/dizi4",
+          "raw": "__DIR__\"npc/dizi4\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/mufang": {
+      "file": "d/city/wuguan/mufang.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/guanjia2",
+          "raw": "__DIR__\"npc/guanjia2\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/pianting1": {
+      "file": "d/city/wuguan/pianting1.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/dizi2",
+          "raw": "__DIR__\"npc/dizi2\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "地图",
+          "text": "\u001b[1;32m\n               星宿派                     京城        \n        ∧明   ∧∧∧                    ≌≌≌ \n昆仑派  ∧教                            ≈    ≈\n ∧∧      丝绸之路         ∧∧∧ 少林派       ≈\n                     ≈≈≈ 华山派  ∧∧        ≈\n                        古墓                      ≈\n                       ∧∧∧                     ≈\n                              武∧       ±丐帮  ≈\n                              当∧ 襄阳      扬州 ≈\n                              派   ≌≌      ≌≌ ≈\n                峨嵋派                 ≈ ≈≈≈≈≈\n                ∧∧∧                        苏州≈\n                                      姑苏慕容   ≌≌≈归云庄\n                          铁掌帮         ≈≈   ≈ \n                          ∧∧∧                ≈ ≌≌\n                                             杭州≌≌        桃花岛 \n                    大理≌≌                      宁波≌≌    ≈≈\n                                                    福州≌≌\u001b[2;37;0m\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/qianting": {
+      "file": "d/city/wuguan/qianting.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "【匾】",
+          "text": "\u001b[1;33m\t\t\t\t \n            ※※※※※※※※※※※※※※※※※※\n            ※※※※　　　　　　　　　 ※※※※\n            ※※※※　                  ※※※※\n            ※※※※   扬  州  武  馆   ※※※※\n            ※※※※　                  ※※※※     \n            ※※※※　　　　　　　　　　※※※※\n            ※※※※※※※※※※※※※※※※※※\u001b[2;37;0m\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/shufang": {
+      "file": "d/city/wuguan/shufang.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/dizi5",
+          "raw": "__DIR__\"npc/dizi5\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "大字",
+          "text": "\n    ※※※※※※※※※※※※※※※※※※※\n    ※※※※　　　　　　　　　　　※※※※\n    ※※※※　                    ※※※※\n    ※※※※ 　 　少壮不努力，　　※※※※\n    ※※※※　                    ※※※※\n    ※※※※　　　　　　　　　　  ※※※※\n    ※※※※　                    ※※※※\n    ※※※※ 　 　老大徒悲伤。  　※※※※\n    ※※※※　                    ※※※※\n    ※※※※　　　　　　　　　　　※※※※\n    ※※※※※※※※※※※※※※※※※※※\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/shuifang": {
+      "file": "d/city/wuguan/shuifang.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/guanjia4",
+          "raw": "__DIR__\"npc/guanjia4\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "水缸",
+          "text": "一口水缸，但里面空荡荡的一滴水也没有。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/wuchang1": {
+      "file": "d/city/wuguan/wuchang1.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/muren",
+          "raw": "__DIR__\"npc/muren\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "木桩",
+          "text": "一个木桩，外面围着一层麻布固定在地上，供人击打(da)练功。\n"
+        },
+        {
+          "label": "【牌子】",
+          "text": "\u001b[1;33m\n※※※※※※※※※※※※※※※※※※\n※※※※　　　　　　　　　　※※※※\n※※※※　                  ※※※※\n※※※※   西  练  武  场   ※※※※\n※※※※　                  ※※※※     \n※※※※　　　　　　　　　　※※※※\n※※※※※※※※※※※※※※※※※※\u001b[2;37;0m\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/wuchang2": {
+      "file": "d/city/wuguan/wuchang2.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "沙袋",
+          "text": "一个大沙袋，挂在柱子上，供新人们练习基本功。\n"
+        },
+        {
+          "label": "【牌子】",
+          "text": "\u001b[1;33m\n※※※※※※※※※※※※※※※※※※\n※※※※　　　　　　　　　　※※※※\n※※※※　                  ※※※※\n※※※※   西  练  武  场   ※※※※\n※※※※　                  ※※※※     \n※※※※　　　　　　　　　　※※※※\n※※※※※※※※※※※※※※※※※※\u001b[2;37;0m\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/wuchang3": {
+      "file": "d/city/wuguan/wuchang3.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/jiaotou",
+          "raw": "__DIR__\"npc/jiaotou\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "\u001b[1;33m\n※※※※※※※※※※※※※※※※※※\n※※※※　　　　　　　　　　※※※※\n※※※※　                  ※※※※\n※※※※   东  练  武  场   ※※※※\n※※※※　                  ※※※※     \n※※※※　　　　　　　　　　※※※※\n※※※※※※※※※※※※※※※※※※\u001b[2;37;0m\n"
+        },
+        {
+          "label": "沙坑",
+          "text": "一个大沙坑，几个小伙子正在其中上下跳(tiao)跃。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/wuchang4": {
+      "file": "d/city/wuguan/wuchang4.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/muren",
+          "raw": "__DIR__\"npc/muren\"",
+          "quantity": 1
+        },
+        {
+          "path": "adm/npc/renou",
+          "raw": "\"adm/npc/renou\"",
+          "quantity": 1,
+          "alias_from": "d/city/wuguan/adm/npc/renou"
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "\u001b[1;33m\n※※※※※※※※※※※※※※※※※※\n※※※※　　　　　　　　　　※※※※\n※※※※　                  ※※※※\n※※※※   东  练  武  场   ※※※※\n※※※※　                  ※※※※     \n※※※※　　　　　　　　　　※※※※\n※※※※※※※※※※※※※※※※※※\u001b[2;37;0m\n"
+        }
+      ],
+      "notes": [
+        "objects 引用 d/city/wuguan/adm/npc/renou 原解析失败；命中路径别名，修正为 adm/npc/renou（content/data/path_aliases.json）"
+      ]
+    },
+    "d/city/wuguan/wupinfang": {
+      "file": "d/city/wuguan/wupinfang.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/dizi6",
+          "raw": "__DIR__\"npc/dizi6\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wuguan/xiangfang1": {
+      "file": "d/city/wuguan/xiangfang1.c",
+      "objects": [
+        {
+          "path": "d/city/wuguan/npc/dizi3",
+          "raw": "__DIR__\"npc/dizi3\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/wumiao": {
+      "file": "d/city/wumiao.c",
+      "objects": [
+        {
+          "path": "adm/daemons/task/npc/zixu",
+          "raw": "\"/adm/daemons/task/npc/zixu\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "多次 set(\"objects\")，取最后一次赋值（LPC 覆盖语义）"
+      ]
+    },
+    "d/city/xidajie2": {
+      "file": "d/city/xidajie2.c",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/youfang",
+          "raw": "\"/d/quanzhen/npc/youfang\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/ximen": {
+      "file": "d/city/ximen.c",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "raw": "__DIR__\"npc/wujiang\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/bing",
+          "raw": "__DIR__\"npc/bing\"",
+          "quantity": 2
+        },
+        {
+          "path": "d/mingjiao/npc/fenggongying",
+          "raw": "\"/d/mingjiao/npc/fenggongying\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": null,
+          "text_raw": "(: look_gaoshi :)",
+          "text_kind": "function"
+        }
+      ],
+      "notes": [
+        "item_desc 值不是字符串常量，未解析：(: look_gaoshi :)"
+      ]
+    },
+    "d/city/ximenroad": {
+      "file": "d/city/ximenroad.c",
+      "objects": [
+        {
+          "path": "d/village/npc/boy",
+          "raw": "\"/d/village/npc/boy\"",
+          "quantity": 3
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/xiting": {
+      "file": "d/city/xiting.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "ditu",
+          "text": "这是一幅扬州市区和市郊的地图，上面有各种颜色的圈圈点点，显见主人经常\n看它，而且看得颇为仔细，似乎在寻找一个特别的地点。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/xixiang": {
+      "file": "d/city/xixiang.c",
+      "objects": [
+        {
+          "path": "d/city/npc/yingying",
+          "raw": "__DIR__\"npc/yingying\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/yamen": {
+      "file": "d/city/yamen.c",
+      "objects": [
+        {
+          "path": "d/city/npc/yayi",
+          "raw": "__DIR__\"npc/yayi\"",
+          "quantity": 4
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/yaopu": {
+      "file": "d/city/yaopu.c",
+      "objects": [
+        {
+          "path": "d/city/npc/ping",
+          "raw": "__DIR__\"npc/ping\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/huoji",
+          "raw": "__DIR__\"npc/huoji\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【广告】",
+          "text": "本店出售以下药品：\n金创药：\t十两白银\n其他药品内室面议。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/yaopu_neishi": {
+      "file": "d/city/yaopu_neishi.c",
+      "objects": [
+        {
+          "path": "d/city/npc/sell_yao",
+          "raw": "__DIR__\"npc/sell_yao\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/yaopu_neishi1": {
+      "file": "d/city/yaopu_neishi1.c",
+      "objects": [
+        {
+          "path": "d/city/npc/sell_yao1",
+          "raw": "__DIR__\"npc/sell_yao1\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/yaopu_neishi2": {
+      "file": "d/city/yaopu_neishi2.c",
+      "objects": [
+        {
+          "path": "d/city/npc/sell_yao2",
+          "raw": "__DIR__\"npc/sell_yao2\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/yaopu_neishi3": {
+      "file": "d/city/yaopu_neishi3.c",
+      "objects": [
+        {
+          "path": "d/city/npc/sell_yao3",
+          "raw": "__DIR__\"npc/sell_yao3\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/ymzhengting": {
+      "file": "d/city/ymzhengting.c",
+      "objects": [
+        {
+          "path": "d/city/npc/cheng",
+          "raw": "__DIR__\"npc/cheng\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/shiye",
+          "raw": "__DIR__\"npc/shiye\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【公告栏】",
+          "text": "官府的公告栏，可以在此查看任务相关信息。\n\u001b009剿匪相关:look_jiaofei\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/zahuo_neishi": {
+      "file": "d/city/zahuo_neishi.c",
+      "objects": [
+        {
+          "path": "d/city/npc/zhushou",
+          "raw": "__DIR__\"npc/zhushou\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/zahuopu": {
+      "file": "d/city/zahuopu.c",
+      "objects": [
+        {
+          "path": "d/city/npc/yang",
+          "raw": "__DIR__\"npc/yang\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/zhujuan": {
+      "file": "d/city/zhujuan.c",
+      "objects": [],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "大家一起发呆，把泥潭变成猪的世界。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/zuixianlou": {
+      "file": "d/city/zuixianlou.c",
+      "objects": [
+        {
+          "path": "d/city/npc/xiaoer2",
+          "raw": "__DIR__\"npc/xiaoer2\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/city/zuixianlou2": {
+      "file": "d/city/zuixianlou2.c",
+      "objects": [
+        {
+          "path": "d/city/npc/xian",
+          "raw": "__DIR__\"npc/xian\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/guidao",
+          "raw": "__DIR__\"npc/guidao\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "本店出售烤鸭及上等花雕酒。\n"
+        }
+      ],
+      "notes": []
+    },
+    "d/city/zuixianlou3": {
+      "file": "d/city/zuixianlou3.c",
+      "objects": [
+        {
+          "path": "d/city/npc/tao1",
+          "raw": "__DIR__\"npc/tao1\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/tao2",
+          "raw": "__DIR__\"npc/tao2\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/tao3",
+          "raw": "__DIR__\"npc/tao3\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/tao4",
+          "raw": "__DIR__\"npc/tao4\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/tao5",
+          "raw": "__DIR__\"npc/tao5\"",
+          "quantity": 1
+        },
+        {
+          "path": "d/city/npc/tao6",
+          "raw": "__DIR__\"npc/tao6\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": []
+    },
+    "d/shaolin/guangchang1": {
+      "file": "d/shaolin/guangchang1.c",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-fa",
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-fa\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch3 手工补录：d/shaolin/guangchang1.c:33（原抽取器只扫 d/city/**/*.c）。"
+      ]
+    },
+    "d/wudang/sanqingdian": {
+      "file": "d/wudang/sanqingdian.c",
+      "objects": [
+        {
+          "path": "kungfu/class/wudang/song",
+          "raw": "CLASS_D(\"wudang\") + \"/song\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch3 手工补录：d/wudang/sanqingdian.c:21（同房间另有 guxu，未在本批建模）。"
+      ]
+    },
+    "d/changan/yamen-datang": {
+      "file": "d/changan/yamen-datang.c",
+      "objects": [
+        {
+          "path": "d/changan/npc/zhifu",
+          "raw": "__DIR__\"npc/zhifu\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch3 手工补录：d/changan/yamen-datang.c:19。"
+      ]
+    },
+    "d/changan/guozijian": {
+      "file": "d/changan/guozijian.c",
+      "objects": [
+        {
+          "path": "d/changan/npc/xueshi",
+          "raw": "__DIR__\"npc/xueshi\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch3 手工补录：d/changan/guozijian.c:21。"
+      ]
+    },
+    "d/guiyun/taihu": {
+      "file": "d/guiyun/taihu.c",
+      "objects": [
+        {
+          "path": "d/guiyun/npc/xiaolu",
+          "raw": "__DIR__\"npc/xiaolu\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch3 手工补录：d/guiyun/taihu.c:30。"
+      ]
+    },
+    "d/changan/xunbufang": {
+      "file": "d/changan/xunbufang.c",
+      "objects": [
+        {
+          "path": "d/changan/npc/butou",
+          "raw": "__DIR__\"npc/butou\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点）：d/changan/xunbufang.c:17。",
+        "同房间另有 guanbing×2（d/changan/xunbufang.c:19），未在本批建模。"
+      ]
+    },
+    "d/changan/biaoju-damen": {
+      "file": "d/changan/biaoju-damen.c",
+      "objects": [
+        {
+          "path": "d/changan/npc/biaoshi",
+          "raw": "__DIR__\"npc/biaoshi\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点）：d/changan/biaoju-damen.c:16。",
+        "同房间另有 tang×2（d/changan/biaoju-damen.c:18），未在本批建模。"
+      ]
+    },
+    "d/changan/qunyulou": {
+      "file": "d/changan/qunyulou.c",
+      "objects": [
+        {
+          "path": "d/changan/npc/dashou",
+          "raw": "__DIR__\"npc/dashou\"",
+          "quantity": 4
+        }
+      ],
+      "item_desc": [
+        {
+          "label": "gaoshi",
+          "text": "\u001b[1;33m规定:\n１．不可以带武器上楼。\n２．不许闹事，否则后果自负。\u001b[2;37;0m"
+        }
+      ],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点）：d/changan/qunyulou.c:34。",
+        "本房 objects 只有接收 NPC 这一条（含源码数量）。"
+      ]
+    },
+    "d/shaolin/ruzhou": {
+      "file": "d/shaolin/ruzhou.c",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "raw": "\"/d/city/npc/wujiang\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点）：d/shaolin/ruzhou.c:18。",
+        "同房间另有 bing×2（d/shaolin/ruzhou.c:20）、walker×1（d/shaolin/ruzhou.c:21），未在本批建模。"
+      ]
+    },
+    "d/shaolin/shanmen": {
+      "file": "d/shaolin/shanmen.c",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xu-ming",
+          "raw": "CLASS_D(\"shaolin\") + \"/xu-ming\"",
+          "quantity": 1
+        }
+      ],
+      "item_desc": [],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点）：d/shaolin/shanmen.c:19。",
+        "同房间另有 xu-tong×1（d/shaolin/shanmen.c:20），未在本批建模。"
+      ]
+    }
+  },
+  "objects": {
+    "adm/daemons/task/npc/zixu": {
+      "path": "adm/daemons/task/npc/zixu",
+      "file": "adm/daemons/task/npc/zixu.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;37m子虚道人\u001b[2;37;0m",
+      "short": null,
+      "long": "此人身着道袍，须发皆白，一副仙风道骨的气派，这便是武林中号称「子虚乌有」\n二道仙中的子虚道人，传说此人早已得道成仙，可通神界。",
+      "ids": [
+        "zixu daoren",
+        "zixu",
+        "daoren"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/unique"
+      ],
+      "notes": []
+    },
+    "adm/npc/bao": {
+      "path": "adm/npc/bao",
+      "file": "adm/npc/bao.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "包打听",
+      "short": null,
+      "long": "他看上去深色淡然，好像天下事尽在心中的样子。\n",
+      "ids": [
+        "bao dating",
+        "dating"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "adm/npc/beastseller": {
+      "path": "adm/npc/beastseller",
+      "file": "adm/npc/beastseller.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;33m幻兽商人\u001b[2;37;0m",
+      "short": null,
+      "long": "幻兽商人从来没人知道他从什么地方来的，只知道他突然出现在\n这里，出售各种各种幻兽，幻兽具有各种神奇的功能，你如果喜\n欢的话，不妨也选(choose)一只。",
+      "ids": [
+        "shang ren",
+        "ren",
+        "shangren"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "adm/npc/licai": {
+      "path": "adm/npc/licai",
+      "file": "adm/npc/licai.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;33m理财钱老板\u001b[2;37;0m",
+      "short": null,
+      "long": "\u001b[1;33m他一脸笑嘻嘻，脸上的肥肉微微抖动着，他正是钱庄的老板！\u001b[2;37;0m\n",
+      "ids": [
+        "lc"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "adm/npc/qingyangzi": {
+      "path": "adm/npc/qingyangzi",
+      "file": "adm/npc/qingyangzi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;33m青陽子\u001b[2;37;0m",
+      "short": null,
+      "long": "他便是天下第一刺青师青陽子。\n",
+      "ids": [
+        "qingyang zi",
+        "qingyang",
+        "zi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "adm/npc/referee": {
+      "path": "adm/npc/referee",
+      "file": "adm/npc/referee.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "公平子",
+      "short": null,
+      "long": "这是一位仙风道骨的中年道人，早年云游四方，性好任侠，公正无私。\n",
+      "ids": [
+        "gongping zi",
+        "zi",
+        "referee"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "adm/npc/renou": {
+      "path": "adm/npc/renou",
+      "file": "adm/npc/renou.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;35m测试人偶\u001b[2;37;0m",
+      "short": null,
+      "long": "\u001b[1;37m这是巫师大人做出来的人偶，提供玩家们测试技能。\u001b[2;37;0m",
+      "ids": [
+        "ren"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "adm/npc/shizhe": {
+      "path": "adm/npc/shizhe",
+      "file": "adm/npc/shizhe.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;37m福利老头\u001b[2;37;0m",
+      "short": null,
+      "long": "\u001b[1;37m这是一位来自世外的高人，他长相慈祥和蔼，让人一见就心生喜欢。\n\u001b[2;37;0m",
+      "ids": [
+        "fu li"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "adm/npc/tiaoz": {
+      "path": "adm/npc/tiaoz",
+      "file": "adm/npc/tiaoz.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;31m挑战使\u001b[2;37;0m",
+      "short": null,
+      "long": "他是boss挑战传送使。\n",
+      "ids": [
+        "fu ben",
+        "fu",
+        "ben"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "adm/npc/youxun": {
+      "path": "adm/npc/youxun",
+      "file": "adm/npc/youxun.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "游讯",
+      "short": null,
+      "long": "他就是专门打探、贩卖消息的游讯。\n",
+      "ids": [
+        "you xun",
+        "you",
+        "xun",
+        "youxun"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer",
+        "feature/unique"
+      ],
+      "notes": []
+    },
+    "clone/beast/dushe": {
+      "path": "clone/beast/dushe",
+      "file": "clone/beast/dushe.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "毒蛇",
+      "short": null,
+      "long": "一支昂首吐信的毒蛇正虎视眈眈地盯著你。\n",
+      "ids": [
+        "du she",
+        "she"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/snake",
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "clone/fuben/wanansi/npc/kutoutuo": {
+      "path": "clone/fuben/wanansi/npc/kutoutuo",
+      "file": "clone/fuben/wanansi/npc/kutoutuo.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "苦头陀",
+      "short": null,
+      "long": "他就是苦头陀。\n",
+      "ids": [
+        "ku toutuo"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "clone/game/dhs": {
+      "path": "clone/game/dhs",
+      "file": "clone/game/dhs.c",
+      "exists": true,
+      "kind": "item",
+      "name": "大话色台",
+      "short": null,
+      "long": "这是一张大话色台，玩家可以在上面玩大话色，使用方法请使用(helpse)命令。\n",
+      "ids": [
+        "da hua se desk",
+        "se",
+        "desk",
+        "dhs"
+      ],
+      "value": 1,
+      "weight": 1,
+      "unit": "张",
+      "inherit_chain": [
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name"
+      ],
+      "notes": []
+    },
+    "clone/game/fxq": {
+      "path": "clone/game/fxq",
+      "file": "clone/game/fxq.c",
+      "exists": true,
+      "kind": "item",
+      "name": "飞行棋",
+      "short": null,
+      "long": "这是一副飞行棋，使用方法请使用(helpqi)命令。\n",
+      "ids": [
+        "fei xing qi",
+        "qi",
+        "fxq"
+      ],
+      "value": 1,
+      "weight": 1,
+      "unit": "副",
+      "inherit_chain": [
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name"
+      ],
+      "notes": []
+    },
+    "clone/game/pai21": {
+      "path": "clone/game/pai21",
+      "file": "clone/game/pai21.c",
+      "exists": true,
+      "kind": "item",
+      "name": "21点牌桌",
+      "short": null,
+      "long": "一张桌子，上面放着一些牌，使用方法请使用(helppai)命令。\n",
+      "ids": [
+        "card desk",
+        "pai",
+        "pai21"
+      ],
+      "value": 1,
+      "weight": null,
+      "unit": "张",
+      "inherit_chain": [
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name"
+      ],
+      "notes": []
+    },
+    "clone/game/seaf": {
+      "path": "clone/game/seaf",
+      "file": "clone/game/seaf.c",
+      "exists": true,
+      "kind": "item",
+      "name": "海战棋",
+      "short": null,
+      "long": "这是一副海战棋，使用方法请使用(helpboard)命令。\n",
+      "ids": [
+        "sea board",
+        "board",
+        "seaf"
+      ],
+      "value": 1,
+      "weight": 1,
+      "unit": "副",
+      "inherit_chain": [
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name"
+      ],
+      "notes": []
+    },
+    "clone/horse/huangbiaoma": {
+      "path": "clone/horse/huangbiaoma",
+      "file": "clone/horse/huangbiaoma.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;33m白龙马\u001b[2;37;0m",
+      "short": null,
+      "long": "这是一匹白龙马，全身白色，没有一丝杂毛。玩家可以骑上它去指定的地方(ride)。\n",
+      "ids": [
+        "huangbiao ma"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/unique"
+      ],
+      "notes": []
+    },
+    "clone/horse/zaohongma": {
+      "path": "clone/horse/zaohongma",
+      "file": "clone/horse/zaohongma.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[31m血色马\u001b[2;37;0m",
+      "short": null,
+      "long": "一匹血色骏马，全身火红，无一根杂毛。玩家可以骑上它去指定的地方(ride)。\n",
+      "ids": [
+        "zaohong ma"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "clone/horse/ziliuma": {
+      "path": "clone/horse/ziliuma",
+      "file": "clone/horse/ziliuma.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[35m青云马\u001b[2;37;0m",
+      "short": null,
+      "long": "这是一匹青云宝马，日行千里，夜行八百。玩家可以骑上它去指定的地方(ride)。\n",
+      "ids": [
+        "ziliu ma"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/unique"
+      ],
+      "notes": []
+    },
+    "clone/npc/mafu": {
+      "path": "clone/npc/mafu",
+      "file": "clone/npc/mafu.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "马夫",
+      "short": null,
+      "long": "这是马厩驯马和小伙计，平时打理照料马匹。\n",
+      "ids": [
+        "ma fu",
+        "mafu",
+        "ma"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "clone/npc/walker": {
+      "path": "clone/npc/walker",
+      "file": "clone/npc/walker.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "拾荒者",
+      "short": null,
+      "long": "这是一个年迈的拾荒者，看上去老实巴交的。",
+      "ids": [
+        "walker"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/aqingsao": {
+      "path": "d/city/npc/aqingsao",
+      "file": "d/city/npc/aqingsao.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "阿庆嫂",
+      "short": null,
+      "long": "阿庆嫂是扬州城里有名的大美人，因为爷儿们总喜欢往她这儿逛，\n所以她对城里的一举一动都了如指掌。\n",
+      "ids": [
+        "aqing sao",
+        "sao"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/baozang": {
+      "path": "d/city/npc/baozang",
+      "file": "d/city/npc/baozang.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;32m五福任务\u001b[2;37;0m",
+      "short": null,
+      "long": "五福任务使者。\n",
+      "ids": [
+        "wufu renwu"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/bing": {
+      "path": "d/city/npc/bing",
+      "file": "d/city/npc/bing.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "官兵",
+      "short": null,
+      "long": "虽然官兵的武艺不能和武林人士相比，可是他们讲究的是人多力量大。\n",
+      "ids": [
+        "guan bing",
+        "bing"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/chen": {
+      "path": "d/city/npc/chen",
+      "file": "d/city/npc/chen.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "陈有德",
+      "short": null,
+      "long": "陈有德是扬州武馆馆长。\n",
+      "ids": [
+        "chen youde",
+        "chen"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/cheng": {
+      "path": "d/city/npc/cheng",
+      "file": "d/city/npc/cheng.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "程药发",
+      "short": null,
+      "long": "他就是程药发，扬州现任知府。\n",
+      "ids": [
+        "cheng yaofa",
+        "cheng"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/chuniang": {
+      "path": "d/city/npc/chuniang",
+      "file": "d/city/npc/chuniang.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "厨娘",
+      "short": null,
+      "long": "她是一个看上去普普通通的厨娘，常年累月的在厨房烧菜作饭，一双粗糙的大手，油腻的围裙，貌不惊人，可是她做的饭菜深得却是扬州一绝，为人似乎十分傲慢，看来不是一般的人物。",
+      "ids": [
+        "chu niang",
+        "chu",
+        "niang"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/cui": {
+      "path": "d/city/npc/cui",
+      "file": "d/city/npc/cui.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "崔员外",
+      "short": null,
+      "long": null,
+      "ids": [
+        "cui yuanwai",
+        "cui"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/guanjia": {
+      "path": "d/city/npc/guanjia",
+      "file": "d/city/npc/guanjia.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "管家",
+      "short": null,
+      "long": null,
+      "ids": [
+        "guan jia",
+        "guan"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/guidao": {
+      "path": "d/city/npc/guidao",
+      "file": "d/city/npc/guidao.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "王五",
+      "short": null,
+      "long": "这是个喝得醉醺醺的酒鬼，正盯着手中的酒杯喃喃地念叨着什麽。\n",
+      "ids": [
+        "wang wu",
+        "wang"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/guigong": {
+      "path": "d/city/npc/guigong",
+      "file": "d/city/npc/guigong.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "龟公",
+      "short": null,
+      "long": "一个满脸狠肉的汉子，在丽春院日子久了，养的白白肥肥。\n",
+      "ids": [
+        "gui gong",
+        "gui",
+        "gong"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/hongniang": {
+      "path": "d/city/npc/hongniang",
+      "file": "d/city/npc/hongniang.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "红娘",
+      "short": null,
+      "long": "她是一个长得很好看的小姑娘。\n因为被关在此处，脸上露出一丝倦容。\n",
+      "ids": [
+        "hong niang",
+        "hong"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/huanong": {
+      "path": "d/city/npc/huanong",
+      "file": "d/city/npc/huanong.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "花农",
+      "short": null,
+      "long": "为了解决下岗工人问题，〖武林〗巫师组特别请了这个老实人在这里当小花园的花农。\n",
+      "ids": [
+        "hua nong",
+        "nong"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/hunhun": {
+      "path": "d/city/npc/hunhun",
+      "file": "d/city/npc/hunhun.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "小混混",
+      "short": null,
+      "long": "他是扬州里的小混混，整天闲着没事干。\n",
+      "ids": [
+        "xiao hunhun",
+        "xiao",
+        "hunhun"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/huoji": {
+      "path": "d/city/npc/huoji",
+      "file": "d/city/npc/huoji.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "药铺伙计",
+      "short": null,
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/jiading": {
+      "path": "d/city/npc/jiading",
+      "file": "d/city/npc/jiading.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "家丁",
+      "short": null,
+      "long": null,
+      "ids": [
+        "jia ding",
+        "jia"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/jieyin-shi": {
+      "path": "d/city/npc/jieyin-shi",
+      "file": "d/city/npc/jieyin-shi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "门派接引",
+      "short": null,
+      "long": "她是门派的接引使者，帮助新手或门派成员快速往返门派！！！\n",
+      "ids": [
+        "jieyin shi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/lanlan": {
+      "path": "d/city/npc/lanlan",
+      "file": "d/city/npc/lanlan.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "兰兰",
+      "short": null,
+      "long": "她是angelus的未婚妻，在这里帮忙搭理成衣铺，卖些自己设计的衣服。\n有人说那都是angelus从2010年弄来的禁品。话这么说，生意照样红活的晕倒。\n",
+      "ids": [
+        "lan lan",
+        "lan"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/liapo": {
+      "path": "d/city/npc/liapo",
+      "file": "d/city/npc/liapo.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "李阿婆",
+      "short": null,
+      "long": "李阿婆在扬州活了几十年，就靠走街串巷卖净菜过日子。\n",
+      "ids": [
+        "li apo",
+        "li",
+        "apo"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/liumang": {
+      "path": "d/city/npc/liumang",
+      "file": "d/city/npc/liumang.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "流氓",
+      "short": null,
+      "long": "他是一个成天游手好闲的流氓，长得倒是白白胖胖的，也许以前有过钱。\n",
+      "ids": [
+        "liu mang",
+        "liu"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/liumangtou": {
+      "path": "d/city/npc/liumangtou",
+      "file": "d/city/npc/liumangtou.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "流氓头",
+      "short": null,
+      "long": "他长得奸嘴猴腮的，一看就不像是个好人。\n",
+      "ids": [
+        "liumang tou",
+        "liumang",
+        "liu"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/mao18": {
+      "path": "d/city/npc/mao18",
+      "file": "d/city/npc/mao18.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "茅十八",
+      "short": null,
+      "long": "他虬髯如乱草，满脸血污，好象曾受过很重的伤，可以看得见\n他左腿上血迹未干。但他双目炯炯，却又有着说不出的威风。\n",
+      "ids": [
+        "mao shiba",
+        "mao",
+        "shiba"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/ping": {
+      "path": "d/city/npc/ping",
+      "file": "d/city/npc/ping.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "平一指",
+      "short": null,
+      "long": "他就是医术高超的「杀人神医」平一指。可是他性格古怪，不是什么人都医的。\n",
+      "ids": [
+        "ping yizhi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/post_officer": {
+      "path": "d/city/npc/post_officer",
+      "file": "d/city/npc/post_officer.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "杜宽",
+      "short": null,
+      "long": "杜宽担任雪亭镇的驿长已经有十几年了，虽然期间有几次升迁的\n机会，但是他都因为舍不得离开而放弃了，这次应angelus的邀请，\n终于来到love，在这里当驿站站长，angelus对他很是感激。\n",
+      "ids": [
+        "post officer",
+        "post",
+        "officer"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/qi": {
+      "path": "d/city/npc/qi",
+      "file": "d/city/npc/qi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "戚长发",
+      "short": null,
+      "long": "戚老板最近是爆发横财，所谓是三年不开张，开张管三年。\n",
+      "ids": [
+        "qi changfa",
+        "qi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/qian": {
+      "path": "d/city/npc/qian",
+      "file": "d/city/npc/qian.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "钱眼开",
+      "short": null,
+      "long": null,
+      "ids": [
+        "qian yankai",
+        "qian",
+        "yankai"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/banker"
+      ],
+      "notes": []
+    },
+    "d/city/npc/qiantaiyuan": {
+      "path": "d/city/npc/qiantaiyuan",
+      "file": "d/city/npc/qiantaiyuan.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;33m健身女教练\u001b[2;37;0m",
+      "short": null,
+      "long": "健身房教练员，肤白貌美气质佳。\n",
+      "ids": [
+        "nv jiaolian",
+        "fuwu",
+        "fuwugirl"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/sell_yao": {
+      "path": "d/city/npc/sell_yao",
+      "file": "d/city/npc/sell_yao.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "内药铺伙计",
+      "short": null,
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/sell_yao1": {
+      "path": "d/city/npc/sell_yao1",
+      "file": "d/city/npc/sell_yao1.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "东药铺伙计",
+      "short": null,
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/sell_yao2": {
+      "path": "d/city/npc/sell_yao2",
+      "file": "d/city/npc/sell_yao2.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "西药铺伙计",
+      "short": null,
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/sell_yao3": {
+      "path": "d/city/npc/sell_yao3",
+      "file": "d/city/npc/sell_yao3.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "北药铺伙计",
+      "short": null,
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/shenyi": {
+      "path": "d/city/npc/shenyi",
+      "file": "d/city/npc/shenyi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "妙手神医",
+      "short": null,
+      "long": "他好像一脸猥琐的盯着你！",
+      "ids": [
+        "shenyi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/shi": {
+      "path": "d/city/npc/shi",
+      "file": "d/city/npc/shi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "史青山",
+      "short": null,
+      "long": "史青山曾经是武当山的俗家弟子，不知为何吃上了朝廷饭。\n",
+      "ids": [
+        "shi qingshan",
+        "shi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/shisong": {
+      "path": "d/city/npc/shisong",
+      "file": "d/city/npc/shisong.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "史松",
+      "short": null,
+      "long": "这是一个精壮汉子，军官模样，腰间围一条长鞭。\n",
+      "ids": [
+        "shi song",
+        "shi",
+        "song"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/shiye": {
+      "path": "d/city/npc/shiye",
+      "file": "d/city/npc/shiye.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "谭友纪",
+      "short": null,
+      "long": null,
+      "ids": [
+        "tan youji",
+        "tan"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/shutong": {
+      "path": "d/city/npc/shutong",
+      "file": "d/city/npc/shutong.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "书童",
+      "short": null,
+      "long": "这是朱先生身边的小书童，看上去年纪还小。\n",
+      "ids": [
+        "shu tong",
+        "tong"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/smith": {
+      "path": "d/city/npc/smith",
+      "file": "d/city/npc/smith.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "铁匠",
+      "short": null,
+      "long": "铁匠正用铁钳夹住一块红热的铁块放进炉中。\n",
+      "ids": [
+        "tie jiang",
+        "tie",
+        "smith"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/smith",
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/tao1": {
+      "path": "d/city/npc/tao1",
+      "file": "d/city/npc/tao1.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "桃根仙",
+      "short": null,
+      "long": null,
+      "ids": [
+        "taogen xian",
+        "gen"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/tao2": {
+      "path": "d/city/npc/tao2",
+      "file": "d/city/npc/tao2.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "桃干仙",
+      "short": null,
+      "long": null,
+      "ids": [
+        "taogan xian",
+        "gan"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/tao3": {
+      "path": "d/city/npc/tao3",
+      "file": "d/city/npc/tao3.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "桃枝仙",
+      "short": null,
+      "long": null,
+      "ids": [
+        "taozhi xian",
+        "zhi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/tao4": {
+      "path": "d/city/npc/tao4",
+      "file": "d/city/npc/tao4.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "桃叶仙",
+      "short": null,
+      "long": null,
+      "ids": [
+        "taoye xian",
+        "ye"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/tao5": {
+      "path": "d/city/npc/tao5",
+      "file": "d/city/npc/tao5.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "桃花仙",
+      "short": null,
+      "long": null,
+      "ids": [
+        "taohua xian",
+        "hua"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/tao6": {
+      "path": "d/city/npc/tao6",
+      "file": "d/city/npc/tao6.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "桃实仙",
+      "short": null,
+      "long": null,
+      "ids": [
+        "taoshi xian",
+        "shi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/wei": {
+      "path": "d/city/npc/wei",
+      "file": "d/city/npc/wei.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "韦春芳",
+      "short": null,
+      "long": "韦春芳是当朝鹿鼎公兼红花会总舵主韦小宝他娘，虽是徐娘半老，但风韵犹存。\n",
+      "ids": [
+        "wei chunfang",
+        "chunfang",
+        "wei"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/wolfdog": {
+      "path": "d/city/npc/wolfdog",
+      "file": "d/city/npc/wolfdog.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "大狼狗",
+      "short": null,
+      "long": "一只昂首挺胸，吐着长舌头的大狼狗。像是财主家里养的宠物。\n",
+      "ids": [
+        "wolf dog",
+        "dog"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/wujiang": {
+      "path": "d/city/npc/wujiang",
+      "file": "d/city/npc/wujiang.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "武将",
+      "short": null,
+      "long": "他站在那里，的确有说不出的威风。\n",
+      "ids": [
+        "wu jiang",
+        "wu",
+        "jiang"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/xian": {
+      "path": "d/city/npc/xian",
+      "file": "d/city/npc/xian.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "冼老板",
+      "short": null,
+      "long": "洗老板经营祖传下来的醉仙楼已有多年。\n",
+      "ids": [
+        "xian laoban",
+        "xian"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/xiaoer": {
+      "path": "d/city/npc/xiaoer",
+      "file": "d/city/npc/xiaoer.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "店小二",
+      "short": null,
+      "long": "这位店小二正笑咪咪地忙著，还不时拿起挂在脖子上的抹布擦脸。\n",
+      "ids": [
+        "xiao er",
+        "xiao",
+        "waiter"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/xiaoer2": {
+      "path": "d/city/npc/xiaoer2",
+      "file": "d/city/npc/xiaoer2.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "店小二",
+      "short": null,
+      "long": "这位店小二正笑咪咪地忙著，还不时拿起挂在脖子上的抹布擦脸。\n",
+      "ids": [
+        "xiao er",
+        "xiao",
+        "waiter"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/knower",
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/yang": {
+      "path": "d/city/npc/yang",
+      "file": "d/city/npc/yang.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "杨永福",
+      "short": null,
+      "long": "杨老板是土生土长的扬州人，做了几十年的小买卖。\n",
+      "ids": [
+        "yang yongfu",
+        "yang"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/yayi": {
+      "path": "d/city/npc/yayi",
+      "file": "d/city/npc/yayi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "衙役",
+      "short": null,
+      "long": "一个高大威猛的汉子，因为久在官府做事，脸上已经磨炼得毫无表情。\n",
+      "ids": [
+        "ya yi",
+        "ya"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/yingying": {
+      "path": "d/city/npc/yingying",
+      "file": "d/city/npc/yingying.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "崔莺莺",
+      "short": null,
+      "long": "她长得极美，尤其是那对眼睛，媚得直可以勾人魂魄。\n",
+      "ids": [
+        "cui yingying",
+        "cui",
+        "ying"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/yuhuan": {
+      "path": "d/city/npc/yuhuan",
+      "file": "d/city/npc/yuhuan.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "程玉环",
+      "short": null,
+      "long": "她就是程知府的独生女儿，长得如花似玉，貌赛天仙的程玉环。\n据说她曾经在武当门下学过剑法。\n",
+      "ids": [
+        "cheng yuhuan",
+        "cheng",
+        "yuhuan"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/npc/zeng": {
+      "path": "d/city/npc/zeng",
+      "file": "d/city/npc/zeng.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "曾柔",
+      "short": null,
+      "long": "她是韦爵爷不知道第几房的小妾，在这里开个成衣铺，卖些不知道哪来的衣服。有人说那都是韦爵爷从宫中弄出来的禁品。话这么说，生意照样红火。\n",
+      "ids": [
+        "zeng rou"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/zhu": {
+      "path": "d/city/npc/zhu",
+      "file": "d/city/npc/zhu.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "朱熹",
+      "short": null,
+      "long": "朱先生被称为当世第一大文学家，肚子里的墨水比海还要深。\n",
+      "ids": [
+        "zhu xi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/npc/zhushou": {
+      "path": "d/city/npc/zhushou",
+      "file": "d/city/npc/zhushou.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "助手",
+      "short": null,
+      "long": "伙计是土生土长的扬州人，在杂货铺干了好几年了。\n",
+      "ids": [
+        "zhushou",
+        "shou"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/dealer"
+      ],
+      "notes": []
+    },
+    "d/city/obj/gourou": {
+      "path": "d/city/obj/gourou",
+      "file": "d/city/obj/gourou.c",
+      "exists": true,
+      "kind": "item",
+      "name": "红烧狗肉",
+      "short": null,
+      "long": "一碗香喷喷的红烧狗肉\n",
+      "ids": [
+        "gou rou",
+        "gou"
+      ],
+      "value": 200,
+      "weight": 300,
+      "unit": "碗",
+      "inherit_chain": [
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name",
+        "feature/food"
+      ],
+      "notes": []
+    },
+    "d/city/obj/jitui": {
+      "path": "d/city/obj/jitui",
+      "file": "d/city/obj/jitui.c",
+      "exists": true,
+      "kind": "item",
+      "name": "烤鸡腿",
+      "short": null,
+      "long": "一枝烤得香喷喷的鸡腿。\n",
+      "ids": [
+        "jitui",
+        "tui"
+      ],
+      "value": 80,
+      "weight": 350,
+      "unit": "根",
+      "inherit_chain": [
+        "inherit/weapon/hammer",
+        "inherit/misc/equip",
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name",
+        "feature/equip",
+        "feature/food"
+      ],
+      "notes": []
+    },
+    "d/city/obj/jiudai": {
+      "path": "d/city/obj/jiudai",
+      "file": "d/city/obj/jiudai.c",
+      "exists": true,
+      "kind": "item",
+      "name": "牛皮酒袋",
+      "short": null,
+      "long": "一个用来装米酒的大酒袋，大概装得八、九升的酒。\n",
+      "ids": [
+        "jiudai",
+        "wineskin",
+        "skin"
+      ],
+      "value": 100,
+      "weight": 700,
+      "unit": "个",
+      "inherit_chain": [
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name",
+        "feature/liquid"
+      ],
+      "notes": []
+    },
+    "d/city/obj/shitou": {
+      "path": "d/city/obj/shitou",
+      "file": "d/city/obj/shitou.c",
+      "exists": true,
+      "kind": "item",
+      "name": "\u001b[1;37m大石头\u001b[2;37;0m",
+      "short": null,
+      "long": "这是一平平常常的大石头。\n",
+      "ids": [
+        "shi tou"
+      ],
+      "value": 0,
+      "weight": 5000,
+      "unit": "块",
+      "inherit_chain": [
+        "inherit/weapon/hammer",
+        "inherit/misc/equip",
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name",
+        "feature/equip"
+      ],
+      "notes": []
+    },
+    "d/city/obj/shuzhi": {
+      "path": "d/city/obj/shuzhi",
+      "file": "d/city/obj/shuzhi.c",
+      "exists": true,
+      "kind": "item",
+      "name": "\u001b[32m大树枝\u001b[2;37;0m",
+      "short": null,
+      "long": "这是一根爬山用的树枝。\n",
+      "ids": [
+        "shu zhi"
+      ],
+      "value": 50,
+      "weight": 1000,
+      "unit": "根",
+      "inherit_chain": [
+        "inherit/weapon/staff",
+        "inherit/misc/equip",
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name",
+        "feature/equip"
+      ],
+      "notes": []
+    },
+    "d/city/obj/zhubang": {
+      "path": "d/city/obj/zhubang",
+      "file": "d/city/obj/zhubang.c",
+      "exists": true,
+      "kind": "item",
+      "name": "竹棒",
+      "short": null,
+      "long": "这是一根发黄的竹棒，入手沉甸甸的，似乎相当结实。\n",
+      "ids": [
+        "zhubang"
+      ],
+      "value": 200,
+      "weight": 3000,
+      "unit": "根",
+      "inherit_chain": [
+        "inherit/weapon/staff",
+        "inherit/misc/equip",
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name",
+        "feature/equip"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/dizi1": {
+      "path": "d/city/wuguan/npc/dizi1",
+      "file": "d/city/wuguan/npc/dizi1.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "鲁坤",
+      "short": null,
+      "long": "他是万震山的大弟子，也是馆主最信任的徒弟，长得赳赳昂昂。\n",
+      "ids": [
+        "lu kun",
+        "lu",
+        "kun",
+        "man"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/dizi2": {
+      "path": "d/city/wuguan/npc/dizi2",
+      "file": "d/city/wuguan/npc/dizi2.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "周圻",
+      "short": null,
+      "long": "他是万震山的二弟子，经常闯荡江湖，一张脸晒的黝黑。\n",
+      "ids": [
+        "zhou qi",
+        "zhou",
+        "qi",
+        "man"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/dizi3": {
+      "path": "d/city/wuguan/npc/dizi3",
+      "file": "d/city/wuguan/npc/dizi3.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "万圭",
+      "short": null,
+      "long": "他是万震山的独子，长身玉立，脸型微见瘦削，俊美潇洒。\n",
+      "ids": [
+        "wan gui",
+        "wan",
+        "gui"
+      ],
+      "value": 10,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/dizi4": {
+      "path": "d/city/wuguan/npc/dizi4",
+      "file": "d/city/wuguan/npc/dizi4.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "孙均",
+      "short": null,
+      "long": "他是万震山的四弟子，相貌和蔼，一天到晚笑呵呵的。\n",
+      "ids": [
+        "sun jun",
+        "sun",
+        "jun",
+        "man"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/dizi5": {
+      "path": "d/city/wuguan/npc/dizi5",
+      "file": "d/city/wuguan/npc/dizi5.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "卜垣",
+      "short": null,
+      "long": "他是万震山的五弟子，文质彬彬，一点不象个武林中人。\n",
+      "ids": [
+        "bo yuan",
+        "bo",
+        "yuan"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/dizi6": {
+      "path": "d/city/wuguan/npc/dizi6",
+      "file": "d/city/wuguan/npc/dizi6.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "镐头",
+      "short": null,
+      "long": " 他是万震山的六弟子，精明强干，武馆的物品都是由他保管。\n",
+      "ids": [
+        "wu kan",
+        "wu",
+        "kan",
+        "gao tou",
+        "tou",
+        "staff"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": [
+        "多次 set_name 且名字不同，取最后一次"
+      ]
+    },
+    "d/city/wuguan/npc/dizi8": {
+      "path": "d/city/wuguan/npc/dizi8",
+      "file": "d/city/wuguan/npc/dizi8.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "沈城",
+      "short": null,
+      "long": "他是万震山的八弟子，聪明机灵，很讨大家的喜欢。\n",
+      "ids": [
+        "shen cheng",
+        "shen",
+        "cheng",
+        "man"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/guanjia1": {
+      "path": "d/city/wuguan/npc/guanjia1",
+      "file": "d/city/wuguan/npc/guanjia1.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "柴房管事",
+      "short": null,
+      "long": "他是襄阳武馆的一个管家，专管柴房！\n",
+      "ids": [
+        "chaifang guanshi",
+        "guanshi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/guanjia2": {
+      "path": "d/city/wuguan/npc/guanjia2",
+      "file": "d/city/wuguan/npc/guanjia2.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "木房管事",
+      "short": null,
+      "long": "他是襄阳武馆的一个管家，专管木房！\n",
+      "ids": [
+        "mufang guanshi",
+        "guanshi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/guanjia3": {
+      "path": "d/city/wuguan/npc/guanjia3",
+      "file": "d/city/wuguan/npc/guanjia3.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "马房管事",
+      "short": null,
+      "long": "他是襄阳武馆的一个管家，专管马房里的大小杂事！\n",
+      "ids": [
+        "mafang guanshi",
+        "guanshi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/guanjia4": {
+      "path": "d/city/wuguan/npc/guanjia4",
+      "file": "d/city/wuguan/npc/guanjia4.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "水房管事",
+      "short": null,
+      "long": "他是襄阳武馆的一个管家，专管水房里的大小杂事！\n",
+      "ids": [
+        "shuifang guanshi",
+        "guanshi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/guanjia5": {
+      "path": "d/city/wuguan/npc/guanjia5",
+      "file": "d/city/wuguan/npc/guanjia5.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "菜地管事",
+      "short": null,
+      "long": "他是襄阳武馆的一个管家，专管菜地里大小杂事！\n",
+      "ids": [
+        "caiyuan guanshi",
+        "guanshi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/guanjia6": {
+      "path": "d/city/wuguan/npc/guanjia6",
+      "file": "d/city/wuguan/npc/guanjia6.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "菜园管事",
+      "short": null,
+      "long": "他是襄阳武馆的一个管家，专管菜园里大小杂事！\n",
+      "ids": [
+        "caiyuan guanshi",
+        "guanshi"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/jiaotou": {
+      "path": "d/city/wuguan/npc/jiaotou",
+      "file": "d/city/wuguan/npc/jiaotou.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "\u001b[1;31m武馆教头\u001b[2;37;0m",
+      "short": null,
+      "long": "这是武馆聘请的教头，他所有的基本武技，你都可以向他学习。\n查询教头技能指令为：cha jiaotou。\n从教头处学习技能的指令为：xue jiaotou <技能名>。\n",
+      "ids": [
+        "wuguan jiaotou",
+        "jiaotou"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/npc/muren": {
+      "path": "d/city/wuguan/npc/muren",
+      "file": "d/city/wuguan/npc/muren.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "木人",
+      "short": null,
+      "long": "一个练功用的比武木人，制作精巧，如同真人一般。\n",
+      "ids": [
+        "muren",
+        "mu",
+        "ren",
+        "wood"
+      ],
+      "value": null,
+      "weight": 30000000,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/city/wuguan/obj/jia": {
+      "path": "d/city/wuguan/obj/jia",
+      "file": "d/city/wuguan/obj/jia.c",
+      "exists": true,
+      "kind": "item",
+      "name": "\u001b[1;37m兵器架\u001b[2;37;0m",
+      "short": null,
+      "long": "这是一个专门用来放各种兵器的架子。\n里面有：\n       鞭(bian)，        刀(dao)， \n       棍(gun)，         棒(bang)，\n       杖(gangzhang)，   剑(jian)，\n       锤(chui)，        令(ling)， \n\n等武器护具。\n\n命令格式: na <兵器名称> from jia \n",
+      "ids": [
+        "bingqi jia",
+        "jia"
+      ],
+      "value": 10,
+      "weight": 30000000,
+      "unit": "个",
+      "inherit_chain": [
+        "inherit/item/item",
+        "feature/clean_up",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/move",
+        "feature/name"
+      ],
+      "notes": []
+    },
+    "d/mingjiao/npc/fenggongying": {
+      "path": "d/mingjiao/npc/fenggongying",
+      "file": "d/mingjiao/npc/fenggongying.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "封弓影",
+      "short": null,
+      "long": "他是一个阴郁的瘦子，身穿一件白布长袍。\n他脸上阴沉沉的，看来心胸必不开阔。\n",
+      "ids": [
+        "feng gongying",
+        "feng",
+        "gongying"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master",
+        "feature/unique"
+      ],
+      "notes": []
+    },
+    "d/quanzhen/npc/youfang": {
+      "path": "d/quanzhen/npc/youfang",
+      "file": "d/quanzhen/npc/youfang.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "游方道人",
+      "short": null,
+      "long": "他是一位未通世故的青年道人，脸上挂着孩儿般的微笑。\n",
+      "ids": [
+        "youfang daoren",
+        "daoren"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "d/village/npc/boy": {
+      "path": "d/village/npc/boy",
+      "file": "d/village/npc/boy.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "男孩",
+      "short": null,
+      "long": "这是个农家少年，大概因从小物农，虽然年纪不大，可已长的很粗壮了。\n",
+      "ids": [
+        "boy"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/hong": {
+      "path": "kungfu/class/gaibang/hong",
+      "file": "kungfu/class/gaibang/hong.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "洪七公",
+      "short": null,
+      "long": "他就是丐帮第十七任帮主，号称“北丐”的洪七公老爷子。\n",
+      "ids": [
+        "hong qigong",
+        "hong",
+        "qigong"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master",
+        "feature/quester"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/jian": {
+      "path": "kungfu/class/gaibang/jian",
+      "file": "kungfu/class/gaibang/jian.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "简长老",
+      "short": null,
+      "long": "简长老是丐邦的执法长老，代帮主执掌法刀以及青竹令等。他向来嫉恶如仇，弟子中有谁犯过，出手决不容情。\n",
+      "ids": [
+        "jian zhanglao",
+        "jian",
+        "zhanglao"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/jiang-sy": {
+      "path": "kungfu/class/gaibang/jiang-sy",
+      "file": "kungfu/class/gaibang/jiang-sy.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "江上游",
+      "short": null,
+      "long": "这是位丐帮五袋弟子，看来是个英雄人物。\n",
+      "ids": [
+        "jiang shangyou",
+        "jiang",
+        "shangyou"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/kongkong": {
+      "path": "kungfu/class/gaibang/kongkong",
+      "file": "kungfu/class/gaibang/kongkong.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "空空儿",
+      "short": null,
+      "long": "一个满脸风霜之色的老乞丐。\n",
+      "ids": [
+        "kong kong",
+        "beggar",
+        "qi gai",
+        "kong"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master",
+        "feature/unique"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/kuai-huosan": {
+      "path": "kungfu/class/gaibang/kuai-huosan",
+      "file": "kungfu/class/gaibang/kuai-huosan.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "快活三",
+      "short": null,
+      "long": "这是位丐帮四袋弟子，看来是个很有点霸气的人。\n",
+      "ids": [
+        "kuai huosan",
+        "kuai",
+        "huosan"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/lu": {
+      "path": "kungfu/class/gaibang/lu",
+      "file": "kungfu/class/gaibang/lu.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "鲁有脚",
+      "short": null,
+      "long": "鲁有脚虽然武功算不得顶尖高手，可是在江湖上却颇有声望。\n因为他在丐帮中有仁有义，行事光明磊落，深得洪七公的器重。\n",
+      "ids": [
+        "lu youjiao",
+        "lu",
+        "youjiao"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/mo-bu": {
+      "path": "kungfu/class/gaibang/mo-bu",
+      "file": "kungfu/class/gaibang/mo-bu.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "莫不收",
+      "short": null,
+      "long": "这是位丐帮三袋弟子，看来是个很吃得开的一方霸主。\n",
+      "ids": [
+        "mo bushou",
+        "mo",
+        "bushou"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/peng": {
+      "path": "kungfu/class/gaibang/peng",
+      "file": "kungfu/class/gaibang/peng.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "彭有敬",
+      "short": null,
+      "long": "彭有敬是丐帮中净衣派的首领，衣着干净华丽，不象叫化子。\n他脸上挂着慈祥的笑容，一双眼睛有摄人心魄的力量。\n",
+      "ids": [
+        "peng youjing",
+        "peng",
+        "youjing"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/qiu-wanjia": {
+      "path": "kungfu/class/gaibang/qiu-wanjia",
+      "file": "kungfu/class/gaibang/qiu-wanjia.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "裘万家",
+      "short": null,
+      "long": "这是位地痞似的丐帮二袋弟子，看来是个吃得看的小地痞。\n",
+      "ids": [
+        "qiu wanjia",
+        "qiu",
+        "wanjia"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/xi": {
+      "path": "kungfu/class/gaibang/xi",
+      "file": "kungfu/class/gaibang/xi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "奚长老",
+      "short": null,
+      "long": null,
+      "ids": [
+        "xi zhanglao",
+        "xi",
+        "zhanglao"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/gaibang/zhao-gouer": {
+      "path": "kungfu/class/gaibang/zhao-gouer",
+      "file": "kungfu/class/gaibang/zhao-gouer.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "赵狗儿",
+      "short": null,
+      "long": "这是位地痞似的丐帮一袋弟子，看来是个小地痞。\n",
+      "ids": [
+        "zhao gouer",
+        "zhao",
+        "gouer"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "kungfu/class/ouyang/ouyangke": {
+      "path": "kungfu/class/ouyang/ouyangke",
+      "file": "kungfu/class/ouyang/ouyangke.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "欧阳克",
+      "short": null,
+      "long": "他一身飘逸的白色长衫，手摇折扇，风流儒雅。\n",
+      "ids": [
+        "ouyang ke",
+        "ouyang",
+        "ke"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "feature/master",
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "kungfu/class/shaolin/tuoboseng": {
+      "path": "kungfu/class/shaolin/tuoboseng",
+      "file": "kungfu/class/shaolin/tuoboseng.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "托钵僧",
+      "short": null,
+      "long": "他是一位未通世故的青年和尚，脸上挂着孩儿般的微笑。\n",
+      "ids": [
+        "tuobo seng",
+        "seng"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "kungfu/class/shaolin/xingzhe": {
+      "path": "kungfu/class/shaolin/xingzhe",
+      "file": "kungfu/class/shaolin/xingzhe.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "行者",
+      "short": null,
+      "long": "他是一位云游四方的行者，风霜满面，行色匆匆，似乎正在办一件急事。\n",
+      "ids": [
+        "xingzhe",
+        "walker"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up"
+      ],
+      "notes": []
+    },
+    "kungfu/class/shenlong/pang": {
+      "path": "kungfu/class/shenlong/pang",
+      "file": "kungfu/class/shenlong/pang.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "胖头陀",
+      "short": null,
+      "long": "这头陀身材奇高，而且瘦得出奇；脸上皮包骨头、双\n目深陷，当真便如僵尸一般。\n",
+      "ids": [
+        "pang toutuo",
+        "pang",
+        "toutuo"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/unique",
+        "feature/quester"
+      ],
+      "notes": []
+    },
+    "kungfu/class/yunlong/ma": {
+      "path": "kungfu/class/yunlong/ma",
+      "file": "kungfu/class/yunlong/ma.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "马超兴",
+      "short": null,
+      "long": "\n他就是天地会家后堂香主，矮矮胖胖的个，善使一柄大刀。\n",
+      "ids": [
+        "ma chaoxing",
+        "ma"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "inherit/char/char",
+        "feature/action",
+        "feature/alias",
+        "feature/apprentice",
+        "feature/attack",
+        "feature/attribute",
+        "feature/command",
+        "feature/condition",
+        "feature/damage",
+        "feature/dbase",
+        "feature/treemap",
+        "feature/edit",
+        "feature/finance",
+        "feature/message",
+        "feature/more",
+        "feature/move",
+        "feature/name",
+        "feature/skill",
+        "feature/team",
+        "feature/suit",
+        "feature/clean_up",
+        "feature/master"
+      ],
+      "notes": []
+    },
+    "kungfu/class/shaolin/qing-fa": {
+      "path": "kungfu/class/shaolin/qing-fa",
+      "file": "kungfu/class/shaolin/qing-fa.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "清法比丘",
+      "short": null,
+      "long": "他是一位体格强健的壮年僧人，他生得虎背熊腰，全身似乎蕴含\n着无穷劲力。他身穿一袭白布黑边袈裟，似乎身怀武艺。\n",
+      "ids": [
+        "qingfa biqiu",
+        "qingfa",
+        "biqiu"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "feature/master"
+      ],
+      "notes": [
+        "M15 batch3 手工补录（源码逐字）：kungfu/class/shaolin/qing-fa.c:15-28。",
+        "inherit_chain 只记录文件内直接 inherit（NPC / F_MASTER），完整继承链未展开。"
+      ]
+    },
+    "kungfu/class/wudang/song": {
+      "path": "kungfu/class/wudang/song",
+      "file": "kungfu/class/wudang/song.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "宋远桥",
+      "short": null,
+      "long": "他就是张三丰的大弟子、武当七侠之首的宋远桥。\n身穿一件干干净净的灰色道袍。\n他身材瘦长，满脸红光。恬淡冲和，沉默寡言。\n",
+      "ids": [
+        "song yuanqiao",
+        "song"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "feature/master",
+        "feature/guarder",
+        "feature/coagent"
+      ],
+      "notes": [
+        "M15 batch3 手工补录（源码逐字）：kungfu/class/wudang/song.c:15-22。",
+        "inherit_chain 只记录文件内直接 inherit（NPC / F_MASTER / F_GUARDER / F_COAGENT），完整继承链未展开。"
+      ]
+    },
+    "d/changan/npc/zhifu": {
+      "path": "d/changan/npc/zhifu",
+      "file": "d/changan/npc/zhifu.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "梁兴禄",
+      "short": null,
+      "long": "长安城现任知府。\n",
+      "ids": [
+        "liang xinglu",
+        "liang"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc"
+      ],
+      "notes": [
+        "M15 batch3 手工补录（源码逐字）：d/changan/npc/zhifu.c:7-16。",
+        "inherit_chain 只记录文件内直接 inherit（NPC），完整继承链未展开。"
+      ]
+    },
+    "d/changan/npc/xueshi": {
+      "path": "d/changan/npc/xueshi",
+      "file": "d/changan/npc/xueshi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "李博渊",
+      "short": null,
+      "long": "李博渊是国子监大学士。\n",
+      "ids": [
+        "li boyuan",
+        "li",
+        "boyuan"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc"
+      ],
+      "notes": [
+        "M15 batch3 手工补录（源码逐字）：d/changan/npc/xueshi.c:7-17。",
+        "inherit_chain 只记录文件内直接 inherit（NPC），完整继承链未展开。",
+        "另有 accept_object 收钱指点分支（xueshi.c:42-54），与宝镜交付无关，未建模。"
+      ]
+    },
+    "d/guiyun/npc/xiaolu": {
+      "path": "d/guiyun/npc/xiaolu",
+      "file": "d/guiyun/npc/xiaolu.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "陆冠英",
+      "short": null,
+      "long": "\n他是归云庄少庄主陆冠英。他肩宽背阔，躯体甚是壮健，\n但行动之间温文尔雅，谦恭有礼，一派世家子弟风范。\n传闻他就是太湖群盗的首领，不知是真是假。\n",
+      "ids": [
+        "lu guanying",
+        "lu"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc",
+        "feature/master"
+      ],
+      "notes": [
+        "M15 batch3 手工补录（源码逐字）：d/guiyun/npc/xiaolu.c:10-19。",
+        "inherit_chain 只记录文件内直接 inherit（NPC / F_MASTER），完整继承链未展开。"
+      ]
+    },
+    "d/changan/npc/butou": {
+      "path": "d/changan/npc/butou",
+      "file": "d/changan/npc/butou.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "捕头",
+      "short": null,
+      "long": "长安巡捕头领\n",
+      "ids": [
+        "bu tou"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc"
+      ],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点，源码逐字）：d/changan/npc/butou.c:7。",
+        "inherit_chain 只记录文件内直接 inherit（NPC），完整继承链未展开。"
+      ]
+    },
+    "d/changan/npc/biaoshi": {
+      "path": "d/changan/npc/biaoshi",
+      "file": "d/changan/npc/biaoshi.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "镖师",
+      "short": null,
+      "long": "一位训练有素的镖师。\n",
+      "ids": [
+        "biaoshi",
+        "biao"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc"
+      ],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点，源码逐字）：d/changan/npc/biaoshi.c:8。",
+        "inherit_chain 只记录文件内直接 inherit（NPC），完整继承链未展开。",
+        "set_name 名字为 surname[random(sizeof(surname))]+\"镖师\" 动态拼接（d/changan/npc/biaoshi.c:8），静态目录固定取后缀「镖师」；id 仍为源码别名 biaoshi/biao。"
+      ]
+    },
+    "d/changan/npc/dashou": {
+      "path": "d/changan/npc/dashou",
+      "file": "d/changan/npc/dashou.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "打手",
+      "short": null,
+      "long": "一个为群玉楼效力，正在看门的打手\n",
+      "ids": [
+        "da shou"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc"
+      ],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点，源码逐字）：d/changan/npc/dashou.c:9。",
+        "inherit_chain 只记录文件内直接 inherit（NPC），完整继承链未展开。"
+      ]
+    },
+    "kungfu/class/shaolin/xu-ming": {
+      "path": "kungfu/class/shaolin/xu-ming",
+      "file": "kungfu/class/shaolin/xu-ming.c",
+      "exists": true,
+      "kind": "npc",
+      "name": "虚明",
+      "short": null,
+      "long": "他是一位身穿黄布袈裟的青年僧人。脸上稚气未脱，身手却已相\n当矫捷，看来似乎学过一点武功。\n",
+      "ids": [
+        "xu ming",
+        "xu",
+        "ming"
+      ],
+      "value": null,
+      "weight": null,
+      "unit": null,
+      "inherit_chain": [
+        "inherit/char/npc"
+      ],
+      "notes": [
+        "M15 batch4 手工补录（supply 第二批接收点，源码逐字）：kungfu/class/shaolin/xu-ming.c:10。",
+        "inherit_chain 只记录文件内直接 inherit（NPC），完整继承链未展开。"
+      ]
+    }
+  }
+}

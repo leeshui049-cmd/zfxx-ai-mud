@@ -1,0 +1,515 @@
+{
+  "area": "d/xiaoyao",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "south": "d/xiaoyao/xiaodao2"
+      },
+      "file": "d/xiaoyao/bingqif.c",
+      "id": "d/xiaoyao/bingqif",
+      "line": 5,
+      "long": "这里是树林深处的一间小石屋，看来是打造兵器的，屋子中有个大火炉\n好烫的呢，屋中还有一张石几，上面放在一些已经打造好的兵器。",
+      "objects": [
+        {
+          "path": "d/xiaoyao/obj/blade",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/blade\""
+        }
+      ],
+      "short": "打铁屋",
+      "source": "d/xiaoyao/bingqif.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/jingji/east",
+        "north": "d/xiaoyao/jingji/north",
+        "south": "d/xiaoyao/jingji/south",
+        "west": "d/xiaoyao/jingji/west"
+      },
+      "file": "d/xiaoyao/jingji/center.c",
+      "id": "d/xiaoyao/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/xiaoyao/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xiaoyao/jingji/north",
+        "southwest": "d/xiaoyao/jingji/south",
+        "west": "d/xiaoyao/jingji/center"
+      },
+      "file": "d/xiaoyao/jingji/east.c",
+      "id": "d/xiaoyao/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/xiaoyao/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiaoyao/xiaodao4"
+      },
+      "file": "d/xiaoyao/jingji/enter.c",
+      "id": "d/xiaoyao/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/xiaoyao/xiaodao4（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/xiaoyao/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiaoyao/jingji/center",
+        "southeast": "d/xiaoyao/jingji/east",
+        "southwest": "d/xiaoyao/jingji/west"
+      },
+      "file": "d/xiaoyao/jingji/north.c",
+      "id": "d/xiaoyao/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/xiaoyao/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/jingji/center",
+        "northeast": "d/xiaoyao/jingji/east",
+        "northwest": "d/xiaoyao/jingji/west"
+      },
+      "file": "d/xiaoyao/jingji/south.c",
+      "id": "d/xiaoyao/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/xiaoyao/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/jingji/center",
+        "northeast": "d/xiaoyao/jingji/north",
+        "southeast": "d/xiaoyao/jingji/south"
+      },
+      "file": "d/xiaoyao/jingji/west.c",
+      "id": "d/xiaoyao/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/xiaoyao/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiaoyao/xiaodao4"
+      },
+      "file": "d/xiaoyao/liangong.c",
+      "id": "d/xiaoyao/liangong",
+      "line": 5,
+      "long": "这是树林中的一间石屋，屋内显得什么清净和简朴，房间中并没有什么\n特别的摆设在这里，不会受到任何东西的骚扰，是个修炼内功的好地方。",
+      "objects": [],
+      "short": "石屋",
+      "source": "d/xiaoyao/liangong.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/xiaoyao/shishi",
+        "out": "d/xiaoyao/qingcaop"
+      },
+      "file": "d/xiaoyao/midao.c",
+      "id": "d/xiaoyao/midao",
+      "line": 5,
+      "long": "这是一段又长又黑的秘密通道，隐约可以感觉到四周是冰冷而坚硬的石\n壁，你什么了看不清楚，只可以靠摸索着前进。",
+      "objects": [],
+      "short": "秘密通道",
+      "source": "d/xiaoyao/midao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/xiaodao4",
+        "south": "d/xiaoyao/muwu3"
+      },
+      "file": "d/xiaoyao/mubanlu.c",
+      "id": "d/xiaoyao/mubanlu",
+      "line": 6,
+      "long": "这是一条用木板铺成的小道，虽然不是很长，但是却看得出铺得十分细\n心，连一些细微的疏忽也注意到了。道路两旁好种着一些奇花异树，使过路\n人有心旷神怡的感觉。",
+      "objects": [],
+      "short": "木板路",
+      "source": "d/xiaoyao/mubanlu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/xiaodao5"
+      },
+      "file": "d/xiaoyao/muwu1.c",
+      "id": "d/xiaoyao/muwu1",
+      "line": 6,
+      "long": "这里是一间不大的木头屋子，但是麻雀虽小，五藏俱全，屋子中只是疏\n疏落落地摆着几件家具，所以也不显得怎么小。",
+      "objects": [
+        {
+          "path": "kungfu/class/xiaoyao/kanggl",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xiaoyao\") + \"/kanggl\""
+        }
+      ],
+      "short": "木屋",
+      "source": "d/xiaoyao/muwu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiaoyao/xiaodao3"
+      },
+      "file": "d/xiaoyao/muwu2.c",
+      "id": "d/xiaoyao/muwu2",
+      "line": 6,
+      "long": "这是一间不是很大的木头屋子，这里看起来象个药室，室中摆放着各种\n不同的配药的用具和一些已经配好了的药。",
+      "objects": [
+        {
+          "path": "kungfu/class/xiaoyao/xuemuh",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xiaoyao\") + \"/xuemuh\""
+        }
+      ],
+      "short": "小木屋",
+      "source": "d/xiaoyao/muwu2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/mubanlu"
+      },
+      "file": "d/xiaoyao/muwu3.c",
+      "id": "d/xiaoyao/muwu3",
+      "line": 5,
+      "long": "这里也是一间木屋，屋子中的摆设什么简单，但是却有很多工具，锯子\n啦，刨子啦，锤子啦，还有满地的木屑，一看就知道是一个工匠的家。看！\n我们的巧匠正忙着呢，不过不知道他又在做什么呢？",
+      "objects": [
+        {
+          "path": "kungfu/class/xiaoyao/fengas",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xiaoyao\") + \"/fengas\""
+        }
+      ],
+      "short": "工匠屋",
+      "source": "d/xiaoyao/muwu3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/xiaodao4",
+        "enter": "d/xiaoyao/midao",
+        "north": "d/xiaoyao/xiaodao3",
+        "south": "d/xiaoyao/xiaodao5",
+        "west": "d/xiaoyao/xiaodao1"
+      },
+      "file": "d/xiaoyao/qingcaop.c",
+      "id": "d/xiaoyao/qingcaop",
+      "line": 5,
+      "long": "这里是树林中的一片比较大的空地，名曰：青草坪。平时很少有人来，但是不知道为什么，今天这里却有不少人。",
+      "objects": [
+        {
+          "path": "kungfu/class/xiaoyao/suxingh",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xiaoyao\") + \"/suxingh\""
+        },
+        {
+          "path": "kungfu/class/duan/duanyq",
+          "quantity": 1,
+          "raw": "CLASS_D(\"duan\") + \"/duanyq\""
+        },
+        {
+          "path": "kungfu/class/duan/duanyu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"duan\") + \"/duanyu\""
+        },
+        {
+          "path": "d/xiaoyao/npc/wangyuyan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wangyuyan\""
+        }
+      ],
+      "short": "青草坪",
+      "source": "d/xiaoyao/qingcaop.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/xiaodao2"
+      },
+      "file": "d/xiaoyao/shantang.c",
+      "id": "d/xiaoyao/shantang",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "这里每天为过往豪杰提供5份免费的饭菜。\n\u001b009来一份:order\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是树林中的一间小小的酒家，地方虽然不大，但是也有不少逍遥派\n的弟子光顾这里。你终于找到香味的来源了，看着可口的饭菜，你忍不住也\n想叫 (order)一份了。",
+      "objects": [],
+      "short": "酒家",
+      "source": "d/xiaoyao/shantang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/xiaoyao/midao"
+      },
+      "file": "d/xiaoyao/shishi.c",
+      "id": "d/xiaoyao/shishi",
+      "line": 6,
+      "long": "这是一个石头砌成的房间，因为好久没有人来过，散发着一些很难闻的\n气味，房间中到处可以看到蛛丝和虫迹。",
+      "objects": [
+        {
+          "path": "kungfu/class/xiaoyao/xiaoyaozi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xiaoyao\") + \"/xiaoyaozi\""
+        }
+      ],
+      "short": "石室",
+      "source": "d/xiaoyao/shishi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/shulin2",
+        "north": "d/xiaoyao/shulin1",
+        "south": "d/xiaoyao/shulin1",
+        "west": "d/xiaoyao/xiaodao4"
+      },
+      "file": "d/xiaoyao/shulin1.c",
+      "id": "d/xiaoyao/shulin1",
+      "line": 6,
+      "long": "这是一片茂密的树林。很多棵几十丈高的大树聚在一块，象一把把琼天\n大伞，连日月都被遮蔽得暗然无光。树林中还不时可以听到大自然发出的声响。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiaoyao/shulin1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/shulin2",
+        "north": "d/xiaoyao/shulin3",
+        "south": "d/xiaoyao/shulin1",
+        "west": "d/xiaoyao/shulin2"
+      },
+      "file": "d/xiaoyao/shulin2.c",
+      "id": "d/xiaoyao/shulin2",
+      "line": 6,
+      "long": "这是一片茂密的树林。很多棵几十丈高的大树聚在一块，象一把把琼天\n大伞，连日月都被遮蔽得暗然无光。树林中还不时可以听到大自然发出的声响。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiaoyao/shulin2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/shulin2",
+        "north": "d/xiaoyao/shulin3",
+        "south": "d/xiaoyao/shulin3",
+        "west": "d/wudang/wdroad4"
+      },
+      "file": "d/xiaoyao/shulin3.c",
+      "id": "d/xiaoyao/shulin3",
+      "line": 7,
+      "long": "这是一片茂密的树林。很多棵几十丈高的大树聚在一块，象一把把琼天\n大伞，连日月都被遮蔽得暗然无光。树林中还不时可以听到大自然发出的声响。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiaoyao/shulin3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/wuchang3",
+        "south": "d/xiaoyao/xiaodao1"
+      },
+      "file": "d/xiaoyao/wuchang1.c",
+      "id": "d/xiaoyao/wuchang1",
+      "line": 7,
+      "long": "这是里没有什么多余的摆设，只是立了一些制作精巧的练功用的木人，\n看来这里是供给逍遥派弟子练功用的场所。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "逍遥场",
+      "source": "d/xiaoyao/wuchang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/xiaodao1"
+      },
+      "file": "d/xiaoyao/wuchang2.c",
+      "id": "d/xiaoyao/wuchang2",
+      "line": 7,
+      "long": "这是里没有什么多余的摆设，只是立了一些制作精巧的练功用的木人，\n看来这里是供给逍遥派弟子练功用的场所。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "逍遥场",
+      "source": "d/xiaoyao/wuchang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiaoyao/wuchang1"
+      },
+      "file": "d/xiaoyao/wuchang3.c",
+      "id": "d/xiaoyao/wuchang3",
+      "line": 7,
+      "long": "这是里没有什么多余的摆设，只是立了一些制作精巧的练功用的木人，\n看来这里是供给逍遥派弟子练功用的场所。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "逍遥场",
+      "source": "d/xiaoyao/wuchang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/qingcaop",
+        "north": "d/xiaoyao/wuchang1",
+        "south": "d/xiaoyao/wuchang2",
+        "west": "d/xiaoyao/xiaodao2"
+      },
+      "file": "d/xiaoyao/xiaodao1.c",
+      "id": "d/xiaoyao/xiaodao1",
+      "line": 6,
+      "long": "这是一条长长的林间小道，从东边一直通到西边，一眼望去，看不到路\n的尽头。两旁百花争艳。令人留连忘返。南北有一条小径，不断有逍遥派的\n弟子往来，隐隐的还传来阵阵的打斗叫喝声。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/xiaoyao/xiaodao1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/xiaodao1",
+        "north": "d/xiaoyao/bingqif",
+        "south": "d/xiaoyao/shantang",
+        "west": "d/xiaoyao/xiuxis"
+      },
+      "file": "d/xiaoyao/xiaodao2.c",
+      "id": "d/xiaoyao/xiaodao2",
+      "line": 8,
+      "long": "这是一条长长的林间小道，从东边一直通到西边，一眼望去，看不到路\n的尽头。两旁百花争艳。令人留连忘返。南边好象有香味散发出来，北边是\n个兵器房。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/xiaoyao/xiaodao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/muwu2",
+        "south": "d/xiaoyao/qingcaop"
+      },
+      "file": "d/xiaoyao/xiaodao3.c",
+      "id": "d/xiaoyao/xiaodao3",
+      "line": 8,
+      "long": "这是一条从南到北的林间小道，沿途风景极之清幽，参天古树，拔地而\n起，两旁百花争艳。令人留连忘返。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/xiaoyao/xiaodao3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/shulin1",
+        "north": "d/xiaoyao/jingji/enter",
+        "south": "d/xiaoyao/mubanlu",
+        "west": "d/xiaoyao/qingcaop"
+      },
+      "file": "d/xiaoyao/xiaodao4.c",
+      "id": "d/xiaoyao/xiaodao4",
+      "line": 7,
+      "long": "这是一条长长的林间小道，从东边一直通到西边，一眼望去，看不到路\n的尽头。两旁百花争艳。令人留连忘返。",
+      "objects": [
+        {
+          "path": "kungfu/class/xiaoyao/goudu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xiaoyao\") + \"/goudu\""
+        },
+        {
+          "path": "d/xiaoyao/npc/mengmianr",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/mengmianr\""
+        }
+      ],
+      "short": "林间小道",
+      "source": "d/xiaoyao/xiaodao4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiaoyao/qingcaop",
+        "south": "d/xiaoyao/muwu1"
+      },
+      "file": "d/xiaoyao/xiaodao5.c",
+      "id": "d/xiaoyao/xiaodao5",
+      "line": 8,
+      "long": "这是一条从南到北的林间小道，沿途风景极之清幽，参天古树，拔地而\n起，两旁百花争艳。令人留连忘返。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/xiaoyao/xiaodao5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiaoyao/xiaodao2"
+      },
+      "file": "d/xiaoyao/xiuxis.c",
+      "id": "d/xiaoyao/xiuxis",
+      "line": 6,
+      "long": "这是一间在树林中的小屋，屋子中间摆着几张大床，几张桌子，看来是\n个休息的地方，室中光线柔和，使人更增睡意。",
+      "objects": [],
+      "short": "小屋",
+      "source": "d/xiaoyao/xiuxis.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/xiaoyao/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 66,
+    "exits_dynamic": 0,
+    "exits_resolved": 66,
+    "exits_static": 66,
+    "exits_unresolved": 0,
+    "object_ref_entries": 14,
+    "rooms": 28,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 10,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

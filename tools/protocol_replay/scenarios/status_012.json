@@ -1,0 +1,9 @@
+{
+  "name": "status_012",
+  "description": "状态栏 012：登录首屏末尾必须下发 ESC012 个人状态栏；断言菜单头 $5,5,25,40#、║ 分隔的姓名/气血/内力等字段，以及 look 后房间帧仍正常。",
+  "account": {"id_prefix": "proto_status", "password": "pass123", "email": "proto_status@example.com"},
+  "create": {"gender": "男性", "avatar": "", "nickname": "糖果"},
+  "steps": [
+    {"name": "look", "send": "look", "timeout": 2.0}
+  ]
+}

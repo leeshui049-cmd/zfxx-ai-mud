@@ -1,0 +1,104 @@
+{
+  "area": "d/jinshe",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "up": "d/huashan/ziqitai"
+      },
+      "file": "d/jinshe/shanbi.c",
+      "id": "d/jinshe/shanbi",
+      "item_desc": [
+        {
+          "label": "【洞】",
+          "text": "一个被烂泥堵住的山洞。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是华山绝壁上的山壁。山壁似乎有个山洞(dong)。你向下一\n望，只见脚下雾气一团团的随风飘过，绝峰险岭，却不看见地。转头\n向洞里张望，黑沉沉的看不清楚，只觉得洞穴很深。洞口甚小，那是\n钻不进去。",
+      "objects": [],
+      "short": "山壁",
+      "source": "d/jinshe/shanbi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/jinshe/yongdao2"
+      },
+      "file": "d/jinshe/shandong.c",
+      "id": "d/jinshe/shandong",
+      "item_desc": [
+        {
+          "label": "map",
+          "text": "石壁每个人形均不相同，举手踢足，似在练武。\n"
+        },
+        {
+          "label": "word",
+          "text": "“重宝秘术，付与有缘，入我门来，遇祸莫怨。”\n"
+        }
+      ],
+      "line": 7,
+      "long": "对面石壁上斜倚着一副骷髅骨，身上衣服已烂了七八成，那骷髅\n骨宛然尚可见到是个人形。见石室中别无其他可怖事物。骷髅前面横\n七竖八的放着十几把金蛇锥，石壁上有几百幅用利器刻成的简陋人形\n(map) 。图形尽处，石壁上出现了十六个字(word)，也是以利器所刻。\n十六字之旁，有个剑柄凸出在石壁之上，似是一把剑插入了石壁，直\n至剑柄。",
+      "objects": [
+        {
+          "path": "d/jinshe/obj/jinshe-zhui",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/jinshe-zhui\""
+        },
+        {
+          "path": "d/jinshe/obj/skeleton",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/skeleton\""
+        }
+      ],
+      "short": "山洞",
+      "source": "d/jinshe/shandong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/jinshe/yongdao2",
+        "out": "d/jinshe/shanbi"
+      },
+      "file": "d/jinshe/yongdao1.c",
+      "id": "d/jinshe/yongdao1",
+      "line": 7,
+      "long": "你慢慢爬了进去，见是这里是一条狭窄的天生甬道，其实是山腹\n内的一条裂缝，爬了十多丈远，甬道渐高，再前进丈余，已可站直。\n你挺一挺腰，向前走去。",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/jinshe/yongdao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/jinshe/shandong",
+        "west": "d/jinshe/yongdao1"
+      },
+      "file": "d/jinshe/yongdao2.c",
+      "id": "d/jinshe/yongdao2",
+      "line": 7,
+      "long": "甬道忽然转弯，走了两三丈远，前面豁然空阔，出现一个洞穴，\n便如是座石室。",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/jinshe/yongdao2.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/jinshe/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 6,
+    "exits_dynamic": 0,
+    "exits_resolved": 6,
+    "exits_static": 6,
+    "exits_unresolved": 0,
+    "object_ref_entries": 2,
+    "rooms": 4,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 1,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

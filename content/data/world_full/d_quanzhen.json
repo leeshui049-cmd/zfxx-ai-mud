@@ -1,0 +1,2423 @@
+{
+  "area": "d/quanzhen",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/quanzhen/baishulin2",
+        "northup": "d/quanzhen/baishulin3",
+        "southdown": "d/quanzhen/cuipinggu"
+      },
+      "file": "d/quanzhen/baishulin1.c",
+      "id": "d/quanzhen/baishulin1",
+      "line": 8,
+      "long": "绕过翠屏谷的山壁，眼前是一片大柏树林，想是由于山壁挡住了\n视线，在山下的山路上根本想不到这里的柏树竟会有这么密这么高。\n你踏进柏树林中，阳光全被头顶的树叶遮住了，越往树林深处，光线\n越是幽暗。",
+      "objects": [],
+      "short": "柏树林",
+      "source": "d/quanzhen/baishulin1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/baishulin4",
+        "west": "d/quanzhen/baishulin1"
+      },
+      "file": "d/quanzhen/baishulin2.c",
+      "id": "d/quanzhen/baishulin2",
+      "line": 8,
+      "long": "你走进了柏树林的深处，脚下踩着厚厚的落叶，松松软软。这里\n的光线非常阴暗，你几乎什么都看不清了。突然一只松鼠从你眼前的\n树枝上猛地跳了过去，吓了你一跳。",
+      "objects": [],
+      "short": "柏树林",
+      "source": "d/quanzhen/baishulin2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/baishulin4",
+        "northup": "d/quanzhen/cuipingfeng",
+        "southdown": "d/quanzhen/baishulin1"
+      },
+      "file": "d/quanzhen/baishulin3.c",
+      "id": "d/quanzhen/baishulin3",
+      "line": 8,
+      "long": "你走进了柏树林的深处，脚下踩着厚厚的落叶，松松软软。这里\n的光线非常阴暗，你几乎什么都看不清了。突然一只松鼠从你眼前的\n树枝上猛地跳了过去，吓了你一跳。",
+      "objects": [],
+      "short": "柏树林",
+      "source": "d/quanzhen/baishulin3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/quanzhen/baishulin2",
+        "west": "d/quanzhen/baishulin3"
+      },
+      "file": "d/quanzhen/baishulin4.c",
+      "id": "d/quanzhen/baishulin4",
+      "item_desc": [
+        {
+          "label": "frutex",
+          "text": "一丛你叫不出名字的灌木，其中夹杂着很多小刺。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是树林的边缘，光线亮的多了。参天的柏树也稀疏了很多。\n旁边有一丛灌木(frutex)杂生。灌木再往前，就是悬崖了。",
+      "objects": [],
+      "short": "柏树林",
+      "source": "d/quanzhen/baishulin4.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/quanzhen/shijie5"
+      },
+      "file": "d/quanzhen/banshanting.c",
+      "id": "d/quanzhen/banshanting",
+      "line": 8,
+      "long": "这里是半山腰的一个小凉亭，游客们爬山爬的累了，就转个弯到\n这里来坐一坐，歇一歇脚。从这里看下去，刚好可以看见翠屏峰的峰\n顶。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/youke",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/youke\""
+        }
+      ],
+      "short": "半山亭",
+      "source": "d/quanzhen/banshanting.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/jiulou1",
+        "south": "d/quanzhen/zhongxin",
+        "west": "d/quanzhen/minju1"
+      },
+      "file": "d/quanzhen/beijie.c",
+      "id": "d/quanzhen/beijie",
+      "line": 8,
+      "long": "北街是武功镇最繁华的街道，每逢初一十五，还要在这里举行\n些庙会之类的聚会。街北面是一家酒楼，楼前挂着一条蓝幅，上面\n写了个大大的‘酒’字。西面是一户人家。几个小孩在街上笑着闹\n着互相追逐。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/kid",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "北街",
+      "source": "d/quanzhen/beijie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/guozhendian",
+        "north": "d/quanzhen/shiweishi",
+        "south": "d/quanzhen/datang2",
+        "west": "d/quanzhen/huizhentang"
+      },
+      "file": "d/quanzhen/cetang.c",
+      "id": "d/quanzhen/cetang",
+      "line": 9,
+      "long": "这里是大堂旁边的一个侧厅，也是接待重要客人的地方。厅不\n大，只摆放着一张桌子和几把椅子。桌上摆放着一盆青松山石的盆\n景，墙壁上挂着一些字画。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/li",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/li\""
+        }
+      ],
+      "short": "侧堂",
+      "source": "d/quanzhen/cetang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/chanfang2"
+      },
+      "file": "d/quanzhen/chanfang1.c",
+      "id": "d/quanzhen/chanfang1",
+      "line": 9,
+      "long": "这里是全真教弟子摆放兵器的禅房，地下杂乱地堆着一些剑，有\n的已经锈纹斑斑了，有的还是锋利透亮，全真弟子练功的时候，就到\n这里来挑选兵刃。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/obj/gangjian",
+          "quantity": null,
+          "quantity_raw": "random(3)",
+          "raw": "__DIR__\"npc/obj/gangjian\""
+        },
+        {
+          "path": "d/quanzhen/npc/obj/gangdao",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "__DIR__\"npc/obj/gangdao\""
+        },
+        {
+          "path": "d/quanzhen/npc/obj/tiejia",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "__DIR__\"npc/obj/tiejia\""
+        }
+      ],
+      "short": "禅房",
+      "source": "d/quanzhen/chanfang1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/chanfang3",
+        "south": "d/quanzhen/liangong",
+        "west": "d/quanzhen/chanfang1"
+      },
+      "file": "d/quanzhen/chanfang2.c",
+      "id": "d/quanzhen/chanfang2",
+      "line": 9,
+      "long": "这里是全真弟子修身养性、打熬气力的地方。为了方便练功，桌\n椅都没有摆放，仅仅在地下丢了几个小蒲团。",
+      "objects": [],
+      "short": "禅房",
+      "source": "d/quanzhen/chanfang2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaohuayuan2",
+        "west": "d/quanzhen/chanfang2"
+      },
+      "file": "d/quanzhen/chanfang3.c",
+      "id": "d/quanzhen/chanfang3",
+      "line": 9,
+      "long": "这里是全真弟子修身养性、打熬气力的地方。因为这里比较幽静，\n很多弟子在这里静修养神，参悟道学真谛。",
+      "objects": [],
+      "short": "静修室",
+      "source": "d/quanzhen/chanfang3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/quanzhen/shantang"
+      },
+      "file": "d/quanzhen/chufang.c",
+      "id": "d/quanzhen/chufang",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "招收砍柴工人，待遇从优。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是全真教的厨房，屋角上堆着一大堆手臂粗细的木柴，看\n来还没有劈好。一位火工道人正愁眉苦脸地坐在那里，看着那堆柴。\n墙上挂着一块牌子，墙边扔着一把柴刀。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/huogong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huogong\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/quanzhen/chufang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/quanzhen/baishulin3"
+      },
+      "file": "d/quanzhen/cuipingfeng.c",
+      "id": "d/quanzhen/cuipingfeng",
+      "line": 8,
+      "long": "这里是翠屏峰的峰顶。翠屏峰是终南山的第一峰，也是最矮的一\n个山峰。悬崖边建有一个小亭子，你走进亭中凭拦远望，远处的山间\n白云漂浮缭绕，好象修筑着什么建筑，山景清丽，可惜被白云尽遮住\n了。几个游客也在亭中歇脚，正啧啧赞美着此地美景。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/youke",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/youke\""
+        }
+      ],
+      "short": "翠屏峰顶",
+      "source": "d/quanzhen/cuipingfeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/baishulin1",
+        "southdown": "d/quanzhen/shanlu3"
+      },
+      "file": "d/quanzhen/cuipinggu.c",
+      "id": "d/quanzhen/cuipinggu",
+      "line": 8,
+      "long": "你的面前是一座形如屏风的大山壁，山壁上郁郁葱葱都是树，一\n眼看过去，全是一片翠绿色。这就是此地名叫翠屏谷的由来。从这里\n继续北上，就到了终南山上的柏树林了。",
+      "objects": [],
+      "short": "翠屏谷",
+      "source": "d/quanzhen/cuipinggu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/cundaota2",
+        "south": "d/quanzhen/guozhendian"
+      },
+      "file": "d/quanzhen/cundaota1.c",
+      "id": "d/quanzhen/cundaota1",
+      "line": 8,
+      "long": "这里是存道塔的一层，存道塔是当年全真弟子用来存放经书的地\n方，塔不高，是用一块一块的大青石砌起来的。塔中的梯子也是用青\n石所砌，据说之所以用石头砌塔是为了避免失火，烧毁了全真教的经\n书。",
+      "objects": [],
+      "short": "存道塔一层",
+      "source": "d/quanzhen/cundaota1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/cundaota3",
+        "southdown": "d/quanzhen/cundaota1"
+      },
+      "file": "d/quanzhen/cundaota2.c",
+      "id": "d/quanzhen/cundaota2",
+      "line": 8,
+      "long": "这里是存道塔的二层，塔梯绕着塔内向塔顶延伸。这里空空如\n也，经书也许全被全真弟子们借去阅读了。",
+      "objects": [],
+      "short": "存道塔二层",
+      "source": "d/quanzhen/cundaota2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/cundaota4",
+        "southdown": "d/quanzhen/cundaota2"
+      },
+      "file": "d/quanzhen/cundaota3.c",
+      "id": "d/quanzhen/cundaota3",
+      "line": 8,
+      "long": "这里是存道塔的三层，塔梯绕着塔内向塔顶延伸。这里空空如\n也，经书也许全被全真弟子们借去阅读了。",
+      "objects": [],
+      "short": "存道塔三层",
+      "source": "d/quanzhen/cundaota3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/quanzhen/cundaota3"
+      },
+      "file": "d/quanzhen/cundaota4.c",
+      "id": "d/quanzhen/cundaota4",
+      "item_desc": [
+        {
+          "label": "【窗口】",
+          "text": "窗外白云飘过，似乎你一伸手就可以抓住一片。\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是存道塔的塔顶，塔梯到这里就到了尽头。墙壁上开着几\n个窗户(window)，几个中年道人正捧着书苦苦研读。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/zhangjing",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhangjing\""
+        }
+      ],
+      "short": "存道塔顶",
+      "source": "d/quanzhen/cundaota4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/guchang"
+      },
+      "file": "d/quanzhen/cunzhangjia.c",
+      "id": "d/quanzhen/cunzhangjia",
+      "line": 8,
+      "long": "这里是村长的家，堂屋里堆放着一些锄头、镰刀之类的农耕用\n具，有一些是村中村民家里坏了，来央求村长给修的。屋檐前吊着\n数十串鲜红的辣椒，还有一些风干的野味。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/dibao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dibao\""
+        }
+      ],
+      "short": "村长家",
+      "source": "d/quanzhen/cunzhangjia.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/jingji/enter",
+        "westdown": "d/quanzhen/jiaobei"
+      },
+      "file": "d/quanzhen/damen.c",
+      "id": "d/quanzhen/damen",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": "一道三丈来高的\u001b[1;31m朱红杉木\u001b[1;33m包铜\u001b[2;37;0m大门。\n\u001b009敲门:knock gate\n"
+        },
+        {
+          "label": "【牌匾】",
+          "text": "\u001b[1;32m\n＊＊＊＊＊＊＊＊＊＊＊＊＊\n＊＊\t\t　＊＊\n＊＊　全　真　古　教　＊＊\n＊＊\t\t　＊＊\n＊＊＊＊＊＊＊＊＊＊＊＊＊\u001b[2;37;0m\n"
+        },
+        {
+          "label": "【对联】",
+          "text": "\u001b[1;33m\n　　一生二二生三三生万物\n\n　　地法天天法道道法自然\u001b[2;37;0m\n"
+        }
+      ],
+      "line": 13,
+      "long": "你已走到了终南山半山腰，前面就是全真教的总部重阳宫了。殿\n宇依山而筑，高低错落有致。周围古木森森，翠竹成林，景色清幽。\n正前方黄墙碧瓦，飞檐翘檩，正中一道二丈来宽，三丈来高的朱红杉\n木包铜大门(gate)，气势不凡。门上挂着一块匾(bian)，门前的石柱\n上挂着一副对联(duilian)。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/zhike",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhike\""
+        }
+      ],
+      "short": "全真教大门",
+      "source": "d/quanzhen/damen.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/datang2",
+        "north": "d/quanzhen/huizhentang",
+        "south": "d/quanzhen/xianzhentang",
+        "west": "d/quanzhen/damen"
+      },
+      "file": "d/quanzhen/datang1.c",
+      "id": "d/quanzhen/datang1",
+      "line": 7,
+      "long": "这里是大堂，是全真教接待客人的地方。堂很大，几十张桌椅一\n字排开也丝毫不显拥挤。地下铺着整齐的青砖，几名道童正忙前忙后\n地端茶送水招呼客人。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/daotong",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "__DIR__\"npc/daotong\""
+        }
+      ],
+      "short": "大堂一进",
+      "source": "d/quanzhen/datang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/datang3",
+        "north": "d/quanzhen/cetang",
+        "south": "d/quanzhen/piandian",
+        "west": "d/quanzhen/datang1"
+      },
+      "file": "d/quanzhen/datang2.c",
+      "id": "d/quanzhen/datang2",
+      "line": 9,
+      "long": "这里是大堂的第二重，是全真教弟子做功课的所在。现在还不到\n功课时间，大堂里空荡荡的，只有全真教掌管上下杂事的掌理道长带\n领着几个小道童在整理桌椅，预备餐饭。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/zhangli",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhangli\""
+        },
+        {
+          "path": "d/quanzhen/npc/daotong1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/daotong1\""
+        }
+      ],
+      "short": "大堂二进",
+      "source": "d/quanzhen/datang2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/laojundian",
+        "north": "d/quanzhen/guozhendian",
+        "south": "d/quanzhen/nairongdian",
+        "west": "d/quanzhen/datang2"
+      },
+      "file": "d/quanzhen/datang3.c",
+      "id": "d/quanzhen/datang3",
+      "line": 9,
+      "long": "这里是大堂的第三进，是全真教弟子议事的地方。全真教祖师王\n重阳王真人最近闭关修炼，教内的俗事一般都交给大弟子马钰来处理。\n遇有事时，马真人便会召集六位师弟师妹，包括三代弟子中的部分大\n弟子来到此地议事。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/fang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/fang\""
+        }
+      ],
+      "short": "大堂三进",
+      "source": "d/quanzhen/datang3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/jingxiushi"
+      },
+      "file": "d/quanzhen/diziju.c",
+      "id": "d/quanzhen/diziju",
+      "item_desc": [
+        {
+          "label": "【柜子】",
+          "text": "一个柜子，也许是堆放衣物用的。\n\u001b009推开:pull cabinet\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是全真教弟子居住的房间。房间很大，整齐地铺着一排一排\n的床，床上被褥都折叠得整整齐齐，但是一个人都没有，也许所有的\n弟子都去练功去了。靠墙的地方有一个柜子(cabinet)。",
+      "objects": [],
+      "short": "弟子居",
+      "source": "d/quanzhen/diziju.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/dongmen",
+        "north": "d/quanzhen/kedian1",
+        "south": "d/quanzhen/fu-damen",
+        "west": "d/quanzhen/zhongxin"
+      },
+      "file": "d/quanzhen/dongjie.c",
+      "id": "d/quanzhen/dongjie",
+      "line": 8,
+      "long": "这里是武功镇的东街，往东走就是武功东门了。武功镇是个小\n城镇，不算繁华，街上的行人也很稀少。北面是一家客栈，客栈门\n口挂着半副‘鸡鸣早看天’的对联，上联已经被撕掉了。南面是一\n座大宅院，朱红大门上布满铜钉。从这里往西走，就是武功镇的中\n心了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/seller",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/seller\""
+        }
+      ],
+      "short": "东街",
+      "source": "d/quanzhen/dongjie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/guandao2",
+        "west": "d/quanzhen/dongjie"
+      },
+      "file": "d/quanzhen/dongmen.c",
+      "id": "d/quanzhen/dongmen",
+      "line": 8,
+      "long": "这里是武功镇的东门，眼前城墙高耸，墙上的箭垛里好象还有\n人走来走去。阳光照来，城墙上闪过几道白光，似乎是兵器反射出\n的光。城门上题着‘东门’两个大字，门口站着一些官兵，正手持\n兵刃盘问着来往的行人们。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/wujiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wujiang\""
+        },
+        {
+          "path": "d/quanzhen/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "东门",
+      "source": "d/quanzhen/dongmen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/yuzhengong",
+        "southdown": "d/quanzhen/shijie7"
+      },
+      "file": "d/quanzhen/fangzhenqiao.c",
+      "id": "d/quanzhen/fangzhenqiao",
+      "line": 8,
+      "long": "跨过石阶，眼前是一座石头砌成的小小拱桥。桥上栏杆上雕龙描\n凤，栩栩如生。这里的山势非常陡峻，往下一看，悬崖壁立，脚下白\n云飘过，真不知身在何境。",
+      "objects": [],
+      "short": "访真桥",
+      "source": "d/quanzhen/fangzhenqiao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/fu-xiaoyuan",
+        "northwest": "d/quanzhen/nanjie"
+      },
+      "file": "d/quanzhen/fu-cemen.c",
+      "id": "d/quanzhen/fu-cemen",
+      "line": 8,
+      "long": "这里是一道小门，可能是由于怕进出不方便而修建的。门虽\n然小，但还修饰得人模人样，门上嵌着两个大铜环。几条大狼狗\n懒洋洋躺在门边，一看见有人进来就‘汪汪’地乱吠。出了门就\n是武功镇的南街了，进门后是富家的小院。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/wolfdog",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/wolfdog\""
+        }
+      ],
+      "short": "富家侧门",
+      "source": "d/quanzhen/fu-cemen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/fu-huating",
+        "west": "d/quanzhen/fu-datang"
+      },
+      "file": "d/quanzhen/fu-ceting.c",
+      "id": "d/quanzhen/fu-ceting",
+      "line": 8,
+      "long": "这是正堂旁边的一间小厅，本来是用作书房的，只是侯员外\n家实在找不出多少书来装点门面，所以就整治成了招待熟客的地\n方。厅中摆放着一张八仙桌和几把椅子，桌上刚沏好的茶还在冒\n着热气。",
+      "objects": [],
+      "short": "侧厅",
+      "source": "d/quanzhen/fu-ceting.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/dongjie",
+        "south": "d/quanzhen/fu-xiaoyuan"
+      },
+      "file": "d/quanzhen/fu-damen.c",
+      "id": "d/quanzhen/fu-damen",
+      "line": 8,
+      "long": "这里是武功镇上首富--侯员外家的大门，门上挂着一块大横匾，\n上面写着‘侯府’两个大字。门内立着一面朱红的影壁，模模糊糊\n好象题着一些诗句之类的东西。几个横眉立眼的家丁正挺胸凸肚地\n站在门口耀武扬威，看来这是一家为富不仁的乡绅列霸。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/jiading",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/jiading\""
+        }
+      ],
+      "short": "富家大门",
+      "source": "d/quanzhen/fu-damen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/fu-ceting",
+        "north": "d/quanzhen/fu-xiaoyuan",
+        "south": "d/quanzhen/fu-houyuan",
+        "west": "d/quanzhen/fu-zhangfang"
+      },
+      "file": "d/quanzhen/fu-datang.c",
+      "id": "d/quanzhen/fu-datang",
+      "item_desc": [
+        {
+          "label": "bian",
+          "text": "\u001b[1;31m\n＃＃＃＃＃＃＃＃＃＃＃＃＃\n＃＃　　　　　　　　　＃＃\n＃＃　忠　义　传　家　＃＃\n＃＃　　　　　　　　　＃＃\n＃＃＃＃＃＃＃＃＃＃＃＃＃\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 9,
+      "long": "这里是侯员外家的大堂，堂梁上挂着一块匾(bian)。堂内摆\n放着一些八仙桌和椅子，堂壁上梅兰竹菊的竹帘被挂成了兰竹菊\n梅，看来这家也不过是附庸风雅的暴发户而已。",
+      "objects": [],
+      "short": "富家大堂",
+      "source": "d/quanzhen/fu-datang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/fu-datang",
+        "south": "d/quanzhen/fu-woshi",
+        "southeast": "d/quanzhen/houhuayuan"
+      },
+      "file": "d/quanzhen/fu-houyuan.c",
+      "id": "d/quanzhen/fu-houyuan",
+      "line": 8,
+      "long": "这里是后院。走到这里，花香味更加浓烈了。你仔细一看，\n东南边有一道圆形门，似乎花香是从那里传出来的。从这里再往\n南走，就是侯员外的卧室了。",
+      "objects": [],
+      "short": "后院",
+      "source": "d/quanzhen/fu-houyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/fu-ceting",
+        "west": "d/quanzhen/fu-xiaoyuan"
+      },
+      "file": "d/quanzhen/fu-huating.c",
+      "id": "d/quanzhen/fu-huating",
+      "item_desc": [
+        {
+          "label": "teng",
+          "text": "这些藤好象长得有些日子了，密不透风，夏天呆在藤下肯定阴凉极了。\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是这户人家喝酒赏月的所在，一个小亭子建造在厅的中央，\n四周围绕着一些葡萄藤(teng)。一阵微风吹过，空气中似乎有隐隐\n的花香飘来，中人欲醉。",
+      "objects": [],
+      "short": "花厅",
+      "source": "d/quanzhen/fu-huating.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/quanzhen/fu-mishi"
+      },
+      "file": "d/quanzhen/fu-midao.c",
+      "id": "d/quanzhen/fu-midao",
+      "line": 8,
+      "long": "这里是侯员外卧室下的密道，听说许多佃户由于缴不起租，\n被侯员外的爪牙抓到这里来拷打。四周好象有一些浅褐色干的血\n渍，空气中夹杂着一种令人毛骨悚然的腥气。你不由地有些害怕\n起来，心想还是赶快离开这里吧。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/quanzhen/fu-midao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/quanzhen/fu-midao",
+        "up": "d/quanzhen/fu-woshi"
+      },
+      "file": "d/quanzhen/fu-mishi.c",
+      "id": "d/quanzhen/fu-mishi",
+      "line": 8,
+      "long": "这里是一间密室，四周散布着几条带血的鞭子，还有一些各\n种各样的刑具。看来传说果然不虚，这侯员外果真是个鱼肉乡里\n的恶霸。",
+      "objects": [
+        {
+          "path": "clone/herb/xuejie",
+          "quantity": 1,
+          "raw": "\"/clone/herb/xuejie\""
+        }
+      ],
+      "short": "密室",
+      "source": "d/quanzhen/fu-mishi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/fu-houyuan"
+      },
+      "file": "d/quanzhen/fu-woshi.c",
+      "id": "d/quanzhen/fu-woshi",
+      "item_desc": [
+        {
+          "label": "drawer",
+          "text": "一个抽屉，好象可以拉(pull)开，里面可能有不少金银珠宝哦。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是侯员外的卧室，卧室中央横拉着一道大帘子。在帘后\n有一张雕着八仙过海的大床，床头有一个抽屉(drawer)。床上铺\n丝陈缎，厚厚的锦被看起来很舒服，你不禁想在这里安然大睡了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/yuanwai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yuanwai\""
+        }
+      ],
+      "short": "卧室",
+      "source": "d/quanzhen/fu-woshi.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/fu-huating",
+        "north": "d/quanzhen/fu-damen",
+        "south": "d/quanzhen/fu-datang",
+        "west": "d/quanzhen/fu-cemen"
+      },
+      "file": "d/quanzhen/fu-xiaoyuan.c",
+      "id": "d/quanzhen/fu-xiaoyuan",
+      "line": 8,
+      "long": "这是进门后的一个小院落。西面是一道侧门，东面是一扇月\n形门好象通往花厅，北面是大门，南面就是大堂了。几个穷汉正\n垂头丧气地站在小院中，可能是因为缴不起租被抓来了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/poorman",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/poorman\""
+        }
+      ],
+      "short": "富家小院",
+      "source": "d/quanzhen/fu-xiaoyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/fu-datang"
+      },
+      "file": "d/quanzhen/fu-zhangfang.c",
+      "id": "d/quanzhen/fu-zhangfang",
+      "line": 8,
+      "long": "这里是侯员外家的帐房。屋内青砖铺地，进门处横摆着一张桌\n子，一个管家正坐在桌后，小眼睛不住地跟着你转，好象又在打什\n么坏主意。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/guanjia",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guanjia\""
+        }
+      ],
+      "short": "帐房",
+      "source": "d/quanzhen/fu-zhangfang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/changan/nan-chengmen",
+        "west": "d/quanzhen/guandao2"
+      },
+      "file": "d/quanzhen/guandao1.c",
+      "id": "d/quanzhen/guandao1",
+      "line": 8,
+      "long": "这是一条大道，西面通往武功镇，东北方则是长安城。道上的\n行人很多，大多是低着头自己赶自己的路。忽然在你的身后响起得\n得的马蹄声，不一会儿，几匹骏马从你身边飞驰而过，掠起了一片\n黄沙。",
+      "objects": [],
+      "short": "官道",
+      "source": "d/quanzhen/guandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/guandao1",
+        "west": "d/quanzhen/dongmen"
+      },
+      "file": "d/quanzhen/guandao2.c",
+      "id": "d/quanzhen/guandao2",
+      "line": 8,
+      "long": "这是一条官府修建的大道，西面隐约可以看见武功镇的东门。\n远处好象可以看见巍峨的城墙。往东是通往中原的路。走在这里，\n你似乎有了一种‘劝君更进一杯酒，西出阳关无故人’的感觉。",
+      "objects": [],
+      "short": "官道",
+      "source": "d/quanzhen/guandao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/piandian"
+      },
+      "file": "d/quanzhen/guangning.c",
+      "id": "d/quanzhen/guangning",
+      "line": 9,
+      "long": "这里是全真七子之六郝大通的卧室，卧室很小，除了一张小床，\n一张小茶几而外没有什么别的摆设。茶几晶萤透明，仔细一看，原来\n几面是用整块的玉琢磨成的。茶几上摆放着几本先天课术的书，还有\n一些卜卦用的金钱。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/hao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/hao\""
+        }
+      ],
+      "short": "广宁居",
+      "source": "d/quanzhen/guangning.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/houhuayuan"
+      },
+      "file": "d/quanzhen/guanjinglou.c",
+      "id": "d/quanzhen/guanjinglou",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "窗外是黄沙满天，往远处看，什么都看不清楚。\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是一座两层的小楼，是建筑在庄园边缘用来登高凭拦看\n风景的。你轻轻靠在栏杆上，竟朽的吱吱做响。看来已经很久没\n有人有这个雅兴来这里看风景了。窗户(window)上的窗纸已经破\n了不少，风一吹哗哗的响。",
+      "objects": [],
+      "short": "观景楼",
+      "source": "d/quanzhen/guanjinglou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/shijie9"
+      },
+      "file": "d/quanzhen/guanritai.c",
+      "id": "d/quanzhen/guanritai",
+      "line": 8,
+      "long": "这里是终南山上的观日台，不知哪朝哪代何人在这里修筑了这个\n平台，用来观瞻日出的美景。这里的山势非常陡峻，往下一看，悬崖\n壁立，脚下白云飘过，真不知身在何境。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/wangcy",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/wangcy\""
+        },
+        {
+          "path": "d/quanzhen/npc/youke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youke\""
+        },
+        {
+          "path": "d/quanzhen/npc/xiangke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiangke\""
+        }
+      ],
+      "short": "观日台",
+      "source": "d/quanzhen/guanritai.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/cunzhangjia",
+        "northwest": "d/quanzhen/minju3",
+        "southeast": "d/quanzhen/xiaocun",
+        "southwest": "d/quanzhen/minju4"
+      },
+      "file": "d/quanzhen/guchang.c",
+      "id": "d/quanzhen/guchang",
+      "line": 8,
+      "long": "这里是村庄中心的晒谷场，地方不大，不过村里也就五、六户人\n家，种的谷子也够晒了。现在正是收获的季节，谷场中堆满了谷子，\n几个男女童子正在场中嬉闹，不时地扬起一捧谷子相互撒去。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/boy",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/boy\""
+        },
+        {
+          "path": "d/quanzhen/npc/girl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girl\""
+        }
+      ],
+      "short": "晒谷场",
+      "source": "d/quanzhen/guchang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/cundaota1",
+        "south": "d/quanzhen/datang3",
+        "west": "d/quanzhen/cetang"
+      },
+      "file": "d/quanzhen/guozhendian.c",
+      "id": "d/quanzhen/guozhendian",
+      "line": 9,
+      "long": "这里是大堂旁边的一个侧殿，也是接待重要客人的地方。殿不\n大，只摆放着一张桌子和几把椅子。桌上摆放着一盆青山隐隐的盆\n景，墙壁上挂着一些字画。从这里往北，好象有一座四层的小塔。",
+      "objects": [],
+      "short": "过真殿",
+      "source": "d/quanzhen/guozhendian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/houhuayuan1",
+        "northwest": "d/quanzhen/fu-houyuan",
+        "south": "d/quanzhen/guanjinglou"
+      },
+      "file": "d/quanzhen/houhuayuan.c",
+      "id": "d/quanzhen/houhuayuan",
+      "line": 8,
+      "long": "这里是一个小花园，杂乱地种着各种花草，看来无人打理，\n杂草已经长得很高了。有一些红的，白的鲜花夹杂在草丛中，阵\n阵花香不断地飘过。东面有一道小门，南面是一座两层小楼。",
+      "objects": [],
+      "short": "后花园",
+      "source": "d/quanzhen/houhuayuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/quanzhen/houhuayuan"
+      },
+      "file": "d/quanzhen/houhuayuan1.c",
+      "id": "d/quanzhen/houhuayuan1",
+      "line": 8,
+      "long": "这是一片荒废了的花园，本来这里有一片小池塘，养着一些\n金鱼之类，现在池塘差不多也干涸了。池塘边立着一座假山，山\n上长满了青苔，看来已经很久没有人来过了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/wugui",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wugui\""
+        }
+      ],
+      "short": "后花园",
+      "source": "d/quanzhen/houhuayuan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/quanzhen/xiaolu1",
+        "west": "d/quanzhen/jingxiushi"
+      },
+      "file": "d/quanzhen/houshan.c",
+      "id": "d/quanzhen/houshan",
+      "line": 6,
+      "long": "这里已经出了重阳宫，到了终南山的后山。这里鸟语花香，\n空气清新，山势也平缓得多了。",
+      "objects": [],
+      "short": "后山",
+      "source": "d/quanzhen/houshan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/houtang2",
+        "west": "d/quanzhen/laojundian"
+      },
+      "file": "d/quanzhen/houtang1.c",
+      "id": "d/quanzhen/houtang1",
+      "line": 9,
+      "long": "这里是后堂的一进，是平常全真教弟子休息的地方。由于全真教\n现在广收弟子，堂中摆放的桌椅也不断增加，显得这个堂已经很拥挤\n了。",
+      "objects": [],
+      "short": "后堂一进",
+      "source": "d/quanzhen/houtang1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/houtang3",
+        "north": "d/quanzhen/liangong",
+        "south": "d/quanzhen/wuchang1",
+        "west": "d/quanzhen/houtang1"
+      },
+      "file": "d/quanzhen/houtang2.c",
+      "id": "d/quanzhen/houtang2",
+      "line": 9,
+      "long": "这里是全真教弟子平常研讨武功的地方，这个堂不大，由于经常\n要在这里演武，索性连桌椅也全都靠到墙边去了，这样腾出了一大片\n空地来。",
+      "objects": [],
+      "short": "后堂二进",
+      "source": "d/quanzhen/houtang2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/jingxiushi",
+        "northeast": "d/quanzhen/xiaohuayuan1",
+        "west": "d/quanzhen/houtang2"
+      },
+      "file": "d/quanzhen/houtang3.c",
+      "id": "d/quanzhen/houtang3",
+      "line": 9,
+      "long": "这里是全真教弟子演练武功的地方。全真教弟子众多，所以每逢\n每月的十五这天，就召集所有弟子来这里切磋武功，一方面检验弟子\n们的武功长进，另一方面选拔人才担任教中的重要职务。现在还不到\n演武的日子，堂中空无一人。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/wangzhi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/wangzhi\""
+        }
+      ],
+      "short": "后堂三进",
+      "source": "d/quanzhen/houtang3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/cetang",
+        "north": "d/quanzhen/wanwutang",
+        "south": "d/quanzhen/datang1"
+      },
+      "file": "d/quanzhen/huizhentang.c",
+      "id": "d/quanzhen/huizhentang",
+      "line": 9,
+      "long": "这里是大堂旁边的一个侧厅，也是接待重要客人的地方。厅不\n大，只摆放着一张桌子和几把椅子。桌上摆放着一盆青松山石的盆\n景，墙壁上挂着一些字画。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/cui",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/cui\""
+        }
+      ],
+      "short": "会真堂",
+      "source": "d/quanzhen/huizhentang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/quanzhen/damen",
+        "northup": "d/quanzhen/shijie6",
+        "west": "d/quanzhen/shijianyan"
+      },
+      "file": "d/quanzhen/jiaobei.c",
+      "id": "d/quanzhen/jiaobei",
+      "item_desc": [
+        {
+          "label": "【碑】",
+          "text": "\u001b[36m\n\t＊＊＊＊＊\n　　　　＊　　　＊\n　　　　＊　全　＊\n　　　　＊　　　＊\n　　　　＊　真　＊\n　　　　＊　　　＊\n　　　　＊　古　＊\n　　　　＊　　　＊\n　　　　＊　教　＊\n　　　　＊　　　＊\n　　　　＊＊＊＊＊\n\u001b[2;37;0m\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是全真教的教碑所在地，路旁立着一块大碑(bei)。再往东\n走就是天下闻名的道家玄门正宗--全真教的大门了。北面有一条石\n阶，不知道通向哪里，往西是下山的路。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/zhao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/zhao\""
+        },
+        {
+          "path": "kungfu/class/quanzhen/zhou",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/zhou\""
+        }
+      ],
+      "short": "教碑",
+      "source": "d/quanzhen/jiaobei.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/jingji/east",
+        "north": "d/quanzhen/jingji/north",
+        "south": "d/quanzhen/jingji/south",
+        "west": "d/quanzhen/jingji/west"
+      },
+      "file": "d/quanzhen/jingji/center.c",
+      "id": "d/quanzhen/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/quanzhen/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/quanzhen/jingji/north",
+        "southwest": "d/quanzhen/jingji/south",
+        "west": "d/quanzhen/jingji/center"
+      },
+      "file": "d/quanzhen/jingji/east.c",
+      "id": "d/quanzhen/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/quanzhen/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/damen"
+      },
+      "file": "d/quanzhen/jingji/enter.c",
+      "id": "d/quanzhen/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/quanzhen/damen（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/quanzhen/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/jingji/center",
+        "southeast": "d/quanzhen/jingji/east",
+        "southwest": "d/quanzhen/jingji/west"
+      },
+      "file": "d/quanzhen/jingji/north.c",
+      "id": "d/quanzhen/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/quanzhen/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/jingji/center",
+        "northeast": "d/quanzhen/jingji/east",
+        "northwest": "d/quanzhen/jingji/west"
+      },
+      "file": "d/quanzhen/jingji/south.c",
+      "id": "d/quanzhen/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/quanzhen/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/jingji/center",
+        "northeast": "d/quanzhen/jingji/north",
+        "southeast": "d/quanzhen/jingji/south"
+      },
+      "file": "d/quanzhen/jingji/west.c",
+      "id": "d/quanzhen/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/quanzhen/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/houshan",
+        "south": "d/quanzhen/diziju",
+        "west": "d/quanzhen/houtang3"
+      },
+      "file": "d/quanzhen/jingxiushi.c",
+      "id": "d/quanzhen/jingxiushi",
+      "line": 6,
+      "long": "这里是全真教弟子静修参悟道情的房间，房间很小，但收拾的干\n干净净，桌椅都摆放得整整齐齐，让人一看就心无杂念。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/liu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/liu\""
+        }
+      ],
+      "short": "静修室",
+      "source": "d/quanzhen/jingxiushi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/beijie",
+        "up": "d/quanzhen/jiulou2"
+      },
+      "file": "d/quanzhen/jiulou1.c",
+      "id": "d/quanzhen/jiulou1",
+      "line": 7,
+      "long": "这家酒楼是武功镇方圆百里内的唯一一家，不过连名字都没\n有。楼下布置简易，顾客多是匆匆的行人，买点包子、鸡腿、米\n酒就赶路去了。楼上是雅座。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "酒楼",
+      "source": "d/quanzhen/jiulou1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/quanzhen/jiulou1"
+      },
+      "file": "d/quanzhen/jiulou2.c",
+      "id": "d/quanzhen/jiulou2",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "本店出售烤鸭及上等花雕酒。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是雅座，文人学士经常在这里吟诗作画，富商土豪也在这里边\n吃喝边作交易。这里也是城里举办喜宴的最佳场所。你站在楼上眺望，\n只觉得心怀坦荡。四周全是漫漫的黄沙，比之江南的花香鸟语，气势更\n是浩荡。酒楼的墙上挂着一块牌子。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/zhanggui",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhanggui\""
+        }
+      ],
+      "short": "酒楼二楼",
+      "source": "d/quanzhen/jiulou2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/majiu",
+        "south": "d/quanzhen/dongjie",
+        "up": "d/quanzhen/kedian2"
+      },
+      "file": "d/quanzhen/kedian1.c",
+      "id": "d/quanzhen/kedian1",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "楼上雅房，每夜十两白银。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是一家价钱低廉的客栈，生意非常兴隆。外地游客多选择这里\n落脚，你可以在这里打听到各地的风土人情。店小二里里外外忙得团\n团转，接待着南腔北调的客人。客店的主人从不露面，他究竟是谁，\n有各种各样的猜测。墙上挂着一个牌子。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/xiaoer1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer1\""
+        }
+      ],
+      "short": "客店",
+      "source": "d/quanzhen/kedian1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/quanzhen/kedian1"
+      },
+      "file": "d/quanzhen/kedian2.c",
+      "id": "d/quanzhen/kedian2",
+      "line": 7,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，\n不少客人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，\n你蹑手蹑脚地走了过去。",
+      "objects": [],
+      "short": "客店二楼",
+      "source": "d/quanzhen/kedian2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/houtang1",
+        "north": "d/quanzhen/yuanshidian",
+        "south": "d/quanzhen/tongtiandian",
+        "west": "d/quanzhen/datang3"
+      },
+      "file": "d/quanzhen/laojundian.c",
+      "id": "d/quanzhen/laojundian",
+      "line": 9,
+      "long": "这里是供奉太上老君的大殿。殿的正中塑着老君的塑像，老君骑\n在青牛上，正临云而去。两旁塑着两个童子，都栩栩如生。殿中的地\n都是以青砖一块块的铺成，打扫得一尘不染。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/qiu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/qiu\""
+        }
+      ],
+      "short": "老君殿",
+      "source": "d/quanzhen/laojundian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/chanfang2",
+        "south": "d/quanzhen/houtang2"
+      },
+      "file": "d/quanzhen/liangong.c",
+      "id": "d/quanzhen/liangong",
+      "item_desc": [
+        {
+          "label": "paper",
+          "text": "这是一摞厚厚的牛皮纸册，用铁钉钉在墙上。好象可以\n用来练掌法的，打打(da paper)试试看。\n"
+        },
+        {
+          "label": "bag",
+          "text": "这是一个大沙袋，看起来非常结实。好象是用来练指法\n的，你可以打打(chi bag)看。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是全真教弟子练功的房间。这座房间形状甚是奇特，前窄\n後宽，成为梯形，东边半圆，西边却作三角形状，原来这是全真教\n独有的练功室，前窄练掌，後宽使指，东圆研剑，西角发镖。房间\n中央立着几个练功用的木人，吊着几个沙袋(bag)和纸册(paper)。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练功房",
+      "source": "d/quanzhen/liangong.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/kedian1"
+      },
+      "file": "d/quanzhen/majiu.c",
+      "id": "d/quanzhen/majiu",
+      "line": 8,
+      "long": "这是武功镇的马厩，平时来往的人不多，显得有些破旧。马厩雨檐下\n的烂木柱上钉着一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/quanzhen/majiu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/beijie"
+      },
+      "file": "d/quanzhen/minju1.c",
+      "id": "d/quanzhen/minju1",
+      "item_desc": [
+        {
+          "label": "画",
+          "text": "这不是北宋范宽的‘溪山行旅图’吗？你大吃一惊。揉了揉眼睛仔细一看，原来是副赝品。\n"
+        }
+      ],
+      "line": 8,
+      "long": "这好象是一家相对殷实的小康人家，屋内铺着青砖，摆着一套红\n木桌椅。墙上挂着几幅山水画(hua)， 主人不在家里。",
+      "objects": [],
+      "short": "民居",
+      "source": "d/quanzhen/minju1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/xijie"
+      },
+      "file": "d/quanzhen/minju2.c",
+      "id": "d/quanzhen/minju2",
+      "line": 8,
+      "long": "这是一家用茅草搭的房屋，家徒四壁，屋角的米缸是空的，厨房内\n的水缸也是空的。几个缺胳膊少腿的桌椅靠墙立着。看来主人已经把所\n有能值钱的东西全都变卖了。",
+      "objects": [],
+      "short": "民居",
+      "source": "d/quanzhen/minju2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/quanzhen/guchang"
+      },
+      "file": "d/quanzhen/minju3.c",
+      "id": "d/quanzhen/minju3",
+      "line": 8,
+      "long": "这是一所乡间民居，桌椅都很旧了，而且看得出来是自己敲敲打打\n给拼补下来的，不过擦拭得很干净。墙壁上斜倚着一支猎叉，也许这家\n的主人还是个捕猎高手。",
+      "objects": [],
+      "short": "民居",
+      "source": "d/quanzhen/minju3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/quanzhen/guchang"
+      },
+      "file": "d/quanzhen/minju4.c",
+      "id": "d/quanzhen/minju4",
+      "line": 8,
+      "long": "这间屋子你一进来就看见屋角大袋小袋地堆满了粮食，看得出来今\n年的收成确实不错。屋内坐着一位村民，正笑嘻嘻地看着自己的积粮，\n也许正在盘算这个冬天又不愁了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/cunmin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cunmin\""
+        }
+      ],
+      "short": "民居",
+      "source": "d/quanzhen/minju4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/city/guangchang",
+        "up": "d/quanzhen/diziju"
+      },
+      "file": "d/quanzhen/mishi.c",
+      "id": "d/quanzhen/mishi",
+      "line": 8,
+      "long": "这里是全真教弟子为了直达中原修建的密室，这里的光线非常\n昏暗，也许已经身处地下了。",
+      "objects": [],
+      "short": "密室",
+      "source": "d/quanzhen/mishi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/datang3",
+        "south": "d/quanzhen/qingjing",
+        "west": "d/quanzhen/piandian"
+      },
+      "file": "d/quanzhen/nairongdian.c",
+      "id": "d/quanzhen/nairongdian",
+      "line": 7,
+      "long": "这里是大堂旁边的一个侧殿，也是接待重要客人的地方。殿不\n大，只摆放着一张桌子和几把椅子。桌上摆放着一盆青山隐隐的盆\n景，墙壁上挂着一些字画。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/cheng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/cheng\""
+        }
+      ],
+      "short": "乃容殿",
+      "source": "d/quanzhen/nairongdian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/zhongxin",
+        "southeast": "d/quanzhen/fu-cemen"
+      },
+      "file": "d/quanzhen/nanjie.c",
+      "id": "d/quanzhen/nanjie",
+      "line": 8,
+      "long": "这里是武功的南街，说是街，不过是一条小胡同而已。路上一个\n人也没有。街的尽头有一扇小门。从这里往北，就是武功镇的中心了。",
+      "objects": [],
+      "short": "南街",
+      "source": "d/quanzhen/nanjie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/nairongdian",
+        "north": "d/quanzhen/datang2",
+        "south": "d/quanzhen/guangning",
+        "west": "d/quanzhen/xianzhentang"
+      },
+      "file": "d/quanzhen/piandian.c",
+      "id": "d/quanzhen/piandian",
+      "line": 9,
+      "long": "这里是大堂旁边的一个侧厅，也是接待重要客人的地方。厅不\n大，只摆放着一张桌子和几把椅子。桌上摆放着一盆青山隐隐的盆\n景，墙壁上挂着一些字画。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/shen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/shen\""
+        }
+      ],
+      "short": "偏殿",
+      "source": "d/quanzhen/piandian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/nairongdian"
+      },
+      "file": "d/quanzhen/qingjing.c",
+      "id": "d/quanzhen/qingjing",
+      "line": 9,
+      "long": "这里是全真七子之末，也是唯一的女弟子孙不二的居室。这房间\n窗明几净，和她几位师兄的卧室大不相同。床上折叠着一件道袍，袍\n上绣着一个骷髅头。这骷髅头可不是随便绣来吓人的，是当年王重阳\n收孙不二为徒时，画了一副骷髅图案给她，意思是说人生苦短，得道\n为安。孙不二感念师恩，就将这个骷髅图案绣在自己的道袍上。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/sun",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/sun\""
+        }
+      ],
+      "short": "清净居",
+      "source": "d/quanzhen/qingjing.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/xianzhentang"
+      },
+      "file": "d/quanzhen/rongwutang.c",
+      "id": "d/quanzhen/rongwutang",
+      "line": 9,
+      "long": "这里是全真七子之二谭处端的居室，这间房间收拾的和普通的民\n居没什么区别，只是一尘不染，墙上斜挂着一把宝剑。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/tan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/tan\""
+        }
+      ],
+      "short": "容物堂",
+      "source": "d/quanzhen/rongwutang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/quanzhen/xiaolu12"
+      },
+      "file": "d/quanzhen/shandong.c",
+      "id": "d/quanzhen/shandong",
+      "item_desc": [
+        {
+          "label": "【画】",
+          "text": "画中是一个中年道士的背影，看不出什么相貌，画中人一手指天，画角题着‘\u001b[35m活死人像\u001b[2;37;0m’几个大字。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是全真教开山祖师王重阳真人静修的山洞。洞不大，但\n里面布置得很雅致，象大户人家的客厅一样。洞壁上挂着一副画\n(hua)，桌椅茶几都很精致。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/wang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/wang\""
+        }
+      ],
+      "short": "后山山洞",
+      "source": "d/quanzhen/shandong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/gumu/shanlu13",
+        "westdown": "d/quanzhen/shanlu4"
+      },
+      "file": "d/quanzhen/shanjiao.c",
+      "id": "d/quanzhen/shanjiao",
+      "line": 8,
+      "long": "这里是终南山的山脚，终南山号称西北的第一山，以山势奇峻，\n环境清幽著称。这里的山势还很平缓，一道石阶蜿蜒通往山上。面前\n是一座高山，如同擎天一柱般插向天空，所以古人的诗句中有‘终南\n一柱’的说法。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/youke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youke\""
+        },
+        {
+          "path": "d/quanzhen/npc/xiangke",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiangke\""
+        }
+      ],
+      "short": "终南山脚",
+      "source": "d/quanzhen/shanjiao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/quanzhen/shanlu2",
+        "northup": "d/quanzhen/xiaocun",
+        "southwest": "d/quanzhen/ximen"
+      },
+      "file": "d/quanzhen/shanlu1.c",
+      "id": "d/quanzhen/shanlu1",
+      "line": 8,
+      "long": "从武功西门出来，路势变急了，这是一条用石块铺成的山路。路\n两旁光秃秃的，没有什么树木，全是一块块的大石头。这条路好象通\n往前面的终南山上。北面有一个小村庄，村中正升起冉冉的炊烟。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/quanzhen/shanlu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/quanzhen/shanlu3",
+        "southeast": "d/quanzhen/shanlu4",
+        "westdown": "d/quanzhen/shanlu1"
+      },
+      "file": "d/quanzhen/shanlu2.c",
+      "id": "d/quanzhen/shanlu2",
+      "line": 8,
+      "long": "一条山路弯弯曲曲地通向山上。北面的山上好象有一片柏树林，\n树林中隐隐露出亭子的一角，南面就是上山的路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/quanzhen/shanlu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/cuipinggu",
+        "southwest": "d/quanzhen/shanlu2"
+      },
+      "file": "d/quanzhen/shanlu3.c",
+      "id": "d/quanzhen/shanlu3",
+      "line": 8,
+      "long": "前面好象有一个大山谷，走到这里，树木多了些，全都是柏树。\n西面是一条弯曲的山路，隐藏在山间，要在夜里还真看不出来。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/quanzhen/shanlu3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/quanzhen/shanjiao",
+        "northwest": "d/quanzhen/shanlu2"
+      },
+      "file": "d/quanzhen/shanlu4.c",
+      "id": "d/quanzhen/shanlu4",
+      "line": 8,
+      "long": "这里是山路的尽头，南面好象有一片小树林，折而向东，就是终南\n山的山脚了。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/quanzhen/shanlu4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/chufang",
+        "north": "d/quanzhen/xiuxishi",
+        "northwest": "d/quanzhen/wuchang2"
+      },
+      "file": "d/quanzhen/shantang.c",
+      "id": "d/quanzhen/shantang",
+      "line": 7,
+      "long": "这里是全真教的膳堂，是弟子们用餐的地方。这个堂很大，\n整齐地摆放着一排一排的桌椅。现在桌椅上三三两两地坐着全真\n弟子，有的正在用餐，有的低头谈笑。看着可口的饭菜，你忍不\n住也想叫(order)一份。",
+      "objects": [],
+      "short": "膳堂",
+      "source": "d/quanzhen/shantang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/jiaobei",
+        "northdown": "d/quanzhen/shijie4",
+        "southup": "d/quanzhen/shijie8"
+      },
+      "file": "d/quanzhen/shijianyan.c",
+      "id": "d/quanzhen/shijianyan",
+      "line": 8,
+      "long": "石阶旁立着一块大岩石，上面斑斑驳驳的尽是砍伤。这块大岩\n石便是全真教的试剑岩，天下的英雄来到这里，望着先辈们练剑时\n在岩石上的砍痕，无不肃然起敬。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/yin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/yin\""
+        },
+        {
+          "path": "d/quanzhen/npc/daotong",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/daotong\""
+        }
+      ],
+      "short": "试剑岩",
+      "source": "d/quanzhen/shijianyan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/shijie2",
+        "southdown": "d/gumu/daxiaochang"
+      },
+      "file": "d/quanzhen/shijie1.c",
+      "id": "d/quanzhen/shijie1",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/youke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youke\""
+        },
+        {
+          "path": "d/quanzhen/npc/xiangke",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiangke\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/quanzhen/shijie1",
+        "southeast": "d/quanzhen/shijie3"
+      },
+      "file": "d/quanzhen/shijie2.c",
+      "id": "d/quanzhen/shijie2",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/quanzhen/shijie4",
+        "northwest": "d/quanzhen/shijie2"
+      },
+      "file": "d/quanzhen/shijie3.c",
+      "id": "d/quanzhen/shijie3",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/xiangke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiangke\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/shijie5",
+        "southup": "d/quanzhen/shijianyan",
+        "westdown": "d/quanzhen/shijie3"
+      },
+      "file": "d/quanzhen/shijie4.c",
+      "id": "d/quanzhen/shijie4",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/youke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youke\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/banshanting",
+        "southdown": "d/quanzhen/shijie4"
+      },
+      "file": "d/quanzhen/shijie5.c",
+      "id": "d/quanzhen/shijie5",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/shijie7",
+        "southdown": "d/quanzhen/jiaobei"
+      },
+      "file": "d/quanzhen/shijie6.c",
+      "id": "d/quanzhen/shijie6",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/quanzhen/fangzhenqiao",
+        "southdown": "d/quanzhen/shijie6"
+      },
+      "file": "d/quanzhen/shijie7.c",
+      "id": "d/quanzhen/shijie7",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/youke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youke\""
+        },
+        {
+          "path": "d/quanzhen/npc/xiangke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiangke\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/quanzhen/shijianyan",
+        "southup": "d/quanzhen/shijie9"
+      },
+      "file": "d/quanzhen/shijie8.c",
+      "id": "d/quanzhen/shijie8",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/youke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youke\""
+        },
+        {
+          "path": "d/quanzhen/npc/xiangke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiangke\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/quanzhen/shijie8",
+        "south": "d/quanzhen/guanritai"
+      },
+      "file": "d/quanzhen/shijie9.c",
+      "id": "d/quanzhen/shijie9",
+      "line": 8,
+      "long": "这是一条整齐的石板路，依山而建，随着山势的曲折蜿蜒曲折。\n由于山势陡了，当初修建这条石阶时肯定费了不小的功夫。走到这\n里，已经可以看见全真教重阳观的檐角了。西面好象有一条小路。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/daotong",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/daotong\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/quanzhen/shijie9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/cetang"
+      },
+      "file": "d/quanzhen/shiweishi.c",
+      "id": "d/quanzhen/shiweishi",
+      "line": 9,
+      "long": "这里是全真七子之首马钰的居室。房间很小，只摆放了一张床、\n一张书桌和一把椅子。书桌上放着一本‘老子’，只看了一半，床上\n被褥折叠得整整齐齐。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/ma",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/ma\""
+        }
+      ],
+      "short": "事为室",
+      "source": "d/quanzhen/shiweishi.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/laojundian"
+      },
+      "file": "d/quanzhen/tongtiandian.c",
+      "id": "d/quanzhen/tongtiandian",
+      "line": 9,
+      "long": "这里是供奉三清之末--通天教主的大殿，殿内的香烟不甚旺盛。\n在通天教主的金身旁边，塑着几位截教道友象长耳仙、归云仙、申\n公豹的塑像。",
+      "objects": [],
+      "short": "通天殿",
+      "source": "d/quanzhen/tongtiandian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/huizhentang"
+      },
+      "file": "d/quanzhen/wanwutang.c",
+      "id": "d/quanzhen/wanwutang",
+      "line": 9,
+      "long": "这里是全真七子之五王处一的居所。房间不大，收拾的素雅整\n洁，墙上挂着一萧一琴和一些字画，小几上摆放着宣纸和徽墨狼毫，\n不知道主人是要练字还是绘画。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/wangchuyi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/wangchuyi\""
+        }
+      ],
+      "short": "万物堂",
+      "source": "d/quanzhen/wanwutang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/houtang2",
+        "south": "d/quanzhen/wuchang2",
+        "southeast": "d/quanzhen/xiuxishi"
+      },
+      "file": "d/quanzhen/wuchang1.c",
+      "id": "d/quanzhen/wuchang1",
+      "line": 9,
+      "long": "这里是全真教的演武场，地下的青砖本来铺的整整齐齐，却\n不知道被谁踩出了几十个大大小小的凹坑。看的出来，这里成年\n累月的有弟子修炼掌法步法，天长日久，地下就踩出了凹坑。",
+      "objects": [],
+      "short": "武场",
+      "source": "d/quanzhen/wuchang1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiuxishi",
+        "north": "d/quanzhen/wuchang1",
+        "south": "d/quanzhen/wuchang3",
+        "southeast": "d/quanzhen/shantang"
+      },
+      "file": "d/quanzhen/wuchang2.c",
+      "id": "d/quanzhen/wuchang2",
+      "line": 9,
+      "long": "这里是全真教的演武场，地下的青砖本来铺的整整齐齐，却\n不知道被谁踩出了几十个大大小小的凹坑。看的出来，这里成年\n累月的有弟子修炼掌法步法，天长日久，地下就踩出了凹坑。武\n场中央立着几个练功用的木人。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "武场",
+      "source": "d/quanzhen/wuchang2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/wuchang2"
+      },
+      "file": "d/quanzhen/wuchang3.c",
+      "id": "d/quanzhen/wuchang3",
+      "line": 10,
+      "long": "这里是全真教的演武场，地下的青砖本来铺的整整齐齐，却\n不知道被谁踩出了几十个大大小小的凹坑。看的出来，这里成年\n累月的有弟子修炼掌法步法，天长日久，地下就踩出了凹坑。武\n场中央立着几个练功用的木人。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "武场",
+      "source": "d/quanzhen/wuchang3.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/piandian",
+        "north": "d/quanzhen/datang1",
+        "south": "d/quanzhen/rongwutang",
+        "west": "d/quanzhen/yaojishi"
+      },
+      "file": "d/quanzhen/xianzhentang.c",
+      "id": "d/quanzhen/xianzhentang",
+      "line": 9,
+      "long": "这里是大堂旁边的一个侧厅，也是接待重要客人的地方。厅不大，\n只摆放着一张桌子和几把椅子。桌上摆放着一盆高山流水的盆景，墙\n壁上挂着一些字画。西面有一间药剂室，是配药的地方。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/zhang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/zhang\""
+        }
+      ],
+      "short": "显真堂",
+      "source": "d/quanzhen/xianzhentang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/quanzhen/guchang",
+        "southdown": "d/quanzhen/shanlu1"
+      },
+      "file": "d/quanzhen/xiaocun.c",
+      "id": "d/quanzhen/xiaocun",
+      "line": 8,
+      "long": "这是一片小村庄，隐藏在一个小山坳里。这里的居民们都很少到\n城里去，虽然离武功镇不过是五、六里的山路，他们宁愿秉承着男耕\n女纺织、日出而作日落而歇的老传统。日子虽然清贫，却还算逍遥。",
+      "objects": [],
+      "short": "小村庄",
+      "source": "d/quanzhen/xiaocun.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/quanzhen/xiaohuayuan2",
+        "southwest": "d/quanzhen/houtang3"
+      },
+      "file": "d/quanzhen/xiaohuayuan1.c",
+      "id": "d/quanzhen/xiaohuayuan1",
+      "line": 9,
+      "long": "这里是重阳观里的小花园，空气中飘着一股鲜花的香味。再往\n北去，就是金鱼池了。这个花园不大，却是全真弟子练功间隙最爱\n来游玩的地方。园中见不到一根杂草，也许专门有人负责管理这里。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/zhangyuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhangyuan\""
+        }
+      ],
+      "short": "小花园",
+      "source": "d/quanzhen/xiaohuayuan1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaohuayuan3",
+        "southwest": "d/quanzhen/xiaohuayuan1",
+        "west": "d/quanzhen/chanfang3"
+      },
+      "file": "d/quanzhen/xiaohuayuan2.c",
+      "id": "d/quanzhen/xiaohuayuan2",
+      "line": 9,
+      "long": "这里是重阳观里的小花园，种植着一些叫不出名字来的花木，\n园角砌着一座假山，假山下是一潭小小的金鱼池，池水清澈见底，\n你看见有数条红色的金鱼在里面悠哉游哉地游来游去。几个道童正\n在这里嬉戏着。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/daotong",
+          "quantity": null,
+          "quantity_raw": "random(3)",
+          "raw": "__DIR__\"npc/daotong\""
+        }
+      ],
+      "short": "小花园",
+      "source": "d/quanzhen/xiaohuayuan2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/quanzhen/xiaohuayuan2"
+      },
+      "file": "d/quanzhen/xiaohuayuan3.c",
+      "id": "d/quanzhen/xiaohuayuan3",
+      "line": 9,
+      "long": "这里是重阳观里的小花园，种植着一些叫不出名字来的花木，\n园角砌着一座假山，假山下是一潭小小的金鱼池，池水清澈见底，\n你看见有数条红色的金鱼在里面悠哉游哉地游来游去。几个道童正\n在这里嬉戏着。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/daotong",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "__DIR__\"npc/daotong\""
+        }
+      ],
+      "short": "小花园",
+      "source": "d/quanzhen/xiaohuayuan3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/quanzhen/xiaolu2",
+        "southwest": "d/quanzhen/houshan"
+      },
+      "file": "d/quanzhen/xiaolu1.c",
+      "id": "d/quanzhen/xiaolu1",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。",
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu11",
+        "north": "d/quanzhen/xiaolu10",
+        "south": "d/quanzhen/xiaolu12",
+        "west": "d/quanzhen/xiaolu9"
+      },
+      "file": "d/quanzhen/xiaolu10.c",
+      "id": "d/quanzhen/xiaolu10",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "notes": [
+        "出口 north 经静态展开解析为 d/quanzhen/xiaolu10（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu10.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu11",
+        "north": "d/quanzhen/xiaolu11",
+        "south": "d/quanzhen/xiaolu11",
+        "west": "d/quanzhen/xiaolu10"
+      },
+      "file": "d/quanzhen/xiaolu11.c",
+      "id": "d/quanzhen/xiaolu11",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/quanzhen/xiaolu11（原文 '\"east\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/quanzhen/xiaolu11（原文 '\"north\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/quanzhen/xiaolu11（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu11.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu12",
+        "enter": "d/quanzhen/shandong",
+        "north": "d/quanzhen/xiaolu10",
+        "south": "d/quanzhen/xiaolu12",
+        "west": "d/quanzhen/xiaolu12"
+      },
+      "file": "d/quanzhen/xiaolu12.c",
+      "id": "d/quanzhen/xiaolu12",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/quanzhen/xiaolu12（原文 '\"east\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/quanzhen/xiaolu12（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/quanzhen/xiaolu12（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu12.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu3",
+        "southwest": "d/quanzhen/xiaolu1"
+      },
+      "file": "d/quanzhen/xiaolu2.c",
+      "id": "d/quanzhen/xiaolu2",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。",
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu4",
+        "north": "d/quanzhen/xiaolu5",
+        "south": "d/quanzhen/xiaolu7",
+        "west": "d/quanzhen/xiaolu2"
+      },
+      "file": "d/quanzhen/xiaolu3.c",
+      "id": "d/quanzhen/xiaolu3",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu4",
+        "north": "d/quanzhen/xiaolu4",
+        "south": "d/quanzhen/xiaolu8",
+        "west": "d/quanzhen/xiaolu3"
+      },
+      "file": "d/quanzhen/xiaolu4.c",
+      "id": "d/quanzhen/xiaolu4",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/quanzhen/xiaolu4（原文 '\"east\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/quanzhen/xiaolu4（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu9",
+        "north": "d/quanzhen/xiaolu6",
+        "south": "d/quanzhen/xiaolu3",
+        "west": "d/quanzhen/xiaolu5"
+      },
+      "file": "d/quanzhen/xiaolu5.c",
+      "id": "d/quanzhen/xiaolu5",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/quanzhen/xiaolu5（原文 '\"west\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu6",
+        "north": "d/quanzhen/xiaolu6",
+        "south": "d/quanzhen/xiaolu5",
+        "west": "d/quanzhen/xiaolu6"
+      },
+      "file": "d/quanzhen/xiaolu6.c",
+      "id": "d/quanzhen/xiaolu6",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/quanzhen/xiaolu6（原文 '\"east\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/quanzhen/xiaolu6（原文 '\"west\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/quanzhen/xiaolu6（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu8",
+        "north": "d/quanzhen/xiaolu3",
+        "south": "d/quanzhen/xiaolu7",
+        "west": "d/quanzhen/xiaolu7"
+      },
+      "file": "d/quanzhen/xiaolu7.c",
+      "id": "d/quanzhen/xiaolu7",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/quanzhen/xiaolu7（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/quanzhen/xiaolu7（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu8",
+        "north": "d/quanzhen/xiaolu4",
+        "south": "d/quanzhen/xiaolu8",
+        "west": "d/quanzhen/xiaolu7"
+      },
+      "file": "d/quanzhen/xiaolu8.c",
+      "id": "d/quanzhen/xiaolu8",
+      "item_desc": [
+        {
+          "label": "【山壁】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(:l_pattern():)"
+        }
+      ],
+      "line": 7,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。山壁上好象\n刻着一些什么字迹(pattern)。走到这里，你好象迷路了。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/quanzhen/xiaolu8（原文 '\"east\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/quanzhen/xiaolu8（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xiaolu10",
+        "north": "d/quanzhen/xiaolu9",
+        "south": "d/quanzhen/xiaolu9",
+        "west": "d/quanzhen/xiaolu5"
+      },
+      "file": "d/quanzhen/xiaolu9.c",
+      "id": "d/quanzhen/xiaolu9",
+      "line": 6,
+      "long": "这里是后山上的小路。这条小路好象不是人工刻意修出来的，\n也许只是以前的采药人踩多了，现出这样一条小路来。走到这里，\n你好象迷路了。",
+      "notes": [
+        "出口 north 经静态展开解析为 d/quanzhen/xiaolu9（原文 '\"north\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/quanzhen/xiaolu9（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "后山小路",
+      "source": "d/quanzhen/xiaolu9.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/quanzhen/xijie"
+      },
+      "file": "d/quanzhen/xiaomiao.c",
+      "id": "d/quanzhen/xiaomiao",
+      "item_desc": [
+        {
+          "label": "【供桌】",
+          "text": "一个只剩三条腿的破旧供桌，供桌下有个隐藏得很好的小洞。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "这座庙宇原本是武功镇中的土地庙，不过因为很久没有修缮过， \n已经破烂不堪。土地爷的金身也只剩下了半截，供桌只剩下了三条 \n腿，窗框已经全被下光了，被附近的贫苦百姓拿回家去生火取暖。 \n这里平常是没有人来的，只有一些游手好闲的地痞流氓之类把这里 \n当做了家。供桌下隐约露出了一个小洞。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/dipi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dipi\""
+        }
+      ],
+      "short": "土地庙",
+      "source": "d/quanzhen/xiaomiao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/zhongxin",
+        "north": "d/quanzhen/minju2",
+        "south": "d/quanzhen/xiaomiao",
+        "west": "d/quanzhen/ximen"
+      },
+      "file": "d/quanzhen/xijie.c",
+      "id": "d/quanzhen/xijie",
+      "line": 8,
+      "long": "武功镇的西面是贫苦百姓的聚居区，西街比起其他几条街道来也\n显得破朽杂乱得多。街南面是一座年久失修的小庙，已经摇摇欲坠了。\n北面是一户低矮的茅屋，西面是武功的西门。从这里转而往东，就走\n到武功镇的中心了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/punk",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/punk\""
+        }
+      ],
+      "short": "西街",
+      "source": "d/quanzhen/xijie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xijie",
+        "northeast": "d/quanzhen/shanlu1"
+      },
+      "file": "d/quanzhen/ximen.c",
+      "id": "d/quanzhen/ximen",
+      "line": 8,
+      "long": "这里是武功镇的西门，眼前城墙高耸，墙上的箭垛里好象还有\n人走来走去。阳光照来，城墙上闪过几道白光，似乎是兵器反射出\n的光。城门上题着‘西门’两个大字，门口站着一些官兵，正手持\n兵刃盘问着来往的行人们。从这里折而向北，就是终南山脚了。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/wujiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wujiang\""
+        },
+        {
+          "path": "d/quanzhen/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "西门",
+      "source": "d/quanzhen/ximen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/quanzhen/wuchang1",
+        "south": "d/quanzhen/shantang",
+        "west": "d/quanzhen/wuchang2"
+      },
+      "file": "d/quanzhen/xiuxishi.c",
+      "id": "d/quanzhen/xiuxishi",
+      "line": 8,
+      "long": "这是间很大的房间，光线非常昏暗。房里没有什么别的东西，\n只有中间放着一张收拾得舒舒服服的大床，床上的被褥也整理得\n整整洁洁，看着就让人想睡觉。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/quanzhen/xiuxishi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/xianzhentang"
+      },
+      "file": "d/quanzhen/yaojishi.c",
+      "id": "d/quanzhen/yaojishi",
+      "line": 9,
+      "long": "这里是全真教制药、配药的地方。这间房间本来很大，只是\n被前后左右堆放的药柜药箱挤的显得小多了。药柜已经很陈旧了，\n不过是用上好的南海沉香木做成的，据说用这种木材做成的柜子\n用来储藏东西不会遭虫蛀。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/zhangyao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhangyao\""
+        }
+      ],
+      "short": "药剂室",
+      "source": "d/quanzhen/yaojishi.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/laojundian"
+      },
+      "file": "d/quanzhen/yuanshidian.c",
+      "id": "d/quanzhen/yuanshidian",
+      "line": 9,
+      "long": "这里是供奉元始天尊的大殿。殿内香烟缭绕，正中央塑着元始天\n尊的金身，旁边还塑着几位道友如太乙、俱留孙、云中子、广成子等\n等的像，正聚在一处或躺或坐，或棋或茶。",
+      "objects": [
+        {
+          "path": "kungfu/class/quanzhen/qi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"quanzhen\") + \"/qi\""
+        }
+      ],
+      "short": "元始殿",
+      "source": "d/quanzhen/yuanshidian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/quanzhen/fangzhenqiao"
+      },
+      "file": "d/quanzhen/yuzhengong.c",
+      "id": "d/quanzhen/yuzhengong",
+      "line": 8,
+      "long": "这里是重阳宫以前的旧址，是王重阳王真人参悟大道之前清修的\n地方。后来手创全真教后，此地的布局实在太小，就将重阳宫迁到东\n面山上，将此地重新改名为遇真宫，以纪念得道之意。这里很久没有\n人来过了，桌椅上都积满了灰尘。",
+      "objects": [],
+      "short": "遇真宫",
+      "source": "d/quanzhen/yuzhengong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/quanzhen/dongjie",
+        "north": "d/quanzhen/beijie",
+        "south": "d/quanzhen/nanjie",
+        "west": "d/quanzhen/xijie"
+      },
+      "file": "d/quanzhen/zhongxin.c",
+      "id": "d/quanzhen/zhongxin",
+      "line": 8,
+      "long": "这里是武功镇的中心广场，武功镇是个小镇，只有四条大街--\n分别是东街，西街，南街和北街，都在这里汇合。走到这里，路上\n的行人多了些，见了你都和和气气地拱手为礼。",
+      "objects": [
+        {
+          "path": "d/quanzhen/npc/liumang",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/liumang\""
+        }
+      ],
+      "short": "中心广场",
+      "source": "d/quanzhen/zhongxin.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/quanzhen/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 292,
+    "exits_dynamic": 0,
+    "exits_resolved": 292,
+    "exits_static": 292,
+    "exits_unresolved": 0,
+    "object_ref_entries": 79,
+    "rooms": 124,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 62,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

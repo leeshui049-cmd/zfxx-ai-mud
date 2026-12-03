@@ -1,0 +1,2795 @@
+{
+ "name": "perform5",
+ "description": "第五批 perform 运行期采样：华岳三神峰(刀/3段/busy1-3/内力-100攻击后)、连环剑术(剑/4段/busy1-4/内力-80攻击前)各3发；D-45 enmeiryu/shiden 3发（perform后<0.3s 读 target/self busy，再过2.15s读衰减）；D-46 zhuihun-biao/lianhuan 3发（立刻查毒60）+ 64点毒心跳采样（10秒节流下覆盖4-5跳）",
+ "default_timeout": 8.0,
+ "steps": [
+  {
+   "note": "第五批 perform 运行期采样：华岳三神峰(fanliangyi-dao/sanshen，刀/3段/busy1-3)、连环剑术(yunv-jian/lian，剑/4段/busy1-4)各 3 发；D-45：enmeiryu/shiden 3 发，perform 后立刻读 target/self busy 并等 2.15s 看衰减；D-46：zhuihun-biao/lianhuan 3 发查毒 60，另做 18 次毒心跳采样（qi/jing/neili/busy/condition）。"
+  },
+  {
+   "send": "goto d/city/wuguan/liangong",
+   "idle": 0.2,
+   "expect_any": [
+    "练功房",
+    "乱蹦"
+   ],
+   "timeout": 10
+  },
+  {
+   "send": "update here",
+   "idle": 0.4,
+   "expect": "成功",
+   "timeout": 8
+  },
+  {
+   "send": "call /d/city/wuguan/liangong->delete(\"no_fight\")",
+   "idle": 0.2,
+   "expect": "delete"
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.2,
+   "expect": "= 1"
+  },
+  {
+   "note": "清空旧背包，避免上一轮/前批遗留的武器被 wield 优先选中"
+  },
+  {
+   "send": "drop all",
+   "idle": 0.6
+  },
+  {
+   "note": "统一技能到 500（query_skill 是基础+映射的合成值），气血/内力抬满"
+  },
+  {
+   "send": "call me->set_skill(\"force\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"dodge\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"parry\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"sword\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"blade\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"staff\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"throwing\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"hand\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"unarmed\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"fanliangyi-dao\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"yunv-jian\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"enmeiryu\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"zhuihun-biao\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_skill(\"biyun-xinfa\",500)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"max_qi\",5000000)",
+   "idle": 0.12,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call me->set(\"qi\",5000000)",
+   "idle": 0.12,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call me->set(\"eff_qi\",5000000)",
+   "idle": 0.12,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call me->set(\"max_neili\",100000)",
+   "idle": 0.12,
+   "expect": "= 100000"
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12,
+   "expect": "= 100000"
+  },
+  {
+   "send": "call me->set(\"dex\",40)",
+   "idle": 0.12,
+   "expect": "= 40"
+  },
+  {
+   "send": "clone d/city/wuguan/npc/muren",
+   "idle": 0.4,
+   "expect": "muren",
+   "timeout": 8
+  },
+  {
+   "send": "call muren->set(\"max_qi\",5000000)",
+   "idle": 0.12,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call muren->set(\"qi\",5000000)",
+   "idle": 0.12,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "call muren->set(\"eff_qi\",5000000)",
+   "idle": 0.12,
+   "expect": "= 5000000"
+  },
+  {
+   "send": "fight muren",
+   "idle": 0.5
+  },
+  {
+   "note": "木人 accept_fight 会复制玩家技能，之后再把它的 dodge/parry/武器技能清零"
+  },
+  {
+   "send": "call muren->set_skill(\"dodge\",0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_skill(\"parry\",0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_skill(\"sword\",0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_skill(\"blade\",0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_skill(\"staff\",0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_skill(\"unarmed\",0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_skill(\"hand\",0)",
+   "idle": 0.12
+  },
+  {
+   "note": "样本 fanliangyi-dao/sanshen"
+  },
+  {
+   "send": "enable blade fanliangyi-dao",
+   "idle": 0.4
+  },
+  {
+   "send": "clone d/city/obj/gangdao",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield blade",
+   "idle": 0.3
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #1 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #1 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform blade.sanshen",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #1 post"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #2 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #2 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform blade.sanshen",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #2 post"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #3 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #3 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform blade.sanshen",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "fanliangyi-dao/sanshen #3 post"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "unwield blade",
+   "idle": 0.3
+  },
+  {
+   "send": "drop all",
+   "idle": 0.5
+  },
+  {
+   "note": "样本 yunv-jian/lian"
+  },
+  {
+   "send": "enable sword yunv-jian",
+   "idle": 0.4
+  },
+  {
+   "send": "clone d/city/obj/changjian",
+   "idle": 0.4
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "send": "wield jian",
+   "idle": 0.3
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "yunv-jian/lian #1 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "yunv-jian/lian #1 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform sword.lian",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "yunv-jian/lian #1 post"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "yunv-jian/lian #2 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "yunv-jian/lian #2 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform sword.lian",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "yunv-jian/lian #2 post"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "yunv-jian/lian #3 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "yunv-jian/lian #3 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform sword.lian",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "yunv-jian/lian #3 post"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"eff_qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "unwield jian",
+   "idle": 0.3
+  },
+  {
+   "send": "drop all",
+   "idle": 0.5
+  },
+  {
+   "note": "D-45 复核 enmeiryu/shiden：空手，perform 后立刻读 target/self busy，再等 2.15s 看衰减"
+  },
+  {
+   "send": "enable hand enmeiryu",
+   "idle": 0.4
+  },
+  {
+   "note": "D45 enmeiryu #1 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "D45 enmeiryu #1 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform hand.shiden",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "D45 enmeiryu #1 post"
+  },
+  {
+   "note": "D45 enmeiryu #1 immediate"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "note": "D45 enmeiryu #1 decay+2.15s"
+  },
+  {
+   "sleep": 2.15
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "D45 enmeiryu #2 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "D45 enmeiryu #2 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform hand.shiden",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "D45 enmeiryu #2 post"
+  },
+  {
+   "note": "D45 enmeiryu #2 immediate"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "note": "D45 enmeiryu #2 decay+2.15s"
+  },
+  {
+   "sleep": 2.15
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "D45 enmeiryu #3 pre"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "note": "D45 enmeiryu #3 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform hand.shiden",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "D45 enmeiryu #3 post"
+  },
+  {
+   "note": "D45 enmeiryu #3 immediate"
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"qi\")",
+   "idle": 0.1
+  },
+  {
+   "note": "D45 enmeiryu #3 decay+2.15s"
+  },
+  {
+   "sleep": 2.15
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "D-46 复核 zhuihun-biao/lianhuan：每发重拿碧磷针，perform 后立刻查毒 60"
+  },
+  {
+   "send": "enable throwing zhuihun-biao",
+   "idle": 0.4
+  },
+  {
+   "note": "D46 lianhuan #1 pre"
+  },
+  {
+   "send": "drop all",
+   "idle": 0.4
+  },
+  {
+   "send": "clone d/xingxiu/obj/bilinzhen 100",
+   "idle": 0.4
+  },
+  {
+   "send": "call zhen->set(\"consistence\",100)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.3
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "D46 lianhuan #1 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform throwing.lianhuan",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "D46 lianhuan #1 post"
+  },
+  {
+   "note": "D46 lianhuan #1 immediate"
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->clear_condition(\"tmzhuihun_poison\")",
+   "idle": 0.15
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "D46 lianhuan #2 pre"
+  },
+  {
+   "send": "drop all",
+   "idle": 0.4
+  },
+  {
+   "send": "clone d/xingxiu/obj/bilinzhen 100",
+   "idle": 0.4
+  },
+  {
+   "send": "call zhen->set(\"consistence\",100)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.3
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "D46 lianhuan #2 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform throwing.lianhuan",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "D46 lianhuan #2 post"
+  },
+  {
+   "note": "D46 lianhuan #2 immediate"
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->clear_condition(\"tmzhuihun_poison\")",
+   "idle": 0.15
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "D46 lianhuan #3 pre"
+  },
+  {
+   "send": "drop all",
+   "idle": 0.4
+  },
+  {
+   "send": "clone d/xingxiu/obj/bilinzhen 100",
+   "idle": 0.4
+  },
+  {
+   "send": "call zhen->set(\"consistence\",100)",
+   "idle": 0.2
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query(\"eff_qi\")",
+   "idle": 0.12
+  },
+  {
+   "send": "wield zhen",
+   "idle": 0.3
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.2
+  },
+  {
+   "note": "D46 lianhuan #3 cast"
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_temp(\"fight_team\",1)",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "perform throwing.lianhuan",
+   "idle": 0.15
+  },
+  {
+   "sleep": 0.02
+  },
+  {
+   "note": "D46 lianhuan #3 post"
+  },
+  {
+   "note": "D46 lianhuan #3 immediate"
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call me->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call me->query(\"neili\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->clear_condition(\"tmzhuihun_poison\")",
+   "idle": 0.15
+  },
+  {
+   "send": "call me->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "note": "D-46 毒心跳探针环境：muren qi/eff_qi=5e6，max_neili=neili=1e5，con=0、force=0并清 force 映射（accept_fight 复制了玩家映射内功，否则回气 +66 掩盖 -150）"
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set(\"max_qi\",5000000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set(\"qi\",5000000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set(\"eff_qi\",5000000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set(\"max_neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set(\"neili\",100000)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set(\"con\",0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->set_skill(\"force\",0)",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->map_skill(\"force\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_skill(\"force\")",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->clear_condition(\"tmzhuihun_poison\")",
+   "idle": 0.15
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.1
+  },
+  {
+   "note": "D-46 挂毒 60；char.c:183 每 10 秒才放行一次 update_condition，故采样 64 点覆盖 4-5 跳"
+  },
+  {
+   "send": "call muren->apply_condition(\"tmzhuihun_poison\",60)",
+   "idle": 0.2
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.12
+  },
+  {
+   "note": "D46 heartbeat sample 1"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 2"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 3"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 4"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 5"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 6"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 7"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 8"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 9"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 10"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 11"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 12"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 13"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 14"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 15"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 16"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 17"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 18"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 19"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 20"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 21"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 22"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 23"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 24"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 25"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 26"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 27"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 28"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 29"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 30"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 31"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 32"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 33"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 34"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 35"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 36"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 37"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 38"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 39"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 40"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 41"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 42"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 43"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 44"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 45"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 46"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 47"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 48"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 49"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 50"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 51"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 52"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 53"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 54"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 55"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 56"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 57"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 58"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 59"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 60"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 61"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 62"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 63"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D46 heartbeat sample 64"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.12
+  },
+  {
+   "send": "call muren->query_busy()",
+   "idle": 0.08
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.08
+  },
+  {
+   "sleep": 0.45
+  },
+  {
+   "note": "D-46 采样结束，收尾读数"
+  },
+  {
+   "send": "call muren->query_entire_dbase()",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->query_condition(\"tmzhuihun_poison\")",
+   "idle": 0.1
+  },
+  {
+   "send": "call muren->clear_condition(\"tmzhuihun_poison\")",
+   "idle": 0.15
+  },
+  {
+   "send": "call muren->set_busy(0)",
+   "idle": 0.12
+  },
+  {
+   "send": "drop all",
+   "idle": 0.5
+  },
+  {
+   "note": "第五批场景结束"
+  }
+ ]
+}

@@ -1,0 +1,966 @@
+{
+  "area": "d/lingzhou",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "west": "d/lingzhou/xiaolu2"
+      },
+      "file": "d/lingzhou/baxian.c",
+      "id": "d/lingzhou/baxian",
+      "line": 9,
+      "long": "这里是八仙道观，内有八仙殿，供着张果老、铁拐李、吕洞宾等八\n仙的塑像，香案上香烟缭绕。靠墙放着几张太师椅，地上放着几个蒲团。\n东西两侧是走廊，北边是东二巷， 南边是后院,种着些杨柳和老槐树，\n是道士们休息的地方。后院还有一口井，不过看上去有点异样。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/laodaoshi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laodaoshi\""
+        }
+      ],
+      "short": "八仙道观",
+      "source": "d/lingzhou/baxian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/gonggate",
+        "south": "d/lingzhou/center",
+        "west": "d/fuben/xixia/jiaochang"
+      },
+      "file": "d/lingzhou/beidajie.c",
+      "id": "d/lingzhou/beidajie",
+      "line": 9,
+      "long": "这是灵州北大街，干净、宽敞、安静。双人合抱的杨树十步一株，\n整齐的排在路的两边。西面和东面都是高高的围墙，南面通向城中心，\n北面就是西夏皇宫大门了。因为是皇城和城中心的唯一连接通道，便不\n容许在两边开店，显得特别清静。",
+      "objects": [],
+      "short": "北大街",
+      "source": "d/lingzhou/beidajie.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/xiaolu3",
+        "west": "d/lingzhou/gongsquare"
+      },
+      "file": "d/lingzhou/biangate.c",
+      "id": "d/lingzhou/biangate",
+      "line": 9,
+      "long": "这里是皇宫的边门，供侍卫和内侍们出入之用，宫里所需的东西一\n般都由此运入，因为比较偏僻，守卫的卫士也不多。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/gongweishi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/gongweishi\""
+        }
+      ],
+      "short": "边门",
+      "source": "d/lingzhou/biangate.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/xidajie",
+        "north": "d/lingzhou/yinfang",
+        "south": "d/lingzhou/xiaoxiaochang",
+        "west": "d/lingzhou/malan"
+      },
+      "file": "d/lingzhou/biaoqiyin.c",
+      "id": "d/lingzhou/biaoqiyin",
+      "line": 9,
+      "long": "这里是皇室禁卫军的驻地，在灵州城西北，骠骑营占地面积庞大，\n北面是营房，南面是小校场，西面紧挨着城墙是一排马厩，有东营门\n和南营门通向皇宫和大街。骠骑营的军士俱是西夏军中千挑万选的猛\n士，平时负责皇城外围的警戒，皇上出巡时便挑起开道护卫的重责，\n战时更是一支生力军。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/xixiabing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xixiabing\""
+        }
+      ],
+      "short": "骠骑营",
+      "source": "d/lingzhou/biaoqiyin.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/dongdajie",
+        "north": "d/lingzhou/beidajie",
+        "south": "d/lingzhou/nandajie",
+        "west": "d/lingzhou/xidajie"
+      },
+      "file": "d/lingzhou/center.c",
+      "id": "d/lingzhou/center",
+      "line": 9,
+      "long": "这里是西夏都城灵州的中心广场，也是四条大街的交汇处，北面是\n皇城，南面是商业繁华地段，西面是普通商人区和骠骑营，东面衙门和\n王公贵族们的府第。灵州是西域最大的物资集散地和商业中心，也是西\n域通往中原的必经之地。各色人等来来往往，马嘶人喊，热闹非凡，广\n场空地上卖艺的、要饭的、大腹便便的财主、提笼携鸟的王公贵戚到处\n都是，偶尔也有行色匆匆的江湖人士一晃而过。",
+      "objects": [],
+      "short": "城中心",
+      "source": "d/lingzhou/center.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/majiu",
+        "up": "d/lingzhou/chema2",
+        "west": "d/lingzhou/nandajie"
+      },
+      "file": "d/lingzhou/chema.c",
+      "id": "d/lingzhou/chema",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "楼上雅房，每夜十两白银。\n"
+        }
+      ],
+      "line": 7,
+      "long": "一家低档的车马客栈，建筑相当陈旧，很不起眼，不过由于价钱低\n廉，又是在北门的交通要道上，三教九流多选择这里落脚，生意也相当\n不错，你也可以在这里打听到当地的风土人情。\n    墙上挂着一个牌子(paizi)。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "车马店",
+      "source": "d/lingzhou/chema.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/lingzhou/chema"
+      },
+      "file": "d/lingzhou/chema2.c",
+      "id": "d/lingzhou/chema2",
+      "line": 8,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，不\n少客人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，你\n蹑手蹑脚地走了过去。",
+      "objects": [],
+      "short": "车马店二楼",
+      "source": "d/lingzhou/chema2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/deling",
+        "south": "d/lingzhou/wangling"
+      },
+      "file": "d/lingzhou/chiling.c",
+      "id": "d/lingzhou/chiling",
+      "line": 9,
+      "long": "这是西夏前身平夏部开国之主拓跋赤辞的陵墓，因为年代久远而看\n上去有点破败，不大的石制坟头，几棵小草从石缝里伸出头来看着你，\n陵前的两棵松柏倒长得非常高大。毕竟是几百年前种的呀。",
+      "objects": [],
+      "short": "赤陵",
+      "source": "d/lingzhou/chiling.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/xiaolu1",
+        "northeast": "d/lingzhou/luorilin2",
+        "south": "d/lingzhou/luorilin1"
+      },
+      "file": "d/lingzhou/dalu.c",
+      "id": "d/lingzhou/dalu",
+      "line": 9,
+      "long": "这是山间的土路，勉强可以通行一辆大车，路面上有两条深深的车\n辙印，路边山坡上全是参天巨木，看上去密不透风，这里很幽静，除了\n偶尔几声鸟叫才能打破寂静。土路向北蜿蜒延伸转了个弯。",
+      "objects": [],
+      "short": "林中大路",
+      "source": "d/lingzhou/dalu.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/xidajie"
+      },
+      "file": "d/lingzhou/daodian.c",
+      "id": "d/lingzhou/daodian",
+      "line": 9,
+      "long": "这是一家以卖西域特产“英吉儿”小刀出名的兵器铺，上百把各\n式各样的“英吉儿”小刀整整齐齐的摆放在柜台上，说是小刀却尺寸\n型制大不相同，既有长仅一寸的柳叶飞刀、也有长达三尺的阿拉伯弯\n刀。最多的还是长六寸，宽三分，背厚一黍，刃薄如纸的匕首柜台后\n面的墙上也挂着些长剑，钢刀，铁杖等中原兵器。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/daodianhuoji",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/daodianhuoji\""
+        }
+      ],
+      "short": "刀店",
+      "source": "d/lingzhou/daodian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingzhou/kongdi"
+      },
+      "file": "d/lingzhou/dawu.c",
+      "id": "d/lingzhou/dawu",
+      "item_desc": [
+        {
+          "label": "【小洞】",
+          "text": "一个在墙角边隐藏得很好的小洞。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是一幢原木制成的三层高大建筑，看上去已有些年月但仍坚固\n异常，底层是由数根巨木架空，一座木梯通向二楼，三楼的楼顶上挂\n着一面绣着一条青龙的大旗，看上去已破旧不堪。人们只知道主人姓\n李。墙角有一个不起眼的小洞。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/ye",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ye\""
+        }
+      ],
+      "short": "林中大屋",
+      "source": "d/lingzhou/dawu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/gongling",
+        "south": "d/lingzhou/chiling"
+      },
+      "file": "d/lingzhou/deling.c",
+      "id": "d/lingzhou/deling",
+      "line": 9,
+      "long": "这就是李元昊的父亲赵德明的陵墓。宽十米高五米，为整个王陵中\n最高大也是最完整的建筑。陵前左右各有两个石人武士护卫，陵前有汉\n白玉栏杆围成的平台，上面石桌石凳一应俱全。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/shiwushi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/shiwushi\""
+        }
+      ],
+      "short": "德陵",
+      "source": "d/lingzhou/deling.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/dongmen",
+        "north": "d/lingzhou/yamen",
+        "south": "d/lingzhou/jiangjungate",
+        "west": "d/lingzhou/center"
+      },
+      "file": "d/lingzhou/dongdajie.c",
+      "id": "d/lingzhou/dongdajie",
+      "line": 9,
+      "long": "这是灵州东大街，同样的宽阔与干净，相比西大街的冷清要热闹多\n了，街上人来人往，熙熙攘攘，几个小孩正在胡同口玩耍，南面有不少\n人围在一起，北面是衙门，路边有条狗正在追一只猫。",
+      "objects": [],
+      "short": "东大街",
+      "source": "d/lingzhou/dongdajie.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/lingzhou/luorilin1",
+        "west": "d/lingzhou/dongdajie"
+      },
+      "file": "d/lingzhou/dongmen.c",
+      "id": "d/lingzhou/dongmen",
+      "line": 9,
+      "long": "这是东城门，城门正上方刻着几个西夏文字。城墙上贴着几张官府\n告示。一条路往东北通向城外一片松林。",
+      "objects": [],
+      "short": "灵州东门",
+      "source": "d/lingzhou/dongmen.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/gongsquare",
+        "south": "d/lingzhou/beidajie"
+      },
+      "file": "d/lingzhou/gonggate.c",
+      "id": "d/lingzhou/gonggate",
+      "line": 9,
+      "long": "这里就是西夏皇宫正门，四扇宽阔的朱红大门，上面包着拳头大的\n铜钉。门的两边站着两排衣甲鲜明的武士，戒备深严。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/gongweishi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/gongweishi\""
+        }
+      ],
+      "short": "皇宫大门",
+      "source": "d/lingzhou/gonggate.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingzhou/deling"
+      },
+      "file": "d/lingzhou/gongling.c",
+      "id": "d/lingzhou/gongling",
+      "line": 9,
+      "long": "这是西夏先主拓跋思恭的陵墓，拓跋思恭当年率党项羌族归顺唐太\n宗李世民而被赐姓为李，这李思恭在唐初也是极有名的大将。如今因为\n年代久远他的陵墓也不复当年的雄伟而看上去有点破败。",
+      "objects": [],
+      "short": "恭陵",
+      "source": "d/lingzhou/gongling.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/biangate",
+        "south": "d/lingzhou/gonggate"
+      },
+      "file": "d/lingzhou/gongsquare.c",
+      "id": "d/lingzhou/gongsquare",
+      "line": 9,
+      "long": "这里就是西夏皇宫广场，南面是一扇宽阔的朱红大门，上面包着拳头大的\n铜钉。门的两边站着两排衣甲鲜明的武士，戒备深严。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/gongweishi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/gongweishi\""
+        }
+      ],
+      "short": "皇宫广场",
+      "source": "d/lingzhou/gongsquare.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/nanmen",
+        "southwest": "d/lingzhou/xiaoba"
+      },
+      "file": "d/lingzhou/huangyangtan.c",
+      "id": "d/lingzhou/huangyangtan",
+      "line": 10,
+      "long": "这里就是灵州西南著名的黄羊滩，本来是黄河边的一大片水泽盐\n碱地，黄河水泛滥后退去形成了一大片低洼水滩，上面水草丰盛，春\n秋两季吸引了大批塞北的野生黄羊到这里来饮水嬉戏，休养生息，成\n为塞上一大景观。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/lamb",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lamb\""
+        }
+      ],
+      "short": "黄羊滩",
+      "source": "d/lingzhou/huangyangtan.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/dongdajie",
+        "south": "d/lingzhou/jiangjunyuan"
+      },
+      "file": "d/lingzhou/jiangjungate.c",
+      "id": "d/lingzhou/jiangjungate",
+      "line": 9,
+      "long": "这里是征东大将军赫连铁树的府第，在东大街的正中，对面就是衙\n门。一色高檐大屋，两个校尉看上去彪悍骁勇，此刻正神气活现的挎着\n弯刀守在门前。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/xiaowei",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiaowei\""
+        }
+      ],
+      "short": "大将军府",
+      "source": "d/lingzhou/jiangjungate.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/xiaoyuan",
+        "north": "d/lingzhou/jiangjungate",
+        "south": "d/lingzhou/neizai"
+      },
+      "file": "d/lingzhou/jiangjunyuan.c",
+      "id": "d/lingzhou/jiangjunyuan",
+      "line": 9,
+      "long": "这里是将军府的大院，当面一堵宽阔的白玉照壁，上书“忠心报国”\n四个大字，落款是当今西夏皇帝李元昊。一色的青砖铺地，有几个仆役\n正在院中洒扫，南面是内宅，东面是个小院。",
+      "objects": [
+        {
+          "path": "d/city/npc/jiading",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/jiading\""
+        }
+      ],
+      "short": "将军府大院",
+      "source": "d/lingzhou/jiangjunyuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/nandajie"
+      },
+      "file": "d/lingzhou/jiuguan.c",
+      "id": "d/lingzhou/jiuguan",
+      "line": 9,
+      "long": "这是一家小酒馆，紧挨着灵州西门，五开间的门面，规模颇大。来\n来往往的行人多到这里来打尖歇脚，叫上一盘阿訇宰杀的牛羊肉，喝上\n几口醇香的马奶酒，酒足饭饱离店之际带上几个有脸盆大小的馕，花钱\n不多又很实惠，生意特别兴旺。北面是厨房，南面是上楼的楼梯，东面\n有条布帘。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "酒馆",
+      "source": "d/lingzhou/jiuguan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/dawu",
+        "north": "d/lingzhou/qingxinquan",
+        "south": "d/lingzhou/tulu"
+      },
+      "file": "d/lingzhou/kongdi.c",
+      "id": "d/lingzhou/kongdi",
+      "line": 8,
+      "long": "这是山谷中的一大块空地，错落有致的分布着数十幢木屋，炊烟袅\n袅的飘荡在上空，几个小孩正在追逐嬉闹，两条大狗没精打采的趴在屋\n檐下晒太阳，周围山坡上同样是巨木参天，看上去这里就象一个气氛祥\n和的小村。靠北的空地上有座大木屋看上去有点引人注目。西北和东北\n各有一条山路。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/nan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nan\""
+        },
+        {
+          "path": "d/city/npc/wolfdog",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/wolfdog\""
+        }
+      ],
+      "short": "林中空地",
+      "source": "d/lingzhou/kongdi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/dalu",
+        "southwest": "d/lingzhou/dongmen"
+      },
+      "file": "d/lingzhou/luorilin1.c",
+      "id": "d/lingzhou/luorilin1",
+      "line": 9,
+      "long": "落日林位于灵州的东北，在西夏王陵和灵州的中间，延绵百里，多\n长的是红松。",
+      "objects": [],
+      "short": "落日林",
+      "source": "d/lingzhou/luorilin1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/tulu",
+        "southwest": "d/lingzhou/dalu"
+      },
+      "file": "d/lingzhou/luorilin2.c",
+      "id": "d/lingzhou/luorilin2",
+      "line": 9,
+      "long": "这里是一片方圆百里的森林，林中古木参天，树荫蔽日，光线黯淡，\n落日林的伐木场就在这里，这里是树木大都树龄百年以上，数人和抱的\n大树比比皆是，一条不宽的土路蜿蜒通向前方。",
+      "objects": [
+        {
+          "path": "d/city/obj/shuzhi",
+          "quantity": 1,
+          "raw": "\"/d/city/obj/shuzhi\""
+        },
+        {
+          "path": "clone/beast/dushe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/dushe\""
+        }
+      ],
+      "short": "落日林",
+      "source": "d/lingzhou/luorilin2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingzhou/chema"
+      },
+      "file": "d/lingzhou/majiu.c",
+      "id": "d/lingzhou/majiu",
+      "line": 8,
+      "long": "这是车马店边上的马厩，常年供应新鲜草料。据说此地民风淳朴，\n客人只要住店，马夫们就会把马牵到马厩好生照看，将它们喂饱饮足，\n再洗刷得干乾净净。一直伺候到客人离店上路。马厩中堆放著几堆草料，\n正中有一口泔槽。马厩雨檐下的烂木柱上钉着一块破木牌。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/lingzhou/majiu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/biaoqiyin"
+      },
+      "file": "d/lingzhou/malan.c",
+      "id": "d/lingzhou/malan",
+      "line": 9,
+      "long": "这里是骠骑营的马栏，清一色的蒙古高头战马。西夏军中多是骑\n兵，所以行军作战来去如风，快若闪电，西夏铁骑的彪悍连大辽的骑\n兵都颇有不如。骠骑营的战马俱是精选，膘肥体壮，马夫们正给马槽\n里添黑豆和草料，一股马粪味和草料的混合味道飘了过来。",
+      "objects": [],
+      "short": "马栏",
+      "source": "d/lingzhou/malan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/lingzhou/qingtongxia",
+        "southwest": "d/lingzhou/xuanhebao"
+      },
+      "file": "d/lingzhou/mingshazhou.c",
+      "id": "d/lingzhou/mingshazhou",
+      "line": 10,
+      "long": "鸣沙洲就在青铜峡的上游，附近就是连天的沙丘，这里正好处在\n风口，强劲的西北风吹的黄沙漫天横飞、嗡嗡作响，鸣沙洲由此得名，\n一走到这里你就觉得透体冰凉，飞沙打在你脸上生疼生疼，让你睁不\n开眼睛。",
+      "objects": [],
+      "short": "鸣沙洲",
+      "source": "d/lingzhou/mingshazhou.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/chema",
+        "north": "d/lingzhou/center",
+        "south": "d/lingzhou/nanmen",
+        "west": "d/lingzhou/jiuguan"
+      },
+      "file": "d/lingzhou/nandajie.c",
+      "id": "d/lingzhou/nandajie",
+      "line": 9,
+      "long": "这里是灵州南大街，也是商业最繁华的地段，一眼望去只见街两旁\n店铺林立，五颜六色的店招和旗帜在阳光的照耀下分外鲜明，街上行人\n很是不少，西面是一家酒馆，东面是一家车马店。",
+      "objects": [],
+      "short": "南大街",
+      "source": "d/lingzhou/nandajie.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/nandajie",
+        "south": "d/lingzhou/huangyangtan"
+      },
+      "file": "d/lingzhou/nanmen.c",
+      "id": "d/lingzhou/nanmen",
+      "line": 9,
+      "long": "这是南城门，城门正上方刻得有几个西夏文字。城墙上贴着几张官\n府告示。一条大路往南通向黄羊滩。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/xiaowei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaowei\""
+        },
+        {
+          "path": "d/lingzhou/npc/xixiabing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xixiabing\""
+        }
+      ],
+      "short": "灵州南门",
+      "source": "d/lingzhou/nanmen.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/jiangjunyuan"
+      },
+      "file": "d/lingzhou/neizai.c",
+      "id": "d/lingzhou/neizai",
+      "line": 9,
+      "long": "这里是将军府的内宅，零零落落的有一些小瓦房，小路幽静，隐隐\n约约的能够听见一些人在嬉笑玩耍。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/hao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hao\""
+        }
+      ],
+      "short": "将军府内宅",
+      "source": "d/lingzhou/neizai.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/lingzhou/xiaoba",
+        "southwest": "d/lingzhou/mingshazhou"
+      },
+      "file": "d/lingzhou/qingtongxia.c",
+      "id": "d/lingzhou/qingtongxia",
+      "line": 10,
+      "long": "这里是黄河河西走廊段中最遄急的青铜峡，黄河一路流淌到这里，\n宽阔的河面一下子变窄，两岸的峭壁象一对生死恋人紧紧不愿分开，\n黄河却象不懂事的孩子从中硬挤而过，结果水流一下子变得咆哮起来，\n波浪滔天，水声隆隆。",
+      "objects": [],
+      "short": "青铜峡",
+      "source": "d/lingzhou/qingtongxia.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingzhou/kongdi"
+      },
+      "file": "d/lingzhou/qingxinquan.c",
+      "id": "d/lingzhou/qingxinquan",
+      "line": 8,
+      "long": "这是山中的一口清泉，位于林场北面的山坡上，周围是翠绿的松树，\n潺潺的山泉水从泉眼缓缓的涌出，聚成一个小潭，小潭水又溢出流向山\n下，旁边一条小路通向山下。",
+      "objects": [],
+      "short": "清新泉",
+      "source": "d/lingzhou/qingxinquan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/kongdi",
+        "south": "d/lingzhou/luorilin2"
+      },
+      "file": "d/lingzhou/tulu.c",
+      "id": "d/lingzhou/tulu",
+      "line": 8,
+      "long": "这是山间的土路，勉强可以通行一辆大车，路面上有两条深深的车\n辙印，路边山坡上全是参天巨木，看上去密不透风，这里很幽静，除了\n偶尔几声鸟叫才能打破寂静。土路向东北蜿蜒延伸转了个弯，西南面隐\n约可以看见林中一面大屋顶上的旗帜。",
+      "objects": [],
+      "short": "林中土路",
+      "source": "d/lingzhou/tulu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/chiling",
+        "southup": "d/lingzhou/qingxinquan"
+      },
+      "file": "d/lingzhou/wangling.c",
+      "id": "d/lingzhou/wangling",
+      "line": 8,
+      "long": "这里是西夏历代皇帝的陵墓。座落在灵州西北，周围四山环抱，环\n境非常幽静，周围种满了苍松翠柏，其中当今西夏皇帝李元昊的父亲赵\n德明的陵墓最为雄伟，概因西夏虽自唐初开国，然直至宋初赵德明才称\n皇帝，所以李元昊常自比为李世民第二，而把他父亲陵墓造的异常宏大。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/shiwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/shiwushi\""
+        }
+      ],
+      "short": "西夏王陵",
+      "source": "d/lingzhou/wangling.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingzhou/qingxinquan"
+      },
+      "file": "d/lingzhou/wlroad.c",
+      "id": "d/lingzhou/wlroad",
+      "line": 8,
+      "long": "这里是西夏陵墓的通道，陵墓造的异常宏大，然而一个石人武士拦着了你的去路。",
+      "objects": [],
+      "short": "王陵通道",
+      "source": "d/lingzhou/wlroad.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/lingzhou/huangyangtan",
+        "southwest": "d/lingzhou/qingtongxia"
+      },
+      "file": "d/lingzhou/xiaoba.c",
+      "id": "d/lingzhou/xiaoba",
+      "line": 10,
+      "long": "这里是黄河边的一条小支流大柳河与黄河汇合的地方，当地百\n姓为了防止黄河的泥沙倒灌进大柳河而在这里修了一座小小的石坝，\n小坝不高，有三孔泄沙的洞，一扇结实的石闸门，两边是绞盘用来\n控制闸门的升降。小坝使得大柳河两岸的百姓免受了黄河泥沙的侵\n扰。",
+      "objects": [],
+      "short": "小坝",
+      "source": "d/lingzhou/xiaoba.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/xiaolu2",
+        "south": "d/lingzhou/dalu"
+      },
+      "file": "d/lingzhou/xiaolu1.c",
+      "id": "d/lingzhou/xiaolu1",
+      "line": 9,
+      "long": "这是陡坡上的一条杂草丛生的羊肠小路，看起来平时没什么人迹，\n路边开着不知名的野花，两边的松树依然高大、挺拔。阳光透下来照\n的你身上是斑斑驳驳的影子。",
+      "objects": [
+        {
+          "path": "d/city/obj/shuzhi",
+          "quantity": 1,
+          "raw": "\"/d/city/obj/shuzhi\""
+        },
+        {
+          "path": "d/wudang/npc/yetu",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/yetu\""
+        }
+      ],
+      "short": "林中小路",
+      "source": "d/lingzhou/xiaolu1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/baxian",
+        "south": "d/lingzhou/xiaolu1",
+        "west": "d/lingzhou/xiaolu3"
+      },
+      "file": "d/lingzhou/xiaolu2.c",
+      "id": "d/lingzhou/xiaolu2",
+      "line": 8,
+      "long": "这是陡坡上的一条杂草丛生的羊肠小路，看起来平时没什么人迹，\n路边开着不知名的野花，两边的松树依然高大、挺拔。阳光透下来照\n的你身上是斑斑驳驳的影子。",
+      "objects": [],
+      "short": "林中小路",
+      "source": "d/lingzhou/xiaolu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/xiaolu2",
+        "west": "d/lingzhou/biangate"
+      },
+      "file": "d/lingzhou/xiaolu3.c",
+      "id": "d/lingzhou/xiaolu3",
+      "line": 9,
+      "long": "这是陡坡上的一条杂草丛生的羊肠小路，看起来平时没什么人迹，\n路边开着不知名的野花，两边的松树依然高大、挺拔。阳光透下来照\n的你身上是斑斑驳驳的影子。",
+      "objects": [
+        {
+          "path": "d/emei/npc/camel",
+          "quantity": 1,
+          "raw": "\"/d/emei/npc/camel\""
+        }
+      ],
+      "short": "林中小路",
+      "source": "d/lingzhou/xiaolu3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/biaoqiyin"
+      },
+      "file": "d/lingzhou/xiaoxiaochang.c",
+      "id": "d/lingzhou/xiaoxiaochang",
+      "line": 9,
+      "long": "这里是骠骑营的小校场，平时军士们就在这里操练，地上很平整，\n居中是指挥台，有根长达数丈的旗杆，杆顶一面绣着一条红龙的骠骑\n营白色军旗迎风猎猎作响。平时军士们一天三练，早上出操，中午出\n城练马术和野战，晚上则负责皇城外的巡逻。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/xixiabing",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/xixiabing\""
+        }
+      ],
+      "short": "小校场",
+      "source": "d/lingzhou/xiaoxiaochang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingzhou/jiangjunyuan"
+      },
+      "file": "d/lingzhou/xiaoyuan.c",
+      "id": "d/lingzhou/xiaoyuan",
+      "line": 9,
+      "long": "这里是将军府的小院，一色的青砖铺地，有几个仆役正在院中洒\n扫，远远的传来一阵嬉笑声。",
+      "objects": [],
+      "short": "将军府小院",
+      "source": "d/lingzhou/xiaoyuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/center",
+        "north": "d/lingzhou/yipingate",
+        "south": "d/lingzhou/daodian",
+        "west": "d/lingzhou/biaoqiyin"
+      },
+      "file": "d/lingzhou/xidajie.c",
+      "id": "d/lingzhou/xidajie",
+      "line": 9,
+      "long": "这是灵州西大街，街道宽敞而干净，青砖砌的路面被雨水冲得光明\n如镜，街道两侧的瓦房高大而宏伟，双人合抱的杨树十步一株，整齐地\n排在两边。大街北面一对大红灯笼，悬挂在朱门两旁。这里就是一品堂\n总坛。大街南面有几家店铺，街道有点冷清。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "西大街",
+      "source": "d/lingzhou/xidajie.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/lingzhou/mingshazhou"
+      },
+      "file": "d/lingzhou/xuanhebao.c",
+      "id": "d/lingzhou/xuanhebao",
+      "item_desc": [
+        {
+          "label": "【岸边】",
+          "text": "近岸处有一叶小舟，也许喊(yell)一声船家就能听见。\n\u001b009叫船:yell boat\n"
+        }
+      ],
+      "line": 14,
+      "long": "这里就是西北小镇宣和堡，南面是黄河，西面是沙漠，只有这里\n有一片不大的绿洲，住户们都是从关内迁移过来的，大多以经营手工\n艺品为生, 这里的手织羊毛挂毯颇有名气。每逢初一、十五附近的百\n姓都来到这摆渡过河到关内去赶集。河案边熙熙攘攘，人们都在挣着\n叫(yell)船过河。",
+      "objects": [],
+      "short": "宣和堡",
+      "source": "d/lingzhou/xuanhebao.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingzhou/dongdajie"
+      },
+      "file": "d/lingzhou/yamen.c",
+      "id": "d/lingzhou/yamen",
+      "line": 9,
+      "long": "这是灵州府衙所在地，黑色大门平时紧紧闭着，门前四个身着皂服\n的衙役没精打采的拄着水火棍站着。边上有个大鼓。",
+      "objects": [
+        {
+          "path": "d/city/npc/yayi",
+          "quantity": 4,
+          "raw": "\"/d/city/npc/yayi\""
+        }
+      ],
+      "short": "衙门",
+      "source": "d/lingzhou/yamen.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingzhou/biaoqiyin"
+      },
+      "file": "d/lingzhou/yinfang.c",
+      "id": "d/lingzhou/yinfang",
+      "line": 9,
+      "long": "这里是骠骑营的营房，一排排木屋煞是齐整, 门口空地许多军士\n们围成个圈在喧闹，西夏军中崇尚勇力，佩服的是英雄，士兵个个都\n是彪形大汉。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/xixiabing",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/xixiabing\""
+        }
+      ],
+      "short": "营房",
+      "source": "d/lingzhou/yinfang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/lingzhou/yipindayuan"
+      },
+      "file": "d/lingzhou/yipindating.c",
+      "id": "d/lingzhou/yipindating",
+      "item_desc": [
+        {
+          "label": "bian",
+          "text": "一品堂\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是西夏一品堂的大厅，厅内阔大，显得有点阴晦。数十根合抱\n大柱撑着看不清顶的飞檐，厅里气氛很是森森煞人。北面正中一副楠木\n匾额(bian)高悬，金字蓝底，隐隐生威。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/yipinwushi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/yipinwushi\""
+        }
+      ],
+      "short": "一品堂大厅",
+      "source": "d/lingzhou/yipindating.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/yipinjieyin",
+        "north": "d/lingzhou/yipindating",
+        "south": "d/lingzhou/yipingate",
+        "west": "d/lingzhou/yipinzhang"
+      },
+      "file": "d/lingzhou/yipindayuan.c",
+      "id": "d/lingzhou/yipindayuan",
+      "line": 9,
+      "long": "这里是西夏一品堂的大院，青石铺就的石板路，从大门直通正北面\n那座构筑巍峨的一品堂大厅。东面立着一个旗杆，杆上一面不知颜色的\n锦旗挺精神地飘扬着，杆后是个低矮一些的回廊厅堂。西面一排平房看\n那样子也象是帐房。大院里有几棵老树撑着几片树荫，中央有一些武士\n在练拳。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/yun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yun\""
+        },
+        {
+          "path": "d/lingzhou/npc/yipinwushi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/yipinwushi\""
+        }
+      ],
+      "short": "一品堂大院",
+      "source": "d/lingzhou/yipindayuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/lingzhou/yipindayuan",
+        "south": "d/lingzhou/xidajie"
+      },
+      "file": "d/lingzhou/yipingate.c",
+      "id": "d/lingzhou/yipingate",
+      "line": 9,
+      "long": "这里是西夏一品堂的所在地，座落在西大街的北面，是一座高大的\n石头建筑，看上去坚固之极。门口有两个武士站着，既不高大也不彪悍，\n和皇宫门口的守卫差远啦，就是和衙门口的衙役比也颇有不如，但从他\n们阴鹫的眼神里你不难看出他们是身怀绝技的高手，谁不知西夏一品堂\n广招天下高手为皇上效命。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/yipinwushi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/yipinwushi\""
+        }
+      ],
+      "short": "一品堂大门",
+      "source": "d/lingzhou/yipingate.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/lingzhou/yipindayuan"
+      },
+      "file": "d/lingzhou/yipinjieyin.c",
+      "id": "d/lingzhou/yipinjieyin",
+      "line": 9,
+      "long": "这里是西夏一品堂的接引堂，每个自愿加入一品堂的江湖高手，都\n需有人充当接引人，查清底细，方能入堂。入堂以后，才有资格由赫连\n主管分派任务，为一品堂效力。好在这里有个专职接引的汉子，为一品\n堂广开贤路，所以一品堂在江湖中也确实声名雀起。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/nuerhai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nuerhai\""
+        }
+      ],
+      "short": "接引堂",
+      "source": "d/lingzhou/yipinjieyin.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/lingzhou/yipindayuan"
+      },
+      "file": "d/lingzhou/yipinzhang.c",
+      "id": "d/lingzhou/yipinzhang",
+      "line": 9,
+      "long": "这里是西夏一品堂的帐房，一品堂中的武士做下大案以后往往就是\n来这里领取他们的酬劳的。一个老先生两眼一抹黑在此管帐。",
+      "objects": [
+        {
+          "path": "d/lingzhou/npc/zhangfang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhangfang\""
+        }
+      ],
+      "short": "一品堂帐房",
+      "source": "d/lingzhou/yipinzhang.c:9",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/lingzhou/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 99,
+    "exits_dynamic": 0,
+    "exits_resolved": 99,
+    "exits_static": 99,
+    "exits_unresolved": 0,
+    "object_ref_entries": 38,
+    "rooms": 50,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 30,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

@@ -1,0 +1,4140 @@
+{
+  "schema": "zfxx-city-rooms/1",
+  "area": "d/city",
+  "source_root": "mudlib",
+  "generator": "content/tools/extract_city.py",
+  "start": "d/city/guangchang",
+  "strict_exits": false,
+  "stats": {
+    "rooms": 217,
+    "short_literal": 217,
+    "long_heredoc": 175,
+    "long_literal": 42,
+    "long_missing": 0,
+    "all_exits_static": 180,
+    "recon_all_exits_static": 201,
+    "no_exits": 6,
+    "rooms_with_unresolved": 31,
+    "exit_entries": 396,
+    "exits_path_kinds": {
+      "absolute": 31,
+      "dir": 363,
+      "relative": 2,
+      "unknown": 0
+    },
+    "absolute_audit_mismatches": 0,
+    "exit_aliases_applied": 2,
+    "border_shorts": {
+      "outside_targets": 20,
+      "resolved": 15,
+      "missing": 5,
+      "missing_with_root_candidate": 0,
+      "missing_confirmed": 5,
+      "unresolved_short": 0,
+      "covered": 20
+    }
+  },
+  "rooms": [
+    {
+      "id": "d/city/bang/a1",
+      "file": "d/city/bang/a1.c",
+      "short": "帮战圣地",
+      "long": "武林各大帮派战斗的地方，每天9点35开始到10点15结束，获得胜利的帮派全体在线成员均可获得大量奖励！！！",
+      "long_kind": "heredoc",
+      "exits": {
+        "southwest": "d/city/beidajie1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIC', 'HIW', 'HIY', 'HIG', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/banghui",
+      "file": "d/city/banghui.c",
+      "short": "聚义厅",
+      "long": "江湖豪杰相会于此。在这里你可以聚集好友组队创建自己的帮会，大家一起共闯江湖。",
+      "long_kind": "literal",
+      "exits": {
+        "southeast": "d/city/guangchang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/beidajie1",
+      "file": "d/city/beidajie1.c",
+      "short": "北大街",
+      "long": "你走在一条繁忙的街道上，看着操着南腔北调的人们行色匆匆，许多人\n都往南边走去，那里有一个热闹的广场。东边是一家生意兴隆的客栈。西边是一家钱庄。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/kedian",
+        "north": "d/city/beidajie2",
+        "northeast": "cmds/bz/zhong",
+        "northwest": "d/city/mingrt",
+        "south": "d/city/guangchang",
+        "southeast": "d/city/work1",
+        "southwest": "d/city/work2",
+        "west": "d/city/qianzhuang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/beidajie2",
+      "file": "d/city/beidajie2.c",
+      "short": "北大街",
+      "long": "这是一条宽阔的青石街道。北边是北城门通向城外，\n南边显得很繁忙。东边是一座两层的楼阁，正是“醉仙楼”。西边就\n是天下学武之人所共同敬仰的武庙了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/zuixianlou",
+        "north": "d/city/beimen",
+        "south": "d/city/beidajie1",
+        "west": "d/city/wumiao"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/beimen",
+      "file": "d/city/beimen.c",
+      "short": "北门",
+      "long": "这是北城门，因为曾经失火，到现在城墙还是黑乎乎的，因此白纸\n黑字的官府告示就显得特别现眼。北方是一片崇山峻岭，一条\n黄土小径在山里蜿蜒而上。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/postofficer",
+        "north": "d/shaolin/yidao",
+        "south": "d/city/beidajie2",
+        "west": "d/huanghe/caodi1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/bgs",
+      "file": "d/city/bgs.c",
+      "short": "公共闭关室",
+      "long": "这里是公共闭关室，可以挂机............",
+      "long_kind": "literal",
+      "exits": {
+        "west": "d/city/kedian"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIC', 'HIR', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/bgss",
+      "file": "d/city/bgss.c",
+      "short": "欢乐健身房",
+      "long": "这里是欢乐健身房前台，练就健康的身体。",
+      "long_kind": "literal",
+      "exits": {
+        "north": "d/city/kedian",
+        "south": "d/city/bgss1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/bgss1",
+      "file": "d/city/bgss1.c",
+      "short": "健身大厅",
+      "long": "这里是欢乐健身房大厅，练就健康的身体。",
+      "long_kind": "literal",
+      "exits": {
+        "north": "d/city/bgss",
+        "south": "d/city/bgss2"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/bgss2",
+      "file": "d/city/bgss2.c",
+      "short": "健身房包厢",
+      "long": "这里是欢乐健身房包厢，练就健康的身体。",
+      "long_kind": "literal",
+      "exits": {
+        "east": "d/city/bgss3",
+        "north": "d/city/bgss1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/bgss3",
+      "file": "d/city/bgss3.c",
+      "short": "健身卫生间",
+      "long": "这里是欢乐健身房卫生间，练就健康的身体。",
+      "long_kind": "literal",
+      "exits": {
+        "west": "d/city/bgss2"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/bingqiku",
+      "file": "d/city/bingqiku.c",
+      "short": "兵器库",
+      "long": "放着一堆兵器的库房。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/bingyin"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/bingyin",
+      "file": "d/city/bingyin.c",
+      "short": "兵营",
+      "long": "这里是兵营，密密麻麻到处都是官兵，有的在武将的指挥下列队操练，\n有的独自在练功，有的坐着、躺着正在休息。南墙下坐着主帅，不动声色\n地寻视着四周。看到你进来，他们全都向你包围了过来，形势看来不太妙。\n南边有一个门(men)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/bingyindamen",
+        "south": "d/city/bingqiku"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/bingyindamen",
+      "file": "d/city/bingyindamen.c",
+      "short": "兵营大门",
+      "long": "你正站在兵营的门口，面对着一排简陋的营房，可以看到穿着制服的官兵\n正在操练，不时地传来呐喊声。老百姓是不允许在此观看的，你最好赶快走开。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/xidajie1",
+        "south": "d/city/bingyin"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/bocai",
+      "file": "d/city/bocai.c",
+      "short": "地下小屋",
+      "long": "这是一个秘密的地下小屋，对当前的各种热门比赛都开设玩法。欢迎各方人士来此一试运气。墙上挂着一个牌子(paizi)。 ",
+      "long_kind": "heredoc",
+      "exits": {
+        "up": "d/city/chaguan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/caizhu",
+      "file": "d/city/caizhu.c",
+      "short": "财主大门",
+      "long": "一座富丽堂皇的大宅院出现在你的眼前，两头高大的石狮子镇住了大门两\n侧，朱漆大门足足有三寸厚。门上挂着两个灯笼，写着“崔”字。崔家是当地\n首富，而且以蛮横著称。几条狼狗嚎叫着向你冲了过来。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/xidajie2",
+        "south": "d/city/dayuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/cangku",
+      "file": "d/city/cangku.c",
+      "short": "仓库",
+      "long": "这里是一间黑黝黝的仓库，堆满了唐家的各种杂物，塞了满满一仓库。\n看来你是被人拐卖到这里来的。",
+      "long_kind": "heredoc",
+      "exits": {},
+      "unresolved_exits": [],
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ]
+    },
+    {
+      "id": "d/city/chaguan",
+      "file": "d/city/chaguan.c",
+      "short": "春来茶馆",
+      "long": "你一走进来，就闻到一股茶香沁入心脾，精神为之一爽。几张八仙桌一字 \n排开，坐满了客人，或高声谈笑，或交头接耳。你要想打听江湖掌故和谣言， \n这里是个好所在。 ",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/bocai",
+        "east": "d/city/nandajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/chufang",
+      "file": "d/city/chufang.c",
+      "short": "酒楼厨房",
+      "long": "这是酒楼后面的厨房，几个大水池前面有不少的伙计在摘菜和\n清洗碗碟，还有一些伙计站在油烟直冒的油锅面前努力的翻炒着各色\n菜肴，而一个粗手大脚的中年厨娘大声吆喝，指手画脚的却不干活。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/zuixianlou"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/damo",
+      "file": "d/city/damo.c",
+      "short": "大漠",
+      "long": "da mo \n需要更多的说明……",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/road1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/dangpu",
+      "file": "d/city/dangpu.c",
+      "short": "当铺",
+      "long": "这是一家以买卖公平著称的当铺，一个五尺高的柜台挡在你的面\n前，柜台上摆着一个牌子(paizi)， 柜台后坐着唐老板，一双精明的\n上上下下打量着你。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/xsmidao",
+        "west": "d/city/nandajie1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/datiepu",
+      "file": "d/city/datiepu.c",
+      "short": "打铁铺",
+      "long": "这是一家简陋的打铁铺，中心摆着一个火炉，炉火把四周照得一片通红，\n你一走进去就感到浑身火热。墙角堆满了已完工和未完工的菜刀、铁锤、铁\n棍、匕首、盔甲等物。一位铁匠满头大汗挥舞着铁锤，专心致志地在打铁。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/dongdajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/daxiao",
+      "file": "d/city/daxiao.c",
+      "short": "大小房",
+      "long": "这里是玩(gamble)「大小」的房间，墙上挂着一块牌子(paizi)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/duchang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/dayuan",
+      "file": "d/city/dayuan.c",
+      "short": "财主大院",
+      "long": "你走进大院，迎面是一个假山水池，池上摆着一块奇形怪状的石头，据说\n是当年花石纲的遗石。水池的两旁种满了花草。东边是一棵槐树，郁郁葱葱，\n遮盖了大半个院子，显得阴森恐怖。一条长廊走道通往后院，有几个家丁把守。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/caizhu",
+        "south": "d/city/houyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/dongdajie1",
+      "file": "d/city/dongdajie1.c",
+      "short": "东大街",
+      "long": "这是一条宽阔的青石板街道。东边不时地传来金属撞\n击声，西边人声嘈杂。北边是一座简朴的院子，大门上方写着“白\n鹿书院”四个烫金大字。南边是一家杂货铺。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/dongdajie2",
+        "north": "d/city/shuyuan",
+        "south": "d/city/zahuopu",
+        "west": "d/city/guangchang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/dongdajie2",
+      "file": "d/city/dongdajie2.c",
+      "short": "东大街",
+      "long": "你走在东大街上，踩着坚实的青石板地面。北边是一家老字号的药\n铺，南边是打铁铺，叮叮当当的声音老远就能听到。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/dongmen",
+        "north": "d/city/yaopu",
+        "south": "d/city/datiepu",
+        "west": "d/city/dongdajie1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/dongmen",
+      "file": "d/city/dongmen.c",
+      "short": "东门",
+      "long": "这是东城门，城门正上方刻着“东门”两个楷书大字，城墙上贴着几张\n官府告示。一条笔直的青石板大道向东西两边延伸。东边是郊外，西边是城里。北面有一片茂盛的青竹林。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/taishan/yidao",
+        "north": "d/city/ml1",
+        "south": "d/city/jiaowai1",
+        "west": "d/city/dongdajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/dongting",
+      "file": "d/city/dongting.c",
+      "short": "东厅",
+      "long": "这里是衙门东厅，是知府招待客人的所在。厅中摆着一张杉木圆桌和几张\n椅子，桌上是一套精致的宜兴瓷器。墙上挂着一幅中堂，画的是猛虎下山，乃\n是知府的手笔。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/ymzhengting"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/dongxiang",
+      "file": "d/city/dongxiang.c",
+      "short": "财主东厢",
+      "long": "这是一个昏暗的房间，窗户都被钉死。地上放着皮鞭、木棍等刑具，显然\n这是财主私立公堂，折磨仆人、丫鬟的所在。一个丫鬟被绳子绑着，浑身赤裸\n跪在地上哭哭啼啼，身上是一道道的伤口。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/houyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/duchang",
+      "file": "d/city/duchang.c",
+      "short": "大小房",
+      "long": "这里是大小房的大堂，四周的房间里传出来吆五喝六的吆喝声。\n西边是玩「大小」的房间。墙上显眼处挂着一块牌子。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/nandajie1",
+        "up": "d/city/duchang2",
+        "west": "d/city/daxiao"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/duchang2",
+      "file": "d/city/duchang2.c",
+      "short": "大小房",
+      "long": "这里有四条走廊通向不同的房间。四周是拱猪小屋。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/duchang",
+        "east": "d/city/eproom",
+        "north": "d/city/nproom",
+        "south": "d/city/sproom",
+        "west": "d/city/wproom"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/duchuan",
+      "file": "d/city/duchuan.c",
+      "short": "渡船",
+      "long": "一叶小舟，最多也就能载七、八个人。一名六十多岁的老艄公\n手持长竹篙，正在船尾吃力地撑着船。",
+      "long_kind": "heredoc",
+      "exits": {},
+      "unresolved_exits": [],
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ]
+    },
+    {
+      "id": "d/city/eproom",
+      "file": "d/city/eproom.c",
+      "short": "拱猪房",
+      "long": "\t这是一间专门为拱猪而特别设计的拱猪房。房间里面灯火通明，仿佛永\n远准备着为拱猪狂们服务似的。房间的中心放着一张用百年老松树木材特制的拱\n猪桌(table)，周围放着四把楠木靠背椅。桌子上摆着一本记分簿(scoreboard)，\n北边的墙上贴着一张纸(paper)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/duchang2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/furong",
+      "file": "d/city/furong.c",
+      "short": "芙蓉宴厅",
+      "long": "进门绕过一道淡绿绸屏风，迎面墙上挂着一副『芙蓉出水』图，工笔彩\n绘，状极清雅，气质卓绝。厅内陈列奢华，正中央一张雕花楠木青漆嵌玉大\n圆桌，四周十二张镶银象牙扶手红木椅，杯碗勺箸，入眼生辉。\n    这里便是醉仙楼的玫瑰厅，桌上平铺着一份菜单(menu)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/zxlpath"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 无法静态解析：'longstr'",
+        "long 无法静态解析：'longstr'",
+        "long 无法静态解析：'longstr'",
+        "long 定义了 7 次"
+      ]
+    },
+    {
+      "id": "d/city/fxqroom",
+      "file": "d/city/fxqroom.c",
+      "short": "[飞行棋室]",
+      "long": "第一室",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/pairoom"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/fxqroom1",
+      "file": "d/city/fxqroom1.c",
+      "short": "[大话色]",
+      "long": "第二室",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/pairoom"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/fxqroom2",
+      "file": "d/city/fxqroom2.c",
+      "short": "[21点]",
+      "long": "第三室",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/pairoom"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/fxqroom3",
+      "file": "d/city/fxqroom3.c",
+      "short": "[海战棋室]",
+      "long": "第四室",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/pairoom"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/garments",
+      "file": "d/city/garments.c",
+      "short": "成衣店",
+      "long": "这里是扬州名媛贵妇常到之处，现在也挤得凄凄惨惨，脂粉横飞。因为\n这里卖的时尚，一直是她们最热衷的装扮。店主是个很可人的女孩，你认\n真一看，顿时发现满个店堂里的女人加在一起，还不如她靓丽。\n    店门口横横歪歪地写着几个大字(zi)。想来出自小宝手笔。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/zahuopu",
+        "up": "d/city/garments2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/garments2",
+      "file": "d/city/garments2.c",
+      "short": "成衣店阁楼",
+      "long": "这里是成衣店的阁楼，这里卖的更加时尚，一直是2010年最热衷的装扮。左右招呼的是曾柔的好友兰兰，若论相貌，即使是曾柔也逊色三分。\n旁边放满了裁剪好的衣物，时不时有女人们就为争强打闹开来，\n墙上挂着一幅字(zi)，工整异常。想来出自兰兰手笔。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/garments"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/gbandao",
+      "file": "d/city/gbandao.c",
+      "short": "暗道",
+      "long": "一条狭窄的地下秘密通道，笔直的朝东面延伸。通道的尽头有明亮的\n光线透进来。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/gbxiaowu",
+        "out": "d/city/pomiao"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/gbxiaowu",
+      "file": "d/city/gbxiaowu.c",
+      "short": "林间小屋",
+      "long": "你走进了一间小屋。四周墙壁都由青竹篾编成，窗外是一望无际的竹林。\n屋里的桌椅、床铺均为竹制。但一阵扑鼻而来的狗肉香味，却显得与这清雅的\n气纷格格不入。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/gaibang/undertre",
+        "out": "d/city/ml7",
+        "west": "d/city/gbandao"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/guangchang",
+      "file": "d/city/guangchang.c",
+      "short": "中央广场",
+      "long": "这里是城市的正中心，一个很宽阔的广场。中央有一棵大榕树，据传已有千年的树龄，是这座城市的历史见证。树干底部有一个很大\n的树洞。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/dongdajie1",
+        "north": "d/city/beidajie1",
+        "northeast": "d/city/shengxiantang",
+        "northwest": "d/city/banghui",
+        "south": "d/city/nandajie1",
+        "southeast": "d/city/heishi",
+        "southwest": "d/city/lajichang",
+        "west": "d/city/xidajie1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/heishi",
+      "file": "d/city/heishi.c",
+      "short": "黑市",
+      "long": "这里是黑市，物品交易的场所。",
+      "long_kind": "literal",
+      "exits": {
+        "northwest": "d/city/guangchang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/houyuan",
+      "file": "d/city/houyuan.c",
+      "short": "财主后院",
+      "long": "这里是财主后院，各种古玩琳琅满目，商周青铜、汉瓦当、唐三彩……，\n应有尽有，只要拥有一件，就够你吃一辈子了。崔员外正坐在琉璃榻上，慢\n幽幽地喝着参汤。东侧有一扇门(men)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/dayuan",
+        "west": "d/city/xixiang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/huafang",
+      "file": "d/city/huafang.c",
+      "short": "花房",
+      "long": "这里是小花园的一个花房，这里没什么东西，只有一个老实的花\n农在这里卖些花种，赚些生活费。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/xiaohuayuan"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/huodong",
+      "file": "d/city/huodong.c",
+      "short": "活动中心",
+      "long": "这里是扬州的活动中心，江湖中最奇妙的地方，引来各路人前来一看，其中藏着无数的秘密。",
+      "long_kind": "literal",
+      "exits": {
+        "northwest": "d/city/kedian",
+        "south": "d/city/khy"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/city/jiaowai1",
+      "file": "d/city/jiaowai1.c",
+      "short": "草地",
+      "long": "这是扬州郊外的一片芳草地，落英缤纷，蜂歌蝶舞，朝露\n夕光，沁人心脾。真是好时光。偶有几对小男女结伴踏青，莺\n声丽影，嬉闹动人。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/dongmen",
+        "south": "d/city/jiaowai2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai10",
+      "file": "d/city/jiaowai10.c",
+      "short": "密林",
+      "long": "扬州郊外的茂密树林，阴森可怖。抬头不见天日。这里也\n是扬州命案发生最多的地方。鸟兽蛇虫游荡不穷。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/jiaowai9",
+        "north": "d/city/jiaowai12",
+        "west": "d/city/jiaowai11"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai11",
+      "file": "d/city/jiaowai11.c",
+      "short": "密林",
+      "long": "扬州郊外的茂密树林，阴森可怖。抬头不见天日。这里也\n是扬州命案发生最多的地方。鸟兽蛇虫游荡不穷。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/jiaowai10",
+        "north": "d/city/jiaowai13"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai12",
+      "file": "d/city/jiaowai12.c",
+      "short": "密林",
+      "long": "扬州郊外的茂密树林，阴森可怖。抬头不见天日。这里也\n是扬州命案发生最多的地方。鸟兽蛇虫游荡不穷。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/jiaowai10",
+        "west": "d/city/jiaowai13"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai13",
+      "file": "d/city/jiaowai13.c",
+      "short": "密林",
+      "long": "扬州郊外的茂密树林，阴森可怖。抬头不见天日。这里也\n是扬州命案发生最多的地方。鸟兽蛇虫游荡不穷。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/jiaowai12",
+        "south": "d/city/jiaowai11"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai2",
+      "file": "d/city/jiaowai2.c",
+      "short": "树林",
+      "long": "扬州郊外的树林，松枝挺拔，乔木横斜。林间小道，逶迤\n随远。林中蝉鸣厮闹，鸟啼宛转，使你顿时烦意尽消。\n    地上落了很多树枝石块。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/jiaowai1",
+        "south": "d/city/jiaowai3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai3",
+      "file": "d/city/jiaowai3.c",
+      "short": "树林",
+      "long": "扬州郊外的树林，松枝挺拔，乔木横斜。林间小道，逶迤\n随远。林中蝉鸣厮闹，鸟啼宛转，使你顿时烦意尽消。\n    地上落了很多树枝石块。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/jiaowai2",
+        "south": "d/city/jiaowai4"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai4",
+      "file": "d/city/jiaowai4.c",
+      "short": "密林",
+      "long": "扬州郊外的茂密树林，阴森可怖。抬头不见天日。这里也\n是扬州命案发生最多的地方。鸟兽蛇虫游荡不穷。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/jiaowai3",
+        "southeast": "d/guiyun/shulin1",
+        "west": "d/city/jiaowai5"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai5",
+      "file": "d/city/jiaowai5.c",
+      "short": "密林",
+      "long": "扬州郊外的茂密树林，阴森可怖。抬头不见天日。这里也\n是扬州命案发生最多的地方。鸟兽蛇虫游荡不穷。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/jiaowai4",
+        "west": "d/city/jiaowai6"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai6",
+      "file": "d/city/jiaowai6.c",
+      "short": "树林",
+      "long": "扬州郊外的树林，松枝挺拔，乔木横斜。林间小道，逶迤\n随远。林中蝉鸣厮闹，鸟啼宛转，使你顿时烦意尽消。\n    地上落了很多树枝石块。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/jiaowai5",
+        "west": "d/city/jiaowai7"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai7",
+      "file": "d/city/jiaowai7.c",
+      "short": "草地",
+      "long": "这是扬州郊外的一片芳草地，落英缤纷，蜂歌蝶舞，朝露\n夕光，沁人心脾。真是踏青远足好时光。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/jiaowai6",
+        "west": "d/city/nanmen"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai8",
+      "file": "d/city/jiaowai8.c",
+      "short": "草地",
+      "long": "这是扬州郊外的一片芳草地，落英缤纷，蜂歌蝶舞，朝露\n夕光，沁人心脾。呼朋唤友开怀欢乐正其时。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/nanmen",
+        "west": "d/city/jiaowai9"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/jiaowai9",
+      "file": "d/city/jiaowai9.c",
+      "short": "密林",
+      "long": "扬州郊外的茂密树林，阴森可怖。抬头不见天日。这里也\n是扬州命案发生最多的地方。鸟兽蛇虫游荡不穷。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/jiaowai8",
+        "west": "d/city/jiaowai10"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/kedian",
+      "file": "d/city/kedian.c",
+      "short": "宝昌客栈",
+      "long": "这里是生意兴隆的宝昌客栈，附近的外地游客多选择在此落脚。一个年轻\n的店小二里里外外忙得团团转，接待着南腔北调的客人。客店的主人从不露面，他究竟是谁，江湖中流传着各种各样的猜测。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/bgs",
+        "north": "d/city/liaotian",
+        "south": "d/city/bgss",
+        "southeast": "d/city/huodong",
+        "up": "d/city/kedian2",
+        "west": "d/city/beidajie1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/kedian2",
+      "file": "d/city/kedian2.c",
+      "short": "客店二楼",
+      "long": "你正走在客店二楼的走廊上，可以听到从客房里不时地呼呼\n的打酣声，一阵高过一阵。不时有睡意朦胧的旅客进进出出，到\n楼下的掌柜处付了钱再上来睡觉。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/kedian",
+        "enter": "d/city/kedian3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/kedian3",
+      "file": "d/city/kedian3.c",
+      "short": "客房",
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，\n不少客人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，\n你蹑手蹑脚地走了过去。",
+      "long_kind": "heredoc",
+      "exits": {
+        "out": "d/city/kedian2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/khy",
+      "file": "d/city/khy.c",
+      "short": "快活温泉",
+      "long": "这里是快活温泉的门口，通过门口，可以看见里面金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!\\特大消息！\n特大消息！\n特大消息！\n重要的事情说三遍！！！\n本店最近提供打五折的活动。\n",
+      "long_kind": "literal",
+      "exits": {
+        "north": "d/city/huodong",
+        "up": "d/city/khy/b1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'HIG', 'HIC', 'NOR']，已保留宏后的内容",
+        "出口 up 使用纯相对名 'd/city/khy/b1'，按 LPC 规则相对房间目录解析为 d/city/d/city/khy/b1；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 up 原解析为 d/city/d/city/khy/b1；命中路径别名，修正为 d/city/khy/b1（content/data/path_aliases.json）"
+      ],
+      "exit_aliases": [
+        {
+          "direction": "up",
+          "from": "d/city/d/city/khy/b1",
+          "to": "d/city/khy/b1"
+        }
+      ]
+    },
+    {
+      "id": "d/city/khy/a0",
+      "file": "d/city/khy/a0.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {
+        "southwest": "d/city/khy/b9"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a1",
+      "file": "d/city/khy/a1.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a2",
+      "file": "d/city/khy/a2.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a3",
+      "file": "d/city/khy/a3.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a4",
+      "file": "d/city/khy/a4.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a5",
+      "file": "d/city/khy/a5.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a6",
+      "file": "d/city/khy/a6.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a7",
+      "file": "d/city/khy/a7.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a8",
+      "file": "d/city/khy/a8.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/a9",
+      "file": "d/city/khy/a9.c",
+      "short": "快活温泉·",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"a\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b0",
+      "file": "d/city/khy/b0.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"a\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"a\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b1",
+      "file": "d/city/khy/b1.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b2",
+      "file": "d/city/khy/b2.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b3",
+      "file": "d/city/khy/b3.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b4",
+      "file": "d/city/khy/b4.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b5",
+      "file": "d/city/khy/b5.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b6",
+      "file": "d/city/khy/b6.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b7",
+      "file": "d/city/khy/b7.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b8",
+      "file": "d/city/khy/b8.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/b9",
+      "file": "d/city/khy/b9.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [
+        {
+          "direction": "northeast",
+          "raw": "\"northeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "northwest",
+          "raw": "\"northwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southeast",
+          "raw": "\"southeast\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        },
+        {
+          "direction": "southwest",
+          "raw": "\"southwest\" : __DIR__\"b\"+random(9)+\"\"",
+          "reason": "函数调用/数组"
+        }
+      ],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容",
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"b\"+random(9)+\"\"'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"b\"+random(9)+\"\"'"
+      ]
+    },
+    {
+      "id": "d/city/khy/c1",
+      "file": "d/city/khy/c1.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {
+        "east": "d/city/khy/c2",
+        "north": "d/city/khy/c3",
+        "south": "d/city/khy/c5",
+        "west": "d/city/khy/c4"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/city/khy/c2",
+      "file": "d/city/khy/c2.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {
+        "west": "d/city/khy/c1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/city/khy/c3",
+      "file": "d/city/khy/c3.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {
+        "south": "d/city/khy/c1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/city/khy/c4",
+      "file": "d/city/khy/c4.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {
+        "east": "d/city/khy/c1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/city/khy/c5",
+      "file": "d/city/khy/c5.c",
+      "short": "快活温泉",
+      "long": "这里是快活澡堂，这里金碧辉煌，雾气腾腾扑面而来的灵气，不禁让你精神一爽!",
+      "long_kind": "literal",
+      "exits": {
+        "north": "d/city/khy/c1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIC', 'HBRED', 'HIY', 'NOR', 'HIC', 'HIY', 'HIC', 'HIW', 'NOR', 'HIY', 'HIG', 'HIY', 'MAG', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/city/kongzhong",
+      "file": "d/city/kongzhong.c",
+      "short": "空中",
+      "long": "这是万丈高空，周围飘浮着几朵白云。\n偶尔飞过几只白雕。",
+      "long_kind": "heredoc",
+      "exits": {},
+      "unresolved_exits": [],
+      "notes": [
+        "源码里存在 set(\"exits\", ...), 但整块位于注释中（未生效）"
+      ]
+    },
+    {
+      "id": "d/city/lajichang",
+      "file": "d/city/lajichang.c",
+      "short": "垃圾场",
+      "long": "这里是垃圾场，一些不能轻易丢弃的东西可以在这里销毁，销毁之前请慎重考虑，避免损失。",
+      "long_kind": "literal",
+      "exits": {
+        "northeast": "d/city/guangchang",
+        "south": "fuben/jlj/ljc"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/leitai",
+      "file": "d/city/leitai.c",
+      "short": "擂台",
+      "long": "这是一个四丈见方的擂台。粗壮结实的木柱撑起一片平台，四角的支柱上\n高挂着四副对联，四面的观众都能清楚地看到台上的手起脚落。\n梁上贴着一长条幅(tiaofu)，上面写了一些东西。",
+      "long_kind": "heredoc",
+      "exits": {
+        "eastdown": "d/city/wudao1",
+        "northdown": "d/city/wudao4",
+        "southdown": "d/city/wudao3",
+        "westdown": "d/city/wudao2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/leitai2",
+      "file": "d/city/leitai2.c",
+      "short": "武斗场擂台",
+      "long": "武林豪杰混战切磋的地方，这里没有规则，没有死亡惩罚，你可以尽情发挥！",
+      "long_kind": "literal",
+      "exits": {
+        "south": "d/city/wudou"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/liaotian",
+      "file": "d/city/liaotian.c",
+      "short": "客店茶房",
+      "long": "这里是扬州客栈的茶楼，许多无所事事的人在这里聊天，店小二\n穿梭在众多客人中间，忙个不停。旁边有一个小门，隐隐有一些花香\n传进来，沁人心肺。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/kedian",
+        "west": "d/city/xiaohuayuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/library",
+      "file": "d/city/library.c",
+      "short": "图书馆",
+      "long": "这是一间极为隐蔽的图书收藏室。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/lichunyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/lichunyuan",
+      "file": "d/city/lichunyuan.c",
+      "short": "丽春院",
+      "long": "你一走进来，一眼就看到大厅的墙上挂着一幅幅春宫图(tu)，一下子就\n明白了这是什么地方。厅内到处张灯结彩，香气扑鼻。几名打扮得妖里妖气\n的女人分站两旁对你发出媚笑。主人韦春芳上上下下、前前后后招呼着客人。\n从楼上传来了阵阵打情骂俏的声音。",
+      "long_kind": "heredoc",
+      "exits": {
+        "up": "d/city/lichunyuan2",
+        "west": "d/city/nandajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/lichunyuan2",
+      "file": "d/city/lichunyuan2.c",
+      "short": "丽春院二楼",
+      "long": "你站在丽春院二楼。满耳的淫声秽响不绝如缕。布置的绝对精致的\n床上地下，突然对你产生莫名的诱惑和冲动。\n    几个可怜兮兮的千娇百媚在点手儿招你，你想到她们可能就是昔日\n江湖中的眼高于顶，顿时大为开心。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/lichunyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/majiu",
+      "file": "d/city/majiu.c",
+      "short": "马厩",
+      "long": "这是酒店后的马厩，常年供应新鲜草料。扬州民风淳朴，马夫们会把$\n马牵到马厩好生照看，将它们喂饱饮足，再洗刷得干乾净净，一直伺候到\n客人上路。马厩雨檐下的烂木柱上钉着一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/menpai-jieyin",
+        "west": "d/city/zuixianlou"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/meigui",
+      "file": "d/city/meigui.c",
+      "short": "玫瑰宴厅",
+      "long": "进门绕过一道淡黄绸屏风，迎面墙上挂着一副『玫瑰含露』图，鲜嫩欲\n滴，花瓣轻分，似有香气盈室。厅内陈列奢华，正中央一张雕花楠木青漆嵌\n玉大圆桌，四周十二张镶银象牙扶手红木椅，杯碗勺箸，入眼生辉。\n    这里便是醉仙楼的玫瑰厅，桌上平铺着一份菜单(menu)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/zxlpath"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量",
+        "long 无法静态解析：'longstr'",
+        "long 无法静态解析：'longstr'",
+        "long 无法静态解析：'longstr'",
+        "long 定义了 7 次"
+      ]
+    },
+    {
+      "id": "d/city/menpai-jieyin",
+      "file": "d/city/menpai-jieyin.c",
+      "short": "门派办事处",
+      "long": "这是装修豪华的门派办事处，负责接引新入门弟子或门派弟子快速往返门派!!!",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/majiu"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/mingrt",
+      "file": "d/city/mingrt.c",
+      "short": "名人堂",
+      "long": "行走江湖实力为尊，亮出你的实力，讲实力载入武林史册吧！\n",
+      "long_kind": "literal",
+      "exits": {
+        "east": "d/city/beidajie1",
+        "north": "d/city/wumiao"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/ml1",
+      "file": "d/city/ml1.c",
+      "short": "青竹林",
+      "long": "这是一片茂密的青竹林，一走进来，你仿佛迷失了方向。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/ml2",
+        "south": "d/city/dongmen"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "west",
+          "raw": "\"west\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 west 无法静态解析（__FILE__ 自引用（未猜））：'\"west\" : __FILE__'",
+        "出口 north 无法静态解析（__FILE__ 自引用（未猜））：'\"north\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/ml2",
+      "file": "d/city/ml2.c",
+      "short": "青竹林",
+      "long": "这是一片茂密的青竹林，一走进来，你仿佛迷失了方向。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/ml3",
+        "south": "d/city/dongmen"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "east",
+          "raw": "\"east\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 east 无法静态解析（__FILE__ 自引用（未猜））：'\"east\" : __FILE__'",
+        "出口 west 无法静态解析（__FILE__ 自引用（未猜））：'\"west\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/ml3",
+      "file": "d/city/ml3.c",
+      "short": "青竹林",
+      "long": "这是一片茂密的青竹林，一走进来，你仿佛迷失了方向。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/dongmen",
+        "west": "d/city/ml4"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "east",
+          "raw": "\"east\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 east 无法静态解析（__FILE__ 自引用（未猜））：'\"east\" : __FILE__'",
+        "出口 north 无法静态解析（__FILE__ 自引用（未猜））：'\"north\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/ml4",
+      "file": "d/city/ml4.c",
+      "short": "青竹林",
+      "long": "这是一片茂密的青竹林，一走进来，你仿佛迷失了方向。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/ml5",
+        "south": "d/city/dongmen"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "east",
+          "raw": "\"east\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 east 无法静态解析（__FILE__ 自引用（未猜））：'\"east\" : __FILE__'",
+        "出口 west 无法静态解析（__FILE__ 自引用（未猜））：'\"west\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/ml5",
+      "file": "d/city/ml5.c",
+      "short": "青竹林",
+      "long": "这是一片茂密的青竹林，一走进来，你仿佛迷失了方向。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/ml6",
+        "south": "d/city/dongmen"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "west",
+          "raw": "\"west\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 west 无法静态解析（__FILE__ 自引用（未猜））：'\"west\" : __FILE__'",
+        "出口 north 无法静态解析（__FILE__ 自引用（未猜））：'\"north\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/ml6",
+      "file": "d/city/ml6.c",
+      "short": "青竹林",
+      "long": "这是一片茂密的青竹林，一走进来，你仿佛迷失了方向。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/dongmen",
+        "west": "d/city/ml7"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "east",
+          "raw": "\"east\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 east 无法静态解析（__FILE__ 自引用（未猜））：'\"east\" : __FILE__'",
+        "出口 north 无法静态解析（__FILE__ 自引用（未猜））：'\"north\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/ml7",
+      "file": "d/city/ml7.c",
+      "short": "青竹林",
+      "long": "这是一片茂密的青竹林，一走进来，你仿佛迷失了方向。",
+      "long_kind": "heredoc",
+      "exits": {
+        "enter": "d/city/gbxiaowu",
+        "north": "d/city/pomiao",
+        "south": "d/city/dongmen"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "east",
+          "raw": "\"east\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 east 无法静态解析（__FILE__ 自引用（未猜））：'\"east\" : __FILE__'",
+        "出口 west 无法静态解析（__FILE__ 自引用（未猜））：'\"west\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/mrtroom",
+      "file": "d/city/mrtroom.c",
+      "short": "名人堂擂台",
+      "long": "这里集聚了武林各大高手，请小心！！！",
+      "long_kind": "literal",
+      "exits": {},
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容",
+        "未找到 set(\"exits\", ...)"
+      ]
+    },
+    {
+      "id": "d/city/mudan",
+      "file": "d/city/mudan.c",
+      "short": "牡丹宴厅",
+      "long": "进门绕过一道淡红绸屏风，迎面墙上挂着一副『牡丹争艳』图，牡丹是\n中国国花，素以富贵著称。图侧对联: 幽径天姿呈独秀，古园国色冠群芳。\n衬托了那一茎牡丹分外精神。厅内陈列奢华，正中央一张雕花楠木青漆嵌玉\n大圆桌，四周十二张镶银象牙扶手红木椅，杯碗勺箸，入眼生辉。\n    这里便是醉仙楼的玫瑰厅，桌上平铺着一份菜单(menu)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/zxlpath"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "long 无法静态解析：'longstr'",
+        "long 无法静态解析：'longstr'",
+        "long 无法静态解析：'longstr'",
+        "long 定义了 7 次"
+      ]
+    },
+    {
+      "id": "d/city/nandajie1",
+      "file": "d/city/nandajie1.c",
+      "short": "南大街",
+      "long": "南大街乃是城里的繁华地段，一到晚上，一派灯红酒绿，尤为热闹。笑声、\n歌声、琴声、箫声，汇成一片送入了你的耳朵，你不禁心猿意马，很想就此停\n步享受一番。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/dangpu",
+        "north": "d/city/guangchang",
+        "south": "d/city/nandajie2",
+        "west": "d/city/duchang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/nandajie2",
+      "file": "d/city/nandajie2.c",
+      "short": "南大街",
+      "long": "你走在一条繁华的街道上，向南北两头延伸。北边通往市\n中心，西边是一家顾客众多的茶馆，三教九流人士都在那里谈天说地。东边一\n座两层的楼房传来阵阵浪笑，那就是天下闻名的丽春院。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/lichunyuan",
+        "north": "d/city/nandajie1",
+        "south": "d/city/nanmen",
+        "west": "d/city/chaguan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/nanmen",
+      "file": "d/city/nanmen.c",
+      "short": "南门",
+      "long": "这是南城门，城墙被当成了广告牌，贴满了花花绿绿各行各业的广告，\n官府的告示因此不太显目。官兵们被近处的欢声笑语所吸引，似\n乎不是很认真在执勤。一条笔直的青石板大道向南北两边延伸。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/jiaowai7",
+        "north": "d/city/nandajie2",
+        "south": "d/wudang/wdroad1",
+        "west": "d/city/jiaowai8"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/neizhai",
+      "file": "d/city/neizhai.c",
+      "short": "内宅",
+      "long": "这里是衙门的内宅，住着知府的家眷。外人到此就该止步了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/ymzhengting"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/nproom",
+      "file": "d/city/nproom.c",
+      "short": "拱猪房",
+      "long": "\t这是一间专门为拱猪而特别设计的拱猪房。房间里面灯火通明，仿佛永\n远准备着为拱猪狂们服务似的。房间的中心放着一张用百年老松树木材特制的拱\n猪桌(table)，周围放着四把楠木靠背椅。桌子上摆着一本记分簿(scoreboard)，\n北边的墙上贴着一张纸(paper)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/duchang2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/obj/jiaonei",
+      "file": "d/city/obj/jiaonei.c",
+      "short": "轿内",
+      "long": "你在轿里刚坐稳，快轿摇了摇，抬起来往前走了。你只觉的轿子\n慢慢摇啊摇啊，也不知道走了多久，一路上老觉得昏昏欲睡......",
+      "long_kind": "heredoc",
+      "exits": {},
+      "unresolved_exits": [],
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ]
+    },
+    {
+      "id": "d/city/pairoom",
+      "file": "d/city/pairoom.c",
+      "short": "[棋牌室]",
+      "long": "这是一间专门让玩家们休息的娱乐场所，当你在为你的角色\n辛苦锻  时，别忘了休息是为了走更长远的路，找叁五好友一同\n来玩一会吧",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/guangchang",
+        "east": "d/city/fxqroom",
+        "north": "d/city/fxqroom3",
+        "south": "d/city/fxqroom2",
+        "west": "d/city/fxqroom1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/pomiao",
+      "file": "d/city/pomiao.c",
+      "short": "土地庙",
+      "long": "这是一间破破烂烂的土地庙，庙里破败不堪，土地神像推在一旁，梁上地 \n下也布满了灰尘。一看就知道已经很久没有人来清理过了。正中放着个大香案， \n上面零乱地扔着几根吃剩下来的鸡骨头。也许正是因为隐蔽的原因吧，据说丐 \n帮江南分舵就被设在此处。 ",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/gaibang/sheyuan",
+        "enter": "d/city/gbandao",
+        "south": "d/city/ml4",
+        "west": "d/gaibang/shoushe"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/postofficer",
+      "file": "d/city/postofficer.c",
+      "short": "扬州驿站",
+      "long": "这里是负责扬州城官府文书和百姓的信件收发的驿站，驿站大门口上\n悬著一块木牌(sign)，上面写了些字。\n\n       向杜宽要任务为  squest。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/beimen"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/qianzhuang",
+      "file": "d/city/qianzhuang.c",
+      "short": "钱庄",
+      "long": "这是一家老字号的钱庄，已有几百年的历史，在全国各地都有分店。它发\n行的银票信誉非常好，通行全国。\n    在对面的墙上挂了块牌子(paizi)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/beidajie1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/quanzhou",
+      "file": "d/city/quanzhou.c",
+      "short": "泉州港口",
+      "long": "quanzhou\n需要更多的说明……",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/road10"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/shengxiantang",
+      "file": "d/city/shengxiantang.c",
+      "short": "圣贤堂",
+      "long": "江湖高手和新手同时聚集于此。在这里你可以申请成为新人的师傅，也可以寻找一位热情的师傅带你闯荡江湖。",
+      "long_kind": "literal",
+      "exits": {
+        "southwest": "d/city/guangchang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/shenlong",
+      "file": "d/city/shenlong.c",
+      "short": "神龙教",
+      "long": "shen long\n需要更多的说明……",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/road7"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/shiji",
+      "file": "d/city/shiji.c",
+      "short": "市集",
+      "long": "这是一广场大榕树下的市集，大箱小箱堆满了一地，都是一些交易用品。奇怪的幻兽商人洋洋地躺在榕树下，打量着过往行人。据说私底下他也卖一些贵\n重宠物。摊上立着一块招牌(zhaopai)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/guangchang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/shilianzhidi",
+      "file": "d/city/shilianzhidi.c",
+      "short": "试炼之地",
+      "long": "这里是试炼之地。",
+      "long_kind": "literal",
+      "exits": {
+        "down": "d/city/wumiao",
+        "north": "d/fuben/shenshou/ruko"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/city/shuyuan",
+      "file": "d/city/shuyuan.c",
+      "short": "书院",
+      "long": "这里是书院的讲堂，窗明几净，一尘不染。一位庄重严肃的老者坐在太师\n椅上讲学，那就是当今大儒朱先生了。在他的两侧坐满了求学的学生。一张古\n意盎然的书案放在朱先生的前面，案上摆着几本翻开了的线装书籍。朱先生的\n身后是一个书架(shujia)讲堂内多历代楹联石刻，足见书院历史的悠久。值得\n一提的是嵌在讲堂前左壁的学规(xuegui)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/dongdajie1",
+        "up": "d/city/shuyuan2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/shuyuan2",
+      "file": "d/city/shuyuan2.c",
+      "short": "书院书库",
+      "long": "这里是书院的图书馆，窗明几净，一尘不染。壁上的书架堆满先贤们的文选，有一个书童正在这里打理。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/shuyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/sproom",
+      "file": "d/city/sproom.c",
+      "short": "拱猪房",
+      "long": "\t这是一间专门为拱猪而特别设计的拱猪房。房间里面灯火通明，仿佛永\n远准备着为拱猪狂们服务似的。房间的中心放着一张用百年老松树木材特制的拱\n猪桌(table)，周围放着四把楠木靠背椅。桌子上摆着一本记分簿(scoreboard)，\n北边的墙上贴着一张纸(paper)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/duchang2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/tianshan",
+      "file": "d/city/tianshan.c",
+      "short": "天山",
+      "long": "tian shan\n需要更多的说明……",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/road2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wanan",
+      "file": "d/city/wanan.c",
+      "short": "万安寺",
+      "long": "这里是万安寺。",
+      "long_kind": "literal",
+      "exits": {
+        "north": "d/city/guangchang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/work1",
+      "file": "d/city/work1.c",
+      "short": "谷物加工厂",
+      "long": "这是一间谷物加工厂，这里是谷子脱壳成米的地方。米厂老板是一\n个一看就知道是十分精明的干瘦的中年人，老是带着一脸奸笑。你可以\n看到许多人正在忙忙碌碌的工作着，门口挂著一块牌子(sign)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/xuantian/work",
+        "northwest": "d/city/beidajie1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "出口 east 使用纯相对名 'd/xuantian/work'，按 LPC 规则相对房间目录解析为 d/city/d/xuantian/work；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 原解析为 d/city/d/xuantian/work；命中路径别名，修正为 d/xuantian/work（content/data/path_aliases.json）"
+      ],
+      "exit_aliases": [
+        {
+          "direction": "east",
+          "from": "d/city/d/xuantian/work",
+          "to": "d/xuantian/work"
+        }
+      ]
+    },
+    {
+      "id": "d/city/work2",
+      "file": "d/city/work2.c",
+      "short": "谷物加工厂",
+      "long": "这是一间谷物加工厂，这里是谷子脱壳成米的地方。米厂老板是一\n个一看就知道是十分精明的干瘦的中年人，老是带着一脸奸笑。你可以\n看到许多人正在忙忙碌碌的工作着，门口挂著一块牌子(sign)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northeast": "d/city/beidajie1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wproom",
+      "file": "d/city/wproom.c",
+      "short": "拱猪房",
+      "long": "\t这是一间专门为拱猪而特别设计的拱猪房。房间里面灯火通明，仿佛永\n远准备着为拱猪狂们服务似的。房间的中心放着一张用百年老松树木材特制的拱\n猪桌(table)，周围放着四把楠木靠背椅。桌子上摆着一本记分簿(scoreboard)，\n北边的墙上贴着一张纸(paper)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/duchang2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wudao1",
+      "file": "d/city/wudao1.c",
+      "short": "武道场",
+      "long": "这里是三面环山，只有北面有条出口的一坪山间平地。山坡山阵阵松涛哗\n哗作响，山脚下的平地绿草如茵，中间架起了个擂台，四周一溜过去搭着凉棚，\n棚中桌椅杯盆俱全。",
+      "long_kind": "heredoc",
+      "exits": {
+        "leitai": "d/city/leitai",
+        "northwest": "d/city/wudao4",
+        "southwest": "d/city/wudao3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wudao2",
+      "file": "d/city/wudao2.c",
+      "short": "武道场",
+      "long": "这里是三面环山，只有北面有条出口的一坪山间平地。山坡山阵阵松涛哗\n哗作响，山脚下的平地绿草如茵，中间架起了个擂台，四周一溜过去搭着凉棚，\n棚中桌椅杯盆俱全。",
+      "long_kind": "heredoc",
+      "exits": {
+        "leitai": "d/city/leitai",
+        "northeast": "d/city/wudao4",
+        "southeast": "d/city/wudao3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wudao3",
+      "file": "d/city/wudao3.c",
+      "short": "武道场",
+      "long": "这里是三面环山，只有北面有条出口的一坪山间平地。山坡山阵阵松涛哗\n哗作响，山脚下的平地绿草如茵，中间架起了个擂台，四周一溜过去搭着凉棚，\n棚中桌椅杯盆俱全。",
+      "long_kind": "heredoc",
+      "exits": {
+        "leitai": "d/city/leitai",
+        "northeast": "d/city/wudao1",
+        "northwest": "d/city/wudao2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wudao4",
+      "file": "d/city/wudao4.c",
+      "short": "武道场",
+      "long": "这里是三面环山，只有北面有条出口的一坪山间平地。山坡山阵阵松涛哗\n哗作响，山脚下的平地绿草如茵，中间架起了个擂台，四周一溜过去搭着凉棚，\n棚中桌椅杯盆俱全。",
+      "long_kind": "heredoc",
+      "exits": {
+        "leitai": "d/city/leitai",
+        "north": "d/city/ximenroad",
+        "southeast": "d/city/wudao1",
+        "southwest": "d/city/wudao2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wudou",
+      "file": "d/city/wudou.c",
+      "short": "武斗场",
+      "long": "武林豪杰混战切磋的地方，这里没有规则，没有死亡惩罚，你可以尽情发挥！",
+      "long_kind": "literal",
+      "exits": {
+        "south": "d/city/ximenroad"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan",
+      "file": "d/city/wuguan.c",
+      "short": "扬州武馆",
+      "long": "扬州武馆是专为初出江湖的少年设立的。由于江湖叛师是十分为人\n不齿的，初出道的少年可以在此学习一些基本的防身武功，一来不会光\n阴虚度，二来也好为今后选定一个心慕的门派。\n    墙上贴着个贴子(tiezi)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/damen",
+        "south": "d/city/xidajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/bingqiku",
+      "file": "d/city/wuguan/bingqiku.c",
+      "short": "兵器库",
+      "long": "这里是武馆的兵器库，周围的兵器架上放着很多兵器，刀，剑，矛，戟等\n十八般兵器排列整齐。一群武馆弟子正站在架前挑选自己合手的兵刃。北面就\n是练武场了，里面很多人正练的热火朝天呢。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/wuchang3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/caidi",
+      "file": "d/city/wuguan/caidi.c",
+      "short": "菜地",
+      "long": "这里是一座极大的菜园，种满了油菜，萝卜，茄子，丝瓜之类。周围的篱\n笆都破了，看来要整修了。由于长期得不到良好的照顾，菜地里杂草丛生，种\n的菜都长势不好，蔫蔫的，地都荒了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/wuguan/houyuan"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/caiyuan",
+      "file": "d/city/wuguan/caiyuan.c",
+      "short": "菜园",
+      "long": "这里是一座极大的菜园，种满了油菜，萝卜，茄子，丝瓜之类。周围的篱\n笆都破了，看来要整修了。菜园旁有几口大缸，里面盛满了水，可是菜地看起\n来都干裂了，几棵菜蔫蔫的长着，是缺水太多了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/wuguan/houyuan"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/chaifang",
+      "file": "d/city/wuguan/chaifang.c",
+      "short": "柴房",
+      "long": "刚进屋就被屋里叮叮哐哐的声音所吸引，你仔细一看，里面堆满了松柴稻\n草。很多人忙碌地在墙边劈柴，屋子特别大，屋子一边堆满了已经锯短的木头，\n但是另一边劈好的柴却并不见多。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/houyuan"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/chufang",
+      "file": "d/city/wuguan/chufang.c",
+      "short": "厨房",
+      "long": "这是武馆的厨房, 虽然不大, 但是锅碗瓢盆, 油盐酱醋, 都很齐全。灶台\n上堆满了新鲜瓜果蔬菜, 活鱼活虾, 满屋的果香和肉香，使你一走进这里，闻\n得阵阵的香气，就立即想饱餐一顿。有几个厨子正在忙碌着。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/zoulang1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/citang",
+      "file": "d/city/wuguan/citang.c",
+      "short": "破祠堂",
+      "long": "穿过后花园就来到破祠堂内。里面空荡荡的，地上满是灰尘，桌椅都是甚\n为残破，看来很长时间没人光顾了。屋角蜷缩着一个满身是灰，蓬头垢面的中\n年乞妇，一个人在那里喃喃自语。",
+      "long_kind": "heredoc",
+      "exits": {
+        "southwest": "d/city/wuguan/houhuayuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/dating",
+      "file": "d/city/wuguan/dating.c",
+      "short": "武馆大厅",
+      "long": "这里是武馆大厅，正中靠北摆着一张八仙桌，桌上供着关公的神位，旁边\n放着两个青瓷花瓶，插着几支孔雀翎，墙上写着大大的一个“武”字，武馆主\n人早些年在江湖上闯荡，现今洗手隐退，在襄阳开起了这间武馆，往北走有条\n走廊，一直通向馆主的卧室。西面通向厨房，往东走就可以到后花园了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "eastdown": "d/city/wuguan/zoulang5",
+        "enter": "d/city/wuguan/zoulang4",
+        "southdown": "d/city/wuguan/dayuan",
+        "southeast": "d/city/wuguan/wupinfang",
+        "westdown": "d/city/wuguan/zoulang2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/dayuan",
+      "file": "d/city/wuguan/dayuan.c",
+      "short": "武馆前院",
+      "long": "从前厅出来就看见这个大院子了，东西两边都是练武场，不少人在这里习\n武强身，这里很吵，乱烘烘的，你不时看见有扛着东西的，挑着水的匆匆而过，\n北面上了台阶就是武馆大厅了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/shilu4",
+        "northup": "d/city/wuguan/dating",
+        "south": "d/city/wuguan/qianting",
+        "west": "d/city/wuguan/shilu3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/houhuayuan",
+      "file": "d/city/wuguan/houhuayuan.c",
+      "short": "后花园",
+      "long": "这是是武馆的后花园，左侧方有个大池塘，池水甚清，还有一双白鹅，在\n水里来回嬉戏。池旁有几块太湖石，石边放着一张小几，小几上放着一个香炉，\n香炉中留着三柱残香，好象刚有人在此停留。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northeast": "d/city/wuguan/citang",
+        "south": "d/city/wuguan/xiaojing1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/houyuan",
+      "file": "d/city/wuguan/houyuan.c",
+      "short": "后院",
+      "long": "这里就是武馆的后院了，四周种满了各种蔬菜，往北是一块庄稼地，东面\n用篱笆围起的菜园，里面种着各样的菜，篱笆很破烂，摇摇欲坠。西面是间柴\n房，从窗户中可以见到松柴稻草堆得满满的。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/caiyuan",
+        "north": "d/city/wuguan/caidi",
+        "south": "d/city/wuguan/shilu1",
+        "west": "d/city/wuguan/chaifang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/houyuan2",
+      "file": "d/city/wuguan/houyuan2.c",
+      "short": "后院",
+      "long": "这里落脚似乎是一个大院了，四周堆满了杂物，似乎很久没有人来，远远\n望去是馆主冬暖阁的窗口。只是四周墙壁似乎有些奇怪。东面墙总感觉像新砌\n的一样；西面墙确是下面一小半陷落，似乎可以从洞口钻过去。",
+      "long_kind": "heredoc",
+      "exits": {},
+      "unresolved_exits": [],
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/huilang",
+      "file": "d/city/wuguan/huilang.c",
+      "short": "回廊",
+      "long": "这是一条回廊，廊顶描绘着江南秀美的风景。每两根翠绿色的柱子间相隔\n也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地砖。在走廊里面，丫鬟、奴\n仆们走来走去，都忙着自己的事情，不敢有一点怠慢。往东能看见一条小径通\n向后花园的，西面是一条很长的走廊。 ",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/xiaojing2",
+        "west": "d/city/wuguan/zoulang7"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/jiashan",
+      "file": "d/city/wuguan/jiashan.c",
+      "short": "假山",
+      "long": "这里属于武馆的后花园，里面奇石嶙峋，平时很少有人到这里来。花花草\n草有的也已经凋谢了。左首的一块假山上有一条缝隙（feng）大的可以藏下各\n把人。南面小路就是通向竹林的，路前挂了一块牌子（paizi）。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/wxting",
+        "south": "d/city/wuguan/zhulin1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIM', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/liangong",
+      "file": "d/city/wuguan/liangong.c",
+      "short": "练功房",
+      "long": "房间的四周墙上点满了火把。这里极为安静，仅能听到或悠长，或粗重的\n呼吸声。厅里零零落落地摆着几个蒲团，并无其他陈设。几个人正在沈城的指\n导下坐在蒲团上打坐（dazuo)，吐纳（tuna）。北面是一条石板路。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/shilu4"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['YEL', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/mafang",
+      "file": "d/city/wuguan/mafang.c",
+      "short": "马厩",
+      "long": "这是武馆的马厩，里面臭烘烘的，养了几十匹马，马夫们把马牵到这里好\n生照看，将它们喂饱饮足，再洗刷得干乾净净。马厩中堆放著几堆草料，正中\n有一口泔槽，里面有些清水。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/shilu2"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/menlang",
+      "file": "d/city/wuguan/menlang.c",
+      "short": "武馆大门",
+      "long": "武馆进大门后要往里走，必须穿过一个门廊。廊顶描绘着江南秀美的风景。\n每两根翠绿色的柱子间相隔也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地\n砖。门廊正中站着一个少年，看见你来了，他笑嘻嘻地迎了上来。往北走就进\n入武馆的前院了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/qianting",
+        "south": "d/city/xidajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/mufang",
+      "file": "d/city/wuguan/mufang.c",
+      "short": "木房",
+      "long": "刚进屋，你就被巨大的锯木声吵住了，这里堆了好多长的木头，准备要做\n柴火用的，但是在送去柴房前先得把长木头锯短成一截截的，才能用柴刀劈开。\n不少人正在费力的锯着木头。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/shilu2"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/pianting1",
+      "file": "d/city/wuguan/pianting1.c",
+      "short": "偏厅",
+      "long": "房间的四周墙上点满了火把，把整个房间照了个通明。正中的墙上挂着一\n幅地图（tu），二弟子周圻正对着地图指指点点，口中咕哝个不停。看见你走\n了进来，他马上迎上前来。往南走是一条走廊。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/wuguan/zoulang5"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['YEL', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/qianting",
+      "file": "d/city/wuguan/qianting.c",
+      "short": "武馆前厅",
+      "long": "这是一间完全用花岗岩砌成的房子，两旁的墙壁上插着松油火把，把大厅\n照的通亮，寂静的大厅中不时响起火把噼啪的燃烧声。大厅的正中摆放着一张\n太师椅，两旁分列着十几把椅子，正面的墙上挂着一面缕金的横匾(bian)。再\n往北去就是武馆的前院了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/dayuan",
+        "south": "d/city/wuguan/menlang"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/shilu1",
+      "file": "d/city/wuguan/shilu1.c",
+      "short": "白石路",
+      "long": "这是一条白石板铺成的小路，两边绿树成荫，不时有些仆人和丫鬟从你身\n边走来走去。往北走就是后院了，菜地，菜园和柴房都在那里。南面是一条走\n廊，能闻到阵阵传来的香气，你肚子不由的“咕咕”叫了起来。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/houyuan",
+        "south": "d/city/wuguan/zoulang1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/shilu2",
+      "file": "d/city/wuguan/shilu2.c",
+      "short": "小路",
+      "long": "这是一条青石板铺成的小路，两边绿树成荫，不时有些仆人和丫鬟从你身\n边走来走去。往北就是西练武场了，南面传出马匹的嘶鸣声，而西面传来很吵\n杂的响声，东面却是静悄悄的。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/shuifang",
+        "north": "d/city/wuguan/wuchang2",
+        "south": "d/city/wuguan/mafang",
+        "west": "d/city/wuguan/mufang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/shilu3",
+      "file": "d/city/wuguan/shilu3.c",
+      "short": "小石路",
+      "long": "这是一条青石板铺成的小路，两边绿树成荫，不时有些仆人和丫鬟从你身\n边走来走去。西面是练武场，很多武馆弟子正在那里发奋练功。往东走就到了\n前院，一群弟子围在那里，不知道在看什么。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/dayuan",
+        "west": "d/city/wuguan/wuchang2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/shilu4",
+      "file": "d/city/wuguan/shilu4.c",
+      "short": "碎石路",
+      "long": "这是一条青石板铺成的小路，两边绿树成荫，不时有些仆人和丫鬟从你身\n边走来走去。往西走就到了前院，一大群弟子围在那里，不知道在看什么。东\n边过去就能到练武场了，南面是一间偏厅。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/wuchang3",
+        "south": "d/city/wuguan/liangong",
+        "west": "d/city/wuguan/dayuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/shufang",
+      "file": "d/city/wuguan/shufang.c",
+      "short": "书房",
+      "long": "这里是老馆主的书房，但馆主已经很久没来这里了。到是五弟子卜垣经常\n来这里，顺便指导一些喜欢读书的小孩们。书房周围的书架上整整齐齐地堆放\n着很多书籍。正对大门的那边墙上写了几个醒目的大字（dazi）。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/wuguan/zoulang6"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/shuifang",
+      "file": "d/city/wuguan/shuifang.c",
+      "short": "水房",
+      "long": "一进屋，你看见屋内放着几口大缸（gang），好象是装水用的，不过缸似\n乎都是空的。一群武馆的弟子正在忙碌的挑着水，水房管事在一边吆喝着，督\n促众人不要偷懒。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/wuguan/shilu2"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/woshi",
+      "file": "d/city/wuguan/woshi.c",
+      "short": "冬暖阁",
+      "long": "这里是武馆馆主万震山的卧室，房子并不大，很整洁简朴，被子叠的整整\n齐齐，帐子挂了起来，靠窗边摆了一盘盆景，一张小桌，放着几本书。几缕阳\n光透过窗外的绿荫中直射进来。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/wuguan/zoulang3"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIC', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/wuchang1",
+      "file": "d/city/wuguan/wuchang1.c",
+      "short": "西武场",
+      "long": "这里是个露天练武场，门口写着一块牌子（paizi）。好多人在这里辛苦的\n练着，你走在场中，可是没有人回头看你一眼，都在聚精汇神的练着自己的功\n夫。地上有一些练武用的工具，墙边摆着一排木桩（zhuang）和几个练功用的\n木人（muren）。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/wuchang2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/wuchang2",
+      "file": "d/city/wuguan/wuchang2.c",
+      "short": "西练武场",
+      "long": "这里是个露天练武场，门口写着一块牌子（paizi）。好多人在这里辛苦的\n练着，你走在场中，可是没有人回头看你一眼，都在聚精汇神的练着自己的功\n夫，墙角挂着一排大大的沙袋（shadai），一些人正在用沙袋练功。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/shilu3",
+        "north": "d/city/wuguan/zoulang1",
+        "south": "d/city/wuguan/shilu2",
+        "west": "d/city/wuguan/wuchang1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/wuchang3",
+      "file": "d/city/wuguan/wuchang3.c",
+      "short": "东练武场",
+      "long": "这里是个露天练武场，门口写着一块牌子（paizi）。好多人在这里辛苦的\n练着，你走在场中，可是没有人回头看你一眼，都在聚精汇神的练着自己的功\n夫，场子的东角有一个沙坑(shakeng)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/wuchang4",
+        "south": "d/city/wuguan/bingqiku",
+        "west": "d/city/wuguan/shilu4"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/wuchang4",
+      "file": "d/city/wuguan/wuchang4.c",
+      "short": "东武场",
+      "long": "这里是个露天练武场，门口写着一块牌子（paizi）。好多人在这里辛苦的\n练着，你走在场中，可是没有人回头看你一眼，都在聚精汇神的练着自己的功\n夫，墙边放着几个练功用的木人（muren）。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/wuguan/wuchang3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/wupinfang",
+      "file": "d/city/wuguan/wupinfang.c",
+      "short": "物品房",
+      "long": "这里是武馆的物品房。进屋就看见一个大架子，上面整整齐齐地放满了各\n种物品，看来这里的管家是很认真负责的，一些人正在和管物品工具的六弟子\n吴坎说着什么。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northwest": "d/city/wuguan/dating"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/wxting",
+      "file": "d/city/wuguan/wxting.c",
+      "short": "文霞亭",
+      "long": "这是一个宝蓝色，琉璃顶盖儿的六角小亭。武馆里的内眷若是喜欢，闲着\n无事，总喜欢在这里坐坐。亭子周围，花叶扶疏，秀石耸峙，奇花异草，间以\n苍松翠柏，布置得甚为幽雅，透过一天星月，更似景致如画。南面有座假山。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/wuguan/jiashan",
+        "west": "d/city/wuguan/xiaojing2"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIB', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/xiangfang1",
+      "file": "d/city/wuguan/xiangfang1.c",
+      "short": "东厢房",
+      "long": "这里是馆主独子万圭和戚芳居住的东厢房，透着一股醉人的芳香，令你心\n旷神怡。在房间的一角摆放着一张梳妆台，台上摆着一些女人用的胭脂粉和用\n来涂抹嘴唇的香粉，以及一瓶玉露。往里走就是卧室了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/xiangfang2",
+        "west": "d/city/wuguan/zoulang3"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/xiangfang2",
+      "file": "d/city/wuguan/xiangfang2.c",
+      "short": "睡房",
+      "long": "蝴蝶粉贝双灯，静静地燃着，沁着淡淡一片粉红光色，宽敞的睡房，布置\n得可真雅致，尤其是临窗处的一溜菊花盆景，衬着轻轻挽起，薄如蝉翼的纱幔，\n整个卧室呈现出一派高洁清雅。。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/wuguan/xiangfang1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIM', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/xiaojing1",
+      "file": "d/city/wuguan/xiaojing1.c",
+      "short": "小径",
+      "long": "一条曲曲折折用鹅卵石铺成的小径, 路两旁绿柳成荫, 一处处山石花木点\n缀在其中。你走在石地上，脚下啪嗒啪嗒地发出清脆的响声，前方有道小门，\n穿过门就能到后花园了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/houhuayuan",
+        "south": "d/city/wuguan/xiaojing2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/xiaojing2",
+      "file": "d/city/wuguan/xiaojing2.c",
+      "short": "石径",
+      "long": "一条曲曲折折用鹅卵石铺成的小径, 路两旁绿柳成荫, 一处处山石花木点\n缀在其中。你走在石地上，脚下啪嗒啪嗒地发出清脆的响声。西边连接着回廊，\n往北面去是这条小径的延伸，东面就是文霞亭了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/wxting",
+        "north": "d/city/wuguan/xiaojing1",
+        "west": "d/city/wuguan/huilang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/xxshi1",
+      "file": "d/city/wuguan/xxshi1.c",
+      "short": "男休息室",
+      "long": "这里是武馆内的休息室，由于经常打扫地非常干净，所以屋子透出一股清\n新的气息。一排床铺靠墙摆着，不断的有人进来休息或醒后离去，你也悄悄的\n找个空铺睡了起来。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/wuguan/zoulang7"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/xxshi2",
+      "file": "d/city/wuguan/xxshi2.c",
+      "short": "女休息室",
+      "long": "这里是武馆内的休息室，由于经常打扫地非常干净，所以屋子透出一股清\n新的气息。一排床铺靠墙摆着，不断的有人进来休息或醒后离去，你也悄悄的\n找个空铺睡了起来。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/zoulang7"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/zhangfang",
+      "file": "d/city/wuguan/zhangfang.c",
+      "short": "帐房",
+      "long": "这里是武馆的帐房，四壁雪白的墙，中间有个大柜台，柜台前上方挂着一\n块牌子（paizi）， 房里挤满了来存取钱款的武馆弟子，显得十分嘈杂。帐房\n先生是个五十多岁的老头，看见你走了进来，他笑嘻嘻地迎了上来。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/zoulang6"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/zhulin1",
+      "file": "d/city/wuguan/zhulin1.c",
+      "short": "竹林",
+      "long": "这里是一大片密密的竹林，郁郁葱葱，一眼望不到尽头。微风吹拂着竹叶，\n令人尘心为之一涤，你在竹林里来回来去的走，想要找到出来的路，但是走了\n半天后发现还是没有找到出来的路。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/zhulin2"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "west",
+          "raw": "\"west\"  : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 west 无法静态解析（__FILE__ 自引用（未猜））：'\"west\"  : __FILE__'",
+        "出口 north 无法静态解析（__FILE__ 自引用（未猜））：'\"north\" : __FILE__'",
+        "出口 south 无法静态解析（__FILE__ 自引用（未猜））：'\"south\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/zhulin2",
+      "file": "d/city/wuguan/zhulin2.c",
+      "short": "竹林",
+      "long": "这里是一大片密密的竹林，郁郁葱葱，一眼望不到尽头。微风吹拂着竹叶，\n令人尘心为之一涤，你在竹林里来回来去的走，想要找到出来的路，但是走了\n半天后发现还是没有找到出来的路。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/zhulin3"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "east",
+          "raw": "\"east\"  : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\"  : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 east 无法静态解析（__FILE__ 自引用（未猜））：'\"east\"  : __FILE__'",
+        "出口 west 无法静态解析（__FILE__ 自引用（未猜））：'\"west\"  : __FILE__'",
+        "出口 south 无法静态解析（__FILE__ 自引用（未猜））：'\"south\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/zhulin3",
+      "file": "d/city/wuguan/zhulin3.c",
+      "short": "竹林",
+      "long": "这里是一大片密密的竹林，郁郁葱葱，一眼望不到尽头。微风吹拂着竹叶，\n令人尘心为之一涤，你在竹林里来回来去的走，想要找到出来的路，但是走了\n半天后发现还是没有找到出来的路。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/zhulin4"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "east",
+          "raw": "\"east\"  : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "west",
+          "raw": "\"west\"  : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "south",
+          "raw": "\"south\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 east 无法静态解析（__FILE__ 自引用（未猜））：'\"east\"  : __FILE__'",
+        "出口 west 无法静态解析（__FILE__ 自引用（未猜））：'\"west\"  : __FILE__'",
+        "出口 south 无法静态解析（__FILE__ 自引用（未猜））：'\"south\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/zhulin4",
+      "file": "d/city/wuguan/zhulin4.c",
+      "short": "竹林",
+      "long": "这里是一大片密密的竹林，郁郁葱葱，一眼望不到尽头。微风吹拂着竹叶，\n令人尘心为之一涤，你在竹林里来回来去的走，想要找到出来的路，但是走了\n半天后发现还是没有找到出来的路。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/wuguan/jiashan"
+      },
+      "unresolved_exits": [
+        {
+          "direction": "south",
+          "raw": "\"south\"  : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "east",
+          "raw": "\"east\"  : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        },
+        {
+          "direction": "north",
+          "raw": "\"north\" : __FILE__",
+          "reason": "__FILE__ 自引用（未猜）"
+        }
+      ],
+      "notes": [
+        "出口 south 无法静态解析（__FILE__ 自引用（未猜））：'\"south\"  : __FILE__'",
+        "出口 east 无法静态解析（__FILE__ 自引用（未猜））：'\"east\"  : __FILE__'",
+        "出口 north 无法静态解析（__FILE__ 自引用（未猜））：'\"north\" : __FILE__'"
+      ]
+    },
+    {
+      "id": "d/city/wuguan/zoulang1",
+      "file": "d/city/wuguan/zoulang1.c",
+      "short": "西廊",
+      "long": "这是一条走廊，廊顶描绘着江南秀美的风景。每两根翠绿色的柱子间相隔\n也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地砖。在走廊里面，丫鬟、奴\n仆们走来走去，都忙着自己的事情，不敢有一点怠慢。西面传出阵阵诱人的香\n气，往北走就到了后院，南面是一个练武场。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/zoulang2",
+        "north": "d/city/wuguan/shilu1",
+        "south": "d/city/wuguan/wuchang2",
+        "west": "d/city/wuguan/chufang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/zoulang2",
+      "file": "d/city/wuguan/zoulang2.c",
+      "short": "西廊",
+      "long": "这是一条走廊，廊顶描绘着江南秀美的风景。每两根翠绿色的柱子间相隔\n也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地砖。在走廊里面，丫鬟、奴\n仆们走来走去，都忙着自己的事情，不敢有一点怠慢。往东面走就到了武馆的\n大厅，西面是走廊的延伸。",
+      "long_kind": "heredoc",
+      "exits": {
+        "eastup": "d/city/wuguan/dating",
+        "west": "d/city/wuguan/zoulang1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/zoulang3",
+      "file": "d/city/wuguan/zoulang3.c",
+      "short": "走廊",
+      "long": "这是一条长廊，廊顶描绘着江南秀美的风景。每两根翠绿色的柱子间相隔\n也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地砖。在长廊里面，丫鬟、奴\n仆们走来走去，都忙着自己的事情，不敢有一点怠慢。北面就是馆主的卧室了，\n东西两面各是东，西厢房。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/xiangfang1",
+        "north": "d/city/wuguan/woshi",
+        "south": "d/city/wuguan/zoulang4"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/zoulang4",
+      "file": "d/city/wuguan/zoulang4.c",
+      "short": "走廊",
+      "long": "这是一条长廊，廊顶描绘着江南秀美的风景。每两根翠绿色的柱子间相隔\n也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地砖。在长廊里面，丫鬟、奴\n仆们走来走去，都忙着自己的事情，不敢有一点怠慢。往北面走就能到馆主的\n卧室了，南面是武馆的大厅。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/wuguan/zoulang3",
+        "out": "d/city/wuguan/dating"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/zoulang5",
+      "file": "d/city/wuguan/zoulang5.c",
+      "short": "东廊",
+      "long": "这是一条走廊，廊顶描绘着江南秀美的风景。每两根翠绿色的柱子间相隔\n也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地砖。在走廊里面，丫鬟、奴\n仆们走来走去，都忙着自己的事情，不敢有一点怠慢。往西走就是武馆的大厅，\n东面是走廊的延伸，北面是一间不小的偏厅。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/zoulang6",
+        "north": "d/city/wuguan/pianting1",
+        "westup": "d/city/wuguan/dating"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/zoulang6",
+      "file": "d/city/wuguan/zoulang6.c",
+      "short": "东廊",
+      "long": "这是一条走廊，廊顶描绘着江南秀美的风景。每两根翠绿色的柱子间相隔\n也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地砖。在走廊里面，丫鬟、奴\n仆们走来走去，都忙着自己的事情，不敢有一点怠慢。东西两边都是走廊，北\n面就是老馆主的书房了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/zoulang7",
+        "north": "d/city/wuguan/shufang",
+        "south": "d/city/wuguan/zhangfang",
+        "west": "d/city/wuguan/zoulang5"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wuguan/zoulang7",
+      "file": "d/city/wuguan/zoulang7.c",
+      "short": "东廊",
+      "long": "这是一条走廊，廊顶描绘着江南秀美的风景。每两根翠绿色的柱子间相隔\n也就两三尺的距离，朱红色的琉璃瓦，嫩黄色的地砖。在走廊里面，丫鬟、奴\n仆们走来走去，都忙着自己的事情，不敢有一点怠慢。往东过了回廊就能到后\n花园了，北面是男弟子的休息室，而南面是女弟子的休息室。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/wuguan/huilang",
+        "north": "d/city/wuguan/xxshi1",
+        "south": "d/city/wuguan/xxshi2",
+        "west": "d/city/wuguan/zoulang6"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wumiao",
+      "file": "d/city/wumiao.c",
+      "short": "武庙",
+      "long": "这里是岳王庙的正殿，内有岳飞像，像上方悬挂岳飞手书“还我河山”的\n横匾。殿两侧壁上嵌着“尽忠报国”四个大字。武人到此，都放下武器，毕恭\n毕敬地上香礼拜。旁边似乎有一道侧门。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/beidajie2",
+        "north": "d/city/wumiao2",
+        "northwest": "d/wizard/guest_room",
+        "south": "d/city/mingrt",
+        "up": "d/city/shilianzhidi"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/wumiao2",
+      "file": "d/city/wumiao2.c",
+      "short": "武庙二楼",
+      "long": "这里是岳王庙的二楼，这里供的是岳飞的长子岳云和义子张宪，两尊塑像\n金盔银铠，英气勃勃。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/wumiao"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xiaohuayuan",
+      "file": "d/city/xiaohuayuan.c",
+      "short": "小花园",
+      "long": "这里是一个小花园，这里的肥沃土壤十分适合各种花的生长，特别\n地一些十分名贵的花种，这里也可生长。西边的花房可以买到花的种子，\n你可以在这里种花。旁边有一个小门，隐隐传来一些人谈话的声音。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/liaotian",
+        "west": "d/city/huafang"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xidajie1",
+      "file": "d/city/xidajie1.c",
+      "short": "西大街",
+      "long": "这是一条宽阔的青石板街道，向东西两头延伸。西大街是衙门所在，行人\n稀少，静悄悄地很是冷清。东边是一个热闹的广场。南边是兵营。北边就是衙\n门了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/guangchang",
+        "north": "d/city/yamen",
+        "south": "d/city/bingyindamen",
+        "west": "d/city/xidajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xidajie2",
+      "file": "d/city/xidajie2.c",
+      "short": "西大街",
+      "long": "你走在西大街上，感到这里的街面要比别处的干净、整洁。大概因为靠近\n衙门、兵营可受保护的缘故，富人们都喜欢住在这里。南边是一座武馆，北边是一所富丽堂皇的大宅\n院。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/xidajie1",
+        "north": "d/city/wuguan/menlang",
+        "south": "d/city/caizhu",
+        "west": "d/city/ximen"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/ximen",
+      "file": "d/city/ximen.c",
+      "short": "西门",
+      "long": "这是西城门，几年前曾经遭到土匪的攻打，因此显得有些破败。城门正上\n方勉勉强强可以认出“西门”两个大字，城墙上贴着几张通缉告示。\n一条笔直的青石板大道向东西两边延伸。西边是郊外，东边是城里。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/xidajie2",
+        "west": "d/city/ximenroad"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/ximenroad",
+      "file": "d/city/ximenroad.c",
+      "short": "西门大道",
+      "long": "这里是扬州西城门外大道。西通长安城，向东就是西门了。南边，新开了\n个武道大会场，每到比武之期，人声鼎沸，你不禁想去见识一下当今的成名人\n物。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/ximen",
+        "south": "d/city/wudao4",
+        "west": "d/changan/road1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xiting",
+      "file": "d/city/xiting.c",
+      "short": "西厅",
+      "long": "这里是衙门的西厅，乃是知府的书房。书案上凌乱地放着几本发黄的古籍。\n引起你的注意的是墙上挂着一幅很大的地图(ditu)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/ymzhengting"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xixiang",
+      "file": "d/city/xixiang.c",
+      "short": "财主西厢",
+      "long": "这是财主小姐的闺房，一股幽香扑面而来。一张绣榻放在墙角，垂着细纱。\n小姐正躺在榻上，懒洋洋地一幅思春模样。看到你突然闯进来，惊呆了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/houyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xsmidao",
+      "file": "d/city/xsmidao.c",
+      "short": "雪山寺密道",
+      "long": "这是雪山寺的僧人为了方便往来中原，特地设置的密道，以便神\n不知鬼不觉的往来西域。",
+      "long_kind": "heredoc",
+      "exits": {
+        "up": "d/city/dangpu",
+        "west": "d/city/xsmidao1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xsmidao1",
+      "file": "d/city/xsmidao1.c",
+      "short": "雪山寺密道",
+      "long": "这是雪山寺的僧人为了方便往来中原，特地设置的密道，以便神\n不知鬼不觉的往来西域。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/xsmidao",
+        "west": "d/city/xsmidao2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xsmidao2",
+      "file": "d/city/xsmidao2.c",
+      "short": "雪山寺密道",
+      "long": "这是雪山寺的僧人为了方便往来中原，特地设置的密道，以便神\n不知鬼不觉的往来西域。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/xsmidao1",
+        "northwest": "d/city/xsmidao3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xsmidao3",
+      "file": "d/city/xsmidao3.c",
+      "short": "雪山寺密道",
+      "long": "这是雪山寺的僧人为了方便往来中原，特地设置的密道，以便神\n不知鬼不觉的往来西域。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northwest": "d/city/xsmidao4",
+        "southeast": "d/city/xsmidao2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xsmidao4",
+      "file": "d/city/xsmidao4.c",
+      "short": "雪山寺密道",
+      "long": "这是雪山寺的僧人为了方便往来中原，特地设置的密道，以便神\n不知鬼不觉的往来西域。",
+      "long_kind": "heredoc",
+      "exits": {
+        "southeast": "d/city/xsmidao3",
+        "west": "d/city/xsmidao5"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/xsmidao5",
+      "file": "d/city/xsmidao5.c",
+      "short": "雪山寺密道",
+      "long": "这是雪山寺的僧人为了方便往来中原，特地设置的密道，以便神\n不知鬼不觉的往来西域。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/xsmidao4",
+        "up": "d/xueshan/mishi"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/yamen",
+      "file": "d/city/yamen.c",
+      "short": "衙门大门",
+      "long": "这里是衙门大门，两扇朱木大门紧紧关闭着。“肃静”“回避”的牌子分\n放两头石狮子的旁边。前面有一个大鼓，显然是供小民鸣冤用的。几名衙役在门前\n巡逻。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/ymzhengting",
+        "south": "d/city/xidajie1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/yaopu",
+      "file": "d/city/yaopu.c",
+      "short": "药铺",
+      "long": "这是一家药铺，一股浓浓的药味让你几欲窒息，那是从药柜上的几百个小\n抽屉里散发出来的。神医平一指坐在茶几旁，独自喝着茶，看也不看你一眼。\n柜台上贴着一张发黄的广告。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/yaopu_neishi",
+        "south": "d/city/dongdajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/yaopu_neishi",
+      "file": "d/city/yaopu_neishi.c",
+      "short": "中央药材室",
+      "long": "这是药铺内室，一股浓浓的药味让你几欲窒息，那是从药柜上的几百个小\n抽屉里散发出来的。一名小伙计站在柜台后招呼着顾客。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/yaopu_neishi1",
+        "north": "d/city/yaopu_neishi3",
+        "south": "d/city/yaopu",
+        "west": "d/city/yaopu_neishi2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/yaopu_neishi1",
+      "file": "d/city/yaopu_neishi1.c",
+      "short": "东药室",
+      "long": "这是药铺的药室，一股浓浓的药味让你几欲窒息，那是从药柜上的几百个小\n抽屉里散发出来的。一名小伙计站在柜台后招呼着顾客。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/city/yaopu_neishi"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/yaopu_neishi2",
+      "file": "d/city/yaopu_neishi2.c",
+      "short": "西药室",
+      "long": "这是药铺的西药室，一股浓浓的药味让你几欲窒息，那是从药柜上的几百个小\n抽屉里散发出来的。一名小伙计站在柜台后招呼着顾客。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/yaopu_neishi"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/yaopu_neishi3",
+      "file": "d/city/yaopu_neishi3.c",
+      "short": "北药室",
+      "long": "这是药铺的北药室，一股浓浓的药味让你几欲窒息，那是从药柜上的几百个小\n抽屉里散发出来的。一名小伙计站在柜台后招呼着顾客。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/city/yaopu_neishi"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/ymzhengting",
+      "file": "d/city/ymzhengting.c",
+      "short": "衙门正厅",
+      "long": "堂上东西有两根楹住，挂着一幅对联，但是你无心细看。正墙上悬挂一个横\n匾，上书“正大光明”四个金光闪闪的大字。知府正坐在文案后批阅文书，师爷\n随侍在后。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/dongting",
+        "north": "d/city/neizhai",
+        "south": "d/city/yamen",
+        "west": "d/city/xiting"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/zahuo_neishi",
+      "file": "d/city/zahuo_neishi.c",
+      "short": "杂货铺内室",
+      "long": "这是杂货铺的内室，大箱小箱堆满了一地，都是一些日常用品。杨\n掌柜的伙计热情招呼着过往行人。据说私底下他也卖一些贵\n重的东西。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/zahuopu"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/zahuopu",
+      "file": "d/city/zahuopu.c",
+      "short": "杂货铺",
+      "long": "这是一家小小的杂货铺，大箱小箱堆满了一地，都是一些日常用品。杨\n掌柜懒洋洋地躺在一只躺椅上，招呼着过往行人。据说私底下他也卖一些贵\n重的东西。摊上立着一块招牌(zhaopai)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/city/dongdajie1",
+        "south": "d/city/zahuo_neishi",
+        "up": "d/city/garments"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/zhujuan",
+      "file": "d/city/zhujuan.c",
+      "short": "猪圈",
+      "long": "这里是一个臭烘烘的猪圈，栏上挂着一个牌子(paizi)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "up": "d/city/kedian"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/zuixianlou",
+      "file": "d/city/zuixianlou.c",
+      "short": "醉仙楼",
+      "long": "方圆数百里内提起醉仙楼可以说是无人不知，无人不晓。当年苏学士云\n游到此，对醉仙楼的花雕酒赞不绝口，欣然为其题匾，流下一段传遍海内的\n佳话，从此醉仙楼名声大震。楼下布置简易，顾客多是匆匆的行人，买点包\n子、鸡腿、米酒就赶路去了。楼上是雅座。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/majiu",
+        "north": "d/city/chufang",
+        "up": "d/city/zuixianlou2",
+        "west": "d/city/beidajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/zuixianlou2",
+      "file": "d/city/zuixianlou2.c",
+      "short": "醉仙楼二楼",
+      "long": "这里是雅座，文人学士经常在这里吟诗作画，富商土豪也在这里边吃喝\n边作交易。这里也是城里举办喜宴的最佳场所。你站在楼上眺望，只觉得心\n旷神怡。东面是一池湖水，碧波荡漾。北面是崇山峻岭，而南面可以看到闻\n名全国的白鹿书院的后庭。墙上挂着价格牌子(paizi)。\n    喜宴庆典在东边大堂。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/zuixianlou",
+        "east": "d/city/zxlpath"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/zuixianlou3",
+      "file": "d/city/zuixianlou3.c",
+      "short": "醉仙楼三楼",
+      "long": "这里是三楼，一上来就觉得喧闹无比，和二楼的清雅恰成反比，简直让你不能\n相信。几张原本干净整洁的桌子也被糟蹋的一塌糊涂。汤水淌得满地，酒呃臭屁堆\n得满屋都是。地上还有残留的血迹。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/zuixianlou2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/city/zxlpath",
+      "file": "d/city/zxlpath.c",
+      "short": "醉仙楼大堂",
+      "long": "这是醉仙楼大堂，来来往往的人客和跑堂小二，夹杂着三个宴会厅\n刺耳的呼叫声，碰杯声，打闹声，赖酒声，热闹非凡。你在三个宴会厅\n前打量着进哪个凑个热闹，蹭点白食。\n    东边是玫瑰厅，朝南的是牡丹厅，向北是芙蓉厅。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/city/meigui",
+        "north": "d/city/furong",
+        "south": "d/city/mudan",
+        "west": "d/city/zuixianlou2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    }
+  ]
+}

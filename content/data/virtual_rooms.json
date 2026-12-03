@@ -1,0 +1,225 @@
+{
+  "schema": "zfxx-virtual-rooms/1",
+  "note": "运行时坐标房间族（langhuan7 / wuxita）规则。静态世界数据保持 unresolved_exits 原样，装载后由 kernel/zfxx_kernel/world.py 的 provider 按需实例化并按坐标规则解析出口。所有字段逐条对应原服源码，sources 里给出文件与行号。父 .c 存在性在内核里以「同 id 的父房间已由 world_full 载入」判定（见 families.*.parent）。",
+  "sources": [
+    {
+      "file": "adm/single/master.c",
+      "lines": [41, 46],
+      "note": "compile_object 把 /d/fuben_wutad/* 与 /d/fuben_langhuan/* 交给 virtual_d"
+    },
+    {
+      "file": "adm/daemons/virtual_d.c",
+      "lines": [7, 21, 26, 28, 33, 37],
+      "note": "父 .c 必须存在（file_size >= 1）；sscanf 3 段坐标，否则 2 段（z 默认 0）；new(base,x,y[,z])"
+    },
+    {
+      "file": "kernel/evidence/oracle_coordinate/REPORT.md",
+      "lines": [1, 240],
+      "note": "原服 oracle 采样：出口/ look 是首次实例化的合法入口；边界、sllv、objects、D-41 崩溃与 choisefloor 行为"
+    }
+  ],
+  "families": {
+    "d/fuben_langhuan/langhuan7": {
+      "dim": 3,
+      "parent": "d/fuben_langhuan/langhuan7",
+      "parent_file": "d/fuben_langhuan/langhuan7.c",
+      "source": "d/fuben_langhuan/langhuan7.c",
+      "sources": [
+        {
+          "file": "d/fuben_langhuan/langhuan7.c",
+          "lines": [4],
+          "note": "varargs void create(int x, int y, int z)"
+        },
+        {
+          "file": "d/fuben_langhuan/langhuan7.c",
+          "lines": [6, 8, 9, 13, 15, 16, 25, 27, 28, 37, 39, 40, 46],
+          "note": "short/long 按 y 分支：入口 |x|<3 且 |y|<3；Ω y70-100；β y30-69；α y3-29；|y|<3 且 |x|>=3 或 y<=-3 无 short/long（D-41）"
+        },
+        {
+          "file": "d/fuben_langhuan/langhuan7.c",
+          "lines": [51, 52, 53, 54, 55],
+          "note": "exits：north (0,+1,0)、south (0,-1,0)、west (-1,0,0)、east (+1,0,0)"
+        },
+        {
+          "file": "d/fuben_langhuan/langhuan7.c",
+          "lines": [57, 58, 59, 61],
+          "note": "z=y*108+random(100); if(z<0) z=-z; set(\"sllv\", z)（sllv 与 z 坐标无关，每次 create 重掷）"
+        },
+        {
+          "file": "d/fuben_langhuan/langhuan7.c",
+          "lines": [19, 20, 21, 31, 32, 33, 43, 44, 45],
+          "note": "α/β/Ω 分支 set(\"objects\", ([npc/mob: random(3), obj/lhmd: random(2)]))"
+        },
+        {
+          "file": "d/fuben_langhuan/langhuan7.c",
+          "lines": [62, 66, 69, 74],
+          "note": "x<=-100 delete west；x>=100 delete east（create 期一次，之后固定）"
+        },
+        {
+          "file": "cmds/std/look.c",
+          "lines": [213],
+          "note": "D-41：replace_string(env->long(),...) 对 0 抛错，move 在 move_object 之前 look_room，普通玩家无法进入走廊；内核改为固定兜底文案"
+        }
+      ],
+      "short_long": {
+        "entry": {
+          "abs_x_lt": 3,
+          "abs_y_lt": 3,
+          "short": "秘境入口",
+          "long": "    这里是琅嬛秘境入口，此处很安全但地面上依然有三三两两的骨骸，周围也只有不变的黑夜。"
+        },
+        "bands": [
+          {
+            "axis": "y",
+            "min": 70,
+            "max": 100,
+            "short": "琅嬛Ω圈",
+            "long": "    这里是琅嬛秘境Ω圈地段，一层浓浓的雾气弥漫周围，隐藏着不可预见的危险的同时似乎也有着莫大的机遇。"
+          },
+          {
+            "axis": "y",
+            "min": 30,
+            "max": 69,
+            "short": "琅嬛β圈",
+            "long": "    这里是琅嬛秘境β圈地段，这里的天空三三两两密集着黄色星星，一切都很安静。"
+          },
+          {
+            "axis": "y",
+            "min": 3,
+            "max": 29,
+            "short": "琅嬛α圈",
+            "long": "    这里是琅嬛秘境α圈地段，这里的天空没有太阳，没有月亮，没有星星，只有不变的黑夜和撕裂着一切的闪电。"
+          }
+        ],
+        "fallback": {
+          "short": "这里一片混沌。",
+          "long": "这里一片混沌。",
+          "note": "D-41 兜底：源码该坐标区间（|y|<3 且 |x|>=3，或 y<=-3）没有 set(short)/set(long)，原服 look 崩溃并中止移动；内核给固定文案，不复制崩溃。"
+        }
+      },
+      "exits": {
+        "north": [0, 1, 0],
+        "south": [0, -1, 0],
+        "west": [-1, 0, 0],
+        "east": [1, 0, 0]
+      },
+      "boundary_deletes": [
+        {"axis": "x", "op": "<=", "value": -100, "delete": "west"},
+        {"axis": "x", "op": ">=", "value": 100, "delete": "east"}
+      ],
+      "sllv": "abs(y*108+random(100))",
+      "sllv_source": "d/fuben_langhuan/langhuan7.c:57-61",
+      "objects": [
+        {
+          "path": "d/fuben_langhuan/npc/mob",
+          "count": "random(3)",
+          "when": "y>=3",
+          "kind": "npc",
+          "source": "d/fuben_langhuan/langhuan7.c:20,32,44"
+        },
+        {
+          "path": "d/fuben_langhuan/obj/lhmd",
+          "count": "random(2)",
+          "when": "y>=3",
+          "kind": "object",
+          "source": "d/fuben_langhuan/langhuan7.c:21,33,45"
+        }
+      ],
+      "unmodeled": ["objects"]
+    },
+    "d/fuben_wutad/wuxita": {
+      "dim": 3,
+      "parent": "d/fuben_wutad/wuxita",
+      "parent_file": "d/fuben_wutad/wuxita.c",
+      "source": "d/fuben_wutad/wuxita.c",
+      "sources": [
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [7],
+          "note": "varargs void create(int x, int y, int z)"
+        },
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [9],
+          "note": "short = \"武塔第\" + z + \"层\"（无 short 缺失分支）"
+        },
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [10, 12, 13],
+          "note": "long 固定文本"
+        },
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [14, 15, 16, 17],
+          "note": "exits：up (0,0,+1)、down (0,0,-1)"
+        },
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [19],
+          "note": "sllv = z（真实层数）"
+        },
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [20, 42, 44, 46, 68, 69],
+          "note": "action_list 「选择层数」→ choisefloor；init 注册；i==sllv 拒绝；成功 move(\"wuxita/0,0,\"+i)"
+        },
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [22, 27, 30, 31],
+          "note": "z>=10000 delete up；z!=0 时 new(npcfiles/wmxke) 并 move 到房内（z>=10000 仍生成）"
+        },
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [34, 37],
+          "note": "z==0 delete down（不进 else 外的 z!=0 分支，故 0 层无 NPC）"
+        },
+        {
+          "file": "d/fuben_wutad/wuxita.c",
+          "lines": [40],
+          "note": "set_heart_beat(5)（内核未建模）"
+        }
+      ],
+      "short_template": "武塔第{z}层",
+      "long_template": "    这里是有着无穷无尽侠客的武塔，据说这座塔通天\n彻地，没有人知道具体有多少层，也没有人真正的到达过终点。",
+      "short_long": {
+        "fallback": {
+          "short": "武塔第{z}层",
+          "long": "    这里是有着无穷无尽侠客的武塔，据说这座塔通天\n彻地，没有人知道具体有多少层，也没有人真正的到达过终点。",
+          "note": "wuxita 每个 z 都有 short/long，fallback 仅用于模板占位，不涉及 D-41。"
+        }
+      },
+      "exits": {
+        "up": [0, 0, 1],
+        "down": [0, 0, -1]
+      },
+      "boundary_deletes": [
+        {"axis": "z", "op": ">=", "value": 10000, "delete": "up"},
+        {"axis": "z", "op": "==", "value": 0, "delete": "down"}
+      ],
+      "sllv": "z",
+      "sllv_source": "d/fuben_wutad/wuxita.c:19",
+      "coord_limits": {
+        "z": {"min": 0},
+        "note": "choisefloor 只接受 1..10000；z<0 原服未采样，内核显式拒绝（未接项）。z>10000 保留源码行为（up 已删，可继续 down）。"
+      },
+      "objects": [
+        {
+          "path": "d/fuben_wutad/npc/wmxke",
+          "count": "1",
+          "when": "z!=0",
+          "kind": "npc",
+          "source": "d/fuben_wutad/wuxita.c:24-31"
+        }
+      ],
+      "action": {
+        "label": "选择层数",
+        "command": "choisefloor",
+        "handler": "choisefloor",
+        "input_range": [1, 10000],
+        "source": "d/fuben_wutad/wuxita.c:20,42-69",
+        "status": "unimplemented"
+      },
+      "unmodeled": ["objects", "choisefloor", "heart_beat"]
+    }
+  }
+}

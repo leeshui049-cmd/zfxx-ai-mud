@@ -1,0 +1,2099 @@
+{
+  "area": "d/emei",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/emei/gudelin1",
+        "northup": "d/emei/wannianan",
+        "southeast": "d/emei/qingyinge",
+        "west": "d/emei/gudelin2"
+      },
+      "file": "d/emei/bailongdong.c",
+      "id": "d/emei/bailongdong",
+      "line": 8,
+      "long": "白龙洞据说是《白蛇传》中的白娘子修炼成仙之处。这里楠木参天，林荫\n夹道，株株秀挺俊拔，枝叶分披上捧，如两手拥佛，传为古时一高僧按《法华\n经》口诵一字，植树一株，共植六万九千七百七十七株，时称古德林。这里北\n上至万年庵，南下是清音阁。",
+      "objects": [],
+      "short": "白龙洞",
+      "source": "d/emei/bailongdong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/leidongping",
+        "southeast": "d/emei/lengsl2",
+        "southwest": "d/emei/bashisipan2"
+      },
+      "file": "d/emei/bashisipan1.c",
+      "id": "d/emei/bashisipan1",
+      "line": 8,
+      "long": "八十四盘，道路艰险陡峭，迂回盘折，令人不能喘息。路左是蔽日遮天的\n冷杉林，路右是深不见底的绝壁峡谷。由此往上至接引殿，北下到洗象池。",
+      "objects": [],
+      "short": "八十四盘",
+      "source": "d/emei/bashisipan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/lengsl3",
+        "northeast": "d/emei/bashisipan1",
+        "southup": "d/emei/bashisipan3"
+      },
+      "file": "d/emei/bashisipan2.c",
+      "id": "d/emei/bashisipan2",
+      "line": 8,
+      "long": "八十四盘，道路艰险陡峭，迂回盘折，令人不能喘息。路左是蔽日遮天的\n冷杉林，路右是深不见底的绝壁峡谷。由此往上至接引殿，北下到洗象池。",
+      "objects": [],
+      "short": "八十四盘",
+      "source": "d/emei/bashisipan2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/bashisipan2",
+        "northeast": "d/emei/lengsl4",
+        "southeast": "d/emei/jieyindian"
+      },
+      "file": "d/emei/bashisipan3.c",
+      "id": "d/emei/bashisipan3",
+      "line": 8,
+      "long": "八十四盘，道路艰险陡峭，迂回盘折，令人不能喘息。路左是蔽日遮天的\n冷杉林，路右是深不见底的绝壁峡谷。由此往上至接引殿，北下到洗象池。",
+      "objects": [],
+      "short": "八十四盘",
+      "source": "d/emei/bashisipan3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/bgsgate",
+        "enter": "d/emei/dxdian",
+        "southwest": "d/emei/milin1",
+        "west": "d/emei/bgsxq"
+      },
+      "file": "d/emei/bgs.c",
+      "id": "d/emei/bgs",
+      "item_desc": [
+        {
+          "label": "塔",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_ta :)"
+        }
+      ],
+      "line": 7,
+      "long": "报国寺是峨眉山最大寺院之一。寺庙倚山建造，弥勒殿、大雄殿、七佛殿\n逐级升高，规模宏大。殿内佛像金光闪闪，气宇轩昂。寺内芳草迷径，花开不\n绝。这里有一座华严塔(ta)。这里向西，约二里可达伏虎寺。",
+      "objects": [
+        {
+          "path": "d/emei/npc/guest",
+          "quantity": 1,
+          "raw": "__DIR__+\"npc/guest\""
+        },
+        {
+          "path": "d/emei/npc/camel",
+          "quantity": 1,
+          "raw": "__DIR__+\"npc/camel\""
+        }
+      ],
+      "short": "报国寺",
+      "source": "d/emei/bgs.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/dxdian"
+      },
+      "file": "d/emei/bgschanfang.c",
+      "id": "d/emei/bgschanfang",
+      "line": 8,
+      "long": "这儿是保国寺内的一间禅房，布局简单，供寺内和尚诵经修行之用。",
+      "objects": [],
+      "short": "保国寺禅房",
+      "source": "d/emei/bgschanfang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/qsjie2",
+        "west": "d/emei/bgs"
+      },
+      "file": "d/emei/bgsgate.c",
+      "id": "d/emei/bgsgate",
+      "item_desc": [
+        {
+          "label": "【山门】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gate :)"
+        }
+      ],
+      "line": 7,
+      "long": "报国寺为峨嵋出入之门户。山门(gate)上有一块大匾。寺外苍楠环卫，翠\n柏掩映。由此一路向西上开始登峨嵋山，北面下山是一条弯弯的石阶路。",
+      "objects": [
+        {
+          "path": "d/emei/npc/guest",
+          "quantity": 1,
+          "raw": "__DIR__+\"npc/guest\""
+        }
+      ],
+      "short": "报国寺山门",
+      "source": "d/emei/bgsgate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/bgs"
+      },
+      "file": "d/emei/bgsxq.c",
+      "id": "d/emei/bgsxq",
+      "line": 8,
+      "long": "这里是峨眉山报国寺的西墙。寺院里的钟声从墙那边飘来，在空气中回\n响。一条山溪从西面山上的解脱桥下流经这里，向山下淌去。",
+      "objects": [],
+      "short": "报国寺西墙",
+      "source": "d/emei/bgsxq.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/emei/chuwujian"
+      },
+      "file": "d/emei/cangjingge.c",
+      "id": "d/emei/cangjingge",
+      "line": 7,
+      "long": "小阁楼上便是峨嵋派的藏经阁了。这里都是密密麻麻，高及顶棚的书架。\n窗口下有一张大桌子，桌上放了几本佛经。有个小师太正在向静道师太借书。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/dao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/dao\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fojing1\"+random(2)",
+          "unresolved_reason": "宏/变量：2"
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fojing2\"+random(2)",
+          "unresolved_reason": "宏/变量：2"
+        }
+      ],
+      "short": "藏经阁",
+      "source": "d/emei/cangjingge.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/emei/dxdian"
+      },
+      "file": "d/emei/cangjinglou.c",
+      "id": "d/emei/cangjinglou",
+      "line": 8,
+      "long": "这里是报国寺的藏经楼。阁楼上密密麻麻排了好多书架，架上摆满了经书。\n有两个身穿白衣的小师太正在一角静静地读着经书。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/daoming",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/daoming\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fojing1\"+random(2)",
+          "unresolved_reason": "宏/变量：2"
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fojing2\"+random(2)",
+          "unresolved_reason": "宏/变量：2"
+        }
+      ],
+      "short": "藏经楼",
+      "source": "d/emei/cangjinglou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/qsjie2",
+        "west": "d/emei/majiu1"
+      },
+      "file": "d/emei/caopeng.c",
+      "id": "d/emei/caopeng",
+      "line": 8,
+      "long": "这是峨嵋山脚下一个简单的草棚，地上堆著些上货。很多上山的游客都在\n这里买些上山用品。草棚后有个口井，西面是一间马厩。",
+      "objects": [
+        {
+          "path": "d/emei/npc/xiao-fan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-fan\""
+        }
+      ],
+      "short": "草棚",
+      "source": "d/emei/caopeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/guiyunge",
+        "westup": "d/emei/shenshuian"
+      },
+      "file": "d/emei/chunyangdian.c",
+      "id": "d/emei/chunyangdian",
+      "line": 8,
+      "long": "纯阳殿海拔一千余米，四面古木苍翠，幽静宜人。殿前有一石，叫普贤石，\n据说普贤菩萨登山时曾坐在这里休息过。在此可纵观峨嵋诸峰，仰望金顶，悬\n崖峭壁，离天咫尺。这里西上至神水庵，东下是归云阁。",
+      "objects": [],
+      "short": "纯阳殿",
+      "source": "d/emei/chunyangdian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/hcazhaitang",
+        "up": "d/emei/cangjingge"
+      },
+      "file": "d/emei/chuwujian.c",
+      "id": "d/emei/chuwujian",
+      "line": 7,
+      "long": "这里便是峨嵋华藏庵的储物间，四周都是架子。一个架上放满了各样兵\n器，有长剑，拂尘，长鞭等，琳琅满目。另一个架上放了各种防具。还有一\n个架上摆了许多小柜子，原来是装满药品的药柜。一位师太负责管理这里的\n物品，正忙碌着整理防具。后面好象有个小楼梯。门外就是斋堂了。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/feng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/feng\""
+        },
+        {
+          "path": "d/emei/obj/fuchen",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fuchen\""
+        },
+        {
+          "path": "d/emei/obj/zhujian",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/zhujian\""
+        },
+        {
+          "path": "d/emei/obj/jiudai",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/jiudai\""
+        },
+        {
+          "path": "d/emei/obj/yaodai",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/yaodai\""
+        }
+      ],
+      "short": "储物间",
+      "source": "d/emei/chuwujian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/duguangtai",
+        "enter": "d/emei/woyunan"
+      },
+      "file": "d/emei/dgtsheshenya.c",
+      "id": "d/emei/dgtsheshenya",
+      "line": 10,
+      "long": "从卧云庵出来，这里是看日出、云海、佛光、神灯之地。台下深崖万丈，\n陡彻无底，云遮雾掩。极目四望，数百里外的大小雪山皆历历在目。因为这里\n至高至洁，至险至奇，又至美至幻，常有人在这里投身云海，舍此肉身尘世。\n　　金顶云海，迷迷茫茫，笼罩四野，远接天际。云海轻荡时，你在金顶，脚\n踏白云，大有飘飘欲仙之感；当云涛迅猛涌来时，整个金顶都似在向前浮动，\n令人有乘舟欲风之意。",
+      "objects": [],
+      "short": "睹光台舍身崖",
+      "source": "d/emei/dgtsheshenya.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/emei/emyizhi",
+        "north": "d/emei/huacangan",
+        "west": "d/emei/dgtsheshenya"
+      },
+      "file": "d/emei/duguangtai.c",
+      "id": "d/emei/duguangtai",
+      "line": 8,
+      "long": "这里是看日出、云海、佛光、神灯之地。台下深崖万丈，陡彻无底，云遮\n雾掩。极目四望，数百里外的大小雪山皆历历在目。\n　　金顶云海，迷迷茫茫，笼罩四野，远接天际。云海轻荡时，你在金顶，脚\n踏白云，大有飘飘欲仙之感；当云涛迅猛涌来时，整个金顶都似在向前浮动，\n令人有乘舟欲风之意。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/bei",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/bei\""
+        }
+      ],
+      "short": "睹光台",
+      "source": "d/emei/duguangtai.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/cangjinglou",
+        "out": "d/emei/bgs",
+        "west": "d/emei/bgschanfang"
+      },
+      "file": "d/emei/dxdian.c",
+      "id": "d/emei/dxdian",
+      "line": 8,
+      "long": "这里是报国寺大雄殿。报国寺是峨嵋山最大寺院之一。大雄殿内供着金光\n灿灿的佛像，气宇轩昂。",
+      "objects": [
+        {
+          "path": "d/emei/npc/guest",
+          "quantity": 2,
+          "raw": "__DIR__+\"npc/guest\""
+        }
+      ],
+      "short": "大雄殿",
+      "source": "d/emei/dxdian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/emei/duguangtai"
+      },
+      "file": "d/emei/emyizhi.c",
+      "id": "d/emei/emyizhi",
+      "item_desc": [
+        {
+          "label": "【墓碑】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_mubei :)"
+        }
+      ],
+      "line": 8,
+      "long": "这里是峨嵋山深处的峨眉遗址。处处充满着残剑遗骸，似乎经历了\n一场大战。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/guox",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/guox\""
+        }
+      ],
+      "short": "峨眉遗址",
+      "source": "d/emei/emyizhi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/milin1",
+        "westup": "d/emei/milin2"
+      },
+      "file": "d/emei/fhs.c",
+      "id": "d/emei/fhs",
+      "line": 8,
+      "long": "伏虎寺是入山第一大宝刹，隐伏在高大的乔木林间，四周楠木参天，多达\n十万余株。伏虎寺气象庄严，规模宏盛，殿堂宽敞，势度巍峨。寺刹虽掩覆于\n翠绿浓黛之中，但屋瓦却无一片落叶。出寺西上解脱坡便是观音堂。",
+      "objects": [
+        {
+          "path": "d/emei/npc/boydizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boydizi\""
+        },
+        {
+          "path": "d/emei/npc/girldizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girldizi\""
+        }
+      ],
+      "short": "伏虎寺",
+      "source": "d/emei/fhs.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/emei/lingwenge"
+      },
+      "file": "d/emei/fsachanfang.c",
+      "id": "d/emei/fsachanfang",
+      "line": 8,
+      "long": "这里是一间安静宽敞的禅房，乃是福寿庵中弟子打坐修行之所。地下整整\n齐齐地放着许多蒲团。几位年轻师太和俗家女弟子正肃容入定。",
+      "objects": [],
+      "short": "禅房",
+      "source": "d/emei/fsachanfang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/emei/fsazhaitang"
+      },
+      "file": "d/emei/fsaxiuxishi.c",
+      "id": "d/emei/fsaxiuxishi",
+      "line": 8,
+      "long": "这是福寿庵接待峨嵋女侠们的休息室，峨嵋女弟子回山之前通常在此借宿\n一宿，好备足体力上山。房内摆有一张长桌，靠墙设有几张木床。",
+      "objects": [],
+      "short": "福寿庵休息室",
+      "source": "d/emei/fsaxiuxishi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/lingwenge",
+        "northup": "d/emei/fsaxiuxishi"
+      },
+      "file": "d/emei/fsazhaitang.c",
+      "id": "d/emei/fsazhaitang",
+      "line": 8,
+      "long": "这里便是峨嵋福寿庵的斋堂。福寿庵本不大，但由于经常接待其他庵的弟子，\n斋堂倒也不小。只见厅内摆满了长长的餐桌和长凳，几位小师太正来回忙碌着布置\n素斋。桌上摆了几盆豆腐，花生，青菜以及素鸭等美味素食。",
+      "objects": [],
+      "short": "福寿庵斋堂",
+      "source": "d/emei/fsazhaitang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/emei/lingwenge",
+        "north": "d/emei/shenshuian"
+      },
+      "file": "d/emei/fushouan.c",
+      "id": "d/emei/fushouan",
+      "line": 8,
+      "long": "福寿庵在神水庵南，是一个名叫天性的僧人建造的。庵前有九曲渠、流杯\n池，古人曾据在此饮酒流杯，观景赋诗，歌咏兴叹，不知夕日。庵旁有株大海\n棠树，数百苍龄，高达十余丈。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/zhen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/zhen\""
+        },
+        {
+          "path": "d/emei/npc/girldizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girldizi\""
+        }
+      ],
+      "short": "福寿庵",
+      "source": "d/emei/fushouan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/jietuopo",
+        "westup": "d/emei/guiyunge"
+      },
+      "file": "d/emei/guanyintang.c",
+      "id": "d/emei/guanyintang",
+      "line": 8,
+      "long": "观音堂高踞坡岗，近临危崖，环境幽静，四周树木蓊郁，悦目赏心。传说\n入山于此，解脱尘凡；出山于此，解脱险阻，又故名解脱庵。进山的人在此焚\n香洗心，入山方可化险为夷，步步平安。这里东下可达伏虎寺，西上行约二里\n可到归云阁。",
+      "objects": [],
+      "short": "观音堂",
+      "source": "d/emei/guanyintang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/gudelin2",
+        "northwest": "d/emei/gudelin2",
+        "south": "d/emei/bailongdong",
+        "southeast": "d/emei/gudelin2",
+        "southwest": "d/emei/gudelin2"
+      },
+      "file": "d/emei/gudelin1.c",
+      "id": "d/emei/gudelin1",
+      "line": 9,
+      "long": "这是一片密密的楠木林，株株秀挺俊拔，枝叶分披上捧，如两手拥佛，据\n说有七万株之多，要是不熟悉地形很容易迷路。林中有一片空地，几只楠木桩\n排成梅花模样。",
+      "objects": [],
+      "short": "古德林",
+      "source": "d/emei/gudelin1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/gudelin1",
+        "northwest": "d/emei/gudelin1",
+        "south": "d/emei/bailongdong",
+        "southeast": "d/emei/gudelin1",
+        "southwest": "d/emei/gudelin1"
+      },
+      "file": "d/emei/gudelin2.c",
+      "id": "d/emei/gudelin2",
+      "line": 9,
+      "long": "这是一片密密的楠木林，株株秀挺俊拔，枝叶分披上捧，如两手拥佛，据\n说有七万株之多，要是不熟悉地形很容易迷路。林中有一片空地，几只楠木桩\n排成梅花模样。",
+      "objects": [],
+      "short": "古德林",
+      "source": "d/emei/gudelin2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/guanyintang",
+        "southup": "d/emei/yunufeng",
+        "westup": "d/emei/chunyangdian"
+      },
+      "file": "d/emei/guiyunge.c",
+      "id": "d/emei/guiyunge",
+      "line": 8,
+      "long": "归云阁，原是唐代福昌达道禅师的道场。宋代绍兴年间，僧人士性又率众\n重建。归云阁左有玉女峰，西上可抵纯阳殿，东下是观音堂。",
+      "objects": [
+        {
+          "path": "d/emei/npc/boydizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boydizi\""
+        },
+        {
+          "path": "d/emei/npc/girldizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girldizi\""
+        }
+      ],
+      "short": "归云阁",
+      "source": "d/emei/guiyunge.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/hcawest2",
+        "south": "d/emei/hcaxiuxishi"
+      },
+      "file": "d/emei/hcachanfang.c",
+      "id": "d/emei/hcachanfang",
+      "line": 7,
+      "long": "这里便是峨嵋华藏庵的禅房。地下散乱地放着许多蒲团，木鱼等，此处\n正是本派弟子打坐修行之所。几位年轻师太和俗家女弟子正肃容入定。\n　　禅房后面有一道门通往华藏庵休息室，北边的走廊通向广场。",
+      "objects": [],
+      "short": "华藏庵禅房",
+      "source": "d/emei/hcachanfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/hcaguangchang",
+        "south": "d/emei/hcahoudian"
+      },
+      "file": "d/emei/hcadadian.c",
+      "id": "d/emei/hcadadian",
+      "line": 6,
+      "long": "这是峨嵋山华藏庵的大雄宝殿。正中供奉着普贤菩萨。一群青衣小师太正\n在地上诵经。后面有道小门通往后殿。",
+      "objects": [],
+      "short": "大雄宝殿",
+      "source": "d/emei/hcadadian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/emei/hcazhengdian"
+      },
+      "file": "d/emei/hcaeast.c",
+      "id": "d/emei/hcaeast",
+      "line": 8,
+      "long": "这里是金顶华藏庵东侧殿，是接待香客及来宾的地方。殿内摆着几张桌子，\n桌旁围放数把椅子。墙上悬着几幅字画，墙边一排书架，架上摆满经书。有几\n位进香客正在品茶养神，欣赏墙上的字画或翻阅架上的经书。还有两个二十来\n岁的姑娘在向一位师太打听有关出家的事。一个十来岁的小师太正在忙前忙后\n招待客人。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/he",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/he\""
+        },
+        {
+          "path": "kungfu/class/emei/wenhui",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/wenhui\""
+        }
+      ],
+      "short": "华藏庵侧殿",
+      "source": "d/emei/hcaeast.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/emei/hcaeast2",
+        "west": "d/emei/hcaguangchang"
+      },
+      "file": "d/emei/hcaeast1.c",
+      "id": "d/emei/hcaeast1",
+      "line": 7,
+      "long": "这里是峨嵋华藏庵东廊。走廊往南通往斋堂，西边通往广场。",
+      "objects": [],
+      "short": "华藏庵东廊",
+      "source": "d/emei/hcaeast1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/hcaeast1",
+        "south": "d/emei/hcazhaitang"
+      },
+      "file": "d/emei/hcaeast2.c",
+      "id": "d/emei/hcaeast2",
+      "line": 7,
+      "long": "这里是峨嵋华藏庵东廊。走廊往南通往斋堂，北边通往广场。",
+      "objects": [],
+      "short": "华藏庵东廊",
+      "source": "d/emei/hcaeast2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/hcaeast1",
+        "north": "d/emei/hcazhengdian",
+        "southup": "d/emei/hcadadian",
+        "west": "d/emei/hcawest1"
+      },
+      "file": "d/emei/hcaguangchang.c",
+      "id": "d/emei/hcaguangchang",
+      "line": 8,
+      "long": "这里是峨嵋华藏庵的广场，地上铺着青砖。正前方有一道台阶，通往大\n雄宝殿。殿前有个丈许高的大香炉，香炉前的香台上，红烛高烧，香烟飘绕。\n广场上有几个小师太正在练功。自此左右各有一条走廊通向后殿。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/xu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/xu\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "华藏庵广场",
+      "source": "d/emei/hcaguangchang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/hcadadian"
+      },
+      "file": "d/emei/hcahoudian.c",
+      "id": "d/emei/hcahoudian",
+      "line": 9,
+      "long": "这是峨嵋山华藏庵的后殿。是峨嵋派掌门人传教弟子功夫的地方。这里供\n有一尊普贤菩萨像。两旁靠墙放着几张太师椅，地上放着几个蒲团。掌门人正\n在向几个女弟子传授武功。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/miejue",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/miejue\""
+        }
+      ],
+      "short": "华藏庵后殿",
+      "source": "d/emei/hcahoudian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/hcazhengdian"
+      },
+      "file": "d/emei/hcawest.c",
+      "id": "d/emei/hcawest",
+      "item_desc": [
+        {
+          "label": "【窗户】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_chuang :)"
+        },
+        {
+          "label": "【牌子】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_paizi :)"
+        }
+      ],
+      "line": 9,
+      "long": "这里是金顶华藏庵西侧殿，是接待香客及来宾的地方。殿内摆着几张桌子，\n桌旁围放数把椅子。墙上悬着几幅字画，墙边一排书架，架上摆满经书。有几\n位进香客正在品茶养神，欣赏墙上的字画或翻阅架上的经书。还有两个二十来\n岁的姑娘在向一位师太打听有关出家的事。一个十来岁的小师太正在忙前忙后\n招待客人。南边有扇窗子。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/wenqing",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/wenqing\""
+        }
+      ],
+      "short": "华藏庵侧殿",
+      "source": "d/emei/hcawest.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/hcaguangchang",
+        "south": "d/emei/hcawest2"
+      },
+      "file": "d/emei/hcawest1.c",
+      "id": "d/emei/hcawest1",
+      "line": 8,
+      "long": "这里是峨嵋华藏庵西廊。走廊往南通往禅房，东边通往广场。因\n为庵内地方狭小，灭绝师太只好在这里安置了一些木人督促弟子练武。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "华藏庵西廊",
+      "source": "d/emei/hcawest1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/hcawest1",
+        "south": "d/emei/hcachanfang"
+      },
+      "file": "d/emei/hcawest2.c",
+      "id": "d/emei/hcawest2",
+      "line": 7,
+      "long": "这里是峨嵋华藏庵西廊。走廊往南禅房，北边通往广场。",
+      "objects": [],
+      "short": "华藏庵西廊",
+      "source": "d/emei/hcawest2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/hcachanfang"
+      },
+      "file": "d/emei/hcaxiuxishi.c",
+      "id": "d/emei/hcaxiuxishi",
+      "line": 7,
+      "long": "这里是峨嵋华藏庵的休息室。窗帘拉下来，房里整整齐齐放了很多木床。\n有几个夜晚守庵的小师太正在睡觉。\n　　休息室外就是禅房。",
+      "objects": [],
+      "short": "华藏庵休息室",
+      "source": "d/emei/hcaxiuxishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/hcaeast2",
+        "south": "d/emei/chuwujian"
+      },
+      "file": "d/emei/hcazhaitang.c",
+      "id": "d/emei/hcazhaitang",
+      "line": 14,
+      "long": "这里便是峨嵋华藏庵的斋堂。斋堂里摆满了长长的餐桌和长凳，几位小\n师太正来回忙碌着布置素斋。桌上摆了几盆豆腐，花生，青菜以及素鸭等美\n味素食。斋堂后面有一道门通往华藏庵储物间，北边的走廊通向广场。",
+      "objects": [
+        {
+          "path": "d/emei/obj/qingshui-hulu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/qingshui-hulu\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "华藏庵斋堂",
+      "source": "d/emei/hcazhaitang.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/hcaeast",
+        "out": "d/emei/huacangan",
+        "south": "d/emei/hcaguangchang",
+        "west": "d/emei/hcawest"
+      },
+      "file": "d/emei/hcazhengdian.c",
+      "id": "d/emei/hcazhengdian",
+      "line": 8,
+      "long": "这里是峨嵋山金顶华藏庵的正殿。华藏庵规模宏大，殿内青砖铺地，中间\n有普贤菩萨像，两旁列有万佛。正前方放一红木供桌，陈列香烛，以供叩拜。\n自此左右各有一间侧殿，是接待香客的地方。南面是通往一个大广场，只有峨\n嵋弟子才能过去。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/xin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/xin\""
+        },
+        {
+          "path": "d/emei/npc/guest",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guest\""
+        }
+      ],
+      "short": "华藏庵正殿",
+      "source": "d/emei/hcazhengdian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/qingyinge",
+        "south": "d/emei/heilong2"
+      },
+      "file": "d/emei/heilong1.c",
+      "id": "d/emei/heilong1",
+      "line": 8,
+      "long": "黑龙江栈道沿黑龙江而建。这里一山中开，两崖并立，形成一道宽仅数尺，\n长达几百米的深峡——白云峡。黑龙江栈道就从狭窄的白云峡中转折穿过，架\n设在绝壁上。走在栈道上，只觉道窄人危；俯视深涧，急流飞旋，山静而觉动；\n仰观头顶，天光如隙，崖开而欲合。这就是天开画图的「一线天」。栈道南通\n千佛庵，北至清音阁。",
+      "objects": [],
+      "short": "黑龙江栈道",
+      "source": "d/emei/heilong1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/heilong1",
+        "south": "d/emei/qianfoan"
+      },
+      "file": "d/emei/heilong2.c",
+      "id": "d/emei/heilong2",
+      "line": 8,
+      "long": "黑龙江栈道沿黑龙江而建。这里一山中开，两崖并立，形成一道宽仅数尺，\n长达几百米的深峡——白云峡。黑龙江栈道就从狭窄的白云峡中转折穿过，架\n设在绝壁上。走在栈道上，只觉道窄人危；俯视深涧，急流飞旋，山静而觉动；\n仰观头顶，天光如隙，崖开而欲合。这就是天开画图的「一线天」。栈道南通\n千佛庵，北至清音阁。",
+      "objects": [],
+      "short": "黑龙江栈道",
+      "source": "d/emei/heilong2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/emei/hcazhengdian",
+        "north": "d/emei/jinding",
+        "northwest": "d/emei/woyunan",
+        "south": "d/emei/duguangtai"
+      },
+      "file": "d/emei/huacangan.c",
+      "id": "d/emei/huacangan",
+      "line": 8,
+      "long": "华藏庵是金顶的主要建筑，规模宏大，中祀普贤菩萨，旁列万佛。\n　　华藏庵后边是睹光台，旁边是卧云庵。",
+      "objects": [],
+      "short": "华藏庵",
+      "source": "d/emei/huacangan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/jingji/enter",
+        "northeast": "d/emei/shierpan4",
+        "south": "d/emei/majiu2",
+        "westup": "d/emei/lianhuashi"
+      },
+      "file": "d/emei/huayanding.c",
+      "id": "d/emei/huayanding",
+      "line": 6,
+      "long": "华严顶挺拔高峭，古刹云深，殿宇孤耸，风景奇险。这里视野开阔，仰可\n见金顶巍巍，俯可望群峰罗列，许多蹲伏山间的寺院也在眼底。由此向西过数\n坡，即到莲花石，东下过十二盘可到万年寺。北面是一间马厩。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/li",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/li\""
+        },
+        {
+          "path": "d/emei/npc/girldizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girldizi\""
+        }
+      ],
+      "short": "华严顶",
+      "source": "d/emei/huayanding.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/milin2",
+        "westup": "d/emei/guanyintang"
+      },
+      "file": "d/emei/jietuopo.c",
+      "id": "d/emei/jietuopo",
+      "line": 8,
+      "long": "这里是峨嵋胜地解脱坡。坡下一座小桥，叫解脱桥。行人至此，坐桥上听\n泉声甚美。当此良辰美景，心无芥蒂，心即解脱。坡上一座庵堂，东下一片密\n林。桥下山溪向东流淌到报国寺的西面。",
+      "objects": [],
+      "short": "解脱坡",
+      "source": "d/emei/jietuopo.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/emei/bashisipan3",
+        "westup": "d/emei/wanxingan"
+      },
+      "file": "d/emei/jieyindian.c",
+      "id": "d/emei/jieyindian",
+      "line": 7,
+      "long": "接引殿右边濒崖，是金钢嘴。崖下有一块巨石，形状似钟，故名「钟石」。\n对面有一石，高耸十余丈，叫「仙人石」。由此向上仰攀即到万行庵，北下经\n「八十四盘」至洗象池。",
+      "objects": [],
+      "short": "接引殿",
+      "source": "d/emei/jieyindian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/wanxingan",
+        "south": "d/emei/huacangan",
+        "southwest": "d/emei/woyunan"
+      },
+      "file": "d/emei/jinding.c",
+      "id": "d/emei/jinding",
+      "line": 8,
+      "long": "这就是峨嵋山的主峰金顶了。此峰耸立大地，高入云表，秀丽而又壮美，\n李白赞颂它：『青冥倚天开，彩错疑画出。』登上金顶，视野豁然开朗，鸟看\n脚下，但见群峰涌绿叠翠，三江如丝如带；回首远眺，则见大雪山横亘天际，\n贡嘎山直插苍穹。",
+      "objects": [],
+      "short": "金顶",
+      "source": "d/emei/jinding.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/jingji/east",
+        "north": "d/emei/jingji/north",
+        "south": "d/emei/jingji/south",
+        "west": "d/emei/jingji/west"
+      },
+      "file": "d/emei/jingji/center.c",
+      "id": "d/emei/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/emei/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/emei/jingji/north",
+        "southwest": "d/emei/jingji/south",
+        "west": "d/emei/jingji/center"
+      },
+      "file": "d/emei/jingji/east.c",
+      "id": "d/emei/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/emei/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/emei/huayanding"
+      },
+      "file": "d/emei/jingji/enter.c",
+      "id": "d/emei/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/emei/huayanding（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/emei/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/emei/jingji/center",
+        "southeast": "d/emei/jingji/east",
+        "southwest": "d/emei/jingji/west"
+      },
+      "file": "d/emei/jingji/north.c",
+      "id": "d/emei/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/emei/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/jingji/center",
+        "northeast": "d/emei/jingji/east",
+        "northwest": "d/emei/jingji/west"
+      },
+      "file": "d/emei/jingji/south.c",
+      "id": "d/emei/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/emei/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/jingji/center",
+        "northeast": "d/emei/jingji/north",
+        "southeast": "d/emei/jingji/south"
+      },
+      "file": "d/emei/jingji/west.c",
+      "id": "d/emei/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/emei/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/jldongnei",
+        "north": "d/emei/jldongnei",
+        "out": "d/emei/jldongkou",
+        "south": "d/emei/jldongnei",
+        "west": "d/emei/jldongnei"
+      },
+      "file": "d/emei/jiulaodong.c",
+      "id": "d/emei/jiulaodong",
+      "line": 8,
+      "long": "这就是峨嵋第一大洞，洞内深窈无比，神秘难测。你一走进来，便发觉洞\n中叉洞多如迷宫，怪异莫测，似乎黝黑无底。还是快快离开吧。",
+      "objects": [
+        {
+          "path": "d/emei/npc/bat",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/bat\""
+        }
+      ],
+      "short": "九老洞",
+      "source": "d/emei/jiulaodong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/emei/jiulaodong",
+        "northeast": "d/emei/jsjdg4",
+        "northwest": "d/emei/lianhuashi"
+      },
+      "file": "d/emei/jldongkou.c",
+      "id": "d/emei/jldongkou",
+      "line": 6,
+      "long": "九老洞在仙峰寺外。传说远古时候，有九位仙叟住在这个洞里，不知他们\n生于何年，终于何年。轩辕皇帝访道于此，见一老叟，问曰：『有侣乎？』答\n曰：『九人』。这就是九老洞的来历。这个洞很深，很少有人进去，只有些人\n站在洞口谈笑呼叫（yell）。这里向西经九十九道拐到千佛庵，一路向北到莲\n花石。",
+      "objects": [
+        {
+          "path": "d/emei/npc/little_monkey",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/little_monkey\""
+        }
+      ],
+      "short": "九老洞口",
+      "source": "d/emei/jldongkou.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/emei/jiulaodong"
+      },
+      "file": "d/emei/jldongnei.c",
+      "id": "d/emei/jldongnei",
+      "line": 8,
+      "long": "这就是峨嵋第一大洞，洞内深窈无比，神秘难测。你一走进来，便发觉洞\n中叉叉洞多如迷宫，怪异莫测，似乎黝黑无底。洞里隐隐传来鸡犬鼓乐之声，\n令人惊异间，忽有蝙蝠群涌而至，扑熄火炬。还是快快离开吧。",
+      "objects": [
+        {
+          "path": "d/emei/npc/poorman",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/poorman\""
+        },
+        {
+          "path": "d/emei/npc/little_monkey",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/little_monkey\""
+        },
+        {
+          "path": "d/emei/npc/bat",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/bat\""
+        }
+      ],
+      "short": "九老洞",
+      "source": "d/emei/jldongnei.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/qianfoan",
+        "westup": "d/emei/jsjdg2"
+      },
+      "file": "d/emei/jsjdg1.c",
+      "id": "d/emei/jsjdg1",
+      "line": 8,
+      "long": "这是著名的「九十九道拐」，道路纡曲陡竖，千折百回。据说过去曾有个\n百余岁的疯僧至此，见一巨蟒挡路，便念咒驱蟒。但人们得知此处有巨蟒出没\n后，便再也无人敢碰这里的草木，并以「龙居」名之。由此东可至千佛庵，西\n达九老洞。",
+      "objects": [],
+      "short": "九十九道拐",
+      "source": "d/emei/jsjdg1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/jsjdg1",
+        "southwest": "d/emei/jsjdg3"
+      },
+      "file": "d/emei/jsjdg2.c",
+      "id": "d/emei/jsjdg2",
+      "line": 8,
+      "long": "这是著名的「九十九道拐」，道路纡曲陡竖，千折百回。据说过去曾有个\n百余岁的疯僧至此，见一巨蟒挡路，便念咒驱蟒。但人们得知此处有巨蟒出没\n后，便再也无人敢碰这里的草木，并以「龙居」名之。由此东可至千佛庵，西\n达九老洞。",
+      "objects": [],
+      "short": "九十九道拐",
+      "source": "d/emei/jsjdg2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/jsjdg2",
+        "westup": "d/emei/jsjdg4"
+      },
+      "file": "d/emei/jsjdg3.c",
+      "id": "d/emei/jsjdg3",
+      "line": 8,
+      "long": "这是著名的「九十九道拐」，道路纡曲陡竖，千折百回。据说过去曾有个\n百余岁的疯僧至此，见一巨蟒挡路，便念咒驱蟒。但人们得知此处有巨蟒出没\n后，便再也无人敢碰这里的草木，并以「龙居」名之。由此东可至千佛庵，西\n达九老洞。",
+      "objects": [],
+      "short": "九十九道拐",
+      "source": "d/emei/jsjdg3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/jsjdg3",
+        "southwest": "d/emei/jldongkou"
+      },
+      "file": "d/emei/jsjdg4.c",
+      "id": "d/emei/jsjdg4",
+      "line": 8,
+      "long": "这是著名的「九十九道拐」，道路纡曲陡竖，千折百回。据说过去曾有个\n百余岁的疯僧至此，见一巨蟒挡路，便念咒驱蟒。但人们得知此处有巨蟒出没\n后，便再也无人敢碰这里的草木，并以「龙居」名之。由此东可至千佛庵，西\n达九老洞。",
+      "objects": [],
+      "short": "九十九道拐",
+      "source": "d/emei/jsjdg4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/lengsl1",
+        "northdown": "d/emei/lingyunti",
+        "southup": "d/emei/bashisipan1"
+      },
+      "file": "d/emei/leidongping.c",
+      "id": "d/emei/leidongping",
+      "line": 8,
+      "long": "雷洞坪一带，道路艰险骇人，路左是蔽日遮天的冷杉林，路右是深不见底\n的绝壁峡谷。这里长年云遮雾罩，空蒙黑暗。岩上建有雷神殿，旁边竖一铁碑。\n由此往上是「八十四盘」至接引殿，北下到洗象池。",
+      "objects": [],
+      "short": "雷洞坪",
+      "source": "d/emei/leidongping.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/lingyunti",
+        "southup": "d/emei/lengsl2",
+        "west": "d/emei/leidongping"
+      },
+      "file": "d/emei/lengsl1.c",
+      "id": "d/emei/lengsl1",
+      "line": 7,
+      "long": "这是一片遮天蔽日的冷杉林。数人也合抱不过来的冷杉树簇在一块，棵棵\n枝繁叶茂，象一蓬蓬巨伞般伸向天空，把阳光遮得丝毫也无。看地上厚厚的枯\n枝烂叶，显然游客很少踏足此处。",
+      "objects": [],
+      "short": "冷杉林",
+      "source": "d/emei/lengsl1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/bashisipan1",
+        "northdown": "d/emei/lengsl1",
+        "southwest": "d/emei/lengsl3"
+      },
+      "file": "d/emei/lengsl2.c",
+      "id": "d/emei/lengsl2",
+      "line": 7,
+      "long": "这是一片遮天蔽日的冷杉林。数人也合抱不过来的冷杉树簇在一块，棵棵\n枝繁叶茂，象一蓬蓬巨伞般伸向天空，把阳光遮得丝毫也无。看地上厚厚的枯\n枝烂叶，显然游客很少踏足此处。",
+      "objects": [],
+      "short": "冷杉林",
+      "source": "d/emei/lengsl2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/lengsl2",
+        "southup": "d/emei/lengsl4",
+        "west": "d/emei/bashisipan2"
+      },
+      "file": "d/emei/lengsl3.c",
+      "id": "d/emei/lengsl3",
+      "line": 7,
+      "long": "这是一片遮天蔽日的冷杉林。数人也合抱不过来的冷杉树簇在一块，棵棵\n枝繁叶茂，象一蓬蓬巨伞般伸向天空，把阳光遮得丝毫也无。看地上厚厚的枯\n枝烂叶，显然游客很少踏足此处。",
+      "objects": [],
+      "short": "冷杉林",
+      "source": "d/emei/lengsl3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/lengsl3",
+        "southeast": "d/emei/jieyindian",
+        "southwest": "d/emei/bashisipan3"
+      },
+      "file": "d/emei/lengsl4.c",
+      "id": "d/emei/lengsl4",
+      "line": 7,
+      "long": "这是一片遮天蔽日的冷杉林。数人也合抱不过来的冷杉树簇在一块，棵棵\n枝繁叶茂，象一蓬蓬巨伞般伸向天空，把阳光遮得丝毫也无。看地上厚厚的枯\n枝烂叶，显然游客很少踏足此处。",
+      "objects": [],
+      "short": "冷杉林",
+      "source": "d/emei/lengsl4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/huayanding",
+        "southeast": "d/emei/jldongkou",
+        "westup": "d/emei/ztpo1"
+      },
+      "file": "d/emei/lianhuashi.c",
+      "id": "d/emei/lianhuashi",
+      "line": 8,
+      "long": "这是莲花石。此处岩石纹理纵横，形似莲花，颜如芙蓉，仿佛萼瓣层叠，\n细蕊欲绽。上有一庵，叫「莲花社」。由此往西上直达洗象池，东下左通华严\n顶，右通九老洞。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/su",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/su\""
+        },
+        {
+          "path": "kungfu/class/emei/ling",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/ling\""
+        }
+      ],
+      "short": "莲花石",
+      "source": "d/emei/lianhuashi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/fsachanfang",
+        "out": "d/emei/fushouan",
+        "west": "d/emei/fsazhaitang"
+      },
+      "file": "d/emei/lingwenge.c",
+      "id": "d/emei/lingwenge",
+      "line": 8,
+      "long": "这里是福寿庵的灵文阁，是主持静照师太传授佛法的地方。两名青衣小尼\n随侍在旁，似乎在聆听师太的教晦。阁内布置简陋，靠墙放着几把竹椅，地上\n放着几个蒲团。东首有一禅房。西面是一个斋厅。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/zhao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/zhao\""
+        }
+      ],
+      "short": "灵文阁",
+      "source": "d/emei/lingwenge.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/xixiangchi",
+        "southup": "d/emei/leidongping"
+      },
+      "file": "d/emei/lingyunti.c",
+      "id": "d/emei/lingyunti",
+      "line": 8,
+      "long": "这是凌云梯，最早是一位叫阿婆多的外国和尚在此缚木架石，以渡行人，\n又叫「胡僧梯」。路边有梅子坡，可见满坡青梅如豆，于疏枝密叶中逗引行人，\n甚有「望梅止渴」之功用。此梯北通洗象池，南至雷洞坪。",
+      "objects": [],
+      "short": "凌云梯",
+      "source": "d/emei/lingyunti.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/caopeng"
+      },
+      "file": "d/emei/majiu1.c",
+      "id": "d/emei/majiu1",
+      "line": 8,
+      "long": "这是草棚边的马厩，常年供应新鲜草料。据说此地民风淳朴，马夫们会把\n马牵到马厩好生照看，将它们喂饱饮足，再洗刷得干乾净净，一直伺候到客人\n上路。马厩中堆放著几堆草料，正中有一口泔槽。\n    马厩雨檐下的烂木柱上钉着一块破木牌。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/emei/majiu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/emei/huayanding"
+      },
+      "file": "d/emei/majiu2.c",
+      "id": "d/emei/majiu2",
+      "line": 8,
+      "long": "这是草棚边的马厩，常年供应新鲜草料。据说此地民风淳朴，马夫们会把\n马牵到马厩好生照看，将它们喂饱饮足，再洗刷得干乾净净，一直伺候到客人\n上路。马厩中堆放著几堆草料，正中有一口泔槽。\n    马厩雨檐下的烂木柱上钉着一块破木牌。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/emei/majiu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/bgs",
+        "west": "d/emei/fhs"
+      },
+      "file": "d/emei/milin1.c",
+      "id": "d/emei/milin1",
+      "line": 8,
+      "long": "这是黑森森的一片密林，楠木参天，浓阴蔽日。这里东下二里是报国寺，\n西边林间隐藏着一座庙宇。",
+      "objects": [],
+      "short": "密林",
+      "source": "d/emei/milin1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/fhs",
+        "westup": "d/emei/jietuopo"
+      },
+      "file": "d/emei/milin2.c",
+      "id": "d/emei/milin2",
+      "line": 8,
+      "long": "这是黑森森的一片密林，楠木参天，浓阴蔽日。这里西上是报国寺，东边\n林间隐藏着一座庙宇。",
+      "objects": [],
+      "short": "密林",
+      "source": "d/emei/milin2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/emei/qfadadian"
+      },
+      "file": "d/emei/qfachanfang.c",
+      "id": "d/emei/qfachanfang",
+      "line": 8,
+      "long": "这里是一间安静宽敞的禅房，乃是千佛庵中弟子打坐修行之所。地下整整\n齐齐放着许多蒲团。几位年轻师太和俗家女弟子正肃容入定。",
+      "objects": [],
+      "short": "禅房",
+      "source": "d/emei/qfachanfang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/qfachanfang",
+        "out": "d/emei/qianfoan"
+      },
+      "file": "d/emei/qfadadian.c",
+      "id": "d/emei/qfadadian",
+      "line": 8,
+      "long": "千佛庵殿宇高广宏阔，清洁庄严。庵内有一具七万千佛莲灯，有纹龙七条\n环于灯体，并有佛像数百周匝排列，雕缕精致无比。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/hui",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/hui\""
+        },
+        {
+          "path": "kungfu/class/emei/wenyin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/wenyin\""
+        }
+      ],
+      "short": "千佛庵大殿",
+      "source": "d/emei/qfadadian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/emei/qfadadian",
+        "north": "d/emei/heilong2",
+        "southwest": "d/emei/jsjdg1"
+      },
+      "file": "d/emei/qianfoan.c",
+      "id": "d/emei/qianfoan",
+      "line": 8,
+      "long": "此处是洪椿坪千佛庵。山间小坪坝，四面层峦叠障，峰环岭护；两侧深谷\n幽岚，溪涧玲叮。坪上古木扶疏，亭亭如盖，山阴沁透，白雾飘游，极为幽静\n清凉。此处常见雨雾霏霏，林中迷迷蒙蒙，乃山中雾气所为。正所谓「山行本\n无雨，空翠湿人衣」。这就是誉为奇观的「洪椿晓雨」。此处殿美景幽，气象\n新异，令人心醉。沿途南上是「九十九道拐」，北下经黑龙江栈道至清音阁。",
+      "objects": [],
+      "short": "千佛庵",
+      "source": "d/emei/qianfoan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/emei/xiaoshulin4"
+      },
+      "file": "d/emei/qinggong.c",
+      "id": "d/emei/qinggong",
+      "line": 7,
+      "long": "这是峨嵋山金顶华藏庵外的一片小树林峨嵋寝宫。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/zhou",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/zhou\""
+        }
+      ],
+      "short": "峨嵋寝宫",
+      "source": "d/emei/qinggong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/emei/bailongdong",
+        "southeast": "d/emei/zhongfengsi",
+        "southwest": "d/emei/heilong1"
+      },
+      "file": "d/emei/qingyinge.c",
+      "id": "d/emei/qingyinge",
+      "item_desc": [
+        {
+          "label": "石碑",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_shibei :)"
+        }
+      ],
+      "line": 9,
+      "long": "这里是峨嵋山的清音阁。此阁位于牛心岭下，东有白龙江，西有黑龙江，\n两江之水交汇于清音阁下。江上有拱桥两座，分夸黑龙白龙二江，这就是双飞\n桥。两江合流处，有一数米高的黑褐色巨石傲然挺立，形似牛心，名之为「牛\n心石」。桥边立有一石碑(shibei)。由此向西上，左行是黑龙江栈道，右路至\n白龙洞，东去中峰寺。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/xian",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/xian\""
+        },
+        {
+          "path": "d/emei/npc/girldizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girldizi\""
+        }
+      ],
+      "short": "清音阁",
+      "source": "d/emei/qingyinge.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/xiaolu2",
+        "southwest": "d/emei/qsjie2",
+        "west": "d/city3/road1"
+      },
+      "file": "d/emei/qsjie1.c",
+      "id": "d/emei/qsjie1",
+      "line": 6,
+      "long": "快到峨嵋山了。这是一条通往峨嵋山的青石阶，两旁绿树荫蔽，空气十分\n清新。时常能见到些游人香客。",
+      "objects": [
+        {
+          "path": "d/emei/npc/youngwoman",
+          "quantity": 1,
+          "raw": "__DIR__+\"npc/youngwoman\""
+        },
+        {
+          "path": "d/emei/npc/puren",
+          "quantity": 1,
+          "raw": "__DIR__+\"npc/puren\""
+        }
+      ],
+      "short": "青石阶",
+      "source": "d/emei/qsjie1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/qsjie1",
+        "southup": "d/emei/bgsgate",
+        "southwest": "d/dali/road1",
+        "west": "d/emei/caopeng"
+      },
+      "file": "d/emei/qsjie2.c",
+      "id": "d/emei/qsjie2",
+      "line": 8,
+      "long": "已经是峨嵋山脚下了。南面一条通往峨嵋的青石阶，两旁绿树荫蔽，空气\n十分清新。西南方通向南诏的大理国。西边好象有人搭了个小草棚。",
+      "objects": [],
+      "short": "青石阶",
+      "source": "d/emei/qsjie2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/chunyangdian",
+        "south": "d/emei/fushouan",
+        "westup": "d/emei/zhongfengsi"
+      },
+      "file": "d/emei/shenshuian.c",
+      "id": "d/emei/shenshuian",
+      "line": 8,
+      "long": "神水庵位于宝掌峰下，庵前有大峨石和玉液泉，泉出石下，清澈无比，终\n年不涸。一株大海棠树，已是数百苍龄，抱可数围，高达十余丈。旁边有福寿\n庵；由此西上中峰寺，东下纯阳殿。",
+      "objects": [],
+      "short": "神水庵",
+      "source": "d/emei/shenshuian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/wannianan",
+        "southwest": "d/emei/shierpan2"
+      },
+      "file": "d/emei/shierpan1.c",
+      "id": "d/emei/shierpan1",
+      "line": 8,
+      "long": "这里石阶陡折多弯，号称「十二盘」。由此西上可达华严顶，东下则到万\n年庵。",
+      "objects": [],
+      "short": "十二盘",
+      "source": "d/emei/shierpan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/shierpan1",
+        "westup": "d/emei/shierpan3"
+      },
+      "file": "d/emei/shierpan2.c",
+      "id": "d/emei/shierpan2",
+      "line": 8,
+      "long": "这里石阶陡折多弯，号称「十二盘」。由此西上可达华严顶，东下则到万\n年庵。",
+      "objects": [],
+      "short": "十二盘",
+      "source": "d/emei/shierpan2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/shierpan2",
+        "southwest": "d/emei/shierpan4"
+      },
+      "file": "d/emei/shierpan3.c",
+      "id": "d/emei/shierpan3",
+      "line": 8,
+      "long": "这里石阶陡折多弯，号称「十二盘」。你见路边有个八音池，有人正在向\n池中击掌(clap)。由此西上可达华严顶，东下则到万年庵。",
+      "objects": [],
+      "short": "十二盘",
+      "source": "d/emei/shierpan3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/shierpan3",
+        "southwest": "d/emei/huayanding"
+      },
+      "file": "d/emei/shierpan4.c",
+      "id": "d/emei/shierpan4",
+      "line": 6,
+      "long": "这里石阶陡折多弯，号称「十二盘」。由此西上可达华严顶，东下则到万\n年庵。",
+      "objects": [],
+      "short": "十二盘",
+      "source": "d/emei/shierpan4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/st8"
+      },
+      "file": "d/emei/ssyb.c",
+      "id": "d/emei/ssyb",
+      "line": 7,
+      "long": "你终于游到崖壁。抬头上望，微见天光。壁面潮湿，裂缝中微有水渗\n出。脚下是污浊的臭水，四周的景物都看不清。向东就是你来时的水潭。",
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "舍身崖壁",
+      "source": "d/emei/ssyb.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st0.c",
+      "id": "d/emei/st0",
+      "line": 8,
+      "long": "你命大，正好跌在舍身崖下深潭中。昏迷中醒来，四周黑蒙蒙，什么都看\n不清。潭水发着恶臭，偶尔还触及一两根不知是人是兽的枯骨，让你全身直起\n鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st0.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st1.c",
+      "id": "d/emei/st1",
+      "line": 8,
+      "long": "四周黑蒙蒙，什么都看不清。潭水发着恶臭，偶尔还触及一两根不知是人\n是兽的枯骨，让你全身直起鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，\n四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st2.c",
+      "id": "d/emei/st2",
+      "line": 8,
+      "long": "四周黑蒙蒙，什么都看不清。潭水发着恶臭，偶尔还触及一两根不知是人\n是兽的枯骨，让你全身直起鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，\n四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st3.c",
+      "id": "d/emei/st3",
+      "line": 8,
+      "long": "四周黑蒙蒙，什么都看不清。潭水发着恶臭，偶尔还触及一两根不知是人\n是兽的枯骨，让你全身直起鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，\n四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st4.c",
+      "id": "d/emei/st4",
+      "line": 8,
+      "long": "四周黑蒙蒙，什么都看不清。潭水发着恶臭，偶尔还触及一两根不知是人\n是兽的枯骨，让你全身直起鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，\n四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st5.c",
+      "id": "d/emei/st5",
+      "line": 8,
+      "long": "四周黑蒙蒙，什么都看不清。潭水发着恶臭，偶尔还触及一两根不知是人\n是兽的枯骨，让你全身直起鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，\n四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st6.c",
+      "id": "d/emei/st6",
+      "line": 8,
+      "long": "四周黑蒙蒙，什么都看不清。潭水发着恶臭，偶尔还触及一两根不知是人\n是兽的枯骨，让你全身直起鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，\n四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st7.c",
+      "id": "d/emei/st7",
+      "line": 8,
+      "long": "四周黑蒙蒙，什么都看不清。潭水发着恶臭，偶尔还触及一两根不知是人\n是兽的枯骨，让你全身直起鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，\n四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/emei/st8.c",
+      "id": "d/emei/st8",
+      "line": 8,
+      "long": "四周黑蒙蒙，什么都看不清。潭水发着恶臭，偶尔还触及一两根不知是人\n是兽的枯骨，让你全身直起鸡皮疙瘩。你漂浮在水中，无助至极。情急之下，\n四处张望(wang)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/emei/npc/frog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/frog\""
+        }
+      ],
+      "short": "深潭",
+      "source": "d/emei/st8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/emei/wnadian",
+        "southdown": "d/emei/bailongdong",
+        "westup": "d/emei/shierpan1"
+      },
+      "file": "d/emei/wannianan.c",
+      "id": "d/emei/wannianan",
+      "line": 8,
+      "long": "万年庵建在一座突起的山峰上，周围古木森森，清泉淙淙，闲步无坎，吟\n游无坷，景色非常迷人。由此西上过十二盘可达华严顶，南下至白龙洞。",
+      "objects": [],
+      "short": "万年庵",
+      "source": "d/emei/wannianan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/jieyindian",
+        "southup": "d/emei/jinding"
+      },
+      "file": "d/emei/wanxingan.c",
+      "id": "d/emei/wanxingan",
+      "line": 8,
+      "long": "太子坪万行庵是古智禅师创建的。庵外满山长满莎椤花，花数芭合成一朵，\n叶子包在花外，古人以其根坚难易而盛赞之，以喻洁身自好之高贵品质。由此\n向南上便至金顶，下至接引殿。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/jia",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/jia\""
+        }
+      ],
+      "short": "万行庵",
+      "source": "d/emei/wanxingan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wudang/sanbuguan",
+        "southwest": "d/emei/xiaolu1"
+      },
+      "file": "d/emei/wdroad.c",
+      "id": "d/emei/wdroad",
+      "line": 8,
+      "long": "你走在一条黄土大道上，不时地有人挂剑跨马匆匆而过。\n    东北通向武当。",
+      "objects": [],
+      "short": "大道",
+      "source": "d/emei/wdroad.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/emei/wnadian"
+      },
+      "file": "d/emei/wnachanfang.c",
+      "id": "d/emei/wnachanfang",
+      "line": 8,
+      "long": "这里是一间安静宽敞的禅房，乃是庵中弟子打坐修行之所。地下整整\n齐齐地放着许多蒲团。几位年轻师太和俗家女弟子正肃容入定。",
+      "objects": [],
+      "short": "禅房",
+      "source": "d/emei/wnachanfang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/wnachanfang",
+        "out": "d/emei/wannianan"
+      },
+      "file": "d/emei/wnadian.c",
+      "id": "d/emei/wnadian",
+      "line": 8,
+      "long": "这里是万年庵的拱顶无梁砖殿。砖殿四壁为正方形，顶为穹窿圆拱形，殿\n内有普贤菩萨骑六牙白象的铜铸像一尊。拱顶无梁砖殿四壁下方，有小龛二十\n四个，内各供铁铸佛像一尊。四壁上方则有横龛六道，列置铜铸小佛三百零七\n个。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/kong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/kong\""
+        },
+        {
+          "path": "kungfu/class/emei/wenfang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/wenfang\""
+        }
+      ],
+      "short": "万年庵砖殿",
+      "source": "d/emei/wnadian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/jinding",
+        "out": "d/emei/dgtsheshenya",
+        "southeast": "d/emei/huacangan"
+      },
+      "file": "d/emei/woyunan.c",
+      "id": "d/emei/woyunan",
+      "line": 8,
+      "long": "卧云庵旁边有个井络泉，据说以前曾因饮水人多而干涸，众尼为之诵经，\n于是泉水复出。出了卧云庵便是睹光台，旁边是华藏庵。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/xuan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/xuan\""
+        }
+      ],
+      "short": "卧云庵",
+      "source": "d/emei/woyunan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/wdroad",
+        "west": "d/emei/xiaolu2"
+      },
+      "file": "d/emei/xiaolu1.c",
+      "id": "d/emei/xiaolu1",
+      "line": 8,
+      "long": "这是四川与湖北的交界。一条静悄悄的小土路，两旁有疏疏落落的农舍耕\n田，但路上行人很少，都匆匆赶路。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/emei/xiaolu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/xiaolu1",
+        "south": "d/emei/qsjie1"
+      },
+      "file": "d/emei/xiaolu2.c",
+      "id": "d/emei/xiaolu2",
+      "line": 8,
+      "long": "这是四川与湖北的交界。一条静悄悄的小土路，两旁有疏疏落落的农舍耕\n田，但路上行人很少，都匆匆赶路。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/emei/xiaolu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/emei/xiaoshulin2"
+      },
+      "file": "d/emei/xiaoshulin1.c",
+      "id": "d/emei/xiaoshulin1",
+      "line": 7,
+      "long": "这是峨嵋山金顶华藏庵外的一片小树林。林中没有路，但地上依稀有些足\n迹，似乎刚有人走过。北面有一扇小窗。",
+      "objects": [],
+      "short": "小树林",
+      "source": "d/emei/xiaoshulin1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/xiaoshulin1",
+        "south": "d/emei/xiaoshulin3"
+      },
+      "file": "d/emei/xiaoshulin2.c",
+      "id": "d/emei/xiaoshulin2",
+      "line": 7,
+      "long": "这是峨嵋山金顶华藏庵外的一片小树林。林中没有路，但地上依稀有些足\n迹，似乎刚有人走过。",
+      "objects": [],
+      "short": "小树林",
+      "source": "d/emei/xiaoshulin2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/xiaoshulin2",
+        "southeast": "d/emei/xiaoshulin4"
+      },
+      "file": "d/emei/xiaoshulin3.c",
+      "id": "d/emei/xiaoshulin3",
+      "line": 7,
+      "long": "这是峨嵋山金顶华藏庵外的一片小树林。林中没有路，但地上依稀有些足\n迹，似乎刚有人走过。",
+      "objects": [],
+      "short": "小树林",
+      "source": "d/emei/xiaoshulin3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/emei/qinggong",
+        "northwest": "d/emei/xiaoshulin3"
+      },
+      "file": "d/emei/xiaoshulin4.c",
+      "id": "d/emei/xiaoshulin4",
+      "line": 5,
+      "long": "这是峨嵋山金顶华藏庵外的一片小树林。北边是峨嵋派女弟子们的寝宫的\n窗户，窗下好像蹲着一个人。",
+      "objects": [
+        {
+          "path": "d/emei/npc/xiaosong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaosong\""
+        }
+      ],
+      "short": "小树林",
+      "source": "d/emei/xiaoshulin4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/ztpo2",
+        "southup": "d/emei/lingyunti"
+      },
+      "file": "d/emei/xixiangchi.c",
+      "id": "d/emei/xixiangchi",
+      "item_desc": [
+        {
+          "label": "【小池】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_pool :)"
+        }
+      ],
+      "line": 9,
+      "long": "洗象池原只是一亭，亭前有一个石砌的小池(pool)，池边不远就是危岩。\n洗象池寓于一片冷杉林中，有若白云深处的仙山琼阁。若是云收雾敛、碧空万\n里、月朗中天时，便觉万籁俱寂，清光无限，宛若身在天宫，彻体生凉。这正\n是著名的「象池池夜」。由此向南上攀，便至雷洞坪，东下至莲花石。",
+      "objects": [],
+      "short": "洗象池",
+      "source": "d/emei/xixiangchi.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/emei/guiyunge"
+      },
+      "file": "d/emei/yunufeng.c",
+      "id": "d/emei/yunufeng",
+      "line": 8,
+      "long": "这是归云阁边的玉女峰，峰顶有一个四尺见方的小池，深亦四尺，四季不\n枯，传为天女沐浴之器。古时州刺史冯楫，曾在此结茅而居，发奋诵读《华严\n经》，不食人间烟火，于是玉女下凡，为他馈赠食物。",
+      "objects": [
+        {
+          "path": "kungfu/class/emei/fang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"emei\") + \"/fang\""
+        }
+      ],
+      "short": "玉女峰",
+      "source": "d/emei/yunufeng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/shenshuian",
+        "northwest": "d/emei/qingyinge"
+      },
+      "file": "d/emei/zhongfengsi.c",
+      "id": "d/emei/zhongfengsi",
+      "line": 8,
+      "long": "中峰寺在白云峰下，始建于晋代，原为道观。传说观内的道人每年在三月\n三日都献身给山中一条大蟒，以为可以升仙。后来有个从资州来的明果禅师，\n杀了那条大蟒，道士们始知上当，感激不已，自愿改信佛教，从此改观为寺。\n这里往北可到清音阁，东下至神水庵。",
+      "objects": [
+        {
+          "path": "d/emei/npc/guest",
+          "quantity": 1,
+          "raw": "__DIR__+\"npc/guest\""
+        }
+      ],
+      "short": "中峰寺",
+      "source": "d/emei/zhongfengsi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/lianhuashi",
+        "westup": "d/emei/ztpo2"
+      },
+      "file": "d/emei/ztpo1.c",
+      "id": "d/emei/ztpo1",
+      "line": 8,
+      "long": "莲花石与洗象池之间，道路陡绝，石栈若齿，直上蓝天，石蹬达一千三百\n多级，是在陡峭山壁上开凿出来的坡道。人行其上，前后顶踵相接，一如登天。\n这段路叫「鹁鸽钻天」，这段陡坡也因此而叫「钻天坡」。这里西上坡顶便到\n洗象池，东下可达莲花石。",
+      "objects": [],
+      "short": "钻天坡",
+      "source": "d/emei/ztpo1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/emei/ztpo1",
+        "westup": "d/emei/xixiangchi"
+      },
+      "file": "d/emei/ztpo2.c",
+      "id": "d/emei/ztpo2",
+      "line": 8,
+      "long": "莲花石与洗象池之间，道路陡绝，石栈若齿，直上蓝天，石蹬达一千三百\n多级，是在陡峭山壁上开凿出来的坡道。人行其上，前后顶踵相接，一如登天。\n这段路叫「鹁鸽钻天」，这段陡坡也因此而叫「钻天坡」。这里西上坡顶便到\n洗象池，东下可达莲花石。",
+      "objects": [],
+      "short": "钻天坡",
+      "source": "d/emei/ztpo2.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/emei/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 231,
+    "exits_dynamic": 0,
+    "exits_resolved": 231,
+    "exits_static": 231,
+    "exits_unresolved": 0,
+    "object_ref_entries": 79,
+    "rooms": 110,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 47,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 9
+  },
+  "strict_exits": false
+}

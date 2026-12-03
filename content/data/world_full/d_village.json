@@ -1,0 +1,574 @@
+{
+  "area": "d/village",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/village/sroad3",
+        "northwest": "d/village/alley2"
+      },
+      "file": "d/village/alley1.c",
+      "id": "d/village/alley1",
+      "line": 5,
+      "long": "这是一条黑暗、肮脏的小巷，空气中仿佛飘扬着一股罪恶的气息，西\n北边通向小巷深处，正人君子是不会往那边走去的。往东走就会回到村中\n大路了。",
+      "objects": [],
+      "short": "小巷",
+      "source": "d/village/alley1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/village/alley1"
+      },
+      "file": "d/village/alley2.c",
+      "id": "d/village/alley2",
+      "line": 7,
+      "long": "这里是小巷的尽头，一只破木箱上摆着几样粗制的玩具，地上乱扔着\n些鸡骨头，空气中有一股鸡香、酒香和汗臭混杂在一起的味道。看来这里\n是村内地痞、流氓聚集的地方。",
+      "objects": [
+        {
+          "path": "d/village/npc/punk",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/punk\""
+        },
+        {
+          "path": "d/village/npc/dipi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dipi\""
+        }
+      ],
+      "short": "小巷尽头",
+      "source": "d/village/alley2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/bighouse2",
+        "west": "d/village/sroad4"
+      },
+      "file": "d/village/bighouse1.c",
+      "id": "d/village/bighouse1",
+      "line": 7,
+      "long": "这是一间很普通的青砖瓦房，但在这个小村子里已是首屈一指的“豪\n宅”了。这里是前厅，厅里的摆设很简单，乡下土财主都很财迷，就算有\n几个钱儿，也是舍不得花。东边是个小门通向内室。",
+      "objects": [],
+      "short": "前厅",
+      "source": "d/village/bighouse1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/village/bighouse1"
+      },
+      "file": "d/village/bighouse2.c",
+      "id": "d/village/bighouse2",
+      "line": 7,
+      "long": "这里是一间寝室，屋子中间有一张大床，床上的被褥居然是绸缎的，\n看来这个土财主对自己并不是十分刻薄。屋里摆着几只木箱子，墙角里有\n一只大柜子(cabinet)。",
+      "objects": [],
+      "short": "内室",
+      "source": "d/village/bighouse2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/huashan/path1",
+        "west": "d/village/eroad1"
+      },
+      "file": "d/village/eexit.c",
+      "id": "d/village/eexit",
+      "line": 7,
+      "long": "这里是华山脚下，虽然远离县城，却没有什麽山贼草寇在附近出没。\n往东就是上山的路了。西边是一个小村庄，村子里人家并不多，村民们过\n着日出而作，日落而息的宁静生活。",
+      "objects": [
+        {
+          "path": "d/village/npc/boy",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boy\""
+        }
+      ],
+      "short": "东村口",
+      "source": "d/village/eexit.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/village/eroad1"
+      },
+      "file": "d/village/ehouse1.c",
+      "id": "d/village/ehouse1",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "牌子上写道：\n\t手杖(stick)\t一百文\n\t麻鞋(shoes)\t一百五十文\n\t水壶(bottle)\t一百文\n\n\t\t兼售 皮蛋(egg) 五十文，茶水(not yet) xx。 \n"
+        }
+      ],
+      "line": 7,
+      "long": "这是一个简单的草棚，地上摆著一堆堆的货物，上山的游客可以在这\n买些上山用品。草棚的墙上贴着个牌子，是个价目表(sign)。",
+      "objects": [
+        {
+          "path": "d/village/npc/seller",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/seller\""
+        }
+      ],
+      "short": "草棚",
+      "source": "d/village/ehouse1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/village/eroad2"
+      },
+      "file": "d/village/ehouse2.c",
+      "id": "d/village/ehouse2",
+      "line": 7,
+      "long": "这是一间很结实的房子，虽然也是间土坯房，但看的出建造的比村里\n其他的土坯房要好很多。墙上挂着、地下摆着一些农具。",
+      "objects": [
+        {
+          "path": "d/village/npc/dibao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dibao\""
+        }
+      ],
+      "short": "民宅",
+      "source": "d/village/ehouse2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/eexit",
+        "south": "d/village/ehouse1",
+        "west": "d/village/eroad2"
+      },
+      "file": "d/village/eroad1.c",
+      "id": "d/village/eroad1",
+      "line": 7,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。一条碎石路，往西通向村子的中心，\n往东就是出村的路了。南面是一间很简陋的草棚。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/village/eroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/eroad1",
+        "north": "d/village/ehouse2",
+        "west": "d/village/eroad3"
+      },
+      "file": "d/village/eroad2.c",
+      "id": "d/village/eroad2",
+      "line": 7,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。这是一条东西向的碎石路，北面是间\n结实的民宅。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/village/eroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/eroad2",
+        "north": "d/village/shop",
+        "south": "d/village/smithy1",
+        "west": "d/village/square"
+      },
+      "file": "d/village/eroad3.c",
+      "id": "d/village/eroad3",
+      "line": 7,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。这是一条东西向的碎石路，往西就是\n村子中心的打谷场了，南面是一间铁匠铺子，北面是家杂货店。",
+      "objects": [
+        {
+          "path": "d/village/npc/girl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girl\""
+        }
+      ],
+      "short": "碎石路",
+      "source": "d/village/eroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/village/hsroad2",
+        "south": "d/changan/road2"
+      },
+      "file": "d/village/hsroad1.c",
+      "id": "d/village/hsroad1",
+      "line": 6,
+      "long": "你走在一条青石大道上，人来人往非常繁忙，不时地有人骑着马匆匆而过。\n大道两旁有一些小货摊，似乎是一处集市。南边通向扬州城。",
+      "objects": [
+        {
+          "path": "d/village/npc/girl",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/girl\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/village/hsroad1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/huashan/jzroad1",
+        "northwest": "d/village/hsroad3",
+        "south": "d/village/hsroad1"
+      },
+      "file": "d/village/hsroad2.c",
+      "id": "d/village/hsroad2",
+      "line": 6,
+      "long": "你走在一条青石大道上，南边隐约可见到扬州城的城墙。北面两条土路分\n岔通向山里。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/village/hsroad2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/village/sexit",
+        "southeast": "d/village/hsroad2"
+      },
+      "file": "d/village/hsroad3.c",
+      "id": "d/village/hsroad3",
+      "line": 6,
+      "long": "一条坑坑洼洼的土路，弯弯曲曲的通向山里。",
+      "objects": [
+        {
+          "path": "d/taishan/npc/tangzi",
+          "quantity": 4,
+          "raw": "\"/d/taishan/npc/tangzi\""
+        }
+      ],
+      "short": "黄土路",
+      "source": "d/village/hsroad3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/village/nwroad2"
+      },
+      "file": "d/village/nwhouse.c",
+      "id": "d/village/nwhouse",
+      "line": 7,
+      "long": "这是一个小房间，屋子里飘着一股大葱加香粉的味道。靠墙摆着张大\n床，床头有个小梳妆台。",
+      "objects": [
+        {
+          "path": "d/village/npc/cuihua",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cuihua\""
+        }
+      ],
+      "short": "民房",
+      "source": "d/village/nwhouse.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/village/temple1",
+        "southeast": "d/village/nwroad2",
+        "west": "d/village/wexit"
+      },
+      "file": "d/village/nwroad1.c",
+      "id": "d/village/nwroad1",
+      "line": 5,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。东北边有间小庙，庙匾上的字早已模\n糊不清，看不出是什麽庙了。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/village/nwroad1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/village/nwroad1",
+        "southeast": "d/village/square",
+        "southwest": "d/village/nwhouse"
+      },
+      "file": "d/village/nwroad2.c",
+      "id": "d/village/nwroad2",
+      "line": 7,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。东南边就是村子中心的打谷场了，西\n南是间民房。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/village/nwroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/village/sroad1",
+        "south": "d/village/hsroad3"
+      },
+      "file": "d/village/sexit.c",
+      "id": "d/village/sexit",
+      "line": 5,
+      "long": "这里是华山脚下，虽然远离县城，却没有什麽山贼草寇在附近出没。\n西面是一个小村庄，看来村子里人家不多，村民们过着日出而作，日落而\n息的宁静生活。穿过这个小村子，就是上华山的山路了。",
+      "objects": [
+        {
+          "path": "d/village/npc/dog",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dog\""
+        }
+      ],
+      "short": "南村口",
+      "source": "d/village/sexit.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/village/wexit"
+      },
+      "file": "d/village/shack.c",
+      "id": "d/village/shack",
+      "line": 7,
+      "long": "这是一间十分简陋，四壁漏风的小房子，屋子里连一张象样的床都没\n有，只有一面门板上面铺着些干草。这屋子的主人一定是贫困潦倒，穷的\n叮当响。",
+      "objects": [
+        {
+          "path": "d/village/npc/poorman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/poorman\""
+        }
+      ],
+      "short": "民宅",
+      "source": "d/village/shack.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/village/eroad3"
+      },
+      "file": "d/village/shop.c",
+      "id": "d/village/shop",
+      "line": 7,
+      "long": "这是一间小小的杂货店，经营些油、盐、酱、醋及日用百货，村子里\n的人多数是很穷，除了生活必需品，这里很少贩卖其它物品。",
+      "objects": [
+        {
+          "path": "d/village/npc/xiejian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiejian\""
+        }
+      ],
+      "short": "杂货店",
+      "source": "d/village/shop.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/village/sroad2"
+      },
+      "file": "d/village/shouse.c",
+      "id": "d/village/shouse",
+      "line": 7,
+      "long": "这是一间用土坯搭成的房屋，屋里只有几件残破的家俱。在靠门口的\n墙角有一只空空的笼子，大概曾经用来养过鸡、鸭之类的家禽。",
+      "objects": [
+        {
+          "path": "d/village/npc/oldwoman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/oldwoman\""
+        }
+      ],
+      "short": "小土房",
+      "source": "d/village/shouse.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/smithy2",
+        "north": "d/village/eroad3"
+      },
+      "file": "d/village/smithy1.c",
+      "id": "d/village/smithy1",
+      "line": 7,
+      "long": "这是一间甚是简陋的铁匠铺，入门正中是个大铁砧，满地煤渣碎铁，\n墙上挂着几张犁头，屋子的角落里堆着几把破锄头、镰刀，靠墙放着几把\n新出炉的铁锤。东面有一个小门，门上挂著个破布帘。",
+      "objects": [
+        {
+          "path": "d/village/npc/smith",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/smith\""
+        }
+      ],
+      "short": "铁匠铺",
+      "source": "d/village/smithy1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/village/smithy1"
+      },
+      "file": "d/village/smithy2.c",
+      "id": "d/village/smithy2",
+      "item_desc": [
+        {
+          "label": "长剑",
+          "text": "这是一把看起来挺普通的剑，连剑鞘都没有，大概新出炉不久。\n你一撩布帘，正要出去，在外间炉火映照下，一眼瞥见剑身上仿\n佛有些花纹。你伸手想把剑拿起来看个究竟，可一恍惚间，居然\n抓了个空。你不信邪的再要拿，又是抓了个空。你注意到桌上酒\n杯、茶碗的位置似乎有些怪。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是铁匠的住宅，屋子里十分简单，靠墙有一张木床，墙角摆着个小\n桌子，桌上胡乱的摆着几个酒杯、茶碗，桌上靠墙放着一把长剑(sword)。\n西边有个小门，门上挂著个破布帘，出去就是铁匠的铺子了。",
+      "objects": [],
+      "short": "小房间",
+      "source": "d/village/smithy2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/eroad3",
+        "northwest": "d/village/nwroad2",
+        "south": "d/village/sroad4"
+      },
+      "file": "d/village/square.c",
+      "id": "d/village/square",
+      "line": 6,
+      "long": "这里是村子的中心，一个平坦的广场，每年秋收打谷就在这。广场东 \n角有棵大槐树，平日茶余饭後，村里的男女老少都爱聚在这里谈天说地。      ",
+      "objects": [
+        {
+          "path": "d/village/npc/kid",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/kid\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "打谷场",
+      "source": "d/village/square.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/village/sroad2",
+        "south": "d/village/sexit"
+      },
+      "file": "d/village/sroad1.c",
+      "id": "d/village/sroad1",
+      "line": 7,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。一条碎石路，往北通向村子的中心，\n往南就是出村的路了。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/village/sroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/shouse",
+        "north": "d/village/sroad3",
+        "south": "d/village/sroad1"
+      },
+      "file": "d/village/sroad2.c",
+      "id": "d/village/sroad2",
+      "line": 7,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。这是一条南北向的碎石路，东面是一\n间小土房。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/village/sroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/village/sroad4",
+        "south": "d/village/sroad2",
+        "west": "d/village/alley1"
+      },
+      "file": "d/village/sroad3.c",
+      "id": "d/village/sroad3",
+      "line": 7,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。这是一条南北向的碎石路，西边有一\n条黑黑暗暗的小巷子。",
+      "objects": [
+        {
+          "path": "d/village/npc/boy",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/boy\""
+        }
+      ],
+      "short": "碎石路",
+      "source": "d/village/sroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/bighouse1",
+        "north": "d/village/square",
+        "south": "d/village/sroad3"
+      },
+      "file": "d/village/sroad4.c",
+      "id": "d/village/sroad4",
+      "line": 7,
+      "long": "这是一个宁静的小村子，稀稀落落的分布着几十间土坯泥房，看来村\n中人家不多，而且大都生活很艰辛。这是一条南北向的碎石路，往北就是\n村子中心的打谷场了，东面是村里唯一的青砖瓦房。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/village/sroad4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/village/nwroad1"
+      },
+      "file": "d/village/temple1.c",
+      "id": "d/village/temple1",
+      "item_desc": [
+        {
+          "label": "【大洞】",
+          "text": "看来这个大洞被人凿开不久，洞那边好象有个小棚子。\n\u001b009钻洞:enter hole\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一间十分破旧的小庙，庙里供的神像是赵玄坛，神像已经很残破\n了，神案上也积了很多尘土，看来已有很久没人来上香进供了。大概村民\n贫困的太久，已不再寄望於财神爷降福给他们了。神像後面的墙上有个半\n人多高的洞(hole)。",
+      "objects": [],
+      "short": "玄坛庙",
+      "source": "d/village/temple1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/village/temple1"
+      },
+      "file": "d/village/temple2.c",
+      "id": "d/village/temple2",
+      "line": 5,
+      "long": "这是一个临时搭起来的小棚子。",
+      "objects": [
+        {
+          "path": "d/village/npc/wang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wang\""
+        }
+      ],
+      "short": "小棚子",
+      "source": "d/village/temple2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/village/nwroad1",
+        "north": "d/village/shack",
+        "northwest": "d/heimuya/road6"
+      },
+      "file": "d/village/wexit.c",
+      "id": "d/village/wexit",
+      "line": 6,
+      "long": "这里是华山脚下，虽然远离县城，却没有什麽山贼草寇在附近出没。\n东面是一个小村庄，看来村子里人家不多，村民们过着日出而作，日落而\n息的宁静生活。穿过这个小村子，就是上华山的山路了。北边有间破房子。",
+      "objects": [
+        {
+          "path": "d/village/npc/kid",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "西村口",
+      "source": "d/village/wexit.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/village/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 61,
+    "exits_dynamic": 0,
+    "exits_resolved": 61,
+    "exits_static": 61,
+    "exits_unresolved": 0,
+    "object_ref_entries": 19,
+    "rooms": 30,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 17,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

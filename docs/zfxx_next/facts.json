@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-27",
+  "git_head": "c62c0879",
+  "gate": {
+    "passed": 5163,
+    "skipped": 8,
+    "xfailed": 2,
+    "seconds": 307.0,
+    "jobs": 4
+  },
+  "world": {
+    "rooms": 4774,
+    "A": 2950,
+    "B": 893,
+    "E": 104,
+    "C": 827,
+    "reachable": 3947,
+    "reachable_pct": 82.677,
+    "default_955": {
+      "in_full": 955,
+      "reachable": 859,
+      "unreachable": 96
+    },
+    "static_exits": {
+      "resolved": 10418,
+      "unresolved": 7,
+      "dangling": 118,
+      "entries": 10771,
+      "dynamic": 346
+    },
+    "entry_points": {
+      "total": 40,
+      "carriage": 15,
+      "fuben": 7,
+      "pk": 12,
+      "challenge": 6,
+      "assumed_available": 25,
+      "deferred": 9
+    },
+    "c_subset": 722,
+    "c_modelable": 9,
+    "c_unknown": 713
+  },
+  "defects": {
+    "A": 7,
+    "B": 23,
+    "C": 5,
+    "total": 35,
+    "latest": "D-54"
+  },
+  "perform": {
+    "rules": 29,
+    "effects": 29,
+    "executable": 25,
+    "sampled": 25,
+    "unsampled": 0,
+    "scanned_rules": 692
+  },
+  "hooks": {
+    "modeled": 160,
+    "live": 160,
+    "total": 229,
+    "pending_dynamic": 69,
+    "excluded": 0
+  },
+  "npc": {
+    "static_behavior": 1489,
+    "static_combat": 115,
+    "dynamic": 1
+  },
+  "quest_receivers": 144,
+  "quest_receiver_breakdown": {
+    "supply": 24,
+    "explore": 18,
+    "search_pairs": 60,
+    "deliver": 42,
+    "connected_playable": 23,
+    "full": 129
+  },
+  "virtual_rooms": 2,
+  "virtual_room_families": [
+    "d/fuben_langhuan/langhuan7",
+    "d/fuben_wutad/wuxita"
+  ],
+  "sources": {
+    "gate": [
+      "docs/HANDOFF.md",
+      "docs/HANDOFF_NEXT_2026-11-25.md",
+      "docs/DEFECTS.md",
+      "docs/DEFECTS_CLASSIFICATION.md",
+      "docs/GAMEPLAY_UPGRADE_MATRIX.md",
+      "docs/DECISIONS_PENDING.md"
+    ],
+    "world": [
+      "docs/WORLD_SWITCH_PLAN.md",
+      "docs/HANDOFF.md",
+      "docs/HANDOFF_NEXT_2026-11-25.md",
+      "content/data/reachability_full.json",
+      "content/data/entry_points.json"
+    ],
+    "defects": [
+      "docs/DEFECTS.md",
+      "docs/DEFECTS_CLASSIFICATION.md"
+    ],
+    "perform": [
+      "content/data/perform_effects.json",
+      "content/data/perform_rules.json"
+    ],
+    "hooks": [
+      "content/data/damage_hooks_static.json",
+      "content/data/damage_hook_policy.json"
+    ],
+    "npc": [
+      "content/data/npc_behavior_full.json",
+      "content/data/city_npc_combat.json"
+    ],
+    "quest_receivers": [
+      "docs/DEFECTS.md",
+      "kernel/evidence/s08_quest_points/REPORT.md"
+    ],
+    "virtual_rooms": [
+      "content/data/virtual_rooms.json"
+    ]
+  },
+  "notes": [
+    "facts.json 是 ZFXX 文档事实的唯一真相源；本快照口径：上一笔已提交代码 HEAD 57c453f8，第二十三批代码与本文件同批提交。",
+    "世界自洽：A+B+E=3947 为可达，A+B+E+C=4774 为全量；C=827 是孤立上界，不是死房间数。",
+    "钩子自洽：43 已生效 + 178 动态未接 + 8 条负证据 = 229；不要把 43 当全量。",
+    "入口 40 条：马车 15 + 副本 7 + PK 12 + 挑战 6；assumed_available=25、deferred=9。",
+    "门禁必须在 gate 之后重建规则台账（py -3 verify/build_rule_ledger.py），否则 test_rule_ledger 报 STALE。",
+    "第二十三批：ESC003 出口标签颜色对齐原服字节（颜色在标签之前）、D-52/D-54 已修、D-53 待真机；计数 A7/B22/C6=35。"
+  ]
+}

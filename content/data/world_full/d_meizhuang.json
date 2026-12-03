@@ -1,0 +1,850 @@
+{
+  "area": "d/meizhuang",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "south": "d/meizhuang/zoulang3"
+      },
+      "file": "d/meizhuang/chufang.c",
+      "id": "d/meizhuang/chufang",
+      "line": 6,
+      "long": "你顺着香味走到了梅庄的厨房，一位厨师正站在灶台后面笑眯眯\n的看着你，他手上拿着一柄铁勺，用力的把锅里煮着的一大堆食物搅\n匀，梅庄的弟子们如果饿了，就到这里来问这位厨师能不能吃饭，一\n般来说，他们都不会遭到拒绝的。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/chushi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chushi\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/meizhuang/chufang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/keting",
+        "south": "d/meizhuang/tianjing"
+      },
+      "file": "d/meizhuang/dating.c",
+      "id": "d/meizhuang/dating",
+      "item_desc": [
+        {
+          "label": "bian",
+          "text": "这块匾已经很陈旧了，看起来摇摇晃晃的，似乎不大结实。\n"
+        }
+      ],
+      "line": 6,
+      "long": "你已经到了梅庄的大厅门口，门内的匾额(bian)龙飞凤舞的写着\n“四雅清风”四个大字，笔法娟秀中透着挺拔，不失为一笔好字。透\n过后门，你看到里面一尘不染，一张石桌和几个石凳都安放得整整齐\n齐。",
+      "objects": [],
+      "short": "四雅清风",
+      "source": "d/meizhuang/dating.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/didao1",
+        "north": "d/meizhuang/didao2",
+        "out": "d/meizhuang/keting",
+        "south": "d/meizhuang/didao1",
+        "west": "d/meizhuang/didao2"
+      },
+      "file": "d/meizhuang/didao1.c",
+      "id": "d/meizhuang/didao1",
+      "line": 7,
+      "long": "这是一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的\n火把，地道两旁的墙壁上画着很多不知道出自何人之手的壁画，而且\n画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "objects": [],
+      "short": "梅庄密道",
+      "source": "d/meizhuang/didao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/didao1",
+        "north": "d/meizhuang/didao3",
+        "south": "d/meizhuang/didao1",
+        "west": "d/meizhuang/didao2"
+      },
+      "file": "d/meizhuang/didao2.c",
+      "id": "d/meizhuang/didao2",
+      "line": 7,
+      "long": "这是一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的\n火把，地道两旁的墙壁上画着很多不知道出自何人之手的壁画，而且\n画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "objects": [],
+      "short": "梅庄密道",
+      "source": "d/meizhuang/didao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/meizhuang/didao2"
+      },
+      "file": "d/meizhuang/didao3.c",
+      "id": "d/meizhuang/didao3",
+      "item_desc": [
+        {
+          "label": "floor",
+          "text": "这层木板似乎可以拉开(pull)。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这是一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的\n火把，地道两旁的墙壁上画着很多不知道出自何人之手的壁画，而且\n画得相当难看，你加快脚步，想知道地道的尽头是什么地方。突然之\n间你发现这里的地面已经是木板(floor)拼成的了。",
+      "objects": [],
+      "short": "梅庄密道",
+      "source": "d/meizhuang/didao3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/didao5",
+        "up": "d/meizhuang/didao3"
+      },
+      "file": "d/meizhuang/didao4.c",
+      "id": "d/meizhuang/didao4",
+      "line": 7,
+      "long": "你一到这里，迎面就闻到一股腐烂的泥土的味道，不过从前面的\n亮光中，你又看到了希望，你不禁开始加快脚步，想看看那里到底有\n些什么东西。 ",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/meizhuang/didao4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/didao4",
+        "north": "d/meizhuang/didao6",
+        "south": "d/meizhuang/didao4",
+        "west": "d/meizhuang/didao5"
+      },
+      "file": "d/meizhuang/didao5.c",
+      "id": "d/meizhuang/didao5",
+      "line": 7,
+      "long": "你一到这里，迎面就闻到一股腐烂的泥土的味道，不过从前面的\n亮光中，你又看到了希望，你不禁开始加快脚步，想看看那里到底有\n些什么东西。 ",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/meizhuang/didao5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/didao6",
+        "north": "d/meizhuang/didao5",
+        "south": "d/meizhuang/didao7",
+        "west": "d/meizhuang/didao4"
+      },
+      "file": "d/meizhuang/didao6.c",
+      "id": "d/meizhuang/didao6",
+      "line": 7,
+      "long": "这是一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的\n火把，地道两旁的墙壁上画着很多不知道出自何人之手的壁画，而且\n画得相当难看，你加快脚步，想知道地道的尽头是什么地方。 ",
+      "objects": [],
+      "short": "梅庄密道",
+      "source": "d/meizhuang/didao6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/laofang",
+        "west": "d/meizhuang/didao6"
+      },
+      "file": "d/meizhuang/didao7.c",
+      "id": "d/meizhuang/didao7",
+      "line": 6,
+      "long": "这是一条昏暗潮湿的地道，地道很长，两边点着两根不太明亮的\n火把，地道两旁的墙壁上画着很多不知道出自何人之手的壁画，而且\n画得相当难看。北面有一扇铁门，但是走进了才发现原来是虚掩的，\n并没有上锁。",
+      "objects": [],
+      "short": "梅庄密道",
+      "source": "d/meizhuang/didao7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/meizhuang/mishi"
+      },
+      "file": "d/meizhuang/dingduan.c",
+      "id": "d/meizhuang/dingduan",
+      "line": 6,
+      "long": "你现在在书架的顶部，从这里你可以看见整个密室的情况，除了\n几具白骨以外，确实没有什么值得你怀疑的东西，但你发现书架的顶\n部非常不合适的铺着一块红绸。",
+      "objects": [
+        {
+          "path": "d/meizhuang/obj/hongchou",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/hongchou\""
+        }
+      ],
+      "short": "书架顶部",
+      "source": "d/meizhuang/dingduan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/meizhuang/xiaolu"
+      },
+      "file": "d/meizhuang/gate.c",
+      "id": "d/meizhuang/gate",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": "一道高高的大门，门头上方写着“梅庄”两个大字。\n\u001b009$2,2,8,30#敲两下:knock 2$zj#敲三下:knock 3$zj#敲四下:knock 4$zj#敲五下:knock 5$zj#\n"
+        }
+      ],
+      "line": 7,
+      "long": "走过一大片梅林，走上一条青石板大路，来到一座朱门白墙的大\n庄院外，行到近处，见大门外写着“梅庄”两个大字，旁边署着“虞\n允文题”四字。那虞允文是南宋破金的大功臣，这几个字儒雅之中透\n着勃勃英气。",
+      "objects": [],
+      "short": "梅庄大门",
+      "source": "d/meizhuang/gate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/meizhuang/zoulang1"
+      },
+      "file": "d/meizhuang/huashi.c",
+      "id": "d/meizhuang/huashi",
+      "line": 6,
+      "long": "这里是丹青生的画室，俗话说：书画不分家，所以丹青生的书法\n也有相当的功力，虽然不及他三哥秃笔翁很多，但他将他的剑法融于\n他的书法当中，也可谓是银钩铁画了。这里的陈设和书室差不多，唯\n一不同的是这里的墙上并没有挂丹青生的丹青妙笔，而是挂了许多前\n朝名家的名画，属于丹青生自己的是一幅写着《兵车行》的中堂。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/danqing-sheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/danqing-sheng.c\""
+        }
+      ],
+      "short": "画室",
+      "source": "d/meizhuang/huashi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/xiaolu",
+        "west": "d/quanzhou/nanhu1"
+      },
+      "file": "d/meizhuang/hupan.c",
+      "id": "d/meizhuang/hupan",
+      "line": 6,
+      "long": "顺着南湖一直走过去，你欣赏着湖边的杨柳，不知不觉地已经走\n到南湖的尽头，这里有一条蜿蜒的小路向前延伸着，隐隐约约可以看\n到一座庄园，你不禁想走过去看看那里是什么地方．",
+      "objects": [],
+      "short": "南湖湖畔",
+      "source": "d/meizhuang/hupan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/senlin1",
+        "south": "d/meizhuang/dating"
+      },
+      "file": "d/meizhuang/keting.c",
+      "id": "d/meizhuang/keting",
+      "item_desc": [
+        {
+          "label": "table",
+          "text": "一张很平常的石桌，但是看上去总觉得有些古怪，要是没有人在，倒可以钻下去查看一番。\n"
+        }
+      ],
+      "line": 7,
+      "long": "通过四雅清风，你来到了梅庄的迎客亭，这里虽然只有一张石桌\n(table) 和几个石凳，但却是一尘不染，石凳和石桌之间的空隙很大，\n显是方便来客与主人相互寒暄。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/shi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shi.c\""
+        }
+      ],
+      "short": "迎客亭",
+      "source": "d/meizhuang/keting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/meizhuang/didao7"
+      },
+      "file": "d/meizhuang/laofang.c",
+      "id": "d/meizhuang/laofang",
+      "item_desc": [
+        {
+          "label": "man",
+          "text": "这个人如同稀泥一般，双目涣散，没有一点神采。整个人似乎只剩下\n了一个干枯的躯壳，然而却还有一口气，如果不是铁镣锁着，也许可\n以把他搬下床来。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里有一张铁床，上面还依稀有一个人(man)，似乎被铁镣锁着，\n躺在那里一动不动。",
+      "objects": [],
+      "short": "牢房",
+      "source": "d/meizhuang/laofang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/meizhuang/hupan",
+        "south": "d/meizhuang/didao5"
+      },
+      "file": "d/meizhuang/lingmu.c",
+      "id": "d/meizhuang/lingmu",
+      "line": 6,
+      "long": "你一走到这里，突然一片明亮，原来这里竟然是古代蚕丛王的陵\n墓，中间停放着一具棺木，棺木的上方悬挂着一颗鹅蛋一般大小的夜\n明珠，把这里照得异常明亮，棺木的正中放着一本书，书看起来很陈\n旧，似乎是一位前辈异人留下的。 ",
+      "objects": [
+        {
+          "path": "clone/book/qunxing-tu",
+          "quantity": 1,
+          "raw": "\"/clone/book/qunxing-tu.c\""
+        }
+      ],
+      "short": "古皇陵",
+      "source": "d/meizhuang/lingmu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/meizhuang/neitang"
+      },
+      "file": "d/meizhuang/mishi.c",
+      "id": "d/meizhuang/mishi",
+      "item_desc": [
+        {
+          "label": "【书架】",
+          "text": "书架上摆着各种各样的书，在顶端隐约有什么东西看不真切。\n\u001b009跳上去:jump shu jia\n"
+        },
+        {
+          "label": "【书籍】",
+          "text": "都是一些很平常的书，到处都可以见到。\n"
+        }
+      ],
+      "line": 10,
+      "long": "这是一间不大的房间，房间里摆着一排排的书架(shu jia)\n和很多书(book)，在书架的两旁靠着几具死人的骸骨，有一具\n的胸骨之中还插着一柄剑。",
+      "objects": [
+        {
+          "path": "d/meizhuang/obj/tizi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/tizi\""
+        }
+      ],
+      "short": "密室",
+      "source": "d/meizhuang/mishi.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/meizhuang/xiaoyuan"
+      },
+      "file": "d/meizhuang/mishi2.c",
+      "id": "d/meizhuang/mishi2",
+      "line": 6,
+      "long": "这是一座小小的园子，里面种满了大大小小的柳树，柳枝有的长可及\n地，有的还是新枝嫩叶，但中间有一株灌木(guanmu)低低矮矮的，长在那\n里，非常惹人注目，你不禁朝那里多看了两眼。",
+      "objects": [
+        {
+          "path": "d/meizhuang/obj/guanmu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/guanmu\""
+        }
+      ],
+      "short": "柳园",
+      "source": "d/meizhuang/mishi2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin1"
+      },
+      "file": "d/meizhuang/neitang.c",
+      "id": "d/meizhuang/neitang",
+      "item_desc": [
+        {
+          "label": "【鹦鹉】",
+          "text": "一只鲜红的鹦鹉，眼睛是两块邪恶的朱雀石所做，发出耀眼的红光。\n\u001b009按眼:push eye\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是一间没有任何东西的房子，四壁空荡荡的，好象是一间刚修\n好的，还没有来得及进行装饰的房间，正中的墙上画着一幅壁画，相\n当的醒目，画着九天十万神魔歃血为盟，十万滴魔血化做了一只鲜红\n的鹦鹉，鹦鹉的眼睛竟然是用非常罕见的朱雀石做成的。",
+      "objects": [],
+      "short": "偏房",
+      "source": "d/meizhuang/neitang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/zoulang1",
+        "south": "d/meizhuang/senlin1"
+      },
+      "file": "d/meizhuang/neiyuan.c",
+      "id": "d/meizhuang/neiyuan",
+      "line": 6,
+      "long": "这里是梅庄的内院，从这里走过去就可以找到四位庄主，这里似\n乎非常安静，可以听见落叶触地的声音，但又似乎非常吵闹，经常可\n以听到嘈杂的琴声，但这琴声又可以将你的心弦打乱，你真不知道该\n怎么形容这个地方。有一位壮年的汉子，腰悬宝剑守在院门口。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/huyuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huyuan.c\""
+        }
+      ],
+      "short": "内院",
+      "source": "d/meizhuang/neiyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/meizhuang/xiaodao",
+        "north": "d/meizhuang/senlin1"
+      },
+      "file": "d/meizhuang/qhpo.c",
+      "id": "d/meizhuang/qhpo",
+      "line": 6,
+      "long": "这里就是奇槐坡了，这里种着大大小小，千奇百怪的槐树，有的\n槐树一直向天，有的又曲折盘绕，你从这里隐隐约约听到一阵阵的琴\n声，似有似无，若隐若现。",
+      "objects": [],
+      "short": "奇槐坡",
+      "source": "d/meizhuang/qhpo.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/zoulang2"
+      },
+      "file": "d/meizhuang/qishi.c",
+      "id": "d/meizhuang/qishi",
+      "line": 6,
+      "long": "这里便是二庄主黑白子的棋室了，棋室里两张石凳，一张石几，\n石几上用黑白子的指力刻着纵横九九八十一道，这里除了简单的放着\n两盒用玉做成的棋子外，什么都没有，显是怕双方对弈时分心。只不\n过现在二庄主不知道到那里去了，只剩下一副棋盘棋子在这里。",
+      "objects": [],
+      "short": "棋室",
+      "source": "d/meizhuang/qishi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin2",
+        "north": "d/meizhuang/neiyuan",
+        "south": "d/meizhuang/keting",
+        "west": "d/meizhuang/neitang"
+      },
+      "file": "d/meizhuang/senlin1.c",
+      "id": "d/meizhuang/senlin1",
+      "item_desc": [
+        {
+          "label": "huang song",
+          "text": "一株高大的黄松，挡住了你的视线。\n"
+        },
+        {
+          "label": "pai zi",
+          "text": "百木圣林，非请莫入，只可直行，切勿东向\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木。旁边立着一块牌子(pai zi)。",
+      "objects": [],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin6",
+        "north": "d/meizhuang/senlin7",
+        "south": "d/meizhuang/senlin9",
+        "west": "d/meizhuang/senlin3"
+      },
+      "file": "d/meizhuang/senlin10.c",
+      "id": "d/meizhuang/senlin10",
+      "line": 6,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/jiading",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiading.c\""
+        }
+      ],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin10.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin2",
+        "north": "d/meizhuang/senlin3",
+        "south": "d/meizhuang/senlin3",
+        "west": "d/meizhuang/senlin2"
+      },
+      "file": "d/meizhuang/senlin2.c",
+      "id": "d/meizhuang/senlin2",
+      "line": 6,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。",
+      "objects": [],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin1",
+        "north": "d/meizhuang/senlin2",
+        "south": "d/meizhuang/senlin4",
+        "west": "d/meizhuang/senlin3"
+      },
+      "file": "d/meizhuang/senlin3.c",
+      "id": "d/meizhuang/senlin3",
+      "line": 6,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/jiading",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiading.c\""
+        }
+      ],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin2",
+        "north": "d/meizhuang/senlin3",
+        "south": "d/meizhuang/senlin4",
+        "west": "d/meizhuang/senlin5"
+      },
+      "file": "d/meizhuang/senlin4.c",
+      "id": "d/meizhuang/senlin4",
+      "line": 6,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。 ",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/jiading",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiading.c\""
+        }
+      ],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin2",
+        "north": "d/meizhuang/senlin3",
+        "northeast": "d/meizhuang/senlin2",
+        "northwest": "d/meizhuang/senlin4",
+        "south": "d/meizhuang/senlin5",
+        "southeast": "d/meizhuang/senlin4",
+        "southwest": "d/meizhuang/senlin6",
+        "west": "d/meizhuang/senlin2"
+      },
+      "file": "d/meizhuang/senlin5.c",
+      "id": "d/meizhuang/senlin5",
+      "line": 6,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。",
+      "objects": [],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin8",
+        "north": "d/meizhuang/senlin4",
+        "south": "d/meizhuang/senlin7",
+        "west": "d/meizhuang/senlin3"
+      },
+      "file": "d/meizhuang/senlin6.c",
+      "id": "d/meizhuang/senlin6",
+      "line": 6,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/jiading",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiading.c\""
+        }
+      ],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/meizhuang/senlin",
+          "count": 8,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"senlin\"+(random(8)+1)"
+        },
+        "north": {
+          "base": "d/meizhuang/senlin",
+          "count": 8,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"senlin\"+(random(8)+1)"
+        },
+        "south": {
+          "base": "d/meizhuang/senlin",
+          "count": 8,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"senlin\"+(random(8)+1)"
+        },
+        "west": {
+          "base": "d/meizhuang/senlin",
+          "count": 8,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"senlin\"+(random(8)+1)"
+        }
+      },
+      "exits": {},
+      "file": "d/meizhuang/senlin7.c",
+      "id": "d/meizhuang/senlin7",
+      "line": 8,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"senlin\"+(random(8)+1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"senlin\"+(random(8)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"senlin\"+(random(8)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"senlin\"+(random(8)+1)'"
+      ],
+      "objects": [],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin2",
+        "north": "d/meizhuang/senlin7",
+        "south": "d/meizhuang/qhpo",
+        "west": "d/meizhuang/senlin5"
+      },
+      "file": "d/meizhuang/senlin8.c",
+      "id": "d/meizhuang/senlin8",
+      "line": 6,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。 ",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/jiading",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiading.c\""
+        }
+      ],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin8.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/senlin3",
+        "north": "d/meizhuang/senlin5",
+        "south": "d/meizhuang/senlin2",
+        "west": "d/meizhuang/senlin7"
+      },
+      "file": "d/meizhuang/senlin9.c",
+      "id": "d/meizhuang/senlin9",
+      "line": 6,
+      "long": "这里是梅庄的百木园，你一走到这里，就象走到了一个连绵无尽\n的小森林一样，这里无数的松树，柏树，白杨，还有很多叫不出来名\n字的异种苗木，你走在其中，只想把这片树林尽情的欣赏一遍，永不\n出去才好。 ",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/jiading",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiading.c\""
+        }
+      ],
+      "short": "百木园",
+      "source": "d/meizhuang/senlin9.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/gushan",
+        "north": "d/meizhuang/xiaolu"
+      },
+      "file": "d/meizhuang/shijie.c",
+      "id": "d/meizhuang/shijie",
+      "line": 6,
+      "long": "你向孤山边的石级上行去，一路欣赏着湖边长曳的杨柳。不知不\n觉地转了几个弯，却见遍地都是梅树，老干横斜，枝叶茂密，想像初\n春梅花盛开之日，香雪如海，定然观赏不尽。",
+      "objects": [],
+      "short": "孤山石级",
+      "source": "d/meizhuang/shijie.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/zoulang1"
+      },
+      "file": "d/meizhuang/shushi.c",
+      "id": "d/meizhuang/shushi",
+      "line": 6,
+      "long": "这里是秃笔翁的书室，房中有一个大案，案上放着一个笔筒，笔\n筒中插着几管大小不同的毛笔，毛笔的质料也有所不同，有狼毫，有\n羊毫，有猪鬃，有鼠须，还有一支世上很难见到的獭毫笔，案上平铺\n着一张四尺中堂大小的宣纸，一方端砚，一柄徽墨，一对白玉镇纸，\n一个寿山笔架，都显出主人对书法的爱好。墙上挂满了主人书写的一\n幅幅条幅，中堂，对联。 ",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/tubi-weng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tubi-weng.c\""
+        }
+      ],
+      "short": "书室",
+      "source": "d/meizhuang/shushi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/dating"
+      },
+      "file": "d/meizhuang/tianjing.c",
+      "id": "d/meizhuang/tianjing",
+      "line": 6,
+      "long": "你走过一个大天井，天井左右各植一棵老梅，枝干如铁，极是苍\n劲。往南是梅庄大门，北面是大厅。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/huyuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huyuan\""
+        }
+      ],
+      "short": "大天井",
+      "source": "d/meizhuang/tianjing.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/xiaoyuan",
+        "westdown": "d/meizhuang/qhpo"
+      },
+      "file": "d/meizhuang/xiaodao.c",
+      "id": "d/meizhuang/xiaodao",
+      "line": 6,
+      "long": "你走到这条小路上，前面已经可以隐隐约约看到一座小小的院落\n的影子，你可以非常的肯定，琴声就是从这个小院里发出来的，想到\n立刻就可以见到大庄主黄钟公了，你不禁一阵紧张。 ",
+      "objects": [],
+      "short": "小路",
+      "source": "d/meizhuang/xiaodao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/gate",
+        "south": "d/meizhuang/shijie"
+      },
+      "file": "d/meizhuang/xiaolu.c",
+      "id": "d/meizhuang/xiaolu",
+      "line": 7,
+      "long": "这条小路的两旁种着无数的梅花，虽然还没到梅花盛开的季节，\n但透过这密密的梅林，你似乎已经闻到了阵阵的梅花的幽香，这时你\n已经发现你快走到庄园的门口，你暗地里加快了脚步。",
+      "objects": [],
+      "short": "蜿蜒小径",
+      "source": "d/meizhuang/xiaolu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/meizhuang/xiaoyuan"
+      },
+      "file": "d/meizhuang/xiaowu.c",
+      "id": "d/meizhuang/xiaowu",
+      "line": 6,
+      "long": "你进了这间小屋以后，发现这里竟然和你想象的差别很大，这里\n虽然不能说是金碧辉煌，但到处都是玉制的物器，玉桌，玉椅，玉屏\n风，玉茶壶，玉杯......数不胜数。墙上挂着一根绿玉萧和一具白玉\n瑶琴。",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/huangzhong-gong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huangzhong-gong\""
+        },
+        {
+          "path": "d/meizhuang/obj/wall",
+          "quantity": 0,
+          "raw": "__DIR__\"obj/wall\""
+        }
+      ],
+      "short": "小屋",
+      "source": "d/meizhuang/xiaowu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/meizhuang/xiaowu",
+        "south": "d/meizhuang/xiaodao"
+      },
+      "file": "d/meizhuang/xiaoyuan.c",
+      "id": "d/meizhuang/xiaoyuan",
+      "item_desc": [
+        {
+          "label": "wood",
+          "text": "一大堆干柴，其中有一捆的颜色比较特别。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是一座看起来非常普通的小小的院落，院子的中间建着一间小\n屋，小屋也很普通，就是用茅草为顶，砖土为墙，院子里没有什么摆\n设，只有几堆干木柴(wood)放在角落里，其中有一捆特别引人注目。 ",
+      "objects": [
+        {
+          "path": "d/meizhuang/npc/ding",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ding\""
+        }
+      ],
+      "short": "琴音小院",
+      "source": "d/meizhuang/xiaoyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/meizhuang/zoulang2"
+      },
+      "file": "d/meizhuang/xiuxishi.c",
+      "id": "d/meizhuang/xiuxishi",
+      "line": 6,
+      "long": "这里是梅庄弟子练功劳累的时候，休息的地方，这里经常可以听\n到如雷的鼾声，这里简单的放着几张垫子，几床棉被，几个枕头，而\n且梅庄弟子虽然经常打扫这里，但这里仍然凌乱不堪，很多梅庄弟子\n一进这里，倒头便睡，显是过于疲劳的缘故。 ",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/meizhuang/xiuxishi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/huashi",
+        "north": "d/meizhuang/zoulang2",
+        "south": "d/meizhuang/neiyuan",
+        "west": "d/meizhuang/shushi"
+      },
+      "file": "d/meizhuang/zoulang1.c",
+      "id": "d/meizhuang/zoulang1",
+      "line": 6,
+      "long": "这是一条长长的走廊，走廊两边是四位庄主中的其他三位平时休\n息和练功的地方，这里的左边是书室，右边是画室，三庄主秃笔翁和\n四庄主丹青生在闲来无事的时候，便到那里面去挥毫，泼墨。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/meizhuang/zoulang1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/meizhuang/xiuxishi",
+        "north": "d/meizhuang/zoulang3",
+        "south": "d/meizhuang/zoulang1",
+        "west": "d/meizhuang/qishi"
+      },
+      "file": "d/meizhuang/zoulang2.c",
+      "id": "d/meizhuang/zoulang2",
+      "line": 6,
+      "long": "这是一条长长的走廊，走廊两边是四位庄主中的其他三位平时休\n息和练功的地方，这里的左边是棋室，右边则是梅庄弟子感觉劳顿的\n时候休息的地方，二庄主黑白子不分昼夜都在棋室里研究他那些不知\n道哪儿找来的古棋谱。 ",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/meizhuang/zoulang2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/meizhuang/chufang",
+        "south": "d/meizhuang/zoulang2"
+      },
+      "file": "d/meizhuang/zoulang3.c",
+      "id": "d/meizhuang/zoulang3",
+      "line": 6,
+      "long": "走廊到了这里似乎就到了尽头，从走廊的那一头传来阵阵的烧饭\n的香味，饥肠漉漉的你，走到这里，再也忍受不了那种扑面而来的香\n气的诱惑，只有加快脚步，去看个究竟。 ",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/meizhuang/zoulang3.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/meizhuang/**/*.c",
+  "stats": {
+    "dynamic_exits": 4,
+    "exit_entries": 109,
+    "exits_dynamic": 4,
+    "exits_resolved": 109,
+    "exits_static": 105,
+    "exits_unresolved": 0,
+    "object_ref_entries": 19,
+    "rooms": 43,
+    "rooms_with_dynamic_exits": 1,
+    "rooms_with_objects": 18,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

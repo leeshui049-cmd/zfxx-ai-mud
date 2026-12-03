@@ -1,0 +1,2332 @@
+{
+  "area": "d/mingjiao",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "enter": "d/mingjiao/neishi",
+        "south": "d/mingjiao/qiandian"
+      },
+      "file": "d/mingjiao/dadian.c",
+      "id": "d/mingjiao/dadian",
+      "line": 8,
+      "long": "走进这里，突感一阵肃穆之意，大殿中十分空旷，殿顶高悬八盏\n金灯，两旁是精壮佩剑武士剑气森严逼人。正中设一宝座，前有一雕\n花檀木案，案头供明教圣火令(ling)六枚。宝座后立有一扇玉屏，屏\n中所画正是明教圣火图，烈焰直逼日月。宝座上端坐一人，着布衣而\n显高贵，含笑不怒而自威，正是明教教主张无忌。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/cheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cheng\""
+        },
+        {
+          "path": "kungfu/class/mingjiao/weiyixiao",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/mingjiao/weiyixiao\""
+        },
+        {
+          "path": "kungfu/class/mingjiao/zhangwuji",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/mingjiao/zhangwuji\""
+        },
+        {
+          "path": "kungfu/class/mingjiao/fanyao",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/mingjiao/fanyao\""
+        },
+        {
+          "path": "kungfu/class/mingjiao/xiexun",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/mingjiao/xiexun\""
+        },
+        {
+          "path": "kungfu/class/mingjiao/yangxiao",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/mingjiao/yangxiao\""
+        },
+        {
+          "path": "kungfu/class/mingjiao/yintianzheng",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/mingjiao/yintianzheng\""
+        }
+      ],
+      "short": "明教大殿",
+      "source": "d/mingjiao/dadian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/mjfengmen1"
+      },
+      "file": "d/mingjiao/daoshe.c",
+      "id": "d/mingjiao/daoshe",
+      "item_desc": [
+        {
+          "label": "dui lian",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_dui :)"
+        }
+      ],
+      "line": 11,
+      "long": "走进这间竹舍，一阵香茗醉人，只见几位白衣道人正在\n品茶论道，几个青衣小童侍立两旁。中间那位道人中等年纪，\n仙风道骨，飘然而立，身后挂有一幅对联(dui lian)，乃是\n明教一位先辈李逍遥所书。",
+      "objects": [],
+      "short": "道家竹舍",
+      "source": "d/mingjiao/daoshe.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/neishi"
+      },
+      "file": "d/mingjiao/didao1.c",
+      "id": "d/mingjiao/didao1",
+      "line": 7,
+      "long": "这里是明教的地道，只见前方一条弯弯曲曲的道路不知道通往何\n方。你只有试走（zou）下去看看。",
+      "objects": [],
+      "short": "明教地道",
+      "source": "d/mingjiao/didao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/lanzhou/guangchang"
+      },
+      "file": "d/mingjiao/didao2.c",
+      "id": "d/mingjiao/didao2",
+      "line": 7,
+      "long": "这里是明教的地道，只见前方一条弯弯曲曲的道路不知道通往何\n方。你只有试走（zou）下去看看。",
+      "objects": [],
+      "short": "明教地道",
+      "source": "d/mingjiao/didao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/youjing",
+        "south": "d/mingjiao/shanjiao"
+      },
+      "file": "d/mingjiao/donglu.c",
+      "id": "d/mingjiao/donglu",
+      "line": 8,
+      "long": "这里是千里昆仑的东麓，由于树木高大茂盛，遮天盖地，甚\n是阴暗。北面隐隐有条小路，但是看来许久未曾有人走过，颇为\n荒凉阴森。",
+      "objects": [],
+      "short": "昆仑山麓",
+      "source": "d/mingjiao/donglu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/mingjiao/qiandian"
+      },
+      "file": "d/mingjiao/eastdian.c",
+      "id": "d/mingjiao/eastdian",
+      "line": 8,
+      "long": "这里是东侧殿，是接待来宾的地方。殿内摆着几张桌子，桌\n旁围放数把椅子。墙上悬着几幅字画，墙边一排书架，架上摆满\n书籍。窗外是茫茫昆仑雪山，雪峰延绵。",
+      "objects": [],
+      "short": "明教东侧殿",
+      "source": "d/mingjiao/eastdian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/square"
+      },
+      "file": "d/mingjiao/fangtang.c",
+      "id": "d/mingjiao/fangtang",
+      "line": 19,
+      "long": "这里便是明教的饭堂。摆满了长长的餐桌和长凳，几位年轻教\n众正来回忙碌着布置。桌上摆了几盆豆腐，花生，青菜以及大鱼，\n大肉，鸡，酒等美味食。东边的走廊通向广场。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/obj/jiuping",
+          "quantity": 1,
+          "raw": "\"/d/hangzhou/npc/obj/jiuping\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "明教饭堂",
+      "source": "d/mingjiao/fangtang.c:19",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/mingjiao/mjfengmen1"
+      },
+      "file": "d/mingjiao/foshe.c",
+      "id": "d/mingjiao/foshe",
+      "item_desc": [
+        {
+          "label": "tiao fu",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_fu :)"
+        }
+      ],
+      "line": 11,
+      "long": "走进这间竹舍，一阵清香飘来，只见几为青衣僧人端坐\n于莆团之上，正低声咏念“金刚经”。室中香烟清绕，竹影\n流芳，一白眉老僧端坐正中，手持菩提念珠，念念有词。身\n后墙壁之上，高悬一条幅(tiao fu)，纸已发黄,但笔力遒劲，\n一见可知是件古物。",
+      "objects": [],
+      "short": "佛家竹舍",
+      "source": "d/mingjiao/foshe.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/westroad2",
+        "north": "d/mingjiao/gebitan1",
+        "south": "d/mingjiao/gebitan1",
+        "west": "d/mingjiao/gebitan2"
+      },
+      "file": "d/mingjiao/gebitan1.c",
+      "id": "d/mingjiao/gebitan1",
+      "line": 7,
+      "long": "终于穿出了密林，眼前是一望无际的戈壁滩，没有路标，也没\n有一个行人，天显得很高，远山披雪，苍鹰翱翔，好一派不同于中\n土的异域风光。不远处，几只白骨散落地上，似乎是牦牛的尸骨？\n走在这茫茫戈壁之上，你似乎迷路了。",
+      "objects": [
+        {
+          "path": "d/mingjiao/obj/shigu",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/shigu\""
+        }
+      ],
+      "short": "戈壁滩",
+      "source": "d/mingjiao/gebitan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/gebitan1",
+        "north": "d/mingjiao/gebitan2",
+        "south": "d/mingjiao/gebitan2",
+        "west": "d/mingjiao/gebitan3"
+      },
+      "file": "d/mingjiao/gebitan2.c",
+      "id": "d/mingjiao/gebitan2",
+      "line": 7,
+      "long": "眼前是一望无际的戈壁滩，没有路标，也没有一个行人，天\n显得很高，远山披雪，苍鹰翱翔，走在这茫茫戈壁之上，你似乎\n迷路了。",
+      "objects": [],
+      "short": "戈壁滩",
+      "source": "d/mingjiao/gebitan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/gebitan2",
+        "north": "d/mingjiao/gebitan4",
+        "south": "d/mingjiao/gebitan3",
+        "west": "d/mingjiao/gebitan3"
+      },
+      "file": "d/mingjiao/gebitan3.c",
+      "id": "d/mingjiao/gebitan3",
+      "line": 7,
+      "long": "眼前是一望无际的戈壁滩，没有路标，也没有一个行人，天\n显得很高，远山披雪，苍鹰翱翔，走在这茫茫戈壁之上，你似乎\n迷路了。",
+      "objects": [
+        {
+          "path": "d/mingjiao/obj/shigu",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/shigu\""
+        }
+      ],
+      "short": "戈壁滩",
+      "source": "d/mingjiao/gebitan3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/gebitan4",
+        "north": "d/mingjiao/gebitan5",
+        "south": "d/mingjiao/gebitan3",
+        "west": "d/mingjiao/gebitan4"
+      },
+      "file": "d/mingjiao/gebitan4.c",
+      "id": "d/mingjiao/gebitan4",
+      "line": 7,
+      "long": "眼前是一望无际的戈壁滩，没有路标，也没有一个行人，天\n显得很高，远山披雪，苍鹰翱翔，走在这茫茫戈壁之上，你似乎\n迷路了。",
+      "objects": [],
+      "short": "戈壁滩",
+      "source": "d/mingjiao/gebitan4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/gebitan5",
+        "north": "d/mingjiao/gebitan5",
+        "south": "d/mingjiao/gebitan4",
+        "west": "d/mingjiao/shanjiao"
+      },
+      "file": "d/mingjiao/gebitan5.c",
+      "id": "d/mingjiao/gebitan5",
+      "line": 7,
+      "long": "眼前是一望无际的戈壁滩，没有路标，也没有一个行人，天\n显得很高，远山披雪，苍鹰翱翔，走在这茫茫戈壁之上，你似乎\n迷路了。",
+      "objects": [],
+      "short": "戈壁滩",
+      "source": "d/mingjiao/gebitan5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/mingjiao/gudi1.c",
+      "id": "d/mingjiao/gudi1",
+      "item_desc": [
+        {
+          "label": "【雪壁】",
+          "text": "山谷两侧石壁上白雪皑皑。\n\u001b009攀爬:climb"
+        }
+      ],
+      "line": 7,
+      "long": "前面是一堵屏风也似的大山壁。眼前茫茫云海，更无去路，你\n竟是置身在一个三面皆空的极高平台上。那平台倒有十余丈方圆，\n可是半天临空，上既不得，下又不能，当真是死路一条。这大平台\n上白皑皑的都是冰雪，既无树林，更无野兽。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "昆仑谷底",
+      "source": "d/mingjiao/gudi1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/mingjiao/gudi2.c",
+      "id": "d/mingjiao/gudi2",
+      "item_desc": [
+        {
+          "label": "【山洞】",
+          "text": "一个不知深浅的山洞。\n\u001b009进入:enter dong"
+        },
+        {
+          "label": "【松树】",
+          "text": "一株挺拔健硕的松树。\n\u001b009攀爬:climb tree"
+        }
+      ],
+      "line": 7,
+      "long": "翻过那堵屏风也似的大山壁。眼前依旧茫茫云海，更无去路，\n山石坚硬无比，你看到右边有一株大松树(tree)，左侧山壁黑黝黝\n似乎有个小山洞(dong)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "昆仑谷底",
+      "source": "d/mingjiao/gudi2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/mingjiao/gudi4",
+        "west": "d/mingjiao/gudi5"
+      },
+      "file": "d/mingjiao/gudi3.c",
+      "id": "d/mingjiao/gudi3",
+      "item_desc": [
+        {
+          "label": "【山洞】",
+          "text": "一个不知深浅的山洞。\n\u001b009进入:enter dong"
+        }
+      ],
+      "line": 7,
+      "long": "出得洞来，面前竟是个花团锦簇的翠谷，红花绿树，交相掩映。\n脚下踏著的是柔软细草，鼻中闻到的是清幽花香，鸣禽间关，鲜果\n悬枝，哪想得到在这黑黝黝的洞穴之后，竟会有这样一个洞天福地？\n离地丈许高处有一山洞(dong)。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/sheep",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/sheep\""
+        }
+      ],
+      "short": "昆仑仙境",
+      "source": "d/mingjiao/gudi3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/gudi3"
+      },
+      "file": "d/mingjiao/gudi4.c",
+      "id": "d/mingjiao/gudi4",
+      "line": 7,
+      "long": "放开脚步向前急奔，直奔了两里有馀，才遇一座高峰阻路。放\n眼四望，旦见翠谷四周高山环绕，似乎亘古以来从未有人迹到过。\n四面雪峰插云，险峻陡绝计无法攀援而入。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/monkey",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/monkey\""
+        },
+        {
+          "path": "d/mingjiao/npc/bigmonkey",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "__DIR__\"npc/bigmonkey\""
+        }
+      ],
+      "short": "昆仑仙境",
+      "source": "d/mingjiao/gudi4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/gudi3"
+      },
+      "file": "d/mingjiao/gudi5.c",
+      "id": "d/mingjiao/gudi5",
+      "item_desc": [
+        {
+          "label": "【深潭】",
+          "text": "你附身潭边，凝神瞧去，只见碧绿的水中十馀条大白鱼来回游动。\n\u001b009洗涤:xidi"
+        }
+      ],
+      "line": 6,
+      "long": "向西走了二里多，只见峭壁上有一道大瀑布冲击而下，料想是\n雪融而成，阳光照射下尤如一条大玉龙，极是壮丽。瀑布泄在一座\n清澈碧绿的深潭(tan )之中，潭水却也不见满，当是另有泄水的去\n路。你观赏了半晌，一低头，见手足上染满了清苔污泥，另有无数\n给荆棘硬草割破的血痕，於是走近潭边，除下鞋袜，伸足到潭水中\n去洗涤(xidi)。",
+      "objects": [],
+      "short": "昆仑仙境",
+      "source": "d/mingjiao/gudi5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/hsqdating",
+        "out": "d/mingjiao/hsqmen"
+      },
+      "file": "d/mingjiao/hsqchanglang.c",
+      "id": "d/mingjiao/hsqchanglang",
+      "line": 7,
+      "long": "你正走在一条长廊之上, 长廊蜿蜒曲折, 两旁是如画景象. \n小河从廊下静静流淌, 河面之上飘浮着淡淡的轻烟, 如雾如纱.\n但河面上又静得让人奇怪, 似乎没有一点生气.",
+      "objects": [],
+      "short": "洪水旗长廊",
+      "source": "d/mingjiao/hsqchanglang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/mingjiao/hsqchanglang"
+      },
+      "file": "d/mingjiao/hsqdating.c",
+      "id": "d/mingjiao/hsqdating",
+      "line": 7,
+      "long": "这里是洪水旗的大厅，厅中四壁漆墨，连桌案台椅俱为黑色，\n枪曳黑缨，剑垂玄穗，布置得冷漠森严。厅中央摆有茶几，洪水\n旗掌旗使唐洋正襟而坐，面带杀气。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/tangyang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tangyang\""
+        }
+      ],
+      "short": "洪水旗大厅",
+      "source": "d/mingjiao/hsqdating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/mingjiao/hsqchanglang",
+        "south": "d/mingjiao/tohsq7"
+      },
+      "file": "d/mingjiao/hsqmen.c",
+      "id": "d/mingjiao/hsqmen",
+      "line": 7,
+      "long": "这里是明教洪水旗的大门, 庄严古朴, 门前对插四面镶蓝蟠\n龙旗门前水声潺潺, 却是一条水流从门下流出, 正是瀑布的上源,\n原来, 整个洪水旗就建筑在这条小河之上.",
+      "objects": [],
+      "short": "洪水旗大门",
+      "source": "d/mingjiao/hsqmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/hsqtan1",
+        "north": "d/mingjiao/hsqtan2",
+        "south": "d/mingjiao/hsqtan1",
+        "west": "d/mingjiao/hsqtan1"
+      },
+      "file": "d/mingjiao/hsqtan1.c",
+      "id": "d/mingjiao/hsqtan1",
+      "line": 7,
+      "long": "这里是瀑布下的寒潭，水中幽暗无比，四周似乎有几处出口，\n但实在看不清是通向何处。水中冰冷刺骨，令人难以忍受，你只觉\n得气力在一点一点消失。",
+      "objects": [],
+      "short": "深潭",
+      "source": "d/mingjiao/hsqtan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/hsqtan3",
+        "north": "d/mingjiao/hsqtan2",
+        "south": "d/mingjiao/hsqtan1",
+        "west": "d/mingjiao/hsqtan2"
+      },
+      "file": "d/mingjiao/hsqtan2.c",
+      "id": "d/mingjiao/hsqtan2",
+      "line": 7,
+      "long": "这里是瀑布下的寒潭，水中幽暗无比，四周似乎有几处出口，\n但实在看不清是通向何处。水中冰冷刺骨，令人难以忍受，你只觉\n得气力在一点一点消失。",
+      "objects": [],
+      "short": "深潭",
+      "source": "d/mingjiao/hsqtan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/hsqtan3",
+        "north": "d/mingjiao/hsqtan3",
+        "south": "d/mingjiao/hsqtan4",
+        "west": "d/mingjiao/hsqtan2"
+      },
+      "file": "d/mingjiao/hsqtan3.c",
+      "id": "d/mingjiao/hsqtan3",
+      "line": 7,
+      "long": "这里是瀑布下的寒潭，水中幽暗无比，四周似乎有几处出口，\n但实在看不清是通向何处。水中冰冷刺骨，令人难以忍受，你只觉\n得气力在一点一点消失。",
+      "objects": [],
+      "short": "深潭",
+      "source": "d/mingjiao/hsqtan3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/hsqtan5",
+        "north": "d/mingjiao/hsqtan3",
+        "south": "d/mingjiao/hsqtan4",
+        "west": "d/mingjiao/hsqtan4"
+      },
+      "file": "d/mingjiao/hsqtan4.c",
+      "id": "d/mingjiao/hsqtan4",
+      "line": 7,
+      "long": "这里是瀑布下的寒潭，水中幽暗无比，四周似乎有几处出口，\n但实在看不清是通向何处。水中冰冷刺骨，令人难以忍受，你只觉\n得气力在一点一点消失。",
+      "objects": [],
+      "short": "深潭",
+      "source": "d/mingjiao/hsqtan4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/hsqtan6",
+        "north": "d/mingjiao/hsqtan5",
+        "south": "d/mingjiao/hsqtan5",
+        "west": "d/mingjiao/hsqtan4"
+      },
+      "file": "d/mingjiao/hsqtan5.c",
+      "id": "d/mingjiao/hsqtan5",
+      "line": 7,
+      "long": "这里是瀑布下的寒潭，水中幽暗无比，水中冰冷刺骨，令人难\n以忍受，你只觉得气力在一点一点消失。四周有几处出口，东面的\n似乎有些亮光透来。",
+      "objects": [],
+      "short": "深潭",
+      "source": "d/mingjiao/hsqtan5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/mingjiao/hsqmen",
+        "west": "d/mingjiao/hsqtan5"
+      },
+      "file": "d/mingjiao/hsqtan6.c",
+      "id": "d/mingjiao/hsqtan6",
+      "line": 7,
+      "long": "这里的水只有齐腰深，但站在水中，仍感觉寒意从脚下漫起，\n经久不散。",
+      "objects": [],
+      "short": "深潭",
+      "source": "d/mingjiao/hsqtan6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/htqmen"
+      },
+      "file": "d/mingjiao/htqdating.c",
+      "id": "d/mingjiao/htqdating",
+      "line": 6,
+      "long": "这里是厚土旗的大厅，厅中刀枪如林，黄旗招展，教众穿着铁\n甲钢盔，腰间别着锹铲锤钻，一个个精神抖擞。正中端坐着个矮墩\n汉子，就是厚土旗掌旗使颜垣。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/yanyuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yanyuan\""
+        }
+      ],
+      "short": "厚土旗大厅",
+      "source": "d/mingjiao/htqdating.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/mingjiao/htqdating",
+        "south": "d/mingjiao/tohtq7"
+      },
+      "file": "d/mingjiao/htqmen.c",
+      "id": "d/mingjiao/htqmen",
+      "line": 7,
+      "long": "这是厚土旗的洞门，门洞里进进出出的厚土旗众，身上挂满了\n锹，铲，短刀，谁也不理你。门边两面短杆镶黄边飞龙旗，绣着厚\n土二字。",
+      "objects": [],
+      "short": "厚土旗门",
+      "source": "d/mingjiao/htqmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/shanlu2",
+        "west": "d/mingjiao/huangtulu2"
+      },
+      "file": "d/mingjiao/huangtulu1.c",
+      "id": "d/mingjiao/huangtulu1",
+      "line": 8,
+      "long": "这里是茂密松林中的一条黄土小路。松林极密，四面都是蓝幽幽\n的感觉，映衬着天心雪峰，极尽凄美。",
+      "objects": [],
+      "short": "黄土小路",
+      "source": "d/mingjiao/huangtulu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/huangtulu1",
+        "enter": "d/mingjiao/shandong4"
+      },
+      "file": "d/mingjiao/huangtulu2.c",
+      "id": "d/mingjiao/huangtulu2",
+      "line": 8,
+      "long": "这里是茂密松林中的一条黄土小路。松林极密，四面都是蓝幽幽\n的感觉，白白的冰雪反光耀眼。你来到一个山腰的危崖之边，前边有\n一个小洞。",
+      "objects": [],
+      "short": "黄土小路",
+      "source": "d/mingjiao/huangtulu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/lhqyuan"
+      },
+      "file": "d/mingjiao/huroom.c",
+      "id": "d/mingjiao/huroom",
+      "line": 6,
+      "long": "你走进了烈火旗的大院后进，这里是个很宁静的小屋。四\n周摆了不少医学典籍，还有很多散落堆放的膏、丸、散等。一\n个老头在此呆呆出神，似乎有无限心事。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/hu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hu\""
+        }
+      ],
+      "short": "医居",
+      "source": "d/mingjiao/huroom.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jingji/east",
+        "north": "d/mingjiao/jingji/north",
+        "south": "d/mingjiao/jingji/south",
+        "west": "d/mingjiao/jingji/west"
+      },
+      "file": "d/mingjiao/jingji/center.c",
+      "id": "d/mingjiao/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/mingjiao/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/mingjiao/jingji/north",
+        "southwest": "d/mingjiao/jingji/south",
+        "west": "d/mingjiao/jingji/center"
+      },
+      "file": "d/mingjiao/jingji/east.c",
+      "id": "d/mingjiao/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/mingjiao/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/shanjiao"
+      },
+      "file": "d/mingjiao/jingji/enter.c",
+      "id": "d/mingjiao/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 north 经静态展开解析为 d/mingjiao/shanjiao（原文 '\"north\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/mingjiao/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/mingjiao/jingji/center",
+        "southeast": "d/mingjiao/jingji/east",
+        "southwest": "d/mingjiao/jingji/west"
+      },
+      "file": "d/mingjiao/jingji/north.c",
+      "id": "d/mingjiao/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/mingjiao/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/jingji/center",
+        "northeast": "d/mingjiao/jingji/east",
+        "northwest": "d/mingjiao/jingji/west"
+      },
+      "file": "d/mingjiao/jingji/south.c",
+      "id": "d/mingjiao/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/mingjiao/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jingji/center",
+        "northeast": "d/mingjiao/jingji/north",
+        "southeast": "d/mingjiao/jingji/south"
+      },
+      "file": "d/mingjiao/jingji/west.c",
+      "id": "d/mingjiao/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/mingjiao/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/mingjiao/jmqshenmu"
+      },
+      "file": "d/mingjiao/jmqdating.c",
+      "id": "d/mingjiao/jmqdating",
+      "line": 7,
+      "long": "这是巨木旗的大厅，虽然都是练武之人，这里却布置得古\n色古香。整个大厅就建在神木之中，树木掩映，极为严密。虽\n然未免挤迫，却绝无外敌能轻易攻得上来。厅中充满茶香和古\n木幽香，十分动人。掌旗使闻松神色自若地端坐喝茶，全不理\n会客人的到来。巨木旗下在厅口准备了极多的巨木桩，专候来\n敌。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/wensong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wensong\""
+        }
+      ],
+      "short": "巨木旗大厅",
+      "source": "d/mingjiao/jmqdating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqjiguan",
+        "north": "d/mingjiao/jmqjiguan",
+        "south": "d/mingjiao/jmqjiguan",
+        "west": "d/mingjiao/jmqjiguan"
+      },
+      "file": "d/mingjiao/jmqjiguan.c",
+      "id": "d/mingjiao/jmqjiguan",
+      "line": 8,
+      "long": "你眼前骤然一暗，朦胧中，只见左右前后，到处都是铺天盖地\n的不知名的巨树，好象松柏，又似冷杉，簇在一起，密实的枝叶象\n一蓬蓬巨伞般伸向天空，遮天蔽日。你似乎迷失了方向，象没头苍\n蝇般到处乱闯。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/mingjiao/jmqjiguan（原文 '\"east\" :  __FILE__'）",
+        "出口 west 经静态展开解析为 d/mingjiao/jmqjiguan（原文 '\"west\" :  __FILE__'）",
+        "出口 south 经静态展开解析为 d/mingjiao/jmqjiguan（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/mingjiao/jmqjiguan（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "巨木旗机关",
+      "source": "d/mingjiao/jmqjiguan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/mingjiao/jmqshulin1",
+        "west": "d/mingjiao/tojmq3"
+      },
+      "file": "d/mingjiao/jmqmen.c",
+      "id": "d/mingjiao/jmqmen",
+      "line": 7,
+      "long": "这里是明教巨木旗的大门，庄严古朴，门前对插四面镶绿游\n龙旗。碧绿的大门敞开着，似乎看不出有何设防。从门里望进去，\n只有一片苍翠的树林。",
+      "objects": [],
+      "short": "巨木旗大门",
+      "source": "d/mingjiao/jmqmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqshulin6"
+      },
+      "file": "d/mingjiao/jmqshenmu.c",
+      "id": "d/mingjiao/jmqshenmu",
+      "line": 8,
+      "long": "你眼前只见一棵大树，高有百丈，十人也环抱不住。巨树倚绝壁而\n生，枝叶繁茂，藤萝环绕，竟然无法一览全貌。树身有一处光滑无\n比，是常有人摩挲而成。",
+      "objects": [],
+      "short": "巨木旗神木",
+      "source": "d/mingjiao/jmqshenmu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqshulin1",
+        "north": "d/mingjiao/jmqshulin2",
+        "out": "d/mingjiao/jmqmen",
+        "south": "d/mingjiao/jmqshulin1",
+        "west": "d/mingjiao/jmqshulin1"
+      },
+      "file": "d/mingjiao/jmqshulin1.c",
+      "id": "d/mingjiao/jmqshulin1",
+      "line": 7,
+      "long": "你眼前骤然一暗，朦胧中，只见左右前后，到处都是铺天盖地\n的不知名的巨树，好象松柏，又似冷杉，簇在一起，密实的枝叶象\n一蓬蓬巨伞般伸向天空，遮天蔽日。你似乎迷失了方向，象没头苍\n蝇般到处乱闯。",
+      "objects": [],
+      "short": "巨木旗树林",
+      "source": "d/mingjiao/jmqshulin1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqshulin2",
+        "north": "d/mingjiao/jmqshulin3",
+        "south": "d/mingjiao/jmqshulin2",
+        "west": "d/mingjiao/jmqshulin2"
+      },
+      "file": "d/mingjiao/jmqshulin2.c",
+      "id": "d/mingjiao/jmqshulin2",
+      "line": 7,
+      "long": "你眼前骤然一暗，朦胧中，只见左右前后，到处都是铺天盖地\n的不知名的巨树，好象松柏，又似冷杉，簇在一起，密实的枝叶象\n一蓬蓬巨伞般伸向天空，遮天蔽日。你似乎迷失了方向，象没头苍\n蝇般到处乱闯。",
+      "objects": [],
+      "short": "巨木旗树林",
+      "source": "d/mingjiao/jmqshulin2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqshulin4",
+        "north": "d/mingjiao/jmqshulin3",
+        "south": "d/mingjiao/jmqshulin3",
+        "west": "d/mingjiao/jmqshulin3"
+      },
+      "file": "d/mingjiao/jmqshulin3.c",
+      "id": "d/mingjiao/jmqshulin3",
+      "line": 7,
+      "long": "你眼前骤然一暗，朦胧中，只见左右前后，到处都是铺天盖地\n的不知名的巨树，好象松柏，又似冷杉，簇在一起，密实的枝叶象\n一蓬蓬巨伞般伸向天空，遮天蔽日。你似乎迷失了方向，象没头苍\n蝇般到处乱闯。",
+      "objects": [],
+      "short": "巨木旗树林",
+      "source": "d/mingjiao/jmqshulin3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqshulin4",
+        "north": "d/mingjiao/jmqshulin5",
+        "south": "d/mingjiao/jmqshulin4",
+        "west": "d/mingjiao/jmqshulin4"
+      },
+      "file": "d/mingjiao/jmqshulin4.c",
+      "id": "d/mingjiao/jmqshulin4",
+      "line": 7,
+      "long": "你眼前骤然一暗，朦胧中，只见左右前后，到处都是铺天盖地\n的不知名的巨树，好象松柏，又似冷杉，簇在一起，密实的枝叶象\n一蓬蓬巨伞般伸向天空，遮天蔽日。你似乎迷失了方向，象没头苍\n蝇般到处乱闯。",
+      "objects": [],
+      "short": "巨木旗树林",
+      "source": "d/mingjiao/jmqshulin4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqshulin5",
+        "north": "d/mingjiao/jmqshulin5",
+        "south": "d/mingjiao/jmqshulin5",
+        "west": "d/mingjiao/jmqshulin6"
+      },
+      "file": "d/mingjiao/jmqshulin5.c",
+      "id": "d/mingjiao/jmqshulin5",
+      "line": 7,
+      "long": "你眼前骤然一暗，朦胧中，只见左右前后，到处都是铺天盖地\n的不知名的巨树，好象松柏，又似冷杉，簇在一起，密实的枝叶象\n一蓬蓬巨伞般伸向天空，遮天蔽日。你似乎迷失了方向，象没头苍\n蝇般到处乱闯。",
+      "objects": [],
+      "short": "巨木旗树林",
+      "source": "d/mingjiao/jmqshulin5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqshulin6",
+        "north": "d/mingjiao/jmqshulin6",
+        "south": "d/mingjiao/jmqshulin6",
+        "west": "d/mingjiao/jmqjiguan"
+      },
+      "file": "d/mingjiao/jmqshulin6.c",
+      "id": "d/mingjiao/jmqshulin6",
+      "line": 7,
+      "long": "你眼前骤然一暗，朦胧中，只见左右前后，到处都是铺天盖地\n的不知名的巨树，好象松柏，又似冷杉，簇在一起，密实的枝叶象\n一蓬蓬巨伞般伸向天空，遮天蔽日。你似乎迷失了方向，象没头苍\n蝇般到处乱闯。",
+      "objects": [],
+      "short": "巨木旗树林",
+      "source": "d/mingjiao/jmqshulin6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/mingjiao/lhqyuan"
+      },
+      "file": "d/mingjiao/lhqdating.c",
+      "id": "d/mingjiao/lhqdating",
+      "line": 6,
+      "long": "这里是烈火旗的大厅，厅中红旗招展，刀枪映血，教众绛衣赤帽，\n团团拥住烈火旗掌旗使辛然。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/xinran",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xinran\""
+        }
+      ],
+      "short": "烈火旗大厅",
+      "source": "d/mingjiao/lhqdating.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/mingjiao/zhandao1",
+        "southdown": "d/mingjiao/lhqyuan"
+      },
+      "file": "d/mingjiao/lhqhoumen.c",
+      "id": "d/mingjiao/lhqhoumen",
+      "line": 7,
+      "long": "这里就是烈火旗的后门，后面就是明教总舵所在，门宇轩大，\n教众出入纷纷。由于地处紧要，这里的关防也很严密。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/tuoba",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tuoba\""
+        }
+      ],
+      "short": "烈火旗后门",
+      "source": "d/mingjiao/lhqhoumen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/lhqyuan"
+      },
+      "file": "d/mingjiao/lhqlwch.c",
+      "id": "d/mingjiao/lhqlwch",
+      "line": 7,
+      "long": "走进了烈火旗的练武场，发现练武的教众们并不是在相互\n切磋武功，而是穿戴着特制的防火护具，在学习使用火具和瞄\n准。火具中喷出黝黑的原油，见火即燃，威力无比。",
+      "objects": [],
+      "short": "练武场",
+      "source": "d/mingjiao/lhqlwch.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/mingjiao/lhqyuan",
+        "southdown": "d/mingjiao/lhqpaifang"
+      },
+      "file": "d/mingjiao/lhqmen.c",
+      "id": "d/mingjiao/lhqmen",
+      "line": 7,
+      "long": "这里是明教烈火旗的大门，庄严古朴，门前对插四面镶红飞\n龙旗。金色门钉扣在火漆红门上，分外精神。也是通往明教总舵\n的必经之地。所以来往的人也特别多。",
+      "objects": [],
+      "short": "烈火旗大门",
+      "source": "d/mingjiao/lhqmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/mingjiao/torjq1",
+        "northup": "d/mingjiao/lhqmen",
+        "northwest": "d/mingjiao/tojmq1",
+        "southdown": "d/mingjiao/shanlu4"
+      },
+      "file": "d/mingjiao/lhqpaifang.c",
+      "id": "d/mingjiao/lhqpaifang",
+      "line": 7,
+      "long": "这里是昆仑山南麓的一片开阔地，四周山崖环抱，青木遮天，正对\n路中的是一座大红牌坊。穿过牌坊，是一片红砖红瓦，遍插镶红团\n龙旗，路边齐齐站立两排教众，整个山谷中好似烈焰蒸腾，红雾遍\n野，实在是江湖中一般门派所没有的壮观景象。由此向东北折转，\n大路直通锐金旗；由此向西北而行，则为巨木旗。三旗承犄角鼎立\n之势，以巩固明教外围。",
+      "objects": [],
+      "short": "烈火旗牌坊",
+      "source": "d/mingjiao/lhqpaifang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/lhqdating",
+        "enter": "d/mingjiao/huroom",
+        "northup": "d/mingjiao/lhqhoumen",
+        "out": "d/mingjiao/lhqmen",
+        "west": "d/mingjiao/lhqlwch"
+      },
+      "file": "d/mingjiao/lhqyuan.c",
+      "id": "d/mingjiao/lhqyuan",
+      "line": 6,
+      "long": "你走进了烈火旗的大院，却发现这里人声鼎沸，烈火教众\n有的在搬火药，有的在炼石油，真是热火朝天。院子左首可能\n是练武场，隐约传来打斗声；右首是一座大厅，象是烈火旗的\n议会场所。向上走就是光明顶明教总舵了。",
+      "objects": [],
+      "short": "大院",
+      "source": "d/mingjiao/lhqyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/westroad2"
+      },
+      "file": "d/mingjiao/miaorenbuluo.c",
+      "id": "d/mingjiao/miaorenbuluo",
+      "line": 7,
+      "long": "你眼前突然一亮，原来是走进了一个苗人部落。苗人们围坐在火\n堆边，面色虔诚，好象在作某种祭神仪式。几个巫士挥舞着木镗，口\\\n中念念有词。突然，他们好象发现了你。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/miaozuwushi",
+          "quantity": 4,
+          "raw": "\"/d/mingjiao/npc/miaozuwushi\""
+        }
+      ],
+      "short": "苗人部落",
+      "source": "d/mingjiao/miaorenbuluo.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/midao1"
+      },
+      "file": "d/mingjiao/midao0.c",
+      "id": "d/mingjiao/midao0",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。向外的石门早已悄然合上，你只有鼓勇向前。",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/mingjiao/midao0.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao2",
+        "north": "d/mingjiao/midao5",
+        "south": "d/mingjiao/midao0",
+        "west": "d/mingjiao/midao4"
+      },
+      "file": "d/mingjiao/midao1.c",
+      "id": "d/mingjiao/midao1",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao11",
+        "north": "d/mingjiao/midao2",
+        "south": "d/mingjiao/midao6",
+        "west": "d/mingjiao/midao9"
+      },
+      "file": "d/mingjiao/midao10.c",
+      "id": "d/mingjiao/midao10",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao12",
+        "north": "d/mingjiao/midao3",
+        "south": "d/mingjiao/midao7",
+        "west": "d/mingjiao/midao10"
+      },
+      "file": "d/mingjiao/midao11.c",
+      "id": "d/mingjiao/midao11",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao11.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao9",
+        "north": "d/mingjiao/midao4",
+        "south": "d/mingjiao/midao8",
+        "west": "d/mingjiao/midao11"
+      },
+      "file": "d/mingjiao/midao12.c",
+      "id": "d/mingjiao/midao12",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao12.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao3",
+        "north": "d/mingjiao/midao6",
+        "south": "d/mingjiao/midao10",
+        "west": "d/mingjiao/midao1"
+      },
+      "file": "d/mingjiao/midao2.c",
+      "id": "d/mingjiao/midao2",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao4",
+        "north": "d/mingjiao/midao7",
+        "south": "d/mingjiao/midao11",
+        "west": "d/mingjiao/midao2"
+      },
+      "file": "d/mingjiao/midao3.c",
+      "id": "d/mingjiao/midao3",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao1",
+        "north": "d/mingjiao/midao8",
+        "south": "d/mingjiao/midao12",
+        "west": "d/mingjiao/midao3"
+      },
+      "file": "d/mingjiao/midao4.c",
+      "id": "d/mingjiao/midao4",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao6",
+        "north": "d/mingjiao/midao9",
+        "south": "d/mingjiao/midao1",
+        "west": "d/mingjiao/midao8"
+      },
+      "file": "d/mingjiao/midao5.c",
+      "id": "d/mingjiao/midao5",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao7",
+        "north": "d/mingjiao/midao10",
+        "south": "d/mingjiao/midao2",
+        "west": "d/mingjiao/midao5"
+      },
+      "file": "d/mingjiao/midao6.c",
+      "id": "d/mingjiao/midao6",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao8",
+        "north": "d/mingjiao/midao11",
+        "south": "d/mingjiao/midao3",
+        "west": "d/mingjiao/midao6"
+      },
+      "file": "d/mingjiao/midao7.c",
+      "id": "d/mingjiao/midao7",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao5",
+        "north": "d/mingjiao/midao12",
+        "south": "d/mingjiao/midao4",
+        "west": "d/mingjiao/midao7"
+      },
+      "file": "d/mingjiao/midao8.c",
+      "id": "d/mingjiao/midao8",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/midao10",
+        "north": "d/mingjiao/mishi",
+        "south": "d/mingjiao/midao5",
+        "west": "d/mingjiao/midao12"
+      },
+      "file": "d/mingjiao/midao9.c",
+      "id": "d/mingjiao/midao9",
+      "line": 8,
+      "long": "这是一条小小的甬道，周围都是石壁，极为坚硬，看来不是什么\n武功能打破的。石室里伸手不见无指，顺着石壁你摸索着好象周围有\n石门。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/mingjiao/midao9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/mingjiao/midao9",
+        "up": "d/mingjiao/neishi"
+      },
+      "file": "d/mingjiao/mishi.c",
+      "id": "d/mingjiao/mishi",
+      "line": 12,
+      "long": "这间石室极大，顶上垂下钟乳，显是天然的石洞。走了几步，突\n见地下倒着两具骷髅。骷髅身上衣服尚未烂尽，着得出是一男一女。\n走近两具骷髅，只见那女子右手抓着一柄晶光闪亮的匕首，插在她自\n己胸口。",
+      "objects": [
+        {
+          "path": "d/mingjiao/obj/yangdt",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/yangdt\""
+        },
+        {
+          "path": "d/mingjiao/obj/yangfr",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/yangfr\""
+        }
+      ],
+      "short": "石室",
+      "source": "d/mingjiao/mishi.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/mingjiao/mjdimen1",
+        "southwest": "d/mingjiao/mjsimen1"
+      },
+      "file": "d/mingjiao/mjdimen.c",
+      "id": "d/mingjiao/mjdimen",
+      "line": 9,
+      "long": "这是一片芳草地，落英缤纷，蜂歌蝶舞，朝露夕光，沁人\n心脾。几个小姑娘莺声曼影，顽皮可人，宛如三月桃李，腊冬\n嫩梅，惹人怜爱。任你是江湖豪杰，走到这里，心中也平添几\n寸温柔，少却三分杀意。",
+      "objects": [],
+      "short": "草地",
+      "source": "d/mingjiao/mjdimen.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/mingjiao/nushe",
+        "southwest": "d/mingjiao/mjdimen"
+      },
+      "file": "d/mingjiao/mjdimen1.c",
+      "id": "d/mingjiao/mjdimen1",
+      "item_desc": [
+        {
+          "label": "mu pai",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_pai :)"
+        }
+      ],
+      "line": 11,
+      "long": "前面就是明教的“地字门”了，这里是明教中女弟子修炼\n的地方，从门口看进去，绫罗幔影，身姿绰绰。虽是江湖儿女，\n却也不让男子随意进入。门口还立有一块木牌(mu pai)。",
+      "objects": [],
+      "short": "门口",
+      "source": "d/mingjiao/mjdimen1.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/mingjiao/mjsimen1",
+        "southeast": "d/mingjiao/mjfengmen1"
+      },
+      "file": "d/mingjiao/mjfengmen.c",
+      "id": "d/mingjiao/mjfengmen",
+      "line": 9,
+      "long": "这是一条碎石铺成的小道，曲曲折折地通向前方。两边是\n密密的竹林。这里人迹罕至，惟闻足底叩击路面，僧敲木鱼声，\n道颂道德经，微风吹拂竹叶，如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/mingjiao/mjfengmen.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/foshe",
+        "northwest": "d/mingjiao/mjfengmen",
+        "south": "d/mingjiao/daoshe"
+      },
+      "file": "d/mingjiao/mjfengmen1.c",
+      "id": "d/mingjiao/mjfengmen1",
+      "line": 9,
+      "long": "这是竹林中的一间小院，竹影依依，经声入耳，其南北各有\n一间竹舍，乃是明教中释道和佛家弟子的修炼场所。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/mingjiao/mjfengmen1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/mingjiao/mjsimen1",
+        "southwest": "d/mingjiao/mjleimen1"
+      },
+      "file": "d/mingjiao/mjleimen.c",
+      "id": "d/mingjiao/mjleimen",
+      "line": 9,
+      "long": "这是一片青石地，静穆无尘。斜晖淡扫，石栏映日，辉影\n雪山。三三两两高鼻深目，雪肤金发男女教众急步匆匆来去，\n所配兵器也非中土能见。",
+      "objects": [],
+      "short": "青石地",
+      "source": "d/mingjiao/mjleimen.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/mingjiao/sushe",
+        "northeast": "d/mingjiao/mjleimen"
+      },
+      "file": "d/mingjiao/mjleimen1.c",
+      "id": "d/mingjiao/mjleimen1",
+      "line": 9,
+      "long": "前面就是明教的“雷字门”了，这里是明教中西域弟子修\n炼的地方。西域风俗大异中土，他们的生活习惯以及使用物品\n也与中土迥异。",
+      "objects": [],
+      "short": "门口",
+      "source": "d/mingjiao/mjleimen1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/tomen2",
+        "south": "d/mingjiao/mjsimen1"
+      },
+      "file": "d/mingjiao/mjsimen.c",
+      "id": "d/mingjiao/mjsimen",
+      "line": 9,
+      "long": "穿过一片小松林，面前出现了一条宽广的石板道，笔直通向\n前方。沿道稀稀落落地种着几棵柏树，却显得高大挺拔，蝤龙般\n的枝干向天空高高伸展着。",
+      "objects": [],
+      "short": "青石道",
+      "source": "d/mingjiao/mjsimen.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/mjsimen",
+        "northeast": "d/mingjiao/mjdimen",
+        "northwest": "d/mingjiao/mjtianmen",
+        "southeast": "d/mingjiao/mjfengmen",
+        "southwest": "d/mingjiao/mjleimen"
+      },
+      "file": "d/mingjiao/mjsimen1.c",
+      "id": "d/mingjiao/mjsimen1",
+      "line": 9,
+      "long": "这里是一片庭院中央的广场，整个广场由大块的青石铺成，\n极为平坦。但因年代久远，都有些破损。丛丛小草从石板的缝\n隙中长了出来。广场四面有几条小道，通向明教的“天地风雷”\n四门。",
+      "objects": [],
+      "short": "广场",
+      "source": "d/mingjiao/mjsimen1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/mingjiao/mjtianmen1",
+        "southeast": "d/mingjiao/mjsimen1"
+      },
+      "file": "d/mingjiao/mjtianmen.c",
+      "id": "d/mingjiao/mjtianmen",
+      "line": 9,
+      "long": "这是一片黄土地，尘沙泛起，剑芒凌空，刀枪晃日，杀气\n盈野，几个小伙子膀大腰圆，一身短打，练功不掇。到此地，\n便能感觉到明教百年兴旺的根柢非虚。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "黄土地",
+      "source": "d/mingjiao/mjtianmen.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/mingjiao/nanshe",
+        "southeast": "d/mingjiao/mjtianmen"
+      },
+      "file": "d/mingjiao/mjtianmen1.c",
+      "id": "d/mingjiao/mjtianmen1",
+      "line": 9,
+      "long": "前面就是明教的“天字门”了，这里是明教中男弟子修炼\n的地方，从门口看进去，汗衫扬臭，木桌流酒。此处不允女人\n随意进入。",
+      "objects": [],
+      "short": "门口",
+      "source": "d/mingjiao/mjtianmen1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/mjtianmen1"
+      },
+      "file": "d/mingjiao/nanshe.c",
+      "id": "d/mingjiao/nanshe",
+      "line": 9,
+      "long": "走进这间男舍，一阵汗臭酒熏扑面，根本挥赶不去。几个五大\n三粗汉子光脚神气赳赳，豪迈异常地喊你入席。桌上酒水淋漓，杯\n盘狼籍，显然都喝得差不多了。",
+      "objects": [],
+      "short": "天门男舍",
+      "source": "d/mingjiao/nanshe.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/dadian"
+      },
+      "file": "d/mingjiao/neishi.c",
+      "id": "d/mingjiao/neishi",
+      "line": 7,
+      "long": "这里是明教内室。小小桌前的窗外，望出去是连绵万里的巍巍昆\n仑。窗棂门扇均雕制得美仑美奂，精巧异常桌前端坐一个亮丽女孩，\n你乍一见惊异她的美貌，不禁轻轻叫出声来。",
+      "objects": [
+        {
+          "path": "kungfu/class/mingjiao/xiaozhao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"mingjiao\")+\"/xiaozhao\""
+        }
+      ],
+      "short": "明教内室",
+      "source": "d/mingjiao/neishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/mjdimen1"
+      },
+      "file": "d/mingjiao/nushe.c",
+      "id": "d/mingjiao/nushe",
+      "item_desc": [
+        {
+          "label": "dui lian",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_dui :)"
+        }
+      ],
+      "line": 11,
+      "long": "走进这间女舍，一阵脂粉淡香扑面，似有似无，似茉莉，似\n丁香，似玫瑰，似夜来香，让人心神荡漾。几位姑娘斜倚阑窗，\n吟诗作画，全不似武林中人，谁能想到，她们都是叱咤江湖的巾\n帼女杰呢？",
+      "objects": [],
+      "short": "地门女舍",
+      "source": "d/mingjiao/nushe.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/eastdian",
+        "north": "d/mingjiao/dadian",
+        "southdown": "d/mingjiao/square",
+        "west": "d/mingjiao/westdian"
+      },
+      "file": "d/mingjiao/qiandian.c",
+      "id": "d/mingjiao/qiandian",
+      "line": 8,
+      "long": "你来到这里，放眼窗外望去，漫漫昆仑雪山，晶莹剔透，苍\n天浩浩，白云悠悠。东方沃野千里，楚天辽阔；西面高山巍巍，\n迤逦万里。这里就是叱咤武林八百年的明教总舵的前殿。",
+      "objects": [],
+      "short": "明教前殿",
+      "source": "d/mingjiao/qiandian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/mingjiao/rjqyuan"
+      },
+      "file": "d/mingjiao/rjqdating.c",
+      "id": "d/mingjiao/rjqdating",
+      "line": 7,
+      "long": "这是锐金旗的大厅，虽然都是练武之人，这里却布置得古\n色古香，显出锐金旗的与众不同。大厅正面高悬一块牌匾，上\n书四个烫金大字“锐气金风”，一百二十年前，明教与来犯的\n蒙古军队一场鏖战，锐金旗力守玄天崖，死者八、九，教主亲\n书此匾以励教众，锐金旗以此为五旗之首。厅中央摆有茶几，\n锐金旗掌旗使庄铮正襟而坐，正在读一本书卷。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/zhuangzheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhuangzheng\""
+        }
+      ],
+      "short": "锐金旗大厅",
+      "source": "d/mingjiao/rjqdating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/rjqmishi"
+      },
+      "file": "d/mingjiao/rjqjiguan.c",
+      "id": "d/mingjiao/rjqjiguan",
+      "line": 7,
+      "long": "这里是一条秘道的尽头，石墙之上嵌入两盏油灯，火苗幽蓝，\n向北望去，黑暗中有些光亮。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/mingjiao/rjqjiguan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/rjqyuan"
+      },
+      "file": "d/mingjiao/rjqlwch.c",
+      "id": "d/mingjiao/rjqlwch",
+      "line": 7,
+      "long": "走进了锐金旗的练武场，发现这里有些奇怪。练武的教众\n们并不是在相互切磋，而是穿戴着特制的护具，同一架奇怪的\n装置打斗。装置从不移开原地，只是它似乎具备用不完的各种\n兵器，进攻起来丝毫不弱于江湖好手。",
+      "objects": [],
+      "short": "练武场",
+      "source": "d/mingjiao/rjqlwch.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/torjq3",
+        "enter": "d/mingjiao/rjqyuan"
+      },
+      "file": "d/mingjiao/rjqmen.c",
+      "id": "d/mingjiao/rjqmen",
+      "line": 7,
+      "long": "这是锐金旗的一个侧门，大概只容得下一个人进出，每个教众\n到此，都必须出示一张腰牌，才可进入。",
+      "objects": [],
+      "short": "侧门",
+      "source": "d/mingjiao/rjqmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/rjqyuan",
+        "up": "d/mingjiao/rjqmenlou2"
+      },
+      "file": "d/mingjiao/rjqmenlou1.c",
+      "id": "d/mingjiao/rjqmenlou1",
+      "line": 7,
+      "long": "这里是一间大石室，石室四周整齐的码置着兵器架，十八\n般兵器样样俱全。几个教众在室中巡逻，好象是守护兵器的。\n右面有一条石梯直通楼上。",
+      "objects": [],
+      "short": "门楼一层",
+      "source": "d/mingjiao/rjqmenlou1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/mingjiao/rjqmenlou1",
+        "up": "d/mingjiao/rjqmenlou3"
+      },
+      "file": "d/mingjiao/rjqmenlou2.c",
+      "id": "d/mingjiao/rjqmenlou2",
+      "line": 7,
+      "long": "这里是一间大石室，从石窗向外看去，整个院落一览无余，\n这里正是一处易守难功的紧要关隘。右面有一条石梯直通楼上。",
+      "objects": [],
+      "short": "门楼二层",
+      "source": "d/mingjiao/rjqmenlou2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/mingjiao/rjqmenlou2"
+      },
+      "file": "d/mingjiao/rjqmenlou3.c",
+      "id": "d/mingjiao/rjqmenlou3",
+      "line": 7,
+      "long": "这里是一间大石室，中央摆放着石桌(zhuo)石椅(chair)，石桌\n上刻有纵横交错的图案，仔细看，原来是一棋局，棋盘上两黑(hei\nzi)、一白(bai zi)，正该白方落子了。却不知对弈的棋士为何没有\n下完。",
+      "objects": [],
+      "short": "门楼三层",
+      "source": "d/mingjiao/rjqmenlou3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/rjqjiguan"
+      },
+      "file": "d/mingjiao/rjqmidao.c",
+      "id": "d/mingjiao/rjqmidao",
+      "line": 7,
+      "long": "这里是一条秘道的尽头，石墙之上嵌入两盏油灯，火苗倏忽，\n向前望去，黑暗中不知所往。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/mingjiao/rjqmidao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/mingjiao/rjqmenlou1",
+        "south": "d/mingjiao/rjqjiguan"
+      },
+      "file": "d/mingjiao/rjqmishi.c",
+      "id": "d/mingjiao/rjqmishi",
+      "line": 7,
+      "long": "这里是一间秘室，石壁之上嵌入两盏油灯，火苗幽蓝，石\n室地板用精钢铸就，中央有一巨大铁炉，似乎也与地板铸为\n一体。炉中火苗熊熊，烈炎冲天。几个壮士正在打造什么兵\n器，地上的打铁声就是从这里传出的。石室角落中有一扇小\n铁门(men).",
+      "objects": [],
+      "short": "密室",
+      "source": "d/mingjiao/rjqmishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/rjqdating",
+        "out": "d/mingjiao/rjqmen",
+        "south": "d/mingjiao/rjqlwch",
+        "west": "d/mingjiao/rjqmenlou1"
+      },
+      "file": "d/mingjiao/rjqyuan.c",
+      "id": "d/mingjiao/rjqyuan",
+      "line": 7,
+      "long": "你走进了锐金旗的大院，却发现这里人影稀疏，虽听见叮\n叮咚咚的打铁声，却见不到打铁铺，那声音似乎是从深远的地\n下传来的。向西走，就要进入门楼了。院子左首可能是练武场，\n隐约传来打斗声；右首是一座大厅，象是锐金旗的议会场所。",
+      "objects": [],
+      "short": "大院",
+      "source": "d/mingjiao/rjqyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/huangtulu2"
+      },
+      "file": "d/mingjiao/shandong.c",
+      "id": "d/mingjiao/shandong",
+      "item_desc": [
+        {
+          "label": "石门",
+          "text": "一扇大石门，看来总有两万斤重吧。\n\u001b009推门:break men\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是一个小小土洞，周围黑乎乎的很难看清楚。隐隐约约，可\n以看到一扇大石门(men)。",
+      "objects": [],
+      "short": "明教密洞",
+      "source": "d/mingjiao/shandong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/huangtulu2"
+      },
+      "file": "d/mingjiao/shandong4.c",
+      "id": "d/mingjiao/shandong4",
+      "item_desc": [
+        {
+          "label": "石门",
+          "text": "一扇大石门，看来总有两万斤重吧。\n\u001b009推门:break men\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是一个小小土洞，周围黑乎乎的很难看清楚。隐隐约约，可\n以看到一扇大石门(men)。",
+      "objects": [],
+      "short": "明教密洞",
+      "source": "d/mingjiao/shandong4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/gebitan5",
+        "north": "d/mingjiao/donglu",
+        "south": "d/mingjiao/jingji/enter",
+        "west": "d/mingjiao/tomen2"
+      },
+      "file": "d/mingjiao/shanjiao.c",
+      "id": "d/mingjiao/shanjiao",
+      "line": 7,
+      "long": "这里是千里昆仑的东麓，远望苍天浩浩，白云悠悠。东方沃\n野千里，楚天辽阔；西面高山巍巍，迤逦万里。叱咤武林八百年\n的明教就座落在这群山之中。明教----是多少武林豪杰所向往的\n地方，在那里，有无数生死相许的好兄弟，无论是正是邪。就在\n这西方的群山之后，等待着你去谱写又一曲武林传奇。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/seller",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/seller\""
+        }
+      ],
+      "short": "昆仑山下",
+      "source": "d/mingjiao/shanjiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/mingjiao/shanmen",
+        "westup": "d/mingjiao/shanlu2"
+      },
+      "file": "d/mingjiao/shanlu1.c",
+      "id": "d/mingjiao/shanlu1",
+      "line": 8,
+      "long": "这里已是半山腰了。不远的前面有一座竹亭，几位剑客在\n这里歇息。山路到这里更加陡峭，四下望去，层峦迭嶂，满目\n滴翠远山披银装，云海现奇观。",
+      "objects": [
+        {
+          "path": "d/taishan/npc/jian-ke",
+          "quantity": 3,
+          "raw": "\"/d/taishan/npc/jian-ke\""
+        },
+        {
+          "path": "d/taishan/npc/dao-ke",
+          "quantity": 2,
+          "raw": "\"/d/taishan/npc/dao-ke\""
+        }
+      ],
+      "short": "青石阶",
+      "source": "d/mingjiao/shanlu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/mingjiao/shanlu1",
+        "northup": "d/mingjiao/shanlu3",
+        "west": "d/mingjiao/huangtulu1"
+      },
+      "file": "d/mingjiao/shanlu2.c",
+      "id": "d/mingjiao/shanlu2",
+      "line": 8,
+      "long": "眼前遽然出现一大片松林。松林长得极密，石阶转向北坡，上面\n铺满了厚厚的金黄的松针。踩在脚下，发出察察的响声。一条窄小的\n黄土小路继续向西延伸，进入树林深处，消失在茫茫林海之中。",
+      "objects": [],
+      "short": "青石阶",
+      "source": "d/mingjiao/shanlu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/mingjiao/shanlu4",
+        "southdown": "d/mingjiao/shanlu2",
+        "up": "d/mingjiao/xuantianshi"
+      },
+      "file": "d/mingjiao/shanlu3.c",
+      "id": "d/mingjiao/shanlu3",
+      "line": 6,
+      "long": "这里山路陡峭，仅有一人多宽，路左是峭壁高耸，路右紧临万\n丈深渊，实在是一夫当关、万夫莫开的险要之处。继续上攀，就要\n到达明教五行旗了。紧挨路右，天然生有一块巨石，高近三丈，名\n为“悬天石”，常有侠客于上远观云海。",
+      "objects": [],
+      "short": "悬天崖",
+      "source": "d/mingjiao/shanlu3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/mingjiao/lhqpaifang",
+        "southdown": "d/mingjiao/shanlu3"
+      },
+      "file": "d/mingjiao/shanlu4.c",
+      "id": "d/mingjiao/shanlu4",
+      "line": 7,
+      "long": "这里山路渐宽，青石铺路，苔痕淡青，路左青松巍巍，路右藤\n萝绕树，远远的，只见前方房宇依稀，赤红色旗帜招展，听说明教\n烈火旗在此据守，数百年来固如磐石。",
+      "objects": [],
+      "short": "青石阶",
+      "source": "d/mingjiao/shanlu4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/tomen1",
+        "westup": "d/mingjiao/shanlu1"
+      },
+      "file": "d/mingjiao/shanmen.c",
+      "id": "d/mingjiao/shanmen",
+      "line": 7,
+      "long": "一个巨大的天然石桥横跨在两片山壁之间，石桥正上方龙盘\n凤舞刻着两个大字：『明教』。字迹有些剥落，看上去年代久远。\n两位三十来岁的大汉手持钢剑守在山门两侧。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/menwei1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/menwei1\""
+        },
+        {
+          "path": "d/mingjiao/npc/jieyinshi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jieyinshi\""
+        }
+      ],
+      "short": "明教山门",
+      "source": "d/mingjiao/shanmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/xingtang",
+        "northup": "d/mingjiao/qiandian",
+        "south": "d/mingjiao/tianweitang",
+        "west": "d/mingjiao/fangtang"
+      },
+      "file": "d/mingjiao/square.c",
+      "id": "d/mingjiao/square",
+      "line": 7,
+      "long": "你走进了明教总舵广场，却发现这里人声鼎沸，五散人群\n聚于此，看来有要事发生了。来往教众匆匆忙忙。广场左首是\n教众饭堂；右首就是教众闻之变色的刑堂。向上走就是光明顶\n明教总舵了。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/shuobude",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shuobude\""
+        },
+        {
+          "path": "d/mingjiao/npc/zhangzhong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhangzhong\""
+        },
+        {
+          "path": "d/mingjiao/npc/pengyingyu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pengyingyu\""
+        },
+        {
+          "path": "d/mingjiao/npc/zhoudian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhoudian\""
+        }
+      ],
+      "short": "大院",
+      "source": "d/mingjiao/square.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/mingjiao/mjleimen1"
+      },
+      "file": "d/mingjiao/sushe.c",
+      "id": "d/mingjiao/sushe",
+      "line": 9,
+      "long": "走进这间宿舍，满目异国情调。雷门教众似乎不大理睬你。许是\n言语不通，你也不想在此多留。",
+      "objects": [],
+      "short": "雷门宿舍",
+      "source": "d/mingjiao/sushe.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/mingjiao/tianweitang"
+      },
+      "file": "d/mingjiao/tianshitang.c",
+      "id": "d/mingjiao/tianshitang",
+      "line": 6,
+      "long": "你一进入明教的天市堂，顿时感到一鼓肃杀之气。教众出入都十分\n小心，惟恐惊动了坐在油木桌后的堂主李天垣。见你进来李天垣抬眼看\n了看你，一张很柔和的脸却立马让你心惊肉跳。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/litianyuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/litianyuan\""
+        },
+        {
+          "path": "d/mingjiao/npc/yinwulu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yinwulu\""
+        }
+      ],
+      "short": "天市堂",
+      "source": "d/mingjiao/tianshitang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/tianshitang",
+        "north": "d/mingjiao/square",
+        "southdown": "d/mingjiao/zhandao2",
+        "west": "d/mingjiao/ziweitang"
+      },
+      "file": "d/mingjiao/tianweitang.c",
+      "id": "d/mingjiao/tianweitang",
+      "line": 7,
+      "long": "这里就是明教的天微堂，堂主就是威名远波的殷野王。他是白眉鹰\n王的独子和教主张无忌的舅舅。堂内陈设鲜丽奢华，显然甚是兴旺，往\n来教众进进出出，看他们各执兵刃，似乎是守总舵的卫士。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/yinyewang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yinyewang\""
+        },
+        {
+          "path": "d/mingjiao/npc/yinwufu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yinwufu\""
+        }
+      ],
+      "short": "天微堂",
+      "source": "d/mingjiao/tianweitang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/mingjiao/tohsq2",
+        "southeast": "d/mingjiao/torjq3"
+      },
+      "file": "d/mingjiao/tohsq1.c",
+      "id": "d/mingjiao/tohsq1",
+      "line": 7,
+      "long": "这里是一条很普通的山路，路边的树林密集，芳草流香，草丛\n中星星点点地点缀着一些白色野花，一股清泉叮叮咚咚地向山下流\n淌，远处传来阵阵水声，为这山谷陡增了几分气势。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohsq1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/tohsq4",
+        "northwest": "d/mingjiao/tohsq3",
+        "southeast": "d/mingjiao/tohsq1"
+      },
+      "file": "d/mingjiao/tohsq2.c",
+      "id": "d/mingjiao/tohsq2",
+      "line": 7,
+      "long": "这里地势很陡峭，向北是一条连绵数十里的山谷，向南走，则\n是去明教锐金旗方向的路。路两旁蜂舞蝶影，山花烂漫，好一派野\n地风光。但就在那丛林深处，迭翠之中，又让人不觉感受到一阵萧\n瑟的寒意。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohsq2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/mingjiao/tohsq2"
+      },
+      "file": "d/mingjiao/tohsq3.c",
+      "id": "d/mingjiao/tohsq3",
+      "line": 7,
+      "long": "这里快接近谷低了，但北面瀑布挡住了去路。瀑布如一匹银练\n奔流而下，倾泻在一深潭之中，水声轰鸣，帘雾直上重霄。两旁山\n石高耸，陡壁断崖，象是人工劈就而成。深潭前的青石被磨得锃亮，\n好象总有人在这里来往。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohsq3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/tohsq5",
+        "south": "d/mingjiao/tohsq2"
+      },
+      "file": "d/mingjiao/tohsq4.c",
+      "id": "d/mingjiao/tohsq4",
+      "line": 7,
+      "long": "山路到这里似乎变得宽阔了些。清新的山风扑面而来，令人\n精神顿为一爽。远处传来淙淙水声，渐行渐远。山壁上挂满\n了厚密的藤萝，随风轻轻摇弋。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohsq4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/tohsq6",
+        "south": "d/mingjiao/tohsq4"
+      },
+      "file": "d/mingjiao/tohsq5.c",
+      "id": "d/mingjiao/tohsq5",
+      "line": 7,
+      "long": "水声越来越大，山间充满了浓浓的水气。山路上，断裂的山\n隙中，都流出一道道细细的泉水，汇成一股澄碧的小溪，向山下\n蜿蜒流去。周围绿意荡漾，鸟语鹦声，如置身仙境。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohsq5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/tohsq7",
+        "south": "d/mingjiao/tohsq5"
+      },
+      "file": "d/mingjiao/tohsq6.c",
+      "id": "d/mingjiao/tohsq6",
+      "line": 7,
+      "long": "一挂巨大的瀑布白龙出霄般横越山间，水气已浓得仿佛可以\n滴下水珠儿来。山峦间升起薄薄的青雾，凝聚不散。哗哗的水声\n震耳欲聋。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohsq6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/hsqmen",
+        "south": "d/mingjiao/tohsq6"
+      },
+      "file": "d/mingjiao/tohsq7.c",
+      "id": "d/mingjiao/tohsq7",
+      "line": 7,
+      "long": "这里是瀑布上方一道窄窄的山梁，浑然天成。石梁上面人工\n凿出一格格阶梯。边上钉了几棵木桩，绕上粗长的麻绳作为扶手。\n瀑布在脚下奔腾而过，山脚下汇成一个深潭。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohsq7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/mingjiao/tohtq2",
+        "southwest": "d/mingjiao/tojmq3"
+      },
+      "file": "d/mingjiao/tohtq1.c",
+      "id": "d/mingjiao/tohtq1",
+      "line": 7,
+      "long": "这里是一条很普通的山路，路边的树林密集，芳草流香，草丛\n中星星点点地点缀着一些白色野花，路面也越来越干燥，远处可见\n阵阵尘土飞扬，为这山谷陡增了几分生气。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohtq1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/mingjiao/tohtq3",
+        "southwest": "d/mingjiao/tohtq1"
+      },
+      "file": "d/mingjiao/tohtq2.c",
+      "id": "d/mingjiao/tohtq2",
+      "line": 7,
+      "long": "这里是一条很普通的山路，路边的树林密集，芳草流香，草丛\n中星星点点地点缀着一些白色野花，渐行渐低，两边草木茂盛，处\n高崖下，天色渐阴。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohtq2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/mingjiao/tohtq4",
+        "southup": "d/mingjiao/tohtq2"
+      },
+      "file": "d/mingjiao/tohtq3.c",
+      "id": "d/mingjiao/tohtq3",
+      "line": 7,
+      "long": "山路掩在土层下，前面似乎没有路了。满山树林密集，鸦鸟群\n集，林中烟雾飘荡，不知所之。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/tohtq3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/tohtq5",
+        "out": "d/mingjiao/tohtq3"
+      },
+      "file": "d/mingjiao/tohtq4.c",
+      "id": "d/mingjiao/tohtq4",
+      "line": 7,
+      "long": "山洞中似乎深不可测，洞壁上点着几盏松明，照得洞内一派光\n亮。洞内虽然感到十分潮湿，可洞壁干燥坚实，大异平常。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/mingjiao/tohtq4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/tohtq6",
+        "south": "d/mingjiao/tohtq4"
+      },
+      "file": "d/mingjiao/tohtq5.c",
+      "id": "d/mingjiao/tohtq5",
+      "line": 7,
+      "long": "山洞中似乎深不可测，洞壁上点着几盏松明，照得洞内一派光\n亮。洞内虽然感到十分潮湿，可洞壁干燥坚实，大异平常。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/mingjiao/tohtq5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/htqmen",
+        "west": "d/mingjiao/tohtq5"
+      },
+      "file": "d/mingjiao/tohtq6.c",
+      "id": "d/mingjiao/tohtq6",
+      "line": 7,
+      "long": "山洞中似乎深不可测，洞壁上点着几盏松明，照得洞内一派光\n亮。洞内虽然感到十分潮湿，可洞壁干燥坚实，大异平常。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/mingjiao/tohtq6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/mingjiao/tohtq7",
+        "west": "d/mingjiao/tohtq5"
+      },
+      "file": "d/mingjiao/tohtq7.c",
+      "id": "d/mingjiao/tohtq7",
+      "line": 7,
+      "long": "山洞中似乎深不可测，洞壁上点着几盏松明，照得洞内一派光\n亮。洞内虽然感到十分潮湿，可洞壁干燥坚实，大异平常。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/mingjiao/tohtq7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/mingjiao/tojmq2",
+        "southeast": "d/mingjiao/lhqpaifang"
+      },
+      "file": "d/mingjiao/tojmq1.c",
+      "id": "d/mingjiao/tojmq1",
+      "line": 7,
+      "long": "这里是通往巨木旗的大道。道路开阔，大概可容十人并肩而行。\n现在巨木旗是明教五旗中人数最多，机关构筑最杂的。除了守护明教\n外围，还负责明教中所有房屋和栈桥的建造。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/mingjiao/tojmq1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/mingjiao/tojmq3",
+        "southeast": "d/mingjiao/tojmq1"
+      },
+      "file": "d/mingjiao/tojmq2.c",
+      "id": "d/mingjiao/tojmq2",
+      "line": 7,
+      "long": "这里大道平坦，地势开阔，两旁树林中鸟语花香，一片和平安\n祥的气氛。此时又有谁能想到，这条大道上撒下过多少江湖中人的\n血，这片林中又埋有多少惨死于武林争斗的冤魂的骨。远处，隐约\n传来叮叮咚咚的伐木声，偶尔能让人追忆起刀戈铁马的沙场景象。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/mingjiao/tojmq2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/jmqmen",
+        "northeast": "d/mingjiao/tohtq1",
+        "southeast": "d/mingjiao/tojmq2"
+      },
+      "file": "d/mingjiao/tojmq3.c",
+      "id": "d/mingjiao/tojmq3",
+      "line": 7,
+      "long": "大路已经延伸到了尽头，西首方向一座门楼高耸，门前有十几\n个金衣人往返巡逻，气势森严。门楼两旁并插镶金青龙旗，迎风招\n展，烈烈生威。红色大门紧闭，不时有教众从侧小门进出，也被盘\n查得紧。向西北而行，是去洪水旗的路，而西南方向则通往烈火旗。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/mingjiao/tojmq3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/tomen2",
+        "west": "d/mingjiao/shanmen"
+      },
+      "file": "d/mingjiao/tomen1.c",
+      "id": "d/mingjiao/tomen1",
+      "line": 7,
+      "long": "石级到这里似乎变得宽阔了些。清新的山风扑面而来，令人\n精神顿为一爽。远处传来淙淙水声，渐行渐远。山壁上挂满了厚\n密的藤萝，随风轻轻摇弋。",
+      "objects": [],
+      "short": "青石阶",
+      "source": "d/mingjiao/tomen1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/shanjiao",
+        "south": "d/mingjiao/mjsimen",
+        "west": "d/mingjiao/tomen1"
+      },
+      "file": "d/mingjiao/tomen2.c",
+      "id": "d/mingjiao/tomen2",
+      "line": 7,
+      "long": "松林渐渐开阔，面前出现了一条宽广的石板道，笔直通向前\n方。沿道稀稀落落地种着几棵柏树，却显得高大挺拔，蝤龙般的\n枝干向天空高高伸展着。由此向南远远望去，是一座红砖碧瓦的\n恢宏大宅。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/gaoshanwang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gaoshanwang\""
+        }
+      ],
+      "short": "青石阶",
+      "source": "d/mingjiao/tomen2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/mingjiao/torjq2",
+        "southwest": "d/mingjiao/lhqpaifang"
+      },
+      "file": "d/mingjiao/torjq1.c",
+      "id": "d/mingjiao/torjq1",
+      "line": 7,
+      "long": "这里是通往锐金旗的大道。道路开阔，大概可容十人并肩而行。\n相传锐金旗是明教五旗中成立最早，规模最为宏伟的。百年来人才\n辈出，除了守护明教外围，还负责明教中所有兵器和护具的打造。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/mingjiao/torjq1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/mingjiao/torjq3",
+        "southwest": "d/mingjiao/torjq1"
+      },
+      "file": "d/mingjiao/torjq2.c",
+      "id": "d/mingjiao/torjq2",
+      "line": 7,
+      "long": "这里大道平坦，地势开阔，两旁树林中鸟语花香，一片和平安\n祥的气氛。此时又有谁能想到，这条大道上撒下过多少江湖中人的\n血，这片林中又埋有多少惨死于武林争斗的冤魂的骨。远处，隐约\n传来叮叮咚咚的打铁声，偶尔能让人追忆起刀戈铁马的沙场景象。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/mingjiao/torjq2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/mingjiao/tohsq1",
+        "southwest": "d/mingjiao/torjq2",
+        "west": "d/mingjiao/rjqmen"
+      },
+      "file": "d/mingjiao/torjq3.c",
+      "id": "d/mingjiao/torjq3",
+      "line": 7,
+      "long": "大路已经延伸到了尽头，西首方向一座门楼高耸，门前有十几\n个金衣人往返巡逻，气势森严。门楼两旁并插镶金青龙旗，迎风招\n展，烈烈生威。红色大门紧闭，不时有教众从侧小门进出，也被盘\n查得紧。向西北而行，是去洪水旗的路，而西南方向则通往烈火旗。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/mingjiao/torjq3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/qiandian"
+      },
+      "file": "d/mingjiao/westdian.c",
+      "id": "d/mingjiao/westdian",
+      "line": 8,
+      "long": "这里是西侧殿，是接待来宾的地方。殿内摆着几张桌子，桌\n旁围放数把椅子。墙上悬着几张硬弓，甚是雄壮，旁边堆着一堆\n羽箭。窗外是茫茫昆仑雪山，雪峰延绵。",
+      "objects": [],
+      "short": "明教西侧殿",
+      "source": "d/mingjiao/westdian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/silk2",
+        "west": "d/mingjiao/westroad2"
+      },
+      "file": "d/mingjiao/westroad1.c",
+      "id": "d/mingjiao/westroad1",
+      "line": 7,
+      "long": "这是一条直通西方的山路，向西远望，群山巍峨，云雾飘渺，\n再往前不远，就要进入深山之中了。东面就是去中原的路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/mingjiao/westroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/westroad1",
+        "south": "d/mingjiao/miaorenbuluo",
+        "west": "d/mingjiao/gebitan1"
+      },
+      "file": "d/mingjiao/westroad2.c",
+      "id": "d/mingjiao/westroad2",
+      "line": 7,
+      "long": "已经走了很久，山林越来越密，夜晚来临了，夜枭呼号，\n令人毛骨悚然。真是“蜀道难，难于上青天”。再向西，就要\n出山了。突然，你又发现南面有零星火光。",
+      "objects": [],
+      "short": "深山",
+      "source": "d/mingjiao/westroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/mingjiao/square"
+      },
+      "file": "d/mingjiao/xingtang.c",
+      "id": "d/mingjiao/xingtang",
+      "line": 10,
+      "long": "整个刑堂门户紧闭，密不透风。即便是在白昼，也犹如黑\n夜一般，每隔几步的墙上，点燃着几枝牛油巨烛。中间是一个\n大火盆，烈焰腾腾。下方摆着一排排烙铁、水牛皮鞭、穿孔竹\n板及狼牙棒等刑具。四周站满了手持兵刃的执法教众。他们正\n用冷酷的眼神打量着你，令你不禁浑身哆嗦起来。\n    冷谦执掌明教刑堂。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/lengqian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lengqian\""
+        }
+      ],
+      "short": "刑堂",
+      "source": "d/mingjiao/xingtang.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/mingjiao/shanlu3"
+      },
+      "file": "d/mingjiao/xuantianshi.c",
+      "id": "d/mingjiao/xuantianshi",
+      "item_desc": [
+        {
+          "label": "【阿娜】",
+          "text": "一个来自波斯总教的教主的石像。\n\u001b009跳崖:tiao"
+        }
+      ],
+      "line": 8,
+      "long": "从石上远眺，只见云海苍茫处，险绝万峦生，昆仑一脉，逶迤\n千里，真一派大好江山。关于悬天石，还有许多传说。相传明教第\n三十代教主〖风舞柳影〗阿娜(Doll)为解明教之难，舍身于此，明\n教一代绝学“乾坤大挪移”从此失传。许多后来之人于此凭吊，莫\n不泣泪，但更多的是从此石跳(tiao)下，想寻找“乾坤大挪移”秘\n籍，却从没有人能安然而归。",
+      "objects": [],
+      "short": "悬天石",
+      "source": "d/mingjiao/xuantianshi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/mingjiao/donglu"
+      },
+      "file": "d/mingjiao/youjing.c",
+      "id": "d/mingjiao/youjing",
+      "line": 10,
+      "long": "这里都是一些千年古木，极其高大茂盛，人迹罕至，荒凉无比。\n你隐隐然感觉有些寒气，颇不舒服，还是赶快离开这里为好。",
+      "objects": [],
+      "short": "昆仑幽境",
+      "source": "d/mingjiao/youjing.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/mingjiao/zhandao2",
+        "southdown": "d/mingjiao/lhqhoumen"
+      },
+      "file": "d/mingjiao/zhandao1.c",
+      "id": "d/mingjiao/zhandao1",
+      "line": 7,
+      "long": "这里是通往明教的栈道，脚下茂林生云，极其艰险。",
+      "objects": [],
+      "short": "栈道",
+      "source": "d/mingjiao/zhandao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/mingjiao/tianweitang",
+        "southdown": "d/mingjiao/zhandao1"
+      },
+      "file": "d/mingjiao/zhandao2.c",
+      "id": "d/mingjiao/zhandao2",
+      "line": 6,
+      "long": "这里是通往明教的栈道，脚下茂林生云，极其艰险。\n    远远看到上头就是明教内三堂美仑美奂的飞檐画栋了。",
+      "objects": [],
+      "short": "栈道",
+      "source": "d/mingjiao/zhandao2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/mingjiao/tianweitang"
+      },
+      "file": "d/mingjiao/ziweitang.c",
+      "id": "d/mingjiao/ziweitang",
+      "line": 6,
+      "long": "这里就是明教的紫微堂，堂上的大匾上 \"紫微贯日\" 四字并不因\n堂主殷素素早逝而有丝毫减色。堂中陈设一如往昔。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/yinwushou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yinwushou\""
+        }
+      ],
+      "short": "紫微堂",
+      "source": "d/mingjiao/ziweitang.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/mingjiao/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 323,
+    "exits_dynamic": 0,
+    "exits_resolved": 323,
+    "exits_static": 323,
+    "exits_unresolved": 0,
+    "object_ref_entries": 46,
+    "rooms": 136,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 26,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 2
+  },
+  "strict_exits": false
+}

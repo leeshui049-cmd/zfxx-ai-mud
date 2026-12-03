@@ -1,0 +1,971 @@
+{
+  "area": "d/yanziwu",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/yanziwu/tingxiang",
+        "west": "d/yanziwu/huayuan"
+      },
+      "file": "d/yanziwu/biheqiao.c",
+      "id": "d/yanziwu/biheqiao",
+      "line": 7,
+      "long": "密密匝匝的荷叶上面，一条曲曲折折的小桥通向水中的一片小洲，\n洲上花红柳绿，似乎别有洞天。",
+      "objects": [],
+      "short": "碧荷桥",
+      "source": "d/yanziwu/biheqiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/pindi",
+        "northdown": "d/yanziwu/muti"
+      },
+      "file": "d/yanziwu/bozhou.c",
+      "id": "d/yanziwu/bozhou",
+      "item_desc": [
+        {
+          "label": "【小舟】",
+          "text": "这是燕子坞和湖外联系的小舟。舟上一个绿衫少女。岛上的客人只要登舟(enter)就可以出湖了。\n\u001b009$3,3,9,30#登船:enter zhou$zj#一苇渡江:cross\n"
+        }
+      ],
+      "line": 9,
+      "long": "一片芦苇，茭白丛中现出一座船坞，大小船只依次排开。菱花荷叶\n丛中条条水道四通八达，由此可乘船离开燕子坞。湖面正系着一尾小舟\n(zhou)。北面远远望过去有一个梯子。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/chuanfu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chuanfu\""
+        }
+      ],
+      "short": "泊舟坞",
+      "source": "d/yanziwu/bozhou.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/zuijing",
+        "north": "d/yanziwu/yimen",
+        "south": "d/yanziwu/shuwu",
+        "west": "d/yanziwu/qiushuan"
+      },
+      "file": "d/yanziwu/canheju.c",
+      "id": "d/yanziwu/canheju",
+      "line": 7,
+      "long": "这是慕容世家首脑人物日常起居之地，布置得华丽中不乏清雅，平\n实中透着高贵。楠木方桌，大太师椅，以及墙上的字画都透着一股非凡\n之气。",
+      "objects": [
+        {
+          "path": "kungfu/class/murong/murongfu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"murong\") + \"/murongfu\""
+        }
+      ],
+      "short": "参合居",
+      "source": "d/yanziwu/canheju.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/huizhen",
+        "north": "d/yanziwu/shijian",
+        "south": "d/yanziwu/huayuan",
+        "west": "d/yanziwu/lixiang"
+      },
+      "file": "d/yanziwu/changlang.c",
+      "id": "d/yanziwu/changlang",
+      "line": 7,
+      "long": "只见红栏碧瓦，一派富贵气象，不时有几只燕子灵巧的从廊见飞过，\n长廊的尽头有一座大花园。长廊上似乎还有一层，你忍不住想爬上去看\n看。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/yanziwu/changlang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yanziwu/cuixia",
+        "south": "d/yanziwu/lixiang"
+      },
+      "file": "d/yanziwu/chuantang.c",
+      "id": "d/yanziwu/chuantang",
+      "line": 7,
+      "long": "不知是什么能工巧匠设计了这条穿堂，九曲回折，雕梁画栋。再望\n南就是后院了，向北则是一座大厅堂。",
+      "objects": [],
+      "short": "穿堂",
+      "source": "d/yanziwu/chuantang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yanziwu/xiaoting"
+      },
+      "file": "d/yanziwu/chufang.c",
+      "id": "d/yanziwu/chufang",
+      "line": 5,
+      "long": "这是间宽敞的厨房，厨师们在展示各自的烹饪绝活。整个房间弥漫\n着令人垂涎欲滴的菜香。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/nanpu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nanpu\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/yanziwu/chufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/zhulin1",
+        "south": "d/yanziwu/chuantang",
+        "west": "d/yanziwu/xiaoting"
+      },
+      "file": "d/yanziwu/cuixia.c",
+      "id": "d/yanziwu/cuixia",
+      "line": 6,
+      "long": "古朴庄严，气度非凡，你一进门就不由的惊叹。好大一座厅堂! 西\n边仿佛有一间小厅，东边则是一片竹林，南面有一道穿堂，不知通向什\n么地方。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/azhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/azhu\""
+        },
+        {
+          "path": "d/yanziwu/npc/deng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/deng\""
+        }
+      ],
+      "short": "翠霞堂",
+      "source": "d/yanziwu/cuixia.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/huayuan",
+        "west": "d/yanziwu/yimen"
+      },
+      "file": "d/yanziwu/dannuo.c",
+      "id": "d/yanziwu/dannuo",
+      "line": 6,
+      "long": "这是一间雅致的大厅，厅上摆着几张紫檀木大桌。桌上银制餐具一\n应俱全，桌边一溜犁花木椅。每日慕容世家很多人都在此用餐。",
+      "objects": [],
+      "short": "啖糯厅",
+      "source": "d/yanziwu/dannuo.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/yanziwu/hu.c",
+      "id": "d/yanziwu/hu",
+      "line": 6,
+      "long": "这是一个支流众多的小河，四面都是菱叶。除了桨声和菱叶与船身\n相擦的沙沙轻声，四下一片寂静，湖上清风，夹着淡淡的花香，你不禁\n心想:  \"就算这样一辈子，也好哇！\"",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "百曲湖",
+      "source": "d/yanziwu/hu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/yanziwu/lanyue"
+      },
+      "file": "d/yanziwu/huanshi.c",
+      "id": "d/yanziwu/huanshi",
+      "item_desc": [
+        {
+          "label": "sign",
+          "text": "大部分密籍都被封存了。\n"
+        }
+      ],
+      "line": 7,
+      "long": "阁中满是书架，架上摆着许多颇古旧的书籍，架上均贴有标签(sign)。\n这就是慕容世家历经数代才收集积累而成的武学宝库。",
+      "objects": [
+        {
+          "path": "clone/book/book-bamboo",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/book/book-bamboo\""
+        },
+        {
+          "path": "clone/book/book-iron",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/book/book-iron\""
+        },
+        {
+          "path": "clone/book/book-paper",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/book/book-paper\""
+        },
+        {
+          "path": "clone/book/book-silk",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/book/book-silk\""
+        },
+        {
+          "path": "clone/book/book-stone",
+          "quantity": null,
+          "quantity_raw": "random(2)",
+          "raw": "\"/clone/book/book-stone\""
+        }
+      ],
+      "short": "还施水阁",
+      "source": "d/yanziwu/huanshi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/biheqiao",
+        "north": "d/yanziwu/changlang",
+        "south": "d/yanziwu/jiashan",
+        "west": "d/yanziwu/dannuo"
+      },
+      "file": "d/yanziwu/huayuan.c",
+      "id": "d/yanziwu/huayuan",
+      "line": 6,
+      "long": "这个花园虽然不大，但整理的井井有条，看的出主人下了一番功夫，\n丫环常来这里嬉戏。沿着弯弯曲曲的花径，可以同向各处。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/yahuan",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/yahuan\""
+        }
+      ],
+      "short": "花园",
+      "source": "d/yanziwu/huayuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/yanziwu/changlang"
+      },
+      "file": "d/yanziwu/huizhen.c",
+      "id": "d/yanziwu/huizhen",
+      "line": 7,
+      "long": "这是燕子坞中最大的花园，遍植江南的奇花异草，香气浓郁。一群\n彩蝶在花间翩跹飞舞，你不由的痴了，有点乐而忘返。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/hudie",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/hudie\""
+        }
+      ],
+      "short": "汇珍园",
+      "source": "d/yanziwu/huizhen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yanziwu/jingji/enter",
+        "northeast": "d/suzhou/road5"
+      },
+      "file": "d/yanziwu/hupan.c",
+      "id": "d/yanziwu/hupan",
+      "item_desc": [
+        {
+          "label": "【太湖】",
+          "text": "近湖畔处有一叶小舟，舟上一个绿衫姑娘正在戏水。喊(yell)一声试试吧。\n\u001b009$3,3,9,30#叫船:yell boat$zj#一苇渡江:cross\n"
+        }
+      ],
+      "line": 13,
+      "long": "太湖(hu)处江浙之间。她襟带三江，东南之水尽汇于此，周行五百\n里，古称五湖。矗立湖岸，唯见长天远波，放眼皆碧，七十二峰苍翠挺\n立在三万六千顷波涛之中，使人心襟大开，直欲仰天长啸，方能表此喜\n乐。",
+      "objects": [],
+      "short": "太湖湖畔",
+      "source": "d/yanziwu/hupan.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/shuiyun",
+        "north": "d/yanziwu/huayuan",
+        "west": "d/yanziwu/zuijing"
+      },
+      "file": "d/yanziwu/jiashan.c",
+      "id": "d/yanziwu/jiashan",
+      "line": 7,
+      "long": "怪石堆叠，巨石参差，你有些头晕目眩，那么多山洞你不知该钻哪\n一个。个个山洞都昏暗曲折，实在不知通向什么地方。",
+      "objects": [],
+      "short": "假山",
+      "source": "d/yanziwu/jiashan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/jingji/east",
+        "north": "d/yanziwu/jingji/north",
+        "south": "d/yanziwu/jingji/south",
+        "west": "d/yanziwu/jingji/west"
+      },
+      "file": "d/yanziwu/jingji/center.c",
+      "id": "d/yanziwu/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/yanziwu/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/yanziwu/jingji/north",
+        "southwest": "d/yanziwu/jingji/south",
+        "west": "d/yanziwu/jingji/center"
+      },
+      "file": "d/yanziwu/jingji/east.c",
+      "id": "d/yanziwu/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/yanziwu/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/yanziwu/hupan"
+      },
+      "file": "d/yanziwu/jingji/enter.c",
+      "id": "d/yanziwu/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/yanziwu/hupan（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/yanziwu/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/yanziwu/jingji/center",
+        "southeast": "d/yanziwu/jingji/east",
+        "southwest": "d/yanziwu/jingji/west"
+      },
+      "file": "d/yanziwu/jingji/north.c",
+      "id": "d/yanziwu/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/yanziwu/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yanziwu/jingji/center",
+        "northeast": "d/yanziwu/jingji/east",
+        "northwest": "d/yanziwu/jingji/west"
+      },
+      "file": "d/yanziwu/jingji/south.c",
+      "id": "d/yanziwu/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/yanziwu/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/jingji/center",
+        "northeast": "d/yanziwu/jingji/north",
+        "southeast": "d/yanziwu/jingji/south"
+      },
+      "file": "d/yanziwu/jingji/west.c",
+      "id": "d/yanziwu/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/yanziwu/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/kuxiu2",
+        "west": "d/yanziwu/shijian"
+      },
+      "file": "d/yanziwu/kuxiu.c",
+      "id": "d/yanziwu/kuxiu",
+      "line": 7,
+      "long": "这里的场地有些破落，虽然经常打扫，但是场地仍然看得出不少痕\n迹。希望出人头地的慕容家弟子在武功有了一定的修为以后往往到这里\n来作进一步的修行。场地中间有一些铁作的练功人，剽悍异常。",
+      "objects": [
+        {
+          "path": "clone/npc/tie-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/tie-ren\""
+        }
+      ],
+      "short": "苦修场",
+      "source": "d/yanziwu/kuxiu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/yanziwu/kuxiu"
+      },
+      "file": "d/yanziwu/kuxiu2.c",
+      "id": "d/yanziwu/kuxiu2",
+      "line": 7,
+      "long": "这里的场地有些破落，虽然经常打扫，但是场地仍然看得出不少痕\n迹。希望出人头地的慕容家弟子在武功有了一定的修为以后往往到这里\n来作进一步的修行。场地中间有一些铜作的练功人，泛着一些铜绣。",
+      "objects": [
+        {
+          "path": "clone/npc/tong-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/tong-ren\""
+        }
+      ],
+      "short": "苦修场",
+      "source": "d/yanziwu/kuxiu2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/yanziwu/shuwu"
+      },
+      "file": "d/yanziwu/lanyue.c",
+      "id": "d/yanziwu/lanyue",
+      "item_desc": [
+        {
+          "label": "盆景",
+          "text": "这盆景似乎很平常，独有其边沿特别光滑。敲一敲试试？\n"
+        }
+      ],
+      "line": 13,
+      "long": "这是慕容公子的卧室，房中陈设普通，收拾得颇为整洁，屋角一架\n茂兰盆景(penjing)长得很是旺盛。晚上月光从窗户射进来，满室银光，\n是燕子坞的一大美景。",
+      "objects": [],
+      "short": "揽月居",
+      "source": "d/yanziwu/lanyue.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/changlang",
+        "north": "d/yanziwu/chuantang",
+        "west": "d/yanziwu/longfeng"
+      },
+      "file": "d/yanziwu/lixiang.c",
+      "id": "d/yanziwu/lixiang",
+      "line": 7,
+      "long": "慕容家的后院也与众不同，圆形院门上刻有梨香苑三字，院中雪白\n的梨花开满了枝头。西侧就是接待贵宾的龙凤厅了，东侧有一条精美的\n长廊。",
+      "objects": [],
+      "short": "梨香苑",
+      "source": "d/yanziwu/lixiang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/lixiang",
+        "south": "d/yanziwu/yimen",
+        "west": "d/yanziwu/pindi"
+      },
+      "file": "d/yanziwu/longfeng.c",
+      "id": "d/yanziwu/longfeng",
+      "line": 7,
+      "long": "这是一座气势巍峨，构造宏大的大厅堂，大门前一对大石狮子张牙\n舞爪，厅门上 \"龙凤厅\" 三个大字遒劲有力，气度不凡。厅中墙上挂满\n名人字画，一张大八仙桌上茶具齐整，四周围着一圈檀香木大椅。",
+      "objects": [],
+      "short": "龙凤厅",
+      "source": "d/yanziwu/longfeng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/yanziwu/qinyun",
+        "southup": "d/yanziwu/bozhou"
+      },
+      "file": "d/yanziwu/muti.c",
+      "id": "d/yanziwu/muti",
+      "line": 7,
+      "long": "这是一座松树枝架成的木梯，垂下来通往水面。忽听得旁边柳枝上\n一只小鸟 \"莎莎都莎，莎莎都莎\" 的叫了起来，把你吓了一跳。南边通\n向船坞。",
+      "objects": [],
+      "short": "木梯",
+      "source": "d/yanziwu/muti.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/yanziwu/muzhuang.c",
+      "id": "d/yanziwu/muzhuang",
+      "line": 7,
+      "long": "烟波浩淼的大湖上，水天一色，多么美丽的地方，在这儿练功怎能\n不事半功倍呢。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "木桩",
+      "source": "d/yanziwu/muzhuang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yanziwu/qinyun"
+      },
+      "file": "d/yanziwu/neitang.c",
+      "id": "d/yanziwu/neitang",
+      "line": 6,
+      "long": "这是一间雅致的内堂，布置简单而典雅。里面站着个一身淡绿的女\n郎，向着你似笑非笑。似乎是江南灵秀造了这样一个小美人。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/abi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/abi\""
+        }
+      ],
+      "short": "内堂",
+      "source": "d/yanziwu/neitang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/longfeng",
+        "west": "d/yanziwu/bozhou"
+      },
+      "file": "d/yanziwu/pindi.c",
+      "id": "d/yanziwu/pindi",
+      "line": 7,
+      "long": "只见墙上挂有萧管之类的乐器，桌上放有一沓乐谱，想是慕容世家\n演练乐曲的所在了。在向西就到了太湖岸边，向东则是慕容世家接待宾\n客的龙凤厅了。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/gongye",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gongye\""
+        }
+      ],
+      "short": "品笛庭",
+      "source": "d/yanziwu/pindi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/yimen",
+        "up": "d/yanziwu/qinfang2"
+      },
+      "file": "d/yanziwu/qinfang1.c",
+      "id": "d/yanziwu/qinfang1",
+      "line": 7,
+      "long": "这里是供慕容世家的仆人小憩的地方，三面临水。微风拂过，送来\n缕缕的荷花叶香，沁人心脾，沁芳阁因此而名。一架墨绿色的竹梯通向\n楼上的休息室。",
+      "objects": [],
+      "short": "沁芳阁",
+      "source": "d/yanziwu/qinfang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/yanziwu/qinfang1"
+      },
+      "file": "d/yanziwu/qinfang2.c",
+      "id": "d/yanziwu/qinfang2",
+      "line": 6,
+      "long": "这儿窗户半闭，嗅着透过来的阵阵清香，你觉得有些困倦。一张大\n床上淡绿色的被褥发出淡淡的香气，睡了吧，你不由的想到。",
+      "objects": [],
+      "short": "沁芳阁二层",
+      "source": "d/yanziwu/qinfang2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/yanziwu/zhulin3"
+      },
+      "file": "d/yanziwu/qingzong.c",
+      "id": "d/yanziwu/qingzong",
+      "line": 6,
+      "long": "你在竹林中七绕八绕，忽然豁然开朗，原来到了慕容世家的墓地，\n据说燕子坞的主人就葬于此了。地上长满了细的小草，传说这种草常年\n碧绿，永不枯萎。似乎除了向南有一片竹林外别无出口。",
+      "objects": [],
+      "short": "青冢",
+      "source": "d/yanziwu/qingzong.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/xiaoting",
+        "south": "d/yanziwu/neitang",
+        "westdown": "d/yanziwu/muti"
+      },
+      "file": "d/yanziwu/qinyun.c",
+      "id": "d/yanziwu/qinyun",
+      "line": 7,
+      "long": "这是一间小巧玲珑的房舍，颇为精雅。周围稀稀落落的四五间小房\n屋，建造在一个不知是小岛还是半岛上。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/bao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bao\""
+        },
+        {
+          "path": "d/yanziwu/npc/feng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/feng\""
+        }
+      ],
+      "short": "琴韵小筑",
+      "source": "d/yanziwu/qinyun.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/canheju"
+      },
+      "file": "d/yanziwu/qiushuan.c",
+      "id": "d/yanziwu/qiushuan",
+      "line": 8,
+      "long": "素幔低垂，设备朴素，临窗的桌上堆满卷轴，一大桶毛笔显示出主\n人学识渊博。一只剑形花瓶插着几朵犁花，带来几分清新的气息。",
+      "objects": [],
+      "short": "秋爽斋",
+      "source": "d/yanziwu/qiushuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/yanziwu/shuwu"
+      },
+      "file": "d/yanziwu/shangyu.c",
+      "id": "d/yanziwu/shangyu",
+      "line": 10,
+      "long": "站在台上，你可以看见一片荷花菱角，不时有几尾金鱼跃出水面，\n有的甚至还跳你眼前，仿佛一伸手就可以抓住。透过荷叶隐约可以看到\n船坞，你不知是否有把握能跳过去。",
+      "objects": [
+        {
+          "path": "kungfu/class/murong/murongbo",
+          "quantity": 1,
+          "raw": "CLASS_D(\"murong\") + \"/murongbo\""
+        }
+      ],
+      "short": "赏鱼台",
+      "source": "d/yanziwu/shangyu.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/kuxiu",
+        "south": "d/yanziwu/changlang"
+      },
+      "file": "d/yanziwu/shijian.c",
+      "id": "d/yanziwu/shijian",
+      "line": 7,
+      "long": "玉石栏杆围成的一座石台，慕容世家的弟子经常在此练习武技，台\n角放着刀枪剑戟等十八般兵器。 场中立着一些制作极为精妙的木人。\n东边则是慕容家弟子苦心修行的地方。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        },
+        {
+          "path": "clone/weapon/zhubang",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/zhubang.c\""
+        },
+        {
+          "path": "clone/weapon/mudao",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/mudao.c\""
+        },
+        {
+          "path": "clone/weapon/zhujian",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/zhujian.c\""
+        },
+        {
+          "path": "clone/weapon/bian",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/bian.c\""
+        }
+      ],
+      "short": "试剑台",
+      "source": "d/yanziwu/shijian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/yanziwu/jiashan"
+      },
+      "file": "d/yanziwu/shuiyun.c",
+      "id": "d/yanziwu/shuiyun",
+      "line": 7,
+      "long": "湖心的一座小小的亭台，四面环水，只有西侧有一条曲桥与岸上相\n连。轩中清风拂面，水波微扬，一群群游鱼清晰可见，别有一番诗情画\n意。",
+      "objects": [],
+      "short": "水云轩",
+      "source": "d/yanziwu/shuiyun.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/lanyue",
+        "north": "d/yanziwu/canheju",
+        "south": "d/yanziwu/shangyu"
+      },
+      "file": "d/yanziwu/shuwu.c",
+      "id": "d/yanziwu/shuwu",
+      "item_desc": [
+        {
+          "label": "条幅",
+          "text": "\n\t       光洒菱湖天欲晚，\n\t       复国无计隐寒潭。\n\t       大梦未觉身已老，\n\t       燕语声中空笑谈。\n\n\n "
+        }
+      ],
+      "line": 7,
+      "long": "屋中一架架紫竹搭成的书架倚墙而立，书架上摆满了经史典籍。屋\n子正中央是一张书桌，桌上琴棋俱备，笔墨纸砚一应俱全，墙上挂着一\n幅条幅(tiaofu)。大名鼎鼎的慕容公子常在这里读书写字。",
+      "objects": [],
+      "short": "翰墨书屋",
+      "source": "d/yanziwu/shuwu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/yanziwu/taihu.c",
+      "id": "d/yanziwu/taihu",
+      "line": 6,
+      "long": "绿衫少女脸带微笑，如春花般娇痴无瑕。两手划桨，不时采摘莲实\n戏耍。口中漫声唱道:  \"菡萏香连十顷陂，小姑贪戏采莲迟。晚来弄水\n船头滩，笑脱红裙裹鸭儿。\" 碧玉般湖面淡淡弥散着轻柔的曲调。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "太湖",
+      "source": "d/yanziwu/taihu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/yanziwu/biheqiao"
+      },
+      "file": "d/yanziwu/tingxiang.c",
+      "id": "d/yanziwu/tingxiang",
+      "line": 7,
+      "long": "绿柳杏花丛中有八九间茅房，四周竹篱掩映，错落有致，这就是慕\n容公子的婢女阿朱的住所了。",
+      "objects": [],
+      "short": "听香水榭",
+      "source": "d/yanziwu/tingxiang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/yanziwu/xiaoqiao"
+      },
+      "file": "d/yanziwu/tingyu.c",
+      "id": "d/yanziwu/tingyu",
+      "item_desc": [
+        {
+          "label": "瑶琴",
+          "text": "这琴比之寻常七弦琴短了尺许，却有九根琴弦。\n不知是该去弹一弹(tan)还是将它击开(break)。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这个小居建在湖上，看上去没有什么特别之处。四面为水，湖上烟\n波尽收眼底。唯一奇怪的是这儿放着一具瑶琴(qin)。",
+      "objects": [],
+      "short": "听雨居",
+      "source": "d/yanziwu/tingyu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/yanziwu/xiaoting",
+        "west": "d/yanziwu/xiaoqiao"
+      },
+      "file": "d/yanziwu/xiaojing.c",
+      "id": "d/yanziwu/xiaojing",
+      "line": 6,
+      "long": "这是个一条湖边的小径，西面就是一座小桥。周围湖光影天，你不\n禁深吸了一口醉人的空气，陶醉于山水中。",
+      "objects": [],
+      "short": "小径",
+      "source": "d/yanziwu/xiaojing.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/xiaojing",
+        "north": "d/yanziwu/tingyu"
+      },
+      "file": "d/yanziwu/xiaoqiao.c",
+      "id": "d/yanziwu/xiaoqiao",
+      "line": 7,
+      "long": "细竹搭就的一座小小拱桥，竹制的栏杆雕有别致的花纹，桥的北端\n隐隐有一座小小木屋。站在桥上，你觉的心旷神怡，久久不愿离去。",
+      "objects": [],
+      "short": "紫菱桥",
+      "source": "d/yanziwu/xiaoqiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/cuixia",
+        "north": "d/yanziwu/xiaojing",
+        "south": "d/yanziwu/chufang",
+        "west": "d/yanziwu/qinyun"
+      },
+      "file": "d/yanziwu/xiaoting.c",
+      "id": "d/yanziwu/xiaoting",
+      "item_desc": [
+        {
+          "label": "桌子",
+          "text": "一张典雅的桃木小桌，上面放着水果盘和饮茶器具。\n"
+        },
+        {
+          "label": "椅子",
+          "text": "一只青竹打制的靠椅，躺上去摇摇晃晃，好舒服耶！\n"
+        }
+      ],
+      "line": 13,
+      "long": "这是一间小厅,厅虽不大,布置倒也别致。满厅的芳香，沁人心脾。\n只见墙上挂着几幅条幅,笔致颇为潇洒,但掩不住几分柔弱之气。厅内四\n周精巧地摆着些桌子(table)和椅子(chair)。",
+      "objects": [
+        {
+          "path": "d/yanziwu/npc/susu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/susu\""
+        },
+        {
+          "path": "d/yanziwu/obj/gao",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/gao\""
+        },
+        {
+          "path": "d/yanziwu/obj/cha",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/cha\""
+        }
+      ],
+      "short": "晓寒厅",
+      "source": "d/yanziwu/xiaoting.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/yanziwu/xiaozhou.c",
+      "id": "d/yanziwu/xiaozhou",
+      "line": 7,
+      "long": "碧绿湖面飘荡的一叶小舟，一个绿衫少女手执双桨，缓缓划水，口\n中唱着吴侬小曲。歌声娇柔无那，欢悦动心。一双纤手皓肤如玉，映着\n绿波，便如透明一般。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "小舟",
+      "source": "d/yanziwu/xiaozhou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/dannuo",
+        "north": "d/yanziwu/longfeng",
+        "south": "d/yanziwu/canheju",
+        "west": "d/yanziwu/qinfang1"
+      },
+      "file": "d/yanziwu/yimen.c",
+      "id": "d/yanziwu/yimen",
+      "line": 7,
+      "long": "一扇朱漆的雕花大门，一块醒目的牌子挂于门上，上镌黑色小篆写\n的 \"仪门\" 二字，给人一种庄严威武的感觉。东面就是燕子坞门人休息\n的地方，向西则是慕容家人用饭的啖糯厅。",
+      "objects": [],
+      "short": "仪门",
+      "source": "d/yanziwu/yimen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/zhulin2",
+        "north": "d/yanziwu/zhulin4",
+        "south": "d/yanziwu/zhulin4",
+        "west": "d/yanziwu/cuixia"
+      },
+      "file": "d/yanziwu/zhulin1.c",
+      "id": "d/yanziwu/zhulin1",
+      "line": 7,
+      "long": "凤尾森森，龙吟细细，竿竿青竹纵横交错，遮蔽天日。这里人迹罕\n至，微风拂过竹林，发出沙沙之声，你心中不免惴惴不安起来。林中一\n道道石子铺成的羊肠小道向前延伸。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/yanziwu/zhulin1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/zhulin1",
+        "north": "d/yanziwu/zhulin3",
+        "south": "d/yanziwu/zhulin2",
+        "west": "d/yanziwu/zhulin1"
+      },
+      "file": "d/yanziwu/zhulin2.c",
+      "id": "d/yanziwu/zhulin2",
+      "line": 7,
+      "long": "凤尾森森，龙吟细细，竿竿青竹纵横交错，遮蔽天日。这里人迹罕\n至，微风拂过竹林，发出沙沙之声，你心中不免惴惴不安起来。林中一\n道道石子铺成的羊肠小道向前延伸。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/yanziwu/zhulin2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/zhulin3",
+        "north": "d/yanziwu/qingzong",
+        "south": "d/yanziwu/zhulin2",
+        "west": "d/yanziwu/zhulin4"
+      },
+      "file": "d/yanziwu/zhulin3.c",
+      "id": "d/yanziwu/zhulin3",
+      "line": 7,
+      "long": "凤尾森森，龙吟细细，竿竿青竹纵横交错，遮蔽天日。这里人迹罕\n至，微风拂过竹林，发出沙沙之声，你心中不免惴惴不安起来。林中一\n道道石子铺成的羊肠小道向前延伸。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/yanziwu/zhulin3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/zhulin3",
+        "north": "d/yanziwu/zhulin1",
+        "south": "d/yanziwu/zhulin1",
+        "west": "d/yanziwu/zhulin4"
+      },
+      "file": "d/yanziwu/zhulin4.c",
+      "id": "d/yanziwu/zhulin4",
+      "line": 7,
+      "long": "凤尾森森，龙吟细细，竿竿青竹纵横交错，遮蔽天日。这里人迹罕\n至，微风拂过竹林，发出沙沙之声，你心中不免惴惴不安起来。林中一\n道道石子铺成的羊肠小道向前延伸。",
+      "objects": [],
+      "short": "竹林",
+      "source": "d/yanziwu/zhulin4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/yanziwu/jiashan",
+        "west": "d/yanziwu/canheju"
+      },
+      "file": "d/yanziwu/zuijing.c",
+      "id": "d/yanziwu/zuijing",
+      "line": 7,
+      "long": "地面铺着大红地毯，房中布置得珠光宝气，各种珠宝，古玩摆放得\n琳琅满目，你看了颇为心动，很想顺手拿走几件，但又有些不敢。角落\n里有一架红木楼梯。",
+      "objects": [],
+      "short": "缀锦楼",
+      "source": "d/yanziwu/zuijing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/yanziwu/zuijing"
+      },
+      "file": "d/yanziwu/zuijing2.c",
+      "id": "d/yanziwu/zuijing2",
+      "line": 7,
+      "long": "这是包不同爱女包不靓的卧室，小床，小桌上堆满了小孩子的玩艺\n儿，透过南北两扇窗户可以看见太湖上烟波浩渺，白帆点点。",
+      "objects": [],
+      "short": "缀锦楼二层",
+      "source": "d/yanziwu/zuijing2.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/yanziwu/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 111,
+    "exits_dynamic": 0,
+    "exits_resolved": 111,
+    "exits_static": 111,
+    "exits_unresolved": 0,
+    "object_ref_entries": 27,
+    "rooms": 52,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 15,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 4
+  },
+  "strict_exits": false
+}

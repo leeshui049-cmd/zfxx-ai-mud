@@ -1,0 +1,529 @@
+{
+  "area": "d/songshan",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "southdown": "d/songshan/junjigate"
+      },
+      "file": "d/songshan/chanyuan.c",
+      "id": "d/songshan/chanyuan",
+      "line": 7,
+      "long": "峻极禅院处嵩山绝顶，院中古柏森森，殿上并无佛像。院宇\n辽阔，可容千人。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/zuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zuo\""
+        },
+        {
+          "path": "d/songshan/npc/shi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shi\""
+        },
+        {
+          "path": "d/songshan/npc/di",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/di\""
+        }
+      ],
+      "short": "峻极禅院",
+      "source": "d/songshan/chanyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/songshan/shandao6",
+        "southdown": "d/songshan/shandao5"
+      },
+      "file": "d/songshan/chaotian.c",
+      "id": "d/songshan/chaotian",
+      "line": 6,
+      "long": "陡见双峰中断，天然出现一个门户，疾风从断绝处吹出，云雾\n随风扑面而至，这里就是朝天门了。",
+      "objects": [],
+      "short": "朝天门",
+      "source": "d/songshan/chaotian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/songshan/dadian",
+        "south": "d/songshan/tianzhongge"
+      },
+      "file": "d/songshan/chongsheng.c",
+      "id": "d/songshan/chongsheng",
+      "line": 8,
+      "long": "崇圣门前古神库有四座镇库铁人，高达丈许，振臂握拳，怒\n目挺胸，身姿雄健。向北就是中岳庙最大的殿宇中岳大殿了。",
+      "objects": [],
+      "short": "崇圣门",
+      "source": "d/songshan/chongsheng.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/songshan/shandao1",
+        "south": "d/songshan/chongsheng"
+      },
+      "file": "d/songshan/dadian.c",
+      "id": "d/songshan/dadian",
+      "line": 6,
+      "long": "大殿面阔九间，进深五间，重檐庑殿式屋顶，座落在七尺高的台\n基上，气势雄伟。大殿中供奉岳神天中王。",
+      "objects": [],
+      "short": "中岳大殿",
+      "source": "d/songshan/dadian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/songshan/shandao5",
+        "northup": "d/songshan/tayuan",
+        "southdown": "d/songshan/shandao4",
+        "west": "d/songshan/yuetai"
+      },
+      "file": "d/songshan/fawangsi.c",
+      "id": "d/songshan/fawangsi",
+      "line": 6,
+      "long": "法王寺在嵩山玉柱峰下，隐约于茂密松林中，此地素有 \"嵩山\n第一胜地\" 之称。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/zhong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhong\""
+        },
+        {
+          "path": "d/songshan/npc/deng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/deng\""
+        },
+        {
+          "path": "d/songshan/npc/gao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gao\""
+        }
+      ],
+      "short": "法王寺",
+      "source": "d/songshan/fawangsi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/songshan/junjigate"
+      },
+      "file": "d/songshan/fengchantai.c",
+      "id": "d/songshan/fengchantai",
+      "line": 6,
+      "long": "峻极封禅台由大麻石所建，每块大石都凿得极是平整。地势\n甚为宽阔。这里独立天心，万峰在下，云开日朗，纤翳不生。极\n目北望，可遥见成皋玉门，黄河有如一线，西向隐隐见到洛阳伊\n阙，东南都是叠叠重山。",
+      "objects": [],
+      "short": "封禅台",
+      "source": "d/songshan/fengchantai.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/songshan/jingji/east",
+        "north": "d/songshan/jingji/north",
+        "south": "d/songshan/jingji/south",
+        "west": "d/songshan/jingji/west"
+      },
+      "file": "d/songshan/jingji/center.c",
+      "id": "d/songshan/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/songshan/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/songshan/jingji/north",
+        "southwest": "d/songshan/jingji/south",
+        "west": "d/songshan/jingji/center"
+      },
+      "file": "d/songshan/jingji/east.c",
+      "id": "d/songshan/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/songshan/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/songshan/junjigate"
+      },
+      "file": "d/songshan/jingji/enter.c",
+      "id": "d/songshan/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/songshan/junjigate（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/songshan/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/songshan/jingji/center",
+        "southeast": "d/songshan/jingji/east",
+        "southwest": "d/songshan/jingji/west"
+      },
+      "file": "d/songshan/jingji/north.c",
+      "id": "d/songshan/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/songshan/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/songshan/jingji/center",
+        "northeast": "d/songshan/jingji/east",
+        "northwest": "d/songshan/jingji/west"
+      },
+      "file": "d/songshan/jingji/south.c",
+      "id": "d/songshan/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/songshan/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/songshan/jingji/center",
+        "northeast": "d/songshan/jingji/north",
+        "southeast": "d/songshan/jingji/south"
+      },
+      "file": "d/songshan/jingji/west.c",
+      "id": "d/songshan/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/songshan/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/songshan/jingji/enter",
+        "northup": "d/songshan/chanyuan",
+        "southdown": "d/songshan/shandao6",
+        "westup": "d/songshan/fengchantai"
+      },
+      "file": "d/songshan/junjigate.c",
+      "id": "d/songshan/junjigate",
+      "line": 6,
+      "long": "嵩山绝顶，古称 \"峻极\" 。这里是本是佛教大寺，但百年来\n却已成为嵩山派掌门人的住所。西上可以到达封禅台。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/tang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tang\""
+        },
+        {
+          "path": "d/songshan/npc/wan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wan\""
+        }
+      ],
+      "short": "峻极禅院山门",
+      "source": "d/songshan/junjigate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/songshan/shandao1",
+        "up": "d/songshan/tieliang"
+      },
+      "file": "d/songshan/luyanpubu.c",
+      "id": "d/songshan/luyanpubu",
+      "line": 6,
+      "long": "忽听水声如雷，峭壁上两条玉龙直挂下来，双瀑并泄，屈曲\n回旋，飞跃奔逸，水花映日，淡淡冕生。\n    瀑布一侧有一小小芦岩寺，瀑布斜过就是胜观峰。瀑布之侧\n有路可上。",
+      "objects": [],
+      "short": "芦岩瀑布",
+      "source": "d/songshan/luyanpubu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/songshan/qimushi"
+      },
+      "file": "d/songshan/qimuque.c",
+      "id": "d/songshan/qimuque",
+      "line": 8,
+      "long": "启母阙在嵩山南麓万岁峰下，是汉代启母庙前的神道阙，和太室\n阙同为中岳汉三阙之一。",
+      "objects": [],
+      "short": "启母阙",
+      "source": "d/songshan/qimuque.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/songshan/shandao2",
+        "southeast": "d/songshan/shandao1",
+        "west": "d/songshan/qimuque"
+      },
+      "file": "d/songshan/qimushi.c",
+      "id": "d/songshan/qimushi",
+      "line": 8,
+      "long": "这里有一壁三丈巨石当道。相传大禹治水时要打通辕擐山，大禹\n化熊扒挖不止。禹妻涂山氏送饭时不慎撞破，失惊而逃，到此化石。\n其时涂山已有身孕，大禹追及唤子，巨石北裂一口，夏启呱呱落地。\n巨石因此唤作启母石。",
+      "objects": [],
+      "short": "启母石",
+      "source": "d/songshan/qimushi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/songshan/luyanpubu",
+        "northwest": "d/songshan/qimushi",
+        "southdown": "d/songshan/dadian"
+      },
+      "file": "d/songshan/shandao1.c",
+      "id": "d/songshan/shandao1",
+      "line": 8,
+      "long": "你走在嵩山山道，青松翠柏，山风岚雾，时来飘荡。左边通往\n启母石，右手是芦岩瀑布。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/songshan/shandao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/songshan/shuyuan",
+        "southdown": "d/songshan/qimushi"
+      },
+      "file": "d/songshan/shandao2.c",
+      "id": "d/songshan/shandao2",
+      "line": 6,
+      "long": "你走在嵩山山道，青松翠柏，山风岚雾，时来飘荡。远望山下\n犬吠鸡啼，顿起仙凡之感。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/songshan/shandao2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/songshan/songyuesi",
+        "southeast": "d/songshan/shuyuan"
+      },
+      "file": "d/songshan/shandao3.c",
+      "id": "d/songshan/shandao3",
+      "line": 6,
+      "long": "你走在嵩山山道，青松翠柏，山风岚雾，时来飘荡。远望山下\n犬吠鸡啼，顿起仙凡之感。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/songshan/shandao3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/songshan/fawangsi",
+        "southeast": "d/songshan/songyuesi"
+      },
+      "file": "d/songshan/shandao4.c",
+      "id": "d/songshan/shandao4",
+      "line": 8,
+      "long": "你走在嵩山山道，青松翠柏，山风岚雾，时来飘荡。远望山下\n犬吠鸡啼，顿起仙凡之感。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/songshan/shandao4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/songshan/chaotian",
+        "southdown": "d/songshan/tieliang",
+        "southwest": "d/songshan/fawangsi"
+      },
+      "file": "d/songshan/shandao5.c",
+      "id": "d/songshan/shandao5",
+      "line": 6,
+      "long": "你走在嵩山山道，青松翠柏，山风岚雾，时来飘荡。远望山下\n犬吠鸡啼，顿起仙凡之感。",
+      "objects": [],
+      "short": "山间道",
+      "source": "d/songshan/shandao5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/songshan/junjigate",
+        "southdown": "d/songshan/chaotian"
+      },
+      "file": "d/songshan/shandao6.c",
+      "id": "d/songshan/shandao6",
+      "line": 8,
+      "long": "你走在嵩山山道，青松翠柏，山风岚雾，时来飘荡。远望山下\n犬吠鸡啼，顿起仙凡之感。上面就是嵩山峻极禅院。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/songshan/shandao6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/songshan/shandao3",
+        "southdown": "d/songshan/shandao2"
+      },
+      "file": "d/songshan/shuyuan.c",
+      "id": "d/songshan/shuyuan",
+      "line": 8,
+      "long": "这里原是嵩阳寺。现在文化昌明，就改成了嵩阳书院，和睢阳\n书院，岳麓书院，白鹿书院合称天下 \"四大书院\" 。北宋程颢程颐\n曾在此讲学。院内有古柏三株，汉武帝巡游至此，册封为大将军，\n二将军，三将军。",
+      "objects": [],
+      "short": "嵩阳书院",
+      "source": "d/songshan/shuyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/songshan/shandao4",
+        "southdown": "d/songshan/shandao3",
+        "west": "d/songshan/songyueta"
+      },
+      "file": "d/songshan/songyuesi.c",
+      "id": "d/songshan/songyuesi",
+      "line": 8,
+      "long": "这里原是北魏离宫。孝明帝舍为佛院，至隋方有今名，寺围阔\n大，僧舍连云。院内风动旌扬，松摇竹乱，别有一般清静。",
+      "objects": [],
+      "short": "嵩岳寺",
+      "source": "d/songshan/songyuesi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/songshan/songyuesi"
+      },
+      "file": "d/songshan/songyueta.c",
+      "id": "d/songshan/songyueta",
+      "line": 9,
+      "long": "嵩岳寺塔为密檐式砖塔，高达十余丈，外廓十二面，内室八方\n四门，十五层密檐塔刹向上收紧，优美绝伦。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/ding",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ding\""
+        }
+      ],
+      "short": "嵩岳寺塔",
+      "source": "d/songshan/songyueta.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/ruzhou",
+        "north": "d/songshan/tianzhongge",
+        "south": "d/shaolin/maowu",
+        "west": "d/shaolin/shijie1"
+      },
+      "file": "d/songshan/taishique.c",
+      "id": "d/songshan/taishique",
+      "line": 7,
+      "long": "嵩山古称方外，又称崇山，为五岳中的中岳，由太室少室二山沿\n绵而成。汉武帝时称 \"嵩高\" ，取自诗经 \"嵩岳维高，峻极于天\" ，\n道教以之为第六小洞天。阕高丈余，南面刻 \"中岳太室阳城\" 六字，\n篆文古朴，苍劲有力。向西就是去少室山少林寺的路，北走一里许便\n是中岳庙了，南面有一小屋。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/yao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yao\""
+        }
+      ],
+      "short": "太室阙",
+      "source": "d/songshan/taishique.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/songshan/fawangsi"
+      },
+      "file": "d/songshan/tayuan.c",
+      "id": "d/songshan/tayuan",
+      "line": 8,
+      "long": "法王寺北山坡上，是法王寺塔院。院内有十五层密檐方塔，高近\n二十丈，造型优美。院内其它三座单檐墓塔，亦玲珑秀丽。",
+      "objects": [],
+      "short": "塔院",
+      "source": "d/songshan/tayuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/songshan/chongsheng",
+        "south": "d/songshan/taishique"
+      },
+      "file": "d/songshan/tianzhongge.c",
+      "id": "d/songshan/tianzhongge",
+      "line": 8,
+      "long": "天中阁是中岳庙的大门，原称黄中阁。庙内有古柏三百余株，金\n石碑碣百余座。庙前石翁仲，雕制古朴。南面是嵩山的出口太室阙。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/seller",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/seller\""
+        }
+      ],
+      "short": "天中阁",
+      "source": "d/songshan/tianzhongge.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/songshan/luyanpubu",
+        "northup": "d/songshan/shandao5"
+      },
+      "file": "d/songshan/tieliang.c",
+      "id": "d/songshan/tieliang",
+      "line": 8,
+      "long": "由此上山，山路越发险竣。铁梁峡右侧尽是怪石，而左边则为万\n仞深谷，渺不见底。隔着峡谷，青冈峰环抱青冈坪，向上是主峰的山\n路。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/lu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lu\""
+        }
+      ],
+      "short": "铁梁峡",
+      "source": "d/songshan/tieliang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/songshan/fawangsi"
+      },
+      "file": "d/songshan/yuetai.c",
+      "id": "d/songshan/yuetai",
+      "line": 8,
+      "long": "这里是法王寺的月台。从月台东望，太室山峦高耸入云，寺东\n有双峰插云，中间阙如。因名 \"嵩门\" 。中秋佳节，明月自峰中升\n起，正当嵩门之中，银光洒满山谷，这就是登封八景之一的 \"嵩门\n待月\" 。",
+      "objects": [
+        {
+          "path": "d/songshan/npc/fei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fei\""
+        }
+      ],
+      "short": "月台",
+      "source": "d/songshan/yuetai.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/songshan/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 69,
+    "exits_dynamic": 0,
+    "exits_resolved": 69,
+    "exits_static": 69,
+    "exits_unresolved": 0,
+    "object_ref_entries": 13,
+    "rooms": 30,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 8,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

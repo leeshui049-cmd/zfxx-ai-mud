@@ -1,0 +1,5314 @@
+{
+  "schema": "zfxx-merchant-stock/1",
+  "source_root": "mudlib",
+  "generator": "kernel/tools/extract_merchant.py",
+  "stats": {
+    "merchants": 20,
+    "goods": 154,
+    "goods_resolved": 154,
+    "item_defs": 156,
+    "money_items": 4
+  },
+  "money": [
+    {
+      "path": "clone/money/cash",
+      "value": 100000,
+      "src": "include/globals.h:151",
+      "present": true
+    },
+    {
+      "path": "clone/money/gold",
+      "value": 10000,
+      "src": "include/globals.h:154",
+      "present": true
+    },
+    {
+      "path": "clone/money/silver",
+      "value": 100,
+      "src": "include/globals.h:158",
+      "present": true
+    },
+    {
+      "path": "clone/money/coin",
+      "value": 1,
+      "src": "include/globals.h:152",
+      "present": true
+    }
+  ],
+  "items": {
+    "clone/book/basic-blade": {
+      "path": "clone/book/basic-blade",
+      "file": "clone/book/basic-blade.c",
+      "name": "刀法入门",
+      "ids": [
+        "blade book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「刀法入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-blade.c",
+        "name": "clone/book/basic-blade.c:7",
+        "value": "clone/book/basic-blade.c:14",
+        "unit": "clone/book/basic-blade.c:12",
+        "weight": "clone/book/basic-blade.c:8"
+      }
+    },
+    "clone/book/basic-club": {
+      "path": "clone/book/basic-club",
+      "file": "clone/book/basic-club.c",
+      "name": "棍法入门",
+      "ids": [
+        "club book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「棍法入门」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-club.c",
+        "name": "clone/book/basic-club.c:7",
+        "value": "clone/book/basic-club.c:14",
+        "unit": "clone/book/basic-club.c:12",
+        "weight": "clone/book/basic-club.c:8"
+      }
+    },
+    "clone/book/basic-dagger": {
+      "path": "clone/book/basic-dagger",
+      "file": "clone/book/basic-dagger.c",
+      "name": "短兵入门",
+      "ids": [
+        "dagger book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「短兵入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-dagger.c",
+        "name": "clone/book/basic-dagger.c:7",
+        "value": "clone/book/basic-dagger.c:15",
+        "unit": "clone/book/basic-dagger.c:12",
+        "weight": "clone/book/basic-dagger.c:8"
+      }
+    },
+    "clone/book/basic-dodge": {
+      "path": "clone/book/basic-dodge",
+      "file": "clone/book/basic-dodge.c",
+      "name": "轻功入门",
+      "ids": [
+        "dodge book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「轻功入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-dodge.c",
+        "name": "clone/book/basic-dodge.c:7",
+        "value": "clone/book/basic-dodge.c:15",
+        "unit": "clone/book/basic-dodge.c:12",
+        "weight": "clone/book/basic-dodge.c:8"
+      }
+    },
+    "clone/book/basic-force": {
+      "path": "clone/book/basic-force",
+      "file": "clone/book/basic-force.c",
+      "name": "内功入门",
+      "ids": [
+        "force book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「内功入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-force.c",
+        "name": "clone/book/basic-force.c:7",
+        "value": "clone/book/basic-force.c:15",
+        "unit": "clone/book/basic-force.c:12",
+        "weight": "clone/book/basic-force.c:8"
+      }
+    },
+    "clone/book/basic-parry": {
+      "path": "clone/book/basic-parry",
+      "file": "clone/book/basic-parry.c",
+      "name": "招架入门",
+      "ids": [
+        "parry book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「招架入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-parry.c",
+        "name": "clone/book/basic-parry.c:7",
+        "value": "clone/book/basic-parry.c:15",
+        "unit": "clone/book/basic-parry.c:12",
+        "weight": "clone/book/basic-parry.c:8"
+      }
+    },
+    "clone/book/basic-staff": {
+      "path": "clone/book/basic-staff",
+      "file": "clone/book/basic-staff.c",
+      "name": "杖法入门",
+      "ids": [
+        "staff book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「杖法入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-staff.c",
+        "name": "clone/book/basic-staff.c:7",
+        "value": "clone/book/basic-staff.c:15",
+        "unit": "clone/book/basic-staff.c:12",
+        "weight": "clone/book/basic-staff.c:8"
+      }
+    },
+    "clone/book/basic-sword": {
+      "path": "clone/book/basic-sword",
+      "file": "clone/book/basic-sword.c",
+      "name": "剑法入门",
+      "ids": [
+        "sword book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「剑法入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-sword.c",
+        "name": "clone/book/basic-sword.c:7",
+        "value": "clone/book/basic-sword.c:15",
+        "unit": "clone/book/basic-sword.c:12",
+        "weight": "clone/book/basic-sword.c:8"
+      }
+    },
+    "clone/book/basic-throwing": {
+      "path": "clone/book/basic-throwing",
+      "file": "clone/book/basic-throwing.c",
+      "name": "暗器入门",
+      "ids": [
+        "throwing book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「暗器入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-throwing.c",
+        "name": "clone/book/basic-throwing.c:7",
+        "value": "clone/book/basic-throwing.c:15",
+        "unit": "clone/book/basic-throwing.c:12",
+        "weight": "clone/book/basic-throwing.c:8"
+      }
+    },
+    "clone/book/basic-unarmed": {
+      "path": "clone/book/basic-unarmed",
+      "file": "clone/book/basic-unarmed.c",
+      "name": "拳脚入门",
+      "ids": [
+        "unarmed book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「拳脚入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-unarmed.c",
+        "name": "clone/book/basic-unarmed.c:7",
+        "value": "clone/book/basic-unarmed.c:15",
+        "unit": "clone/book/basic-unarmed.c:12",
+        "weight": "clone/book/basic-unarmed.c:8"
+      }
+    },
+    "clone/book/basic-whip": {
+      "path": "clone/book/basic-whip",
+      "file": "clone/book/basic-whip.c",
+      "name": "鞭法入门",
+      "ids": [
+        "whip book",
+        "book"
+      ],
+      "combined": false,
+      "long": "封面上写著「鞭法入门）」\n",
+      "unit": "本",
+      "value": 10000,
+      "weight": 600,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/basic-whip.c",
+        "name": "clone/book/basic-whip.c:7",
+        "value": "clone/book/basic-whip.c:15",
+        "unit": "clone/book/basic-whip.c:12",
+        "weight": "clone/book/basic-whip.c:8"
+      }
+    },
+    "clone/book/lbook1": {
+      "path": "clone/book/lbook1",
+      "file": "clone/book/lbook1.c",
+      "name": "\u001b[33m三字经\u001b[2;37;0m",
+      "ids": [
+        "literateb1",
+        "shu1",
+        "book1"
+      ],
+      "combined": false,
+      "long": "读书人必读的三字经。\n",
+      "unit": "本",
+      "value": 1000,
+      "weight": 500,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/lbook1.c",
+        "name": "clone/book/lbook1.c:6",
+        "value": "clone/book/lbook1.c:14",
+        "unit": "clone/book/lbook1.c:12",
+        "weight": "clone/book/lbook1.c:7"
+      }
+    },
+    "clone/book/lbook2": {
+      "path": "clone/book/lbook2",
+      "file": "clone/book/lbook2.c",
+      "name": "\u001b[33m百家姓\u001b[2;37;0m",
+      "ids": [
+        "literateb2",
+        "shu2",
+        "book2"
+      ],
+      "combined": false,
+      "long": "读书人必读的百家姓。\n",
+      "unit": "本",
+      "value": 5000,
+      "weight": 500,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/lbook2.c",
+        "name": "clone/book/lbook2.c:6",
+        "value": "clone/book/lbook2.c:14",
+        "unit": "clone/book/lbook2.c:12",
+        "weight": "clone/book/lbook2.c:7"
+      }
+    },
+    "clone/book/lbook3": {
+      "path": "clone/book/lbook3",
+      "file": "clone/book/lbook3.c",
+      "name": "\u001b[33m千字文\u001b[2;37;0m",
+      "ids": [
+        "literateb3",
+        "shu3",
+        "book3"
+      ],
+      "combined": false,
+      "long": "读书人必读的千字文。\n",
+      "unit": "本",
+      "value": 20000,
+      "weight": 500,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/book/lbook3.c",
+        "name": "clone/book/lbook3.c:6",
+        "value": "clone/book/lbook3.c:14",
+        "unit": "clone/book/lbook3.c:12",
+        "weight": "clone/book/lbook3.c:7"
+      }
+    },
+    "clone/cloth/cuttonp": {
+      "path": "clone/cloth/cuttonp",
+      "file": "clone/cloth/cuttonp.c",
+      "name": "\u001b[1;33m保暖棉衣\u001b[2;37;0m",
+      "ids": [
+        "cutton padded",
+        "cutton"
+      ],
+      "combined": false,
+      "long": "这是一件后实的棉衣，天气寒冷时，你会特别需要它。\n",
+      "unit": "件",
+      "value": 2000,
+      "weight": 8000,
+      "armor_type": "armor",
+      "armor": 15,
+      "material": "armor",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/cloth/cuttonp.c",
+        "name": "clone/cloth/cuttonp.c:12",
+        "value": "clone/cloth/cuttonp.c:22",
+        "unit": "clone/cloth/cuttonp.c:17",
+        "weight": "clone/cloth/cuttonp.c:13"
+      }
+    },
+    "clone/cloth/tiejia": {
+      "path": "clone/cloth/tiejia",
+      "file": "clone/cloth/tiejia.c",
+      "name": "铁甲",
+      "ids": [
+        "tie armor"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 20000,
+      "armor_type": "armor",
+      "armor": 50,
+      "material": "steel",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/cloth/tiejia.c",
+        "name": "clone/cloth/tiejia.c:10",
+        "value": "clone/cloth/tiejia.c:17",
+        "unit": "clone/cloth/tiejia.c:15",
+        "weight": "clone/cloth/tiejia.c:11"
+      }
+    },
+    "clone/gift/duwan": {
+      "path": "clone/gift/duwan",
+      "file": "clone/gift/duwan.c",
+      "name": "\u001b[31m毒丸\u001b[2;37;0m",
+      "ids": [
+        "du wan",
+        "poison",
+        "wan",
+        "duwan"
+      ],
+      "combined": false,
+      "long": "这是一粒由毒虫毒液精制而成的毒药，要是你想不开了，可以尝尝！\n",
+      "unit": "粒",
+      "value": 10000,
+      "weight": 50,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "sources": {
+        "file": "clone/gift/duwan.c",
+        "name": "clone/gift/duwan.c:9",
+        "value": "clone/gift/duwan.c:15",
+        "unit": "clone/gift/duwan.c:13",
+        "weight": "clone/gift/duwan.c:8",
+        "no_sell": "clone/gift/duwan.c:26"
+      }
+    },
+    "clone/gift/feidan": {
+      "path": "clone/gift/feidan",
+      "file": "clone/gift/feidan.c",
+      "name": "\u001b[1;31m核子飞弹\u001b[2;37;0m",
+      "ids": [
+        "nucleus bomb"
+      ],
+      "combined": false,
+      "long": "这是高科技产品，是\u001b[31m血滴子\u001b[2;37;0m的新版本。\n",
+      "unit": "枚",
+      "value": 100000,
+      "weight": 100,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "sources": {
+        "file": "clone/gift/feidan.c",
+        "name": "clone/gift/feidan.c:9",
+        "value": "clone/gift/feidan.c:15",
+        "unit": "clone/gift/feidan.c:17",
+        "weight": "clone/gift/feidan.c:10",
+        "no_sell": "clone/gift/feidan.c:16"
+      }
+    },
+    "clone/gift/feimao": {
+      "path": "clone/gift/feimao",
+      "file": "clone/gift/feimao.c",
+      "name": "\u001b[37m飞毛腿导弹\u001b[2;37;0m",
+      "ids": [
+        "missile"
+      ],
+      "combined": false,
+      "long": "这是一枚中程飞弹，价格便宜，适用于发展中人士购买。\n",
+      "unit": "枚",
+      "value": 100000,
+      "weight": 20000,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "sources": {
+        "file": "clone/gift/feimao.c",
+        "name": "clone/gift/feimao.c:9",
+        "value": "clone/gift/feimao.c:16",
+        "unit": "clone/gift/feimao.c:18",
+        "weight": "clone/gift/feimao.c:10",
+        "no_sell": "clone/gift/feimao.c:17"
+      }
+    },
+    "clone/gift/kuangquan": {
+      "path": "clone/gift/kuangquan",
+      "file": "clone/gift/kuangquan.c",
+      "name": "\u001b[1;32m矿泉水\u001b[2;37;0m",
+      "ids": [
+        "water"
+      ],
+      "combined": false,
+      "long": "这是一瓶矿泉水，可以治疗口干舌燥，遭受飞弹袭击以后感觉格外良好。\n",
+      "unit": "瓶",
+      "value": 500000,
+      "weight": 100,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "sources": {
+        "file": "clone/gift/kuangquan.c",
+        "name": "clone/gift/kuangquan.c:11",
+        "value": "clone/gift/kuangquan.c:18",
+        "unit": "clone/gift/kuangquan.c:20",
+        "weight": "clone/gift/kuangquan.c:12",
+        "no_sell": "clone/gift/kuangquan.c:19"
+      }
+    },
+    "clone/gift/shedu": {
+      "path": "clone/gift/shedu",
+      "file": "clone/gift/shedu.c",
+      "name": "\u001b[1;32m蛇毒\u001b[2;37;0m",
+      "ids": [
+        "she du",
+        "du",
+        "shedu"
+      ],
+      "combined": false,
+      "long": "这是一粒由蛇毒毒液精制而成的毒药，只要一丁点就可以置人于死地！\n",
+      "unit": "粒",
+      "value": 10000,
+      "weight": 50,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "sources": {
+        "file": "clone/gift/shedu.c",
+        "name": "clone/gift/shedu.c:9",
+        "value": "clone/gift/shedu.c:15",
+        "unit": "clone/gift/shedu.c:13",
+        "weight": "clone/gift/shedu.c:8",
+        "no_sell": "clone/gift/shedu.c:26"
+      }
+    },
+    "clone/herb/chaihu": {
+      "path": "clone/herb/chaihu",
+      "file": "clone/herb/chaihu.c",
+      "name": "\u001b[36m柴胡\u001b[2;37;0m",
+      "ids": [
+        "chai hu",
+        "herb_chaihu"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 4000,
+      "base_weight": 60,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/chaihu.c",
+        "name": "clone/herb/chaihu.c:7",
+        "base_value": "clone/herb/chaihu.c:13",
+        "base_unit": "clone/herb/chaihu.c:12",
+        "base_weight": "clone/herb/chaihu.c:14"
+      }
+    },
+    "clone/herb/chenpi": {
+      "path": "clone/herb/chenpi",
+      "file": "clone/herb/chenpi.c",
+      "name": "\u001b[33m陈皮\u001b[2;37;0m",
+      "ids": [
+        "chenpi",
+        "herb_chenpi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 10,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/chenpi.c",
+        "name": "clone/herb/chenpi.c:7",
+        "base_value": "clone/herb/chenpi.c:13",
+        "base_unit": "clone/herb/chenpi.c:12",
+        "base_weight": "clone/herb/chenpi.c:14"
+      }
+    },
+    "clone/herb/chuanwu": {
+      "path": "clone/herb/chuanwu",
+      "file": "clone/herb/chuanwu.c",
+      "name": "\u001b[37m川乌\u001b[2;37;0m",
+      "ids": [
+        "chuanwu",
+        "herb_chuanwu"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 200,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/chuanwu.c",
+        "name": "clone/herb/chuanwu.c:7",
+        "base_value": "clone/herb/chuanwu.c:13",
+        "base_unit": "clone/herb/chuanwu.c:12",
+        "base_weight": "clone/herb/chuanwu.c:14"
+      }
+    },
+    "clone/herb/dahuang": {
+      "path": "clone/herb/dahuang",
+      "file": "clone/herb/dahuang.c",
+      "name": "\u001b[1;33m大黄\u001b[2;37;0m",
+      "ids": [
+        "da huang",
+        "herb_dahuang"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 7000,
+      "base_weight": 100,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/dahuang.c",
+        "name": "clone/herb/dahuang.c:7",
+        "base_value": "clone/herb/dahuang.c:13",
+        "base_unit": "clone/herb/dahuang.c:12",
+        "base_weight": "clone/herb/dahuang.c:14"
+      }
+    },
+    "clone/herb/dangui": {
+      "path": "clone/herb/dangui",
+      "file": "clone/herb/dangui.c",
+      "name": "\u001b[1;32m当归\u001b[2;37;0m",
+      "ids": [
+        "danggui",
+        "herb_dangui"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 10000,
+      "base_weight": 70,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/dangui.c",
+        "name": "clone/herb/dangui.c:7",
+        "base_value": "clone/herb/dangui.c:13",
+        "base_unit": "clone/herb/dangui.c:12",
+        "base_weight": "clone/herb/dangui.c:14"
+      }
+    },
+    "clone/herb/duhuo": {
+      "path": "clone/herb/duhuo",
+      "file": "clone/herb/duhuo.c",
+      "name": "\u001b[1;34m独活\u001b[2;37;0m",
+      "ids": [
+        "du huo",
+        "herb_duhuo"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 4000,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/duhuo.c",
+        "name": "clone/herb/duhuo.c:7",
+        "base_value": "clone/herb/duhuo.c:13",
+        "base_unit": "clone/herb/duhuo.c:12",
+        "base_weight": "clone/herb/duhuo.c:14"
+      }
+    },
+    "clone/herb/fangfeng": {
+      "path": "clone/herb/fangfeng",
+      "file": "clone/herb/fangfeng.c",
+      "name": "\u001b[1;34m防风\u001b[2;37;0m",
+      "ids": [
+        "fang feng",
+        "herb_fangfeng"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "片",
+      "base_value": 5000,
+      "base_weight": 40,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/fangfeng.c",
+        "name": "clone/herb/fangfeng.c:7",
+        "base_value": "clone/herb/fangfeng.c:13",
+        "base_unit": "clone/herb/fangfeng.c:12",
+        "base_weight": "clone/herb/fangfeng.c:14"
+      }
+    },
+    "clone/herb/fuzi": {
+      "path": "clone/herb/fuzi",
+      "file": "clone/herb/fuzi.c",
+      "name": "\u001b[37m附子\u001b[2;37;0m",
+      "ids": [
+        "fu zi",
+        "herb_fuzi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "粒",
+      "base_value": 1000,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/fuzi.c",
+        "name": "clone/herb/fuzi.c:7",
+        "base_value": "clone/herb/fuzi.c:13",
+        "base_unit": "clone/herb/fuzi.c:12",
+        "base_weight": "clone/herb/fuzi.c:14"
+      }
+    },
+    "clone/herb/gsliu": {
+      "path": "clone/herb/gsliu",
+      "file": "clone/herb/gsliu.c",
+      "name": "\u001b[36m干石榴\u001b[2;37;0m",
+      "ids": [
+        "gan shiliu",
+        "herb_gsliu"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "片",
+      "base_value": 200,
+      "base_weight": 75,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/gsliu.c",
+        "name": "clone/herb/gsliu.c:7",
+        "base_value": "clone/herb/gsliu.c:13",
+        "base_unit": "clone/herb/gsliu.c:12",
+        "base_weight": "clone/herb/gsliu.c:14"
+      }
+    },
+    "clone/herb/guiwei": {
+      "path": "clone/herb/guiwei",
+      "file": "clone/herb/guiwei.c",
+      "name": "\u001b[37m归尾\u001b[2;37;0m",
+      "ids": [
+        "gui wei",
+        "herb_guiwei"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 3000,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/guiwei.c",
+        "name": "clone/herb/guiwei.c:7",
+        "base_value": "clone/herb/guiwei.c:13",
+        "base_unit": "clone/herb/guiwei.c:12",
+        "base_weight": "clone/herb/guiwei.c:14"
+      }
+    },
+    "clone/herb/hafen": {
+      "path": "clone/herb/hafen",
+      "file": "clone/herb/hafen.c",
+      "name": "\u001b[31m蛤粉\u001b[2;37;0m",
+      "ids": [
+        "ha fen",
+        "herb_hafen"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "包",
+      "base_value": 5000,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/hafen.c",
+        "name": "clone/herb/hafen.c:7",
+        "base_value": "clone/herb/hafen.c:13",
+        "base_unit": "clone/herb/hafen.c:12",
+        "base_weight": "clone/herb/hafen.c:14"
+      }
+    },
+    "clone/herb/heshouwu": {
+      "path": "clone/herb/heshouwu",
+      "file": "clone/herb/heshouwu.c",
+      "name": "\u001b[1;37m何首乌\u001b[2;37;0m",
+      "ids": [
+        "shouwu",
+        "herb_heshouwu"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 10000,
+      "base_weight": 85,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/heshouwu.c",
+        "name": "clone/herb/heshouwu.c:7",
+        "base_value": "clone/herb/heshouwu.c:13",
+        "base_unit": "clone/herb/heshouwu.c:12",
+        "base_weight": "clone/herb/heshouwu.c:14"
+      }
+    },
+    "clone/herb/honghua": {
+      "path": "clone/herb/honghua",
+      "file": "clone/herb/honghua.c",
+      "name": "\u001b[1;31m红花\u001b[2;37;0m",
+      "ids": [
+        "honghua",
+        "herb_honghua"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "朵",
+      "base_value": 80,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/honghua.c",
+        "name": "clone/herb/honghua.c:7",
+        "base_value": "clone/herb/honghua.c:13",
+        "base_unit": "clone/herb/honghua.c:12",
+        "base_weight": "clone/herb/honghua.c:14"
+      }
+    },
+    "clone/herb/hugu": {
+      "path": "clone/herb/hugu",
+      "file": "clone/herb/hugu.c",
+      "name": "\u001b[1;37m虎骨\u001b[2;37;0m",
+      "ids": [
+        "hu gu",
+        "hugu",
+        "herb_hugu"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 10000,
+      "base_weight": 100,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/hugu.c",
+        "name": "clone/herb/hugu.c:7",
+        "base_value": "clone/herb/hugu.c:13",
+        "base_unit": "clone/herb/hugu.c:12",
+        "base_weight": "clone/herb/hugu.c:14"
+      }
+    },
+    "clone/herb/juhua": {
+      "path": "clone/herb/juhua",
+      "file": "clone/herb/juhua.c",
+      "name": "\u001b[1;33m菊花\u001b[2;37;0m",
+      "ids": [
+        "juhua",
+        "herb_juhua"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "朵",
+      "base_value": 60,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/juhua.c",
+        "name": "clone/herb/juhua.c:7",
+        "base_value": "clone/herb/juhua.c:13",
+        "base_unit": "clone/herb/juhua.c:12",
+        "base_weight": "clone/herb/juhua.c:14"
+      }
+    },
+    "clone/herb/lanhua": {
+      "path": "clone/herb/lanhua",
+      "file": "clone/herb/lanhua.c",
+      "name": "\u001b[1;34m兰花\u001b[2;37;0m",
+      "ids": [
+        "lanhua",
+        "herb_lanhua"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "朵",
+      "base_value": 500,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/lanhua.c",
+        "name": "clone/herb/lanhua.c:7",
+        "base_value": "clone/herb/lanhua.c:13",
+        "base_unit": "clone/herb/lanhua.c:12",
+        "base_weight": "clone/herb/lanhua.c:14"
+      }
+    },
+    "clone/herb/lingxian": {
+      "path": "clone/herb/lingxian",
+      "file": "clone/herb/lingxian.c",
+      "name": "\u001b[35m灵仙\u001b[2;37;0m",
+      "ids": [
+        "ling xian",
+        "herb_lingxian"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 5000,
+      "base_weight": 40,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/lingxian.c",
+        "name": "clone/herb/lingxian.c:7",
+        "base_value": "clone/herb/lingxian.c:13",
+        "base_unit": "clone/herb/lingxian.c:12",
+        "base_weight": "clone/herb/lingxian.c:14"
+      }
+    },
+    "clone/herb/lingzhi": {
+      "path": "clone/herb/lingzhi",
+      "file": "clone/herb/lingzhi.c",
+      "name": "\u001b[1;32m灵芝\u001b[2;37;0m",
+      "ids": [
+        "lingzhi",
+        "herb_lingzhi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 20000,
+      "base_weight": 70,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/lingzhi.c",
+        "name": "clone/herb/lingzhi.c:7",
+        "base_value": "clone/herb/lingzhi.c:13",
+        "base_unit": "clone/herb/lingzhi.c:12",
+        "base_weight": "clone/herb/lingzhi.c:14"
+      }
+    },
+    "clone/herb/lurong": {
+      "path": "clone/herb/lurong",
+      "file": "clone/herb/lurong.c",
+      "name": "\u001b[1;33m鹿茸\u001b[2;37;0m",
+      "ids": [
+        "lurong",
+        "herb_lurong"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 10000,
+      "base_weight": 70,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/lurong.c",
+        "name": "clone/herb/lurong.c:7",
+        "base_value": "clone/herb/lurong.c:13",
+        "base_unit": "clone/herb/lurong.c:12",
+        "base_weight": "clone/herb/lurong.c:14"
+      }
+    },
+    "clone/herb/mahuang": {
+      "path": "clone/herb/mahuang",
+      "file": "clone/herb/mahuang.c",
+      "name": "\u001b[1;33m麻黄\u001b[2;37;0m",
+      "ids": [
+        "ma huang",
+        "herb_mahuang"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "包",
+      "base_value": 1000,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/mahuang.c",
+        "name": "clone/herb/mahuang.c:5",
+        "base_value": "clone/herb/mahuang.c:11",
+        "base_unit": "clone/herb/mahuang.c:10",
+        "base_weight": "clone/herb/mahuang.c:12"
+      }
+    },
+    "clone/herb/moyao": {
+      "path": "clone/herb/moyao",
+      "file": "clone/herb/moyao.c",
+      "name": "\u001b[37m没药\u001b[2;37;0m",
+      "ids": [
+        "moyao",
+        "herb_moyao"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 300,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/moyao.c",
+        "name": "clone/herb/moyao.c:7",
+        "base_value": "clone/herb/moyao.c:13",
+        "base_unit": "clone/herb/moyao.c:12",
+        "base_weight": "clone/herb/moyao.c:14"
+      }
+    },
+    "clone/herb/niuhuang": {
+      "path": "clone/herb/niuhuang",
+      "file": "clone/herb/niuhuang.c",
+      "name": "\u001b[1;33m牛黄\u001b[2;37;0m",
+      "ids": [
+        "niu huang",
+        "herb_niuhuang"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "颗",
+      "base_value": 1000,
+      "base_weight": 60,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/niuhuang.c",
+        "name": "clone/herb/niuhuang.c:7",
+        "base_value": "clone/herb/niuhuang.c:13",
+        "base_unit": "clone/herb/niuhuang.c:12",
+        "base_weight": "clone/herb/niuhuang.c:14"
+      }
+    },
+    "clone/herb/niuxi": {
+      "path": "clone/herb/niuxi",
+      "file": "clone/herb/niuxi.c",
+      "name": "\u001b[36m牛膝\u001b[2;37;0m",
+      "ids": [
+        "niu xi",
+        "herb_niuxi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 2000,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/niuxi.c",
+        "name": "clone/herb/niuxi.c:7",
+        "base_value": "clone/herb/niuxi.c:13",
+        "base_unit": "clone/herb/niuxi.c:12",
+        "base_weight": "clone/herb/niuxi.c:14"
+      }
+    },
+    "clone/herb/qianjinzi": {
+      "path": "clone/herb/qianjinzi",
+      "file": "clone/herb/qianjinzi.c",
+      "name": "\u001b[1;33m千金子\u001b[2;37;0m",
+      "ids": [
+        "qian jinzi",
+        "herb_qianjinzi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "颗",
+      "base_value": 3000,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/qianjinzi.c",
+        "name": "clone/herb/qianjinzi.c:7",
+        "base_value": "clone/herb/qianjinzi.c:13",
+        "base_unit": "clone/herb/qianjinzi.c:12",
+        "base_weight": "clone/herb/qianjinzi.c:14"
+      }
+    },
+    "clone/herb/renshen": {
+      "path": "clone/herb/renshen",
+      "file": "clone/herb/renshen.c",
+      "name": "\u001b[1;37m人参\u001b[2;37;0m",
+      "ids": [
+        "renshen",
+        "herb_renshen"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 10000,
+      "base_weight": 90,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/renshen.c",
+        "name": "clone/herb/renshen.c:7",
+        "base_value": "clone/herb/renshen.c:13",
+        "base_unit": "clone/herb/renshen.c:12",
+        "base_weight": "clone/herb/renshen.c:14"
+      }
+    },
+    "clone/herb/ruxiang": {
+      "path": "clone/herb/ruxiang",
+      "file": "clone/herb/ruxiang.c",
+      "name": "\u001b[1;37m乳香\u001b[2;37;0m",
+      "ids": [
+        "ru xiang",
+        "herb_ruxiang"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 5000,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/ruxiang.c",
+        "name": "clone/herb/ruxiang.c:7",
+        "base_value": "clone/herb/ruxiang.c:13",
+        "base_unit": "clone/herb/ruxiang.c:12",
+        "base_weight": "clone/herb/ruxiang.c:14"
+      }
+    },
+    "clone/herb/shadan": {
+      "path": "clone/herb/shadan",
+      "file": "clone/herb/shadan.c",
+      "name": "\u001b[1;34m鲨胆\u001b[2;37;0m",
+      "ids": [
+        "sha dan",
+        "herb_shadan"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 10000,
+      "base_weight": 35,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/shadan.c",
+        "name": "clone/herb/shadan.c:5",
+        "base_value": "clone/herb/shadan.c:11",
+        "base_unit": "clone/herb/shadan.c:10",
+        "base_weight": "clone/herb/shadan.c:12"
+      }
+    },
+    "clone/herb/shancha": {
+      "path": "clone/herb/shancha",
+      "file": "clone/herb/shancha.c",
+      "name": "\u001b[37m山茶花\u001b[2;37;0m",
+      "ids": [
+        "shancha",
+        "herb_shancha"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "朵",
+      "base_value": 200,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/shancha.c",
+        "name": "clone/herb/shancha.c:7",
+        "base_value": "clone/herb/shancha.c:13",
+        "base_unit": "clone/herb/shancha.c:12",
+        "base_weight": "clone/herb/shancha.c:14"
+      }
+    },
+    "clone/herb/shanjia": {
+      "path": "clone/herb/shanjia",
+      "file": "clone/herb/shanjia.c",
+      "name": "\u001b[32m山甲\u001b[2;37;0m",
+      "ids": [
+        "shan jia",
+        "herb_shanjia"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "片",
+      "base_value": 2000,
+      "base_weight": 60,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/shanjia.c",
+        "name": "clone/herb/shanjia.c:7",
+        "base_value": "clone/herb/shanjia.c:13",
+        "base_unit": "clone/herb/shanjia.c:12",
+        "base_weight": "clone/herb/shanjia.c:14"
+      }
+    },
+    "clone/herb/shedan": {
+      "path": "clone/herb/shedan",
+      "file": "clone/herb/shedan.c",
+      "name": "\u001b[1;32m蛇胆\u001b[2;37;0m",
+      "ids": [
+        "shedan",
+        "herb_shedan"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "个",
+      "base_value": 6000,
+      "base_weight": 30,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/shedan.c",
+        "name": "clone/herb/shedan.c:7",
+        "base_value": "clone/herb/shedan.c:13",
+        "base_unit": "clone/herb/shedan.c:12",
+        "base_weight": "clone/herb/shedan.c:14"
+      }
+    },
+    "clone/herb/shengdi": {
+      "path": "clone/herb/shengdi",
+      "file": "clone/herb/shengdi.c",
+      "name": "\u001b[37m生地\u001b[2;37;0m",
+      "ids": [
+        "shengdi",
+        "herb_shengdi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 500,
+      "base_weight": 60,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/shengdi.c",
+        "name": "clone/herb/shengdi.c:7",
+        "base_value": "clone/herb/shengdi.c:13",
+        "base_unit": "clone/herb/shengdi.c:12",
+        "base_weight": "clone/herb/shengdi.c:14"
+      }
+    },
+    "clone/herb/shenglg": {
+      "path": "clone/herb/shenglg",
+      "file": "clone/herb/shenglg.c",
+      "name": "\u001b[36m生龙骨\u001b[2;37;0m",
+      "ids": [
+        "shenglong gu",
+        "herb_slg"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 4000,
+      "base_weight": 120,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/shenglg.c",
+        "name": "clone/herb/shenglg.c:7",
+        "base_value": "clone/herb/shenglg.c:13",
+        "base_unit": "clone/herb/shenglg.c:12",
+        "base_weight": "clone/herb/shenglg.c:14"
+      }
+    },
+    "clone/herb/sumu": {
+      "path": "clone/herb/sumu",
+      "file": "clone/herb/sumu.c",
+      "name": "\u001b[37m苏木\u001b[2;37;0m",
+      "ids": [
+        "su mu",
+        "herb_sumu"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 5000,
+      "base_weight": 60,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/sumu.c",
+        "name": "clone/herb/sumu.c:7",
+        "base_value": "clone/herb/sumu.c:13",
+        "base_unit": "clone/herb/sumu.c:12",
+        "base_weight": "clone/herb/sumu.c:14"
+      }
+    },
+    "clone/herb/taoxian": {
+      "path": "clone/herb/taoxian",
+      "file": "clone/herb/taoxian.c",
+      "name": "\u001b[35m桃仙\u001b[2;37;0m",
+      "ids": [
+        "tao xian",
+        "herb_taoxian"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 5000,
+      "base_weight": 40,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/taoxian.c",
+        "name": "clone/herb/taoxian.c:7",
+        "base_value": "clone/herb/taoxian.c:13",
+        "base_unit": "clone/herb/taoxian.c:12",
+        "base_weight": "clone/herb/taoxian.c:14"
+      }
+    },
+    "clone/herb/tenghuang": {
+      "path": "clone/herb/tenghuang",
+      "file": "clone/herb/tenghuang.c",
+      "name": "\u001b[1;33m藤黄\u001b[2;37;0m",
+      "ids": [
+        "teng huang",
+        "herb_tenghuang"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "包",
+      "base_value": 5000,
+      "base_weight": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/tenghuang.c",
+        "name": "clone/herb/tenghuang.c:5",
+        "base_value": "clone/herb/tenghuang.c:11",
+        "base_unit": "clone/herb/tenghuang.c:10",
+        "base_weight": "clone/herb/tenghuang.c:12"
+      }
+    },
+    "clone/herb/tianqi": {
+      "path": "clone/herb/tianqi",
+      "file": "clone/herb/tianqi.c",
+      "name": "\u001b[37m田七\u001b[2;37;0m",
+      "ids": [
+        "tianqi",
+        "herb_tianqi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 400,
+      "base_weight": 55,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/tianqi.c",
+        "name": "clone/herb/tianqi.c:7",
+        "base_value": "clone/herb/tianqi.c:13",
+        "base_unit": "clone/herb/tianqi.c:12",
+        "base_weight": "clone/herb/tianqi.c:14"
+      }
+    },
+    "clone/herb/tugou": {
+      "path": "clone/herb/tugou",
+      "file": "clone/herb/tugou.c",
+      "name": "\u001b[33m土狗\u001b[2;37;0m",
+      "ids": [
+        "tu gou",
+        "herb_tugou"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 8000,
+      "base_weight": 80,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/tugou.c",
+        "name": "clone/herb/tugou.c:7",
+        "base_value": "clone/herb/tugou.c:13",
+        "base_unit": "clone/herb/tugou.c:12",
+        "base_weight": "clone/herb/tugou.c:14"
+      }
+    },
+    "clone/herb/wulingzhi": {
+      "path": "clone/herb/wulingzhi",
+      "file": "clone/herb/wulingzhi.c",
+      "name": "\u001b[35m五灵脂\u001b[2;37;0m",
+      "ids": [
+        "wu lingzhi",
+        "herb_wulingzhi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 5000,
+      "base_weight": 100,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/wulingzhi.c",
+        "name": "clone/herb/wulingzhi.c:7",
+        "base_value": "clone/herb/wulingzhi.c:13",
+        "base_unit": "clone/herb/wulingzhi.c:12",
+        "base_weight": "clone/herb/wulingzhi.c:14"
+      }
+    },
+    "clone/herb/xiefen": {
+      "path": "clone/herb/xiefen",
+      "file": "clone/herb/xiefen.c",
+      "name": "\u001b[1;35m蝎粉\u001b[2;37;0m",
+      "ids": [
+        "xiefen",
+        "herb_xiefen"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "包",
+      "base_value": 500,
+      "base_weight": 35,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/xiefen.c",
+        "name": "clone/herb/xiefen.c:7",
+        "base_value": "clone/herb/xiefen.c:13",
+        "base_unit": "clone/herb/xiefen.c:12",
+        "base_weight": "clone/herb/xiefen.c:14"
+      }
+    },
+    "clone/herb/xijiao": {
+      "path": "clone/herb/xijiao",
+      "file": "clone/herb/xijiao.c",
+      "name": "\u001b[37m犀角\u001b[2;37;0m",
+      "ids": [
+        "xi jiao",
+        "herb_xijiao"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 10000,
+      "base_weight": 35,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/xijiao.c",
+        "name": "clone/herb/xijiao.c:7",
+        "base_value": "clone/herb/xijiao.c:13",
+        "base_unit": "clone/herb/xijiao.c:12",
+        "base_weight": "clone/herb/xijiao.c:14"
+      }
+    },
+    "clone/herb/xiongdan": {
+      "path": "clone/herb/xiongdan",
+      "file": "clone/herb/xiongdan.c",
+      "name": "\u001b[1;31m熊胆\u001b[2;37;0m",
+      "ids": [
+        "xiongdan",
+        "herb_xiongdan"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "个",
+      "base_value": 10000,
+      "base_weight": 70,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/xiongdan.c",
+        "name": "clone/herb/xiongdan.c:7",
+        "base_value": "clone/herb/xiongdan.c:13",
+        "base_unit": "clone/herb/xiongdan.c:12",
+        "base_weight": "clone/herb/xiongdan.c:14"
+      }
+    },
+    "clone/herb/xionghuang": {
+      "path": "clone/herb/xionghuang",
+      "file": "clone/herb/xionghuang.c",
+      "name": "\u001b[1;33m雄黄\u001b[2;37;0m",
+      "ids": [
+        "xiong huang",
+        "herb_xionghuang"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 500,
+      "base_weight": 30,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/xionghuang.c",
+        "name": "clone/herb/xionghuang.c:5",
+        "base_value": "clone/herb/xionghuang.c:11",
+        "base_unit": "clone/herb/xionghuang.c:10",
+        "base_weight": "clone/herb/xionghuang.c:12"
+      }
+    },
+    "clone/herb/xuejie": {
+      "path": "clone/herb/xuejie",
+      "file": "clone/herb/xuejie.c",
+      "name": "\u001b[31m血竭\u001b[2;37;0m",
+      "ids": [
+        "xuejie",
+        "herb_xuejie"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 200,
+      "base_weight": 40,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/xuejie.c",
+        "name": "clone/herb/xuejie.c:7",
+        "base_value": "clone/herb/xuejie.c:13",
+        "base_unit": "clone/herb/xuejie.c:12",
+        "base_weight": "clone/herb/xuejie.c:14"
+      }
+    },
+    "clone/herb/xuelian": {
+      "path": "clone/herb/xuelian",
+      "file": "clone/herb/xuelian.c",
+      "name": "\u001b[1;37m雪莲\u001b[2;37;0m",
+      "ids": [
+        "xuelian",
+        "herb_xuelian"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "朵",
+      "base_value": 30000,
+      "base_weight": 40,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/xuelian.c",
+        "name": "clone/herb/xuelian.c:7",
+        "base_value": "clone/herb/xuelian.c:13",
+        "base_unit": "clone/herb/xuelian.c:12",
+        "base_weight": "clone/herb/xuelian.c:14"
+      }
+    },
+    "clone/herb/yanwo": {
+      "path": "clone/herb/yanwo",
+      "file": "clone/herb/yanwo.c",
+      "name": "\u001b[1;37m燕窝\u001b[2;37;0m",
+      "ids": [
+        "yan wo",
+        "herb_yanwo"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "块",
+      "base_value": 50000,
+      "base_weight": 35,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/yanwo.c",
+        "name": "clone/herb/yanwo.c:5",
+        "base_value": "clone/herb/yanwo.c:11",
+        "base_unit": "clone/herb/yanwo.c:10",
+        "base_weight": "clone/herb/yanwo.c:12"
+      }
+    },
+    "clone/herb/yjhua": {
+      "path": "clone/herb/yjhua",
+      "file": "clone/herb/yjhua.c",
+      "name": "\u001b[33m洋金花\u001b[2;37;0m",
+      "ids": [
+        "yang jinhua",
+        "herb_yjhua"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "朵",
+      "base_value": 400,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/yjhua.c",
+        "name": "clone/herb/yjhua.c:7",
+        "base_value": "clone/herb/yjhua.c:13",
+        "base_unit": "clone/herb/yjhua.c:12",
+        "base_weight": "clone/herb/yjhua.c:14"
+      }
+    },
+    "clone/herb/yuanzhi": {
+      "path": "clone/herb/yuanzhi",
+      "file": "clone/herb/yuanzhi.c",
+      "name": "\u001b[1;34m远志\u001b[2;37;0m",
+      "ids": [
+        "yuan zhi",
+        "herb_yuanzhi"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "根",
+      "base_value": 3000,
+      "base_weight": 75,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/yuanzhi.c",
+        "name": "clone/herb/yuanzhi.c:7",
+        "base_value": "clone/herb/yuanzhi.c:13",
+        "base_unit": "clone/herb/yuanzhi.c:12",
+        "base_weight": "clone/herb/yuanzhi.c:14"
+      }
+    },
+    "clone/herb/zihua": {
+      "path": "clone/herb/zihua",
+      "file": "clone/herb/zihua.c",
+      "name": "\u001b[35m紫花\u001b[2;37;0m",
+      "ids": [
+        "zihua",
+        "herb_zihua"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "朵",
+      "base_value": 50,
+      "base_weight": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/zihua.c",
+        "name": "clone/herb/zihua.c:7",
+        "base_value": "clone/herb/zihua.c:13",
+        "base_unit": "clone/herb/zihua.c:12",
+        "base_weight": "clone/herb/zihua.c:14"
+      }
+    },
+    "clone/herb/zzfen": {
+      "path": "clone/herb/zzfen",
+      "file": "clone/herb/zzfen.c",
+      "name": "\u001b[1;37m珍珠粉\u001b[2;37;0m",
+      "ids": [
+        "zhenzhu fen",
+        "herb_zzfen"
+      ],
+      "combined": true,
+      "long": "这是中药药材。\n",
+      "base_unit": "包",
+      "base_value": 10000,
+      "base_weight": 30,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/herb/zzfen.c",
+        "name": "clone/herb/zzfen.c:7",
+        "base_value": "clone/herb/zzfen.c:13",
+        "base_unit": "clone/herb/zzfen.c:12",
+        "base_weight": "clone/herb/zzfen.c:14"
+      }
+    },
+    "clone/medicine/baoming": {
+      "path": "clone/medicine/baoming",
+      "file": "clone/medicine/baoming.c",
+      "name": "\u001b[1;32m天王保命丹\u001b[2;37;0m",
+      "ids": [
+        "baoming dan",
+        "dan"
+      ],
+      "combined": true,
+      "long": "这是一颗淡绿的的药丸，是神龙岛的秘药，功效奇妙无比。\n",
+      "base_unit": "颗",
+      "base_value": 100000,
+      "base_weight": 80,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "sources": {
+        "file": "clone/medicine/baoming.c",
+        "name": "clone/medicine/baoming.c:8",
+        "base_value": "clone/medicine/baoming.c:14",
+        "base_unit": "clone/medicine/baoming.c:13",
+        "base_weight": "clone/medicine/baoming.c:16",
+        "no_sell": "clone/medicine/baoming.c:15"
+      }
+    },
+    "clone/medicine/jiuhua": {
+      "path": "clone/medicine/jiuhua",
+      "file": "clone/medicine/jiuhua.c",
+      "name": "\u001b[1;32m九花玉露丸\u001b[2;37;0m",
+      "ids": [
+        "jiuhua wan",
+        "wan"
+      ],
+      "combined": true,
+      "long": "这是一颗晶莹剔透的九花玉露丸，具有神奇的疗效。\n",
+      "base_unit": "颗",
+      "base_value": 100000,
+      "base_weight": 80,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "sources": {
+        "file": "clone/medicine/jiuhua.c",
+        "name": "clone/medicine/jiuhua.c:8",
+        "base_value": "clone/medicine/jiuhua.c:14",
+        "base_unit": "clone/medicine/jiuhua.c:13",
+        "base_weight": "clone/medicine/jiuhua.c:16",
+        "no_sell": "clone/medicine/jiuhua.c:15"
+      }
+    },
+    "clone/misc/brush": {
+      "path": "clone/misc/brush",
+      "file": "clone/misc/brush.c",
+      "name": "刷子",
+      "ids": [
+        "shua zi"
+      ],
+      "combined": false,
+      "long": "一把刷子，是专门用来刷鞋用的。\n",
+      "unit": "把",
+      "value": 200,
+      "weight": 500,
+      "armor_type": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/brush.c",
+        "name": "clone/misc/brush.c:6",
+        "value": "clone/misc/brush.c:14",
+        "unit": "clone/misc/brush.c:12",
+        "weight": "clone/misc/brush.c:7"
+      }
+    },
+    "clone/misc/cailiao": {
+      "path": "clone/misc/cailiao",
+      "file": "clone/misc/cailiao.c",
+      "name": "菜料",
+      "ids": [
+        "cai liao",
+        "liao"
+      ],
+      "combined": true,
+      "long": "做菜的原料，青菜萝卜、鸡鸭鱼肉。\n",
+      "base_unit": "份",
+      "base_value": 50,
+      "base_weight": 80,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/cailiao.c",
+        "name": "clone/misc/cailiao.c:9",
+        "base_value": "clone/misc/cailiao.c:15",
+        "base_unit": "clone/misc/cailiao.c:14",
+        "base_weight": "clone/misc/cailiao.c:16"
+      }
+    },
+    "clone/misc/dongshang": {
+      "path": "clone/misc/dongshang",
+      "file": "clone/misc/dongshang.c",
+      "name": "\u001b[1;36m祛疮粉\u001b[2;37;0m",
+      "ids": [
+        "quchuang fen",
+        "quchuangfen"
+      ],
+      "combined": false,
+      "long": "这是一治疗冻疮的药粉，涂抹(mo)在患处立刻见效。\n",
+      "unit": "包",
+      "value": 300,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/dongshang.c",
+        "name": "clone/misc/dongshang.c:16",
+        "value": "clone/misc/dongshang.c:22",
+        "unit": "clone/misc/dongshang.c:20"
+      }
+    },
+    "clone/misc/dust": {
+      "path": "clone/misc/dust",
+      "file": "clone/misc/dust.c",
+      "name": "\u001b[1;36m化尸粉\u001b[2;37;0m",
+      "ids": [
+        "dust"
+      ],
+      "combined": false,
+      "long": "这是一包用毁尸灭迹的化尸粉，只要一丁点就可以化去(dissolve)一具尸体！\n",
+      "unit": "颗",
+      "value": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/dust.c",
+        "name": "clone/misc/dust.c:13",
+        "value": "clone/misc/dust.c:20",
+        "unit": "clone/misc/dust.c:17"
+      }
+    },
+    "clone/misc/fashao": {
+      "path": "clone/misc/fashao",
+      "file": "clone/misc/fashao.c",
+      "name": "\u001b[1;33m退烧灵\u001b[2;37;0m",
+      "ids": [
+        "tuishao ling",
+        "tuishao ling"
+      ],
+      "combined": false,
+      "long": "这是一包治发烧的药，疗效显著。\n",
+      "unit": "包",
+      "value": 200,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/fashao.c",
+        "name": "clone/misc/fashao.c:9",
+        "value": "clone/misc/fashao.c:15",
+        "unit": "clone/misc/fashao.c:13"
+      }
+    },
+    "clone/misc/jinchuang": {
+      "path": "clone/misc/jinchuang",
+      "file": "clone/misc/jinchuang.c",
+      "name": "\u001b[1;33m金创药\u001b[2;37;0m",
+      "ids": [
+        "jinchuang yao",
+        "jinchuang",
+        "yao"
+      ],
+      "combined": false,
+      "long": "这是一包武林人士必备的金创药。\n",
+      "unit": "包",
+      "value": 1000,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/jinchuang.c",
+        "name": "clone/misc/jinchuang.c:9",
+        "value": "clone/misc/jinchuang.c:15",
+        "unit": "clone/misc/jinchuang.c:13"
+      }
+    },
+    "clone/misc/shanghan": {
+      "path": "clone/misc/shanghan",
+      "file": "clone/misc/shanghan.c",
+      "name": "\u001b[1;33m伤寒愁\u001b[2;37;0m",
+      "ids": [
+        "shh chou",
+        "shanghan chou"
+      ],
+      "combined": false,
+      "long": "这是一包专治伤寒的药，灵验无比。\n",
+      "unit": "包",
+      "value": 1000,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/shanghan.c",
+        "name": "clone/misc/shanghan.c:9",
+        "value": "clone/misc/shanghan.c:15",
+        "unit": "clone/misc/shanghan.c:13"
+      }
+    },
+    "clone/misc/shoeshine": {
+      "path": "clone/misc/shoeshine",
+      "file": "clone/misc/shoeshine.c",
+      "name": "\u001b[33m鞋油\u001b[2;37;0m",
+      "ids": [
+        "shoeshine",
+        "xie you"
+      ],
+      "combined": false,
+      "unit": "支",
+      "value": 90,
+      "weight": 200,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/shoeshine.c",
+        "name": "clone/misc/shoeshine.c:9",
+        "value": "clone/misc/shoeshine.c:16",
+        "unit": "clone/misc/shoeshine.c:15",
+        "weight": "clone/misc/shoeshine.c:10"
+      }
+    },
+    "clone/misc/sleepbag": {
+      "path": "clone/misc/sleepbag",
+      "file": "clone/misc/sleepbag.c",
+      "name": "帐篷",
+      "ids": [
+        "sleepbag"
+      ],
+      "combined": false,
+      "long": "一个帐篷，江湖人士用来在野外睡觉用的。\n",
+      "unit": "顶",
+      "value": 1000,
+      "weight": 7000,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/sleepbag.c",
+        "name": "clone/misc/sleepbag.c:8",
+        "value": "clone/misc/sleepbag.c:17",
+        "unit": "clone/misc/sleepbag.c:16",
+        "weight": "clone/misc/sleepbag.c:9"
+      }
+    },
+    "clone/misc/wood": {
+      "path": "clone/misc/wood",
+      "file": "clone/misc/wood.c",
+      "name": "\u001b[37m木材\u001b[2;37;0m",
+      "ids": [
+        "wood",
+        "mu cai",
+        "mu",
+        "cai"
+      ],
+      "combined": false,
+      "long": "这是一小捆木材。\n",
+      "unit": "捆",
+      "value": 10,
+      "weight": 5000,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/wood.c",
+        "name": "clone/misc/wood.c:9",
+        "value": "clone/misc/wood.c:16",
+        "unit": "clone/misc/wood.c:17",
+        "weight": "clone/misc/wood.c:10"
+      }
+    },
+    "clone/misc/xiaoshu": {
+      "path": "clone/misc/xiaoshu",
+      "file": "clone/misc/xiaoshu.c",
+      "name": "\u001b[1;33m消暑丸\u001b[2;37;0m",
+      "ids": [
+        "xiaoshu wan",
+        "xiaoshuwan"
+      ],
+      "combined": false,
+      "long": "这是一包治疗中暑的药，立刻见效。\n",
+      "unit": "包",
+      "value": 600,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/xiaoshu.c",
+        "name": "clone/misc/xiaoshu.c:9",
+        "value": "clone/misc/xiaoshu.c:15",
+        "unit": "clone/misc/xiaoshu.c:13"
+      }
+    },
+    "clone/misc/yanbo": {
+      "path": "clone/misc/yanbo",
+      "file": "clone/misc/yanbo.c",
+      "name": "研钵",
+      "ids": [
+        "yan bo",
+        "bo"
+      ],
+      "combined": false,
+      "long": "一只沉甸甸的瓷碗，可以用来磨药。\n",
+      "unit": "只",
+      "value": 200,
+      "weight": 600,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/yanbo.c",
+        "name": "clone/misc/yanbo.c:7",
+        "value": "clone/misc/yanbo.c:15",
+        "unit": "clone/misc/yanbo.c:13",
+        "weight": "clone/misc/yanbo.c:8"
+      }
+    },
+    "clone/misc/yangjing": {
+      "path": "clone/misc/yangjing",
+      "file": "clone/misc/yangjing.c",
+      "name": "\u001b[1;32m养精丹\u001b[2;37;0m",
+      "ids": [
+        "yangjing dan",
+        "dan"
+      ],
+      "combined": false,
+      "unit": "粒",
+      "value": 2000,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/yangjing.c",
+        "name": "clone/misc/yangjing.c:7",
+        "value": "clone/misc/yangjing.c:12",
+        "unit": "clone/misc/yangjing.c:11"
+      }
+    },
+    "clone/misc/zhike": {
+      "path": "clone/misc/zhike",
+      "file": "clone/misc/zhike.c",
+      "name": "\u001b[1;33m止咳药\u001b[2;37;0m",
+      "ids": [
+        "zhike yao",
+        "zhikeyao"
+      ],
+      "combined": false,
+      "long": "这是一包常见的止咳药。\n",
+      "unit": "包",
+      "value": 100,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/zhike.c",
+        "name": "clone/misc/zhike.c:9",
+        "value": "clone/misc/zhike.c:15",
+        "unit": "clone/misc/zhike.c:13"
+      }
+    },
+    "clone/misc/zhujingchan": {
+      "path": "clone/misc/zhujingchan",
+      "file": "clone/misc/zhujingchan.c",
+      "name": "\u001b[1;31m朱睛\u001b[1;37m冰\u001b[1;31m蟾\u001b[2;37;0m",
+      "ids": [
+        "chan"
+      ],
+      "combined": false,
+      "long": "这是一千年难得一见的朱睛冰蟾，通体透明，惟眼呈赤色，能解百毒。\n",
+      "unit": "只",
+      "value": 40000,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/misc/zhujingchan.c",
+        "name": "clone/misc/zhujingchan.c:6",
+        "value": "clone/misc/zhujingchan.c:11",
+        "unit": "clone/misc/zhujingchan.c:10"
+      }
+    },
+    "clone/money/cash": {
+      "path": "clone/money/cash",
+      "file": "clone/money/cash.c",
+      "name": "一千两银票",
+      "ids": [
+        "cash",
+        "thousand-cash",
+        "cash_money"
+      ],
+      "combined": true,
+      "long": "一张面额值一千两银子的银票。\n",
+      "unit": "叠",
+      "base_unit": "张",
+      "base_value": 100000,
+      "base_weight": 3,
+      "material": "paper",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "money_id": "cash",
+      "sources": {
+        "file": "clone/money/cash.c",
+        "name": "clone/money/cash.c:7",
+        "base_value": "clone/money/cash.c:14",
+        "unit": "clone/money/cash.c:13",
+        "base_unit": "clone/money/cash.c:15",
+        "base_weight": "clone/money/cash.c:16",
+        "money_id": "clone/money/cash.c:11"
+      }
+    },
+    "clone/money/coin": {
+      "path": "clone/money/coin",
+      "file": "clone/money/coin.c",
+      "name": "\u001b[1;33m铜钱\u001b[2;37;0m",
+      "ids": [
+        "coin",
+        "coins",
+        "coin_money"
+      ],
+      "combined": true,
+      "long": "这是流通中单位最小的货币，约要一百文铜板才值得一两白银。\n",
+      "unit": "枚",
+      "base_unit": "文",
+      "base_value": 1,
+      "base_weight": 1,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "money_id": "coin",
+      "sources": {
+        "file": "clone/money/coin.c",
+        "name": "clone/money/coin.c:7",
+        "base_value": "clone/money/coin.c:14",
+        "unit": "clone/money/coin.c:13",
+        "base_unit": "clone/money/coin.c:15",
+        "base_weight": "clone/money/coin.c:16",
+        "money_id": "clone/money/coin.c:11"
+      }
+    },
+    "clone/money/gold": {
+      "path": "clone/money/gold",
+      "file": "clone/money/gold.c",
+      "name": "\u001b[33m黄金\u001b[2;37;0m",
+      "ids": [
+        "gold",
+        "ingot",
+        "gold_money"
+      ],
+      "combined": true,
+      "long": "黄澄澄的金子，人见人爱的金子，啊～～金子！\n",
+      "unit": "两",
+      "base_unit": "两",
+      "base_value": 10000,
+      "base_weight": 1,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "money_id": "gold",
+      "sources": {
+        "file": "clone/money/gold.c",
+        "name": "clone/money/gold.c:7",
+        "base_value": "clone/money/gold.c:14",
+        "unit": "clone/money/gold.c:13",
+        "base_unit": "clone/money/gold.c:15",
+        "base_weight": "clone/money/gold.c:16",
+        "money_id": "clone/money/gold.c:11"
+      }
+    },
+    "clone/money/silver": {
+      "path": "clone/money/silver",
+      "file": "clone/money/silver.c",
+      "name": "\u001b[1;37m白银\u001b[2;37;0m",
+      "ids": [
+        "silver",
+        "ingot",
+        "silver_money"
+      ],
+      "combined": true,
+      "long": "白花花的银子，人见人爱的银子。\n",
+      "unit": "两",
+      "base_unit": "两",
+      "base_value": 100,
+      "base_weight": 1,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "money_id": "silver",
+      "sources": {
+        "file": "clone/money/silver.c",
+        "name": "clone/money/silver.c:7",
+        "base_value": "clone/money/silver.c:14",
+        "unit": "clone/money/silver.c:13",
+        "base_unit": "clone/money/silver.c:15",
+        "base_weight": "clone/money/silver.c:16",
+        "money_id": "clone/money/silver.c:11"
+      }
+    },
+    "clone/pants/piku": {
+      "path": "clone/pants/piku",
+      "file": "clone/pants/piku.c",
+      "name": "\u001b[31m皮裤\u001b[2;37;0m",
+      "ids": [
+        "piku"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 8000,
+      "weight": 8000,
+      "armor_type": "pants",
+      "armor": 15,
+      "material": "pants",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/pants/piku.c",
+        "name": "clone/pants/piku.c:12",
+        "value": "clone/pants/piku.c:22",
+        "unit": "clone/pants/piku.c:17",
+        "weight": "clone/pants/piku.c:13"
+      }
+    },
+    "clone/pants/piqun": {
+      "path": "clone/pants/piqun",
+      "file": "clone/pants/piqun.c",
+      "name": "\u001b[1;31m皮裙\u001b[2;37;0m",
+      "ids": [
+        "piqun"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 5000,
+      "weight": 8000,
+      "armor_type": "pants",
+      "armor": 5,
+      "material": "pants",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/pants/piqun.c",
+        "name": "clone/pants/piqun.c:12",
+        "value": "clone/pants/piqun.c:22",
+        "unit": "clone/pants/piqun.c:17",
+        "weight": "clone/pants/piqun.c:13"
+      }
+    },
+    "clone/weapon/arrow": {
+      "path": "clone/weapon/arrow",
+      "file": "clone/weapon/arrow.c",
+      "name": "\u001b[1;33m狼牙箭\u001b[2;37;0m",
+      "ids": [
+        "arrow",
+        "jian"
+      ],
+      "combined": true,
+      "long": "一根细长的箭，簇失略弯，如同狼牙一般阴森森的。\n",
+      "unit": "把",
+      "base_unit": "根",
+      "base_weight": 1,
+      "weapon_type": "throwing",
+      "damage": 500,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "no_drop": true,
+      "no_sell": true,
+      "no_give": true,
+      "sources": {
+        "file": "clone/weapon/arrow.c",
+        "name": "clone/weapon/arrow.c:11",
+        "unit": "clone/weapon/arrow.c:16",
+        "base_unit": "clone/weapon/arrow.c:17",
+        "base_weight": "clone/weapon/arrow.c:18",
+        "no_sell": "clone/weapon/arrow.c:20"
+      }
+    },
+    "clone/weapon/bow": {
+      "path": "clone/weapon/bow",
+      "file": "clone/weapon/bow.c",
+      "name": "短弓",
+      "ids": [
+        "short bow",
+        "bow",
+        "duan gong",
+        "gong"
+      ],
+      "combined": false,
+      "long": "一张短弓，打造得颇为精致，具有不错的准确度。\n",
+      "unit": "张",
+      "value": 20000,
+      "weight": 2000,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/bow.c",
+        "name": "clone/weapon/bow.c:10",
+        "value": "clone/weapon/bow.c:18",
+        "unit": "clone/weapon/bow.c:16",
+        "weight": "clone/weapon/bow.c:11"
+      }
+    },
+    "clone/weapon/changjian": {
+      "path": "clone/weapon/changjian",
+      "file": "clone/weapon/changjian.c",
+      "name": "长剑",
+      "ids": [
+        "long sword",
+        "sword",
+        "jian"
+      ],
+      "combined": false,
+      "long": "这是一柄普通的精钢剑，一般的剑客都配带此剑。\n",
+      "unit": "柄",
+      "value": 200,
+      "weight": 5000,
+      "weapon_type": "sword",
+      "damage": 25,
+      "wield_msg": "$N「唰」的一声抽出一柄$n握在手中。\n",
+      "unwield_msg": "$N将手中的$n插回剑鞘。\n",
+      "material": "steel",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/changjian.c",
+        "name": "clone/weapon/changjian.c:8",
+        "value": "clone/weapon/changjian.c:16",
+        "unit": "clone/weapon/changjian.c:13",
+        "weight": "clone/weapon/changjian.c:9"
+      }
+    },
+    "clone/weapon/dagger": {
+      "path": "clone/weapon/dagger",
+      "file": "clone/weapon/dagger.c",
+      "name": "普通匕首",
+      "ids": [
+        "dagger",
+        "bishou"
+      ],
+      "combined": false,
+      "long": "这是一把普通的小匕首。用来暗算别人比较合适。\n",
+      "unit": "把",
+      "value": 200,
+      "weight": 6000,
+      "weapon_type": "dagger",
+      "damage": 13,
+      "wield_msg": "$N从兜里掏出一把$n握在手中。\n",
+      "unwield_msg": "$N将手中的$n放回兜里。\n",
+      "material": "steel",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/dagger.c",
+        "name": "clone/weapon/dagger.c:8",
+        "value": "clone/weapon/dagger.c:15",
+        "unit": "clone/weapon/dagger.c:13",
+        "weight": "clone/weapon/dagger.c:9"
+      }
+    },
+    "clone/weapon/gangdao": {
+      "path": "clone/weapon/gangdao",
+      "file": "clone/weapon/gangdao.c",
+      "name": "钢刀",
+      "ids": [
+        "iron blade",
+        "blade",
+        "dao"
+      ],
+      "combined": false,
+      "long": "这是一柄亮晃晃的钢刀，普通官兵的常备武器。\n",
+      "unit": "柄",
+      "value": 300,
+      "weight": 7000,
+      "weapon_type": "blade",
+      "damage": 25,
+      "wield_msg": "$N「唰」的一声抽出一柄$n握在手中。\n",
+      "unwield_msg": "$N将手中的$n插回刀鞘。\n",
+      "material": "steel",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/gangdao.c",
+        "name": "clone/weapon/gangdao.c:8",
+        "value": "clone/weapon/gangdao.c:15",
+        "unit": "clone/weapon/gangdao.c:13",
+        "weight": "clone/weapon/gangdao.c:9"
+      }
+    },
+    "clone/weapon/hammer": {
+      "path": "clone/weapon/hammer",
+      "file": "clone/weapon/hammer.c",
+      "name": "铁锤",
+      "ids": [
+        "hammer"
+      ],
+      "combined": false,
+      "long": "这是一把沈重的铁锤，打造的相当坚实。\n",
+      "unit": "把",
+      "value": 300,
+      "weight": 20000,
+      "weapon_type": "hammer",
+      "damage": 25,
+      "wield_msg": "$N拿出一把$n，试了试重量，然後握在手中。\n",
+      "unwield_msg": "$N放下手中的$n。\n",
+      "material": "iron",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/hammer.c",
+        "name": "clone/weapon/hammer.c:9",
+        "value": "clone/weapon/hammer.c:16",
+        "unit": "clone/weapon/hammer.c:14",
+        "weight": "clone/weapon/hammer.c:10"
+      }
+    },
+    "clone/weapon/longbow": {
+      "path": "clone/weapon/longbow",
+      "file": "clone/weapon/longbow.c",
+      "name": "银月弓",
+      "ids": [
+        "yinyue bow",
+        "bow",
+        "yinyue",
+        "gong"
+      ],
+      "combined": false,
+      "long": "一张长弓，打造得颇为精致，具有相当好的准确度。\n",
+      "unit": "张",
+      "value": 80000,
+      "weight": 5000,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/longbow.c",
+        "name": "clone/weapon/longbow.c:9",
+        "value": "clone/weapon/longbow.c:18",
+        "unit": "clone/weapon/longbow.c:15",
+        "weight": "clone/weapon/longbow.c:10"
+      }
+    },
+    "clone/weapon/tiegun": {
+      "path": "clone/weapon/tiegun",
+      "file": "clone/weapon/tiegun.c",
+      "name": "铁棍",
+      "ids": [
+        "tiegun",
+        "gun"
+      ],
+      "combined": false,
+      "long": "这是一根浑铁棍，似乎威力不大。\n",
+      "unit": "根",
+      "value": 100,
+      "weight": 1500,
+      "weapon_type": "staff",
+      "damage": 10,
+      "wield_msg": "$N拿出一根$n，握在手中。\n",
+      "unwield_msg": "$N放下手中的$n。\n",
+      "material": "iron",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/tiegun.c",
+        "name": "clone/weapon/tiegun.c:10",
+        "value": "clone/weapon/tiegun.c:17",
+        "unit": "clone/weapon/tiegun.c:15",
+        "weight": "clone/weapon/tiegun.c:11"
+      }
+    },
+    "clone/weapon/tudao": {
+      "path": "clone/weapon/tudao",
+      "file": "clone/weapon/tudao.c",
+      "name": "屠刀",
+      "ids": [
+        "knife"
+      ],
+      "combined": false,
+      "long": "这是一血淋淋的屠刀。\n",
+      "unit": "柄",
+      "value": 200,
+      "weight": 7000,
+      "weapon_type": "blade",
+      "damage": 30,
+      "wield_msg": "$N「唰」的一声抽出一柄$n握在手中。\n",
+      "unwield_msg": "$N将手中的$n插回刀鞘。\n",
+      "material": "steel",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/tudao.c",
+        "name": "clone/weapon/tudao.c:8",
+        "value": "clone/weapon/tudao.c:16",
+        "unit": "clone/weapon/tudao.c:13",
+        "weight": "clone/weapon/tudao.c:9"
+      }
+    },
+    "clone/weapon/wolfarrow": {
+      "path": "clone/weapon/wolfarrow",
+      "file": "clone/weapon/wolfarrow.c",
+      "name": "狼牙箭",
+      "ids": [
+        "arrow",
+        "jian"
+      ],
+      "combined": true,
+      "long": "一根细长的箭，簇失略弯，如同狼牙一般阴森森的。\n",
+      "unit": "把",
+      "base_unit": "根",
+      "base_value": 500,
+      "base_weight": 150,
+      "weapon_type": "throwing",
+      "damage": 300,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "clone/weapon/wolfarrow.c",
+        "name": "clone/weapon/wolfarrow.c:11",
+        "base_value": "clone/weapon/wolfarrow.c:19",
+        "unit": "clone/weapon/wolfarrow.c:16",
+        "base_unit": "clone/weapon/wolfarrow.c:17",
+        "base_weight": "clone/weapon/wolfarrow.c:18"
+      }
+    },
+    "d/city/npc/cloth/belt": {
+      "path": "d/city/npc/cloth/belt",
+      "file": "d/city/npc/cloth/belt.c",
+      "name": "\u001b[1;33m软金束带\u001b[2;37;0m",
+      "ids": [
+        "gold belt",
+        "belt"
+      ],
+      "combined": false,
+      "unit": "条",
+      "value": 2000,
+      "weight": 1000,
+      "armor_type": "waist",
+      "armor": 4,
+      "wear_msg": "$N围上一条$n。\n",
+      "remove_msg": "$N将$n解了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/belt.c",
+        "name": "d/city/npc/cloth/belt.c:9",
+        "value": "d/city/npc/cloth/belt.c:15",
+        "unit": "d/city/npc/cloth/belt.c:14",
+        "weight": "d/city/npc/cloth/belt.c:10"
+      }
+    },
+    "d/city/npc/cloth/boots": {
+      "path": "d/city/npc/cloth/boots",
+      "file": "d/city/npc/cloth/boots.c",
+      "name": "\u001b[33m羊皮靴\u001b[2;37;0m",
+      "ids": [
+        "boots"
+      ],
+      "combined": false,
+      "unit": "双",
+      "value": 800,
+      "weight": 1000,
+      "armor_type": "feet",
+      "armor": 2,
+      "wear_msg": "$N穿上一双$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "leather",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/boots.c",
+        "name": "d/city/npc/cloth/boots.c:9",
+        "value": "d/city/npc/cloth/boots.c:15",
+        "unit": "d/city/npc/cloth/boots.c:14",
+        "weight": "d/city/npc/cloth/boots.c:10"
+      }
+    },
+    "d/city/npc/cloth/bu-shoes": {
+      "path": "d/city/npc/cloth/bu-shoes",
+      "file": "d/city/npc/cloth/bu-shoes.c",
+      "name": "\u001b[32m布鞋\u001b[2;37;0m",
+      "ids": [
+        "shoes"
+      ],
+      "combined": false,
+      "unit": "双",
+      "value": 50,
+      "weight": 1000,
+      "armor_type": "feet",
+      "armor": 2,
+      "wear_msg": "$N穿上一双$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/bu-shoes.c",
+        "name": "d/city/npc/cloth/bu-shoes.c:9",
+        "value": "d/city/npc/cloth/bu-shoes.c:16",
+        "unit": "d/city/npc/cloth/bu-shoes.c:14",
+        "weight": "d/city/npc/cloth/bu-shoes.c:10"
+      }
+    },
+    "d/city/npc/cloth/cloth": {
+      "path": "d/city/npc/cloth/cloth",
+      "file": "d/city/npc/cloth/cloth.c",
+      "name": "\u001b[1;36m浅蓝色马褂\u001b[2;37;0m",
+      "ids": [
+        "cloth"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 100,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 2,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/cloth.c",
+        "name": "d/city/npc/cloth/cloth.c:9",
+        "value": "d/city/npc/cloth/cloth.c:15",
+        "unit": "d/city/npc/cloth/cloth.c:14",
+        "weight": "d/city/npc/cloth/cloth.c:10"
+      }
+    },
+    "d/city/npc/cloth/color-dress": {
+      "path": "d/city/npc/cloth/color-dress",
+      "file": "d/city/npc/cloth/color-dress.c",
+      "name": "\u001b[1;35m五彩绣花裙\u001b[2;37;0m",
+      "ids": [
+        "dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/color-dress.c",
+        "name": "d/city/npc/cloth/color-dress.c:9",
+        "value": "d/city/npc/cloth/color-dress.c:15",
+        "unit": "d/city/npc/cloth/color-dress.c:14",
+        "weight": "d/city/npc/cloth/color-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/fu-cloth": {
+      "path": "d/city/npc/cloth/fu-cloth",
+      "file": "d/city/npc/cloth/fu-cloth.c",
+      "name": "\u001b[1;33m富贵团金褂\u001b[2;37;0m",
+      "ids": [
+        "cloth"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 1000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 2,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/fu-cloth.c",
+        "name": "d/city/npc/cloth/fu-cloth.c:9",
+        "value": "d/city/npc/cloth/fu-cloth.c:15",
+        "unit": "d/city/npc/cloth/fu-cloth.c:14",
+        "weight": "d/city/npc/cloth/fu-cloth.c:10"
+      }
+    },
+    "d/city/npc/cloth/gui-dress": {
+      "path": "d/city/npc/cloth/gui-dress",
+      "file": "d/city/npc/cloth/gui-dress.c",
+      "name": "\u001b[1;37m桂花浮玉衫\u001b[2;37;0m",
+      "ids": [
+        "dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/gui-dress.c",
+        "name": "d/city/npc/cloth/gui-dress.c:9",
+        "value": "d/city/npc/cloth/gui-dress.c:15",
+        "unit": "d/city/npc/cloth/gui-dress.c:14",
+        "weight": "d/city/npc/cloth/gui-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/hat": {
+      "path": "d/city/npc/cloth/hat",
+      "file": "d/city/npc/cloth/hat.c",
+      "name": "\u001b[1;33m缨子帽\u001b[2;37;0m",
+      "ids": [
+        "hat"
+      ],
+      "combined": false,
+      "unit": "顶",
+      "value": 300,
+      "weight": 1000,
+      "armor_type": "head",
+      "armor": 4,
+      "wear_msg": "$N戴上一顶$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/hat.c",
+        "name": "d/city/npc/cloth/hat.c:9",
+        "value": "d/city/npc/cloth/hat.c:15",
+        "unit": "d/city/npc/cloth/hat.c:14",
+        "weight": "d/city/npc/cloth/hat.c:10"
+      }
+    },
+    "d/city/npc/cloth/jade-belt": {
+      "path": "d/city/npc/cloth/jade-belt",
+      "file": "d/city/npc/cloth/jade-belt.c",
+      "name": "\u001b[1;34m蓝宝石腰带\u001b[2;37;0m",
+      "ids": [
+        "jade belt",
+        "belt"
+      ],
+      "combined": false,
+      "unit": "条",
+      "value": 3000,
+      "weight": 1000,
+      "armor_type": "waist",
+      "armor": 4,
+      "wear_msg": "$N围上一条$n。\n",
+      "remove_msg": "$N将$n解了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/jade-belt.c",
+        "name": "d/city/npc/cloth/jade-belt.c:9",
+        "value": "d/city/npc/cloth/jade-belt.c:15",
+        "unit": "d/city/npc/cloth/jade-belt.c:14",
+        "weight": "d/city/npc/cloth/jade-belt.c:10"
+      }
+    },
+    "d/city/npc/cloth/liu-dress": {
+      "path": "d/city/npc/cloth/liu-dress",
+      "file": "d/city/npc/cloth/liu-dress.c",
+      "name": "\u001b[1;32m翠柳鹦鹉服\u001b[2;37;0m",
+      "ids": [
+        "dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/liu-dress.c",
+        "name": "d/city/npc/cloth/liu-dress.c:9",
+        "value": "d/city/npc/cloth/liu-dress.c:15",
+        "unit": "d/city/npc/cloth/liu-dress.c:14",
+        "weight": "d/city/npc/cloth/liu-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/marry-dress": {
+      "path": "d/city/npc/cloth/marry-dress",
+      "file": "d/city/npc/cloth/marry-dress.c",
+      "name": "\u001b[1;31m结婚礼服\u001b[2;37;0m",
+      "ids": [
+        "dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 20000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/marry-dress.c",
+        "name": "d/city/npc/cloth/marry-dress.c:9",
+        "value": "d/city/npc/cloth/marry-dress.c:15",
+        "unit": "d/city/npc/cloth/marry-dress.c:14",
+        "weight": "d/city/npc/cloth/marry-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/mini-dress": {
+      "path": "d/city/npc/cloth/mini-dress",
+      "file": "d/city/npc/cloth/mini-dress.c",
+      "name": "\u001b[34m彩缎紧身袄\u001b[2;37;0m",
+      "ids": [
+        "mini-ao"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/mini-dress.c",
+        "name": "d/city/npc/cloth/mini-dress.c:9",
+        "value": "d/city/npc/cloth/mini-dress.c:15",
+        "unit": "d/city/npc/cloth/mini-dress.c:14",
+        "weight": "d/city/npc/cloth/mini-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/moon-dress": {
+      "path": "d/city/npc/cloth/moon-dress",
+      "file": "d/city/npc/cloth/moon-dress.c",
+      "name": "\u001b[1;37m琼花皎月裳\u001b[2;37;0m",
+      "ids": [
+        "moon-dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/moon-dress.c",
+        "name": "d/city/npc/cloth/moon-dress.c:9",
+        "value": "d/city/npc/cloth/moon-dress.c:15",
+        "unit": "d/city/npc/cloth/moon-dress.c:14",
+        "weight": "d/city/npc/cloth/moon-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/pink-dress": {
+      "path": "d/city/npc/cloth/pink-dress",
+      "file": "d/city/npc/cloth/pink-dress.c",
+      "name": "\u001b[1;37m梨花飘雪裳\u001b[2;37;0m",
+      "ids": [
+        "dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/pink-dress.c",
+        "name": "d/city/npc/cloth/pink-dress.c:9",
+        "value": "d/city/npc/cloth/pink-dress.c:15",
+        "unit": "d/city/npc/cloth/pink-dress.c:14",
+        "weight": "d/city/npc/cloth/pink-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/qi-dress": {
+      "path": "d/city/npc/cloth/qi-dress",
+      "file": "d/city/npc/cloth/qi-dress.c",
+      "name": "\u001b[1;35m七彩霞云衣\u001b[2;37;0m",
+      "ids": [
+        "dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/qi-dress.c",
+        "name": "d/city/npc/cloth/qi-dress.c:9",
+        "value": "d/city/npc/cloth/qi-dress.c:15",
+        "unit": "d/city/npc/cloth/qi-dress.c:14",
+        "weight": "d/city/npc/cloth/qi-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/red-dress": {
+      "path": "d/city/npc/cloth/red-dress",
+      "file": "d/city/npc/cloth/red-dress.c",
+      "name": "\u001b[31m霓红连衣裙\u001b[2;37;0m",
+      "ids": [
+        "red-dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/red-dress.c",
+        "name": "d/city/npc/cloth/red-dress.c:9",
+        "value": "d/city/npc/cloth/red-dress.c:15",
+        "unit": "d/city/npc/cloth/red-dress.c:14",
+        "weight": "d/city/npc/cloth/red-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/scarf": {
+      "path": "d/city/npc/cloth/scarf",
+      "file": "d/city/npc/cloth/scarf.c",
+      "name": "\u001b[1;34m一字逍遥巾\u001b[2;37;0m",
+      "ids": [
+        "scarf"
+      ],
+      "combined": false,
+      "unit": "条",
+      "value": 300,
+      "weight": 1000,
+      "armor_type": "head",
+      "armor": 4,
+      "wear_msg": "$N戴上一条$n。\n",
+      "remove_msg": "$N将$n解了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/scarf.c",
+        "name": "d/city/npc/cloth/scarf.c:9",
+        "value": "d/city/npc/cloth/scarf.c:15",
+        "unit": "d/city/npc/cloth/scarf.c:14",
+        "weight": "d/city/npc/cloth/scarf.c:10"
+      }
+    },
+    "d/city/npc/cloth/sha-dress": {
+      "path": "d/city/npc/cloth/sha-dress",
+      "file": "d/city/npc/cloth/sha-dress.c",
+      "name": "\u001b[33m梨芯淡烟纱\u001b[2;37;0m",
+      "ids": [
+        "dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/sha-dress.c",
+        "name": "d/city/npc/cloth/sha-dress.c:9",
+        "value": "d/city/npc/cloth/sha-dress.c:15",
+        "unit": "d/city/npc/cloth/sha-dress.c:14",
+        "weight": "d/city/npc/cloth/sha-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/shoes": {
+      "path": "d/city/npc/cloth/shoes",
+      "file": "d/city/npc/cloth/shoes.c",
+      "name": "\u001b[32m绣花鞋\u001b[2;37;0m",
+      "ids": [
+        "shoes"
+      ],
+      "combined": false,
+      "unit": "双",
+      "value": 100,
+      "weight": 1000,
+      "armor_type": "feet",
+      "armor": 2,
+      "wear_msg": "$N穿上一双$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/shoes.c",
+        "name": "d/city/npc/cloth/shoes.c:9",
+        "value": "d/city/npc/cloth/shoes.c:16",
+        "unit": "d/city/npc/cloth/shoes.c:14",
+        "weight": "d/city/npc/cloth/shoes.c:10"
+      }
+    },
+    "d/city/npc/cloth/xian-cloth": {
+      "path": "d/city/npc/cloth/xian-cloth",
+      "file": "d/city/npc/cloth/xian-cloth.c",
+      "name": "\u001b[1;31m赤色紧身袄\u001b[2;37;0m",
+      "ids": [
+        "cloth"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 1000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 2,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/xian-cloth.c",
+        "name": "d/city/npc/cloth/xian-cloth.c:9",
+        "value": "d/city/npc/cloth/xian-cloth.c:15",
+        "unit": "d/city/npc/cloth/xian-cloth.c:14",
+        "weight": "d/city/npc/cloth/xian-cloth.c:10"
+      }
+    },
+    "d/city/npc/cloth/xiu-cloth": {
+      "path": "d/city/npc/cloth/xiu-cloth",
+      "file": "d/city/npc/cloth/xiu-cloth.c",
+      "name": "\u001b[1;35m淡烟秀才装\u001b[2;37;0m",
+      "ids": [
+        "cloth"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 1000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 2,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/cloth/xiu-cloth.c",
+        "name": "d/city/npc/cloth/xiu-cloth.c:9",
+        "value": "d/city/npc/cloth/xiu-cloth.c:15",
+        "unit": "d/city/npc/cloth/xiu-cloth.c:14",
+        "weight": "d/city/npc/cloth/xiu-cloth.c:10"
+      }
+    },
+    "d/city/npc/cloth/xiu-scarf": {
+      "path": "d/city/npc/cloth/xiu-scarf",
+      "file": "d/city/npc/cloth/xiu-scarf.c",
+      "name": "\u001b[1;33m绣花小方巾\u001b[2;37;0m",
+      "ids": [
+        "scarf"
+      ],
+      "combined": false,
+      "unit": "条",
+      "value": 300,
+      "weight": 1000,
+      "armor_type": "head",
+      "armor": 4,
+      "wear_msg": "$N戴上一条$n。\n",
+      "remove_msg": "$N将$n解了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/xiu-scarf.c",
+        "name": "d/city/npc/cloth/xiu-scarf.c:9",
+        "value": "d/city/npc/cloth/xiu-scarf.c:15",
+        "unit": "d/city/npc/cloth/xiu-scarf.c:14",
+        "weight": "d/city/npc/cloth/xiu-scarf.c:10"
+      }
+    },
+    "d/city/npc/cloth/yan-dress": {
+      "path": "d/city/npc/cloth/yan-dress",
+      "file": "d/city/npc/cloth/yan-dress.c",
+      "name": "\u001b[31m艳露凝香衣\u001b[2;37;0m",
+      "ids": [
+        "dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/yan-dress.c",
+        "name": "d/city/npc/cloth/yan-dress.c:9",
+        "value": "d/city/npc/cloth/yan-dress.c:15",
+        "unit": "d/city/npc/cloth/yan-dress.c:14",
+        "weight": "d/city/npc/cloth/yan-dress.c:10"
+      }
+    },
+    "d/city/npc/cloth/zi-dress": {
+      "path": "d/city/npc/cloth/zi-dress",
+      "file": "d/city/npc/cloth/zi-dress.c",
+      "name": "\u001b[1;35m紫绫纱湘裙\u001b[2;37;0m",
+      "ids": [
+        "zi-dress"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 2000,
+      "weight": 700,
+      "armor_type": "cloth",
+      "armor": 3,
+      "wear_msg": "$N穿上一件$n。\n",
+      "remove_msg": "$N将$n脱了下来。\n",
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": true,
+      "sources": {
+        "file": "d/city/npc/cloth/zi-dress.c",
+        "name": "d/city/npc/cloth/zi-dress.c:9",
+        "value": "d/city/npc/cloth/zi-dress.c:15",
+        "unit": "d/city/npc/cloth/zi-dress.c:14",
+        "weight": "d/city/npc/cloth/zi-dress.c:10"
+      }
+    },
+    "d/city/npc/obj/baoguo": {
+      "path": "d/city/npc/obj/baoguo",
+      "file": "d/city/npc/obj/baoguo.c",
+      "name": "包裹",
+      "ids": [
+        "baoguo",
+        "bag"
+      ],
+      "combined": false,
+      "long": "一只用细布织成的袋子，好像可以装东西。\n",
+      "unit": "个",
+      "value": 200,
+      "weight": 300,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/baoguo.c",
+        "name": "d/city/npc/obj/baoguo.c:7",
+        "value": "d/city/npc/obj/baoguo.c:15",
+        "unit": "d/city/npc/obj/baoguo.c:13",
+        "weight": "d/city/npc/obj/baoguo.c:8"
+      }
+    },
+    "d/city/npc/obj/baozi": {
+      "path": "d/city/npc/obj/baozi",
+      "file": "d/city/npc/obj/baozi.c",
+      "name": "包子",
+      "ids": [
+        "baozi",
+        "dumpling"
+      ],
+      "combined": false,
+      "long": "一个香喷喷的肉包子。\n",
+      "unit": "个",
+      "value": 50,
+      "weight": 80,
+      "food_remaining": 3,
+      "food_supply": 20,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/baozi.c",
+        "name": "d/city/npc/obj/baozi.c:8",
+        "value": "d/city/npc/obj/baozi.c:15",
+        "unit": "d/city/npc/obj/baozi.c:14",
+        "weight": "d/city/npc/obj/baozi.c:9"
+      }
+    },
+    "d/city/npc/obj/beixin": {
+      "path": "d/city/npc/obj/beixin",
+      "file": "d/city/npc/obj/beixin.c",
+      "name": "皮背心",
+      "ids": [
+        "pi beixin",
+        "beixin"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 4000,
+      "weight": 1000,
+      "armor_type": "cloth",
+      "armor": 6,
+      "material": "leather",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/beixin.c",
+        "name": "d/city/npc/obj/beixin.c:9",
+        "value": "d/city/npc/obj/beixin.c:15",
+        "unit": "d/city/npc/obj/beixin.c:14",
+        "weight": "d/city/npc/obj/beixin.c:10"
+      }
+    },
+    "d/city/npc/obj/caoxie": {
+      "path": "d/city/npc/obj/caoxie",
+      "file": "d/city/npc/obj/caoxie.c",
+      "name": "草鞋",
+      "ids": [
+        "sandals",
+        "cao xie",
+        "xie"
+      ],
+      "combined": false,
+      "long": "这是一双草编的草鞋，用以保护足部。\n",
+      "unit": "双",
+      "value": 100,
+      "weight": 200,
+      "armor_type": "boots",
+      "material": "wood",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/caoxie.c",
+        "name": "d/city/npc/obj/caoxie.c:9",
+        "value": "d/city/npc/obj/caoxie.c:18",
+        "unit": "d/city/npc/obj/caoxie.c:16",
+        "weight": "d/city/npc/obj/caoxie.c:10"
+      }
+    },
+    "d/city/npc/obj/cycle": {
+      "path": "d/city/npc/obj/cycle",
+      "file": "d/city/npc/obj/cycle.c",
+      "name": "武者项圈",
+      "ids": [
+        "neck-cycle",
+        "xiang quan",
+        "lian"
+      ],
+      "combined": false,
+      "long": "这是一串铁质的项链，用以保护颈部。\n",
+      "unit": "串",
+      "value": 1800,
+      "weight": 1000,
+      "armor_type": "neck",
+      "material": "steel",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/cycle.c",
+        "name": "d/city/npc/obj/cycle.c:9",
+        "value": "d/city/npc/obj/cycle.c:17",
+        "unit": "d/city/npc/obj/cycle.c:15",
+        "weight": "d/city/npc/obj/cycle.c:10"
+      }
+    },
+    "d/city/npc/obj/hdjiudai": {
+      "path": "d/city/npc/obj/hdjiudai",
+      "file": "d/city/npc/obj/hdjiudai.c",
+      "name": "花雕酒袋",
+      "ids": [
+        "jiudai",
+        "skin",
+        "huadiao"
+      ],
+      "combined": false,
+      "long": "一个用来装高级花雕酒的大酒袋。\n",
+      "unit": "个",
+      "value": 120,
+      "weight": 700,
+      "only_do_effect": false,
+      "liquid": true,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/hdjiudai.c",
+        "name": "d/city/npc/obj/hdjiudai.c:8",
+        "value": "d/city/npc/obj/hdjiudai.c:15",
+        "unit": "d/city/npc/obj/hdjiudai.c:14",
+        "weight": "d/city/npc/obj/hdjiudai.c:9"
+      }
+    },
+    "d/city/npc/obj/huwan": {
+      "path": "d/city/npc/obj/huwan",
+      "file": "d/city/npc/obj/huwan.c",
+      "name": "护腕",
+      "ids": [
+        "wrists",
+        "hu wan",
+        "huwan"
+      ],
+      "combined": false,
+      "long": "这是一件布质的护腕，用以保护腕部。\n",
+      "unit": "双",
+      "value": 1300,
+      "weight": 500,
+      "armor_type": "wrists",
+      "armor": 5,
+      "material": "cloth",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/huwan.c",
+        "name": "d/city/npc/obj/huwan.c:10",
+        "value": "d/city/npc/obj/huwan.c:17",
+        "unit": "d/city/npc/obj/huwan.c:15",
+        "weight": "d/city/npc/obj/huwan.c:11"
+      }
+    },
+    "d/city/npc/obj/huyao": {
+      "path": "d/city/npc/obj/huyao",
+      "file": "d/city/npc/obj/huyao.c",
+      "name": "护腰",
+      "ids": [
+        "waist",
+        "hu yao",
+        "huyao"
+      ],
+      "combined": false,
+      "long": "这是一条皮质的护腰，用以保护腰部。\n",
+      "unit": "条",
+      "value": 1600,
+      "weight": 500,
+      "armor_type": "waist",
+      "armor": 5,
+      "material": "leather",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/huyao.c",
+        "name": "d/city/npc/obj/huyao.c:10",
+        "value": "d/city/npc/obj/huyao.c:17",
+        "unit": "d/city/npc/obj/huyao.c:15",
+        "weight": "d/city/npc/obj/huyao.c:11"
+      }
+    },
+    "d/city/npc/obj/jinsijia": {
+      "path": "d/city/npc/obj/jinsijia",
+      "file": "d/city/npc/obj/jinsijia.c",
+      "name": "\u001b[1;33m金丝甲\u001b[2;37;0m",
+      "ids": [
+        "jinsi jia",
+        "jia"
+      ],
+      "combined": false,
+      "unit": "件",
+      "value": 100000,
+      "weight": 10000,
+      "armor_type": "armor",
+      "armor": 100,
+      "material": "leather",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/jinsijia.c",
+        "name": "d/city/npc/obj/jinsijia.c:10",
+        "value": "d/city/npc/obj/jinsijia.c:23",
+        "unit": "d/city/npc/obj/jinsijia.c:15",
+        "weight": "d/city/npc/obj/jinsijia.c:11"
+      }
+    },
+    "d/city/npc/obj/jitui": {
+      "path": "d/city/npc/obj/jitui",
+      "file": "d/city/npc/obj/jitui.c",
+      "name": "烤鸡腿",
+      "ids": [
+        "jitui",
+        "tui"
+      ],
+      "combined": false,
+      "long": "一根啃得精光的鸡腿骨头。\n",
+      "unit": "根",
+      "value": 80,
+      "weight": 350,
+      "weapon_type": "hammer",
+      "damage": 1,
+      "wield_msg": "$N抓起一根$n，握在手中当武器。\n",
+      "material": "bone",
+      "food_remaining": 4,
+      "food_supply": 15,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/jitui.c",
+        "name": "d/city/npc/obj/jitui.c:10",
+        "value": "d/city/npc/obj/jitui.c:17",
+        "unit": "d/city/npc/obj/jitui.c:16",
+        "weight": "d/city/npc/obj/jitui.c:11"
+      }
+    },
+    "d/city/npc/obj/jiudai": {
+      "path": "d/city/npc/obj/jiudai",
+      "file": "d/city/npc/obj/jiudai.c",
+      "name": "牛皮酒袋",
+      "ids": [
+        "jiudai",
+        "wineskin",
+        "skin"
+      ],
+      "combined": false,
+      "long": "一个用来装米酒的大酒袋，大概装得八、九升的酒。\n",
+      "unit": "个",
+      "value": 1500,
+      "weight": 700,
+      "only_do_effect": false,
+      "liquid": true,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/jiudai.c",
+        "name": "d/city/npc/obj/jiudai.c:8",
+        "value": "d/city/npc/obj/jiudai.c:15",
+        "unit": "d/city/npc/obj/jiudai.c:14",
+        "weight": "d/city/npc/obj/jiudai.c:9"
+      }
+    },
+    "d/city/npc/obj/kaoya": {
+      "path": "d/city/npc/obj/kaoya",
+      "file": "d/city/npc/obj/kaoya.c",
+      "name": "烤鸭",
+      "ids": [
+        "kaoya",
+        "ya"
+      ],
+      "combined": false,
+      "long": "一只肥得流油的北京烤鸭。\n",
+      "unit": "只",
+      "value": 1500,
+      "weight": 400,
+      "food_remaining": 1000,
+      "food_supply": 100,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/kaoya.c",
+        "name": "d/city/npc/obj/kaoya.c:8",
+        "value": "d/city/npc/obj/kaoya.c:15",
+        "unit": "d/city/npc/obj/kaoya.c:14",
+        "weight": "d/city/npc/obj/kaoya.c:9"
+      }
+    },
+    "d/city/npc/obj/mabudai": {
+      "path": "d/city/npc/obj/mabudai",
+      "file": "d/city/npc/obj/mabudai.c",
+      "name": "麻布袋",
+      "ids": [
+        "budai",
+        "dai",
+        "bag"
+      ],
+      "combined": false,
+      "long": "一只用麻布织成的袋子，好像可以装东西。\n",
+      "unit": "个",
+      "value": 100,
+      "weight": 500,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/mabudai.c",
+        "name": "d/city/npc/obj/mabudai.c:8",
+        "value": "d/city/npc/obj/mabudai.c:16",
+        "unit": "d/city/npc/obj/mabudai.c:14",
+        "weight": "d/city/npc/obj/mabudai.c:9"
+      }
+    },
+    "d/city/npc/obj/peanut": {
+      "path": "d/city/npc/obj/peanut",
+      "file": "d/city/npc/obj/peanut.c",
+      "name": "五香花生",
+      "ids": [
+        "huasheng",
+        "peanut"
+      ],
+      "combined": false,
+      "long": "一碟香喷喷的花生米。\n",
+      "unit": "碟",
+      "value": 30,
+      "weight": 60,
+      "food_remaining": 1,
+      "food_supply": 30,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/peanut.c",
+        "name": "d/city/npc/obj/peanut.c:8",
+        "value": "d/city/npc/obj/peanut.c:15",
+        "unit": "d/city/npc/obj/peanut.c:14",
+        "weight": "d/city/npc/obj/peanut.c:9"
+      }
+    },
+    "d/city/npc/obj/pixue": {
+      "path": "d/city/npc/obj/pixue",
+      "file": "d/city/npc/obj/pixue.c",
+      "name": "皮靴",
+      "ids": [
+        "boots",
+        "pi xue",
+        "xue"
+      ],
+      "combined": false,
+      "long": "这是一双用上好牛皮作的皮靴，据说由上海进口。用以保护足部。\n",
+      "unit": "双",
+      "value": 1000,
+      "weight": 800,
+      "armor_type": "boots",
+      "material": "leather",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/pixue.c",
+        "name": "d/city/npc/obj/pixue.c:9",
+        "value": "d/city/npc/obj/pixue.c:17",
+        "unit": "d/city/npc/obj/pixue.c:15",
+        "weight": "d/city/npc/obj/pixue.c:10"
+      }
+    },
+    "d/city/npc/obj/shield": {
+      "path": "d/city/npc/obj/shield",
+      "file": "d/city/npc/obj/shield.c",
+      "name": "牛皮盾",
+      "ids": [
+        "leather shield",
+        "shield",
+        "dun"
+      ],
+      "combined": false,
+      "unit": "面",
+      "value": 1200,
+      "weight": 7000,
+      "armor_type": "shield",
+      "armor": 5,
+      "material": "leather",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/shield.c",
+        "name": "d/city/npc/obj/shield.c:9",
+        "value": "d/city/npc/obj/shield.c:16",
+        "unit": "d/city/npc/obj/shield.c:15",
+        "weight": "d/city/npc/obj/shield.c:10"
+      }
+    },
+    "d/city/npc/obj/shoutao": {
+      "path": "d/city/npc/obj/shoutao",
+      "file": "d/city/npc/obj/shoutao.c",
+      "name": "皮手套",
+      "ids": [
+        "gloves",
+        "pi shoutao",
+        "shoutao"
+      ],
+      "combined": false,
+      "long": "这是一双皮手套，上面有硬物刻勒的痕迹。\n",
+      "unit": "双",
+      "value": 4000,
+      "weight": 500,
+      "armor_type": "hands",
+      "armor": 3,
+      "material": "leather",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/shoutao.c",
+        "name": "d/city/npc/obj/shoutao.c:9",
+        "value": "d/city/npc/obj/shoutao.c:16",
+        "unit": "d/city/npc/obj/shoutao.c:14",
+        "weight": "d/city/npc/obj/shoutao.c:10"
+      }
+    },
+    "d/city/npc/obj/tieshou": {
+      "path": "d/city/npc/obj/tieshou",
+      "file": "d/city/npc/obj/tieshou.c",
+      "name": "铁手掌",
+      "ids": [
+        "iron hand",
+        "hand"
+      ],
+      "combined": false,
+      "long": "这是一块铁质的手掌形护具，用以保护手掌。\n",
+      "unit": "块",
+      "value": 900,
+      "weight": 2000,
+      "armor_type": "hands",
+      "armor": 1,
+      "material": "steel",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/tieshou.c",
+        "name": "d/city/npc/obj/tieshou.c:9",
+        "value": "d/city/npc/obj/tieshou.c:17",
+        "unit": "d/city/npc/obj/tieshou.c:15",
+        "weight": "d/city/npc/obj/tieshou.c:10"
+      }
+    },
+    "d/city/npc/obj/tofu": {
+      "path": "d/city/npc/obj/tofu",
+      "file": "d/city/npc/obj/tofu.c",
+      "name": "翡翠豆腐",
+      "ids": [
+        "doufu",
+        "tofu"
+      ],
+      "combined": false,
+      "long": "一块水灵灵的大豆腐，嫩的令人不禁想到阿庆嫂的脸蛋儿。\n",
+      "unit": "块",
+      "value": 40,
+      "weight": 40,
+      "food_remaining": 1,
+      "food_supply": 50,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/tofu.c",
+        "name": "d/city/npc/obj/tofu.c:8",
+        "value": "d/city/npc/obj/tofu.c:15",
+        "unit": "d/city/npc/obj/tofu.c:14",
+        "weight": "d/city/npc/obj/tofu.c:9"
+      }
+    },
+    "d/city/npc/obj/toukui": {
+      "path": "d/city/npc/obj/toukui",
+      "file": "d/city/npc/obj/toukui.c",
+      "name": "头盔",
+      "ids": [
+        "helmet",
+        "toukui"
+      ],
+      "combined": false,
+      "long": "这是一顶铁质的肚带，用以保护头部。\n",
+      "unit": "顶",
+      "value": 1500,
+      "weight": 2000,
+      "armor_type": "head",
+      "material": "steel",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/toukui.c",
+        "name": "d/city/npc/obj/toukui.c:9",
+        "value": "d/city/npc/obj/toukui.c:17",
+        "unit": "d/city/npc/obj/toukui.c:15",
+        "weight": "d/city/npc/obj/toukui.c:10"
+      }
+    },
+    "d/city/npc/obj/zhitao": {
+      "path": "d/city/npc/obj/zhitao",
+      "file": "d/city/npc/obj/zhitao.c",
+      "name": "指套",
+      "ids": [
+        "finger",
+        "zhitao"
+      ],
+      "combined": false,
+      "long": "这是五个环环相链的铁指套，前端锋利如刃，既可暗藏掌中伤人，又可保护指关节。\n",
+      "unit": "副",
+      "value": 6000,
+      "weight": 500,
+      "armor_type": "hands",
+      "armor": 5,
+      "material": "iron",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/zhitao.c",
+        "name": "d/city/npc/obj/zhitao.c:9",
+        "value": "d/city/npc/obj/zhitao.c:16",
+        "unit": "d/city/npc/obj/zhitao.c:14",
+        "weight": "d/city/npc/obj/zhitao.c:10"
+      }
+    },
+    "d/city/npc/obj/zhongzhi": {
+      "path": "d/city/npc/obj/zhongzhi",
+      "file": "d/city/npc/obj/zhongzhi.c",
+      "name": "\u001b[33m花种\u001b[2;37;0m",
+      "ids": [
+        "hua zhong",
+        "zhong"
+      ],
+      "combined": false,
+      "long": "一枚无法确定品种的花种,可以吃掉。\n",
+      "unit": "只",
+      "value": 20,
+      "weight": 100,
+      "food_remaining": 1,
+      "food_supply": 10,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/npc/obj/zhongzhi.c",
+        "name": "d/city/npc/obj/zhongzhi.c:8",
+        "value": "d/city/npc/obj/zhongzhi.c:15",
+        "unit": "d/city/npc/obj/zhongzhi.c:14",
+        "weight": "d/city/npc/obj/zhongzhi.c:9"
+      }
+    },
+    "d/city/obj/rrose": {
+      "path": "d/city/obj/rrose",
+      "file": "d/city/obj/rrose.c",
+      "name": "\u001b[1;31m玫瑰\u001b[2;37;0m",
+      "ids": [
+        "rose",
+        "meigui"
+      ],
+      "combined": false,
+      "long": "\u001b[1;31m一朵红色的玫瑰，花瓣里透出一股凄然。\u001b[2;37;0m\n",
+      "unit": "朵",
+      "value": 100000,
+      "weight": 10,
+      "armor_type": "head",
+      "armor": 0,
+      "wear_msg": "\u001b[1;36m$N\u001b[1;36m轻轻地把一朵$n\u001b[1;36m戴在头上，嫣然一笑。\n",
+      "remove_msg": "\u001b[1;36m$N\u001b[1;36m幽幽的叹了口气，把$n\u001b[1;36m从头上摘了下来。\n",
+      "material": "plant",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "sources": {
+        "file": "d/city/obj/rrose.c",
+        "name": "d/city/obj/rrose.c:10",
+        "value": "d/city/obj/rrose.c:18",
+        "unit": "d/city/obj/rrose.c:15",
+        "weight": "d/city/obj/rrose.c:11",
+        "no_sell": "d/city/obj/rrose.c:16"
+      }
+    },
+    "d/city/obj/yrose": {
+      "path": "d/city/obj/yrose",
+      "file": "d/city/obj/yrose.c",
+      "name": "\u001b[1;33m玫瑰\u001b[2;37;0m",
+      "ids": [
+        "rose",
+        "meigui"
+      ],
+      "combined": false,
+      "long": "\u001b[1;33m一朵黄色的玫瑰。\u001b[2;37;0m\n",
+      "unit": "朵",
+      "value": 10,
+      "weight": 10,
+      "armor_type": "head",
+      "armor": 0,
+      "wear_msg": "\u001b[1;36m$N\u001b[1;36m轻轻地把一朵$n\u001b[1;36m戴在头上，衬得明眸好齿更加动人。\n",
+      "remove_msg": "\u001b[1;36m$N\u001b[1;36m轻轻的叹了口气，把$n\u001b[1;36m从头上摘了下来。\n",
+      "material": "plant",
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/city/obj/yrose.c",
+        "name": "d/city/obj/yrose.c:10",
+        "value": "d/city/obj/yrose.c:17",
+        "unit": "d/city/obj/yrose.c:15",
+        "weight": "d/city/obj/yrose.c:11"
+      }
+    },
+    "d/item/obj/chanhs": {
+      "path": "d/item/obj/chanhs",
+      "file": "d/item/obj/chanhs.c",
+      "name": "\u001b[37m缠魂丝\u001b[2;37;0m",
+      "ids": [
+        "silk",
+        "chan hunsi",
+        "si"
+      ],
+      "combined": false,
+      "long": "一束晶莹透明的细丝，是用蛛丝和蚕丝混合织就而成的。\n",
+      "unit": "束",
+      "value": 10000,
+      "weight": 500,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/item/obj/chanhs.c",
+        "name": "d/item/obj/chanhs.c:9",
+        "value": "d/item/obj/chanhs.c:16",
+        "unit": "d/item/obj/chanhs.c:15",
+        "weight": "d/item/obj/chanhs.c:10"
+      }
+    },
+    "d/item/obj/jingtie": {
+      "path": "d/item/obj/jingtie",
+      "file": "d/item/obj/jingtie.c",
+      "name": "\u001b[37m百炼精铁\u001b[2;37;0m",
+      "ids": [
+        "iron",
+        "tie"
+      ],
+      "combined": false,
+      "long": "一块黑黝黝的经过精心冶炼的精铁。\n",
+      "unit": "块",
+      "value": 5000,
+      "weight": 4500,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/item/obj/jingtie.c",
+        "name": "d/item/obj/jingtie.c:9",
+        "value": "d/item/obj/jingtie.c:16",
+        "unit": "d/item/obj/jingtie.c:15",
+        "weight": "d/item/obj/jingtie.c:10"
+      }
+    },
+    "d/shenlong/obj/hua4": {
+      "path": "d/shenlong/obj/hua4",
+      "file": "d/shenlong/obj/hua4.c",
+      "name": "\u001b[1;36m翡翠兰\u001b[2;37;0m",
+      "ids": [
+        "feicui lan",
+        "feicui",
+        "lan"
+      ],
+      "combined": false,
+      "long": "这是一朵千年难得一见的翡翠兰，据说能解百毒。\n",
+      "unit": "朵",
+      "value": 500000,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "no_sell": true,
+      "no_give": true,
+      "sources": {
+        "file": "d/shenlong/obj/hua4.c",
+        "name": "d/shenlong/obj/hua4.c:9",
+        "value": "d/shenlong/obj/hua4.c:18",
+        "unit": "d/shenlong/obj/hua4.c:13",
+        "no_sell": "d/shenlong/obj/hua4.c:15"
+      }
+    },
+    "d/shenlong/obj/xionghuang": {
+      "path": "d/shenlong/obj/xionghuang",
+      "file": "d/shenlong/obj/xionghuang.c",
+      "name": "雄黄",
+      "ids": [
+        "xionghuang"
+      ],
+      "combined": false,
+      "long": "这是一包雄黄，据说可驱百毒。\n",
+      "unit": "包",
+      "value": 1000,
+      "only_do_effect": true,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/shenlong/obj/xionghuang.c",
+        "name": "d/shenlong/obj/xionghuang.c:7",
+        "value": "d/shenlong/obj/xionghuang.c:13",
+        "unit": "d/shenlong/obj/xionghuang.c:11"
+      }
+    },
+    "d/xingxiu/obj/fire": {
+      "path": "d/xingxiu/obj/fire",
+      "file": "d/xingxiu/obj/fire.c",
+      "name": "火折",
+      "ids": [
+        "fire",
+        "huozhe"
+      ],
+      "combined": false,
+      "long": "这是一支用于引火的火折，可以用来点燃(light)东西，或者是\n到了黑暗的地方使用(use)。\n",
+      "unit": "支",
+      "value": 100,
+      "weight": 80,
+      "only_do_effect": false,
+      "liquid": false,
+      "female_only": false,
+      "sources": {
+        "file": "d/xingxiu/obj/fire.c",
+        "name": "d/xingxiu/obj/fire.c:8",
+        "value": "d/xingxiu/obj/fire.c:17",
+        "unit": "d/xingxiu/obj/fire.c:16",
+        "weight": "d/xingxiu/obj/fire.c:9"
+      }
+    }
+  },
+  "merchants": {
+    "adm/npc/youxun": {
+      "path": "adm/npc/youxun",
+      "name": "游讯",
+      "name_plain": "游讯",
+      "ids": [
+        "you xun",
+        "you",
+        "xun",
+        "youxun"
+      ],
+      "long": "他就是专门打探、贩卖消息的游讯。\n",
+      "title": null,
+      "nickname": "\u001b[1;32m滑不留手\u001b[2;37;0m",
+      "gender": "男性",
+      "age": 42,
+      "room": "d/city/kedian",
+      "room_src": "d/city/kedian.c:26",
+      "shelf_kind": "array",
+      "shelf_src": "adm/npc/youxun.c:41",
+      "inquiry": [
+        "谣言",
+        "收费",
+        "打听",
+        "发呆神功"
+      ],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "adm/npc/youxun.c:67",
+      "buy_src": "adm/npc/youxun.c:68",
+      "goods": [
+        {
+          "raw": "\"/clone/gift/feidan\"",
+          "src": "adm/npc/youxun.c:42",
+          "path": "clone/gift/feidan"
+        },
+        {
+          "raw": "\"/clone/gift/feimao\"",
+          "src": "adm/npc/youxun.c:43",
+          "path": "clone/gift/feimao"
+        },
+        {
+          "raw": "\"/clone/gift/kuangquan\"",
+          "src": "adm/npc/youxun.c:44",
+          "path": "clone/gift/kuangquan"
+        },
+        {
+          "raw": "\"/clone/gift/duwan\"",
+          "src": "adm/npc/youxun.c:45",
+          "path": "clone/gift/duwan"
+        },
+        {
+          "raw": "\"/clone/gift/shedu\"",
+          "src": "adm/npc/youxun.c:46",
+          "path": "clone/gift/shedu"
+        }
+      ]
+    },
+    "d/city/npc/aqingsao": {
+      "path": "d/city/npc/aqingsao",
+      "name": "阿庆嫂",
+      "name_plain": "阿庆嫂",
+      "ids": [
+        "aqing sao",
+        "sao"
+      ],
+      "long": "阿庆嫂是扬州城里有名的大美人，因为爷儿们总喜欢往她这儿逛，\n所以她对城里的一举一动都了如指掌。\n",
+      "title": "茶馆老板娘",
+      "nickname": "扬州一支花",
+      "gender": "女性",
+      "age": 25,
+      "room": "d/city/chaguan",
+      "room_src": "d/city/chaguan.c:18",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/aqingsao.c:27",
+      "inquiry": [
+        "阿庆",
+        "生意"
+      ],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/aqingsao.c:45",
+      "buy_src": "d/city/npc/aqingsao.c:46",
+      "goods": [
+        {
+          "raw": "__DIR__\"obj/peanut\"",
+          "src": "d/city/npc/aqingsao.c:28",
+          "path": "d/city/npc/obj/peanut"
+        },
+        {
+          "raw": "__DIR__\"obj/tofu\"",
+          "src": "d/city/npc/aqingsao.c:29",
+          "path": "d/city/npc/obj/tofu"
+        }
+      ]
+    },
+    "d/city/npc/chen": {
+      "path": "d/city/npc/chen",
+      "name": "陈有德",
+      "name_plain": "陈有德",
+      "ids": [
+        "chen youde",
+        "chen"
+      ],
+      "long": "陈有德是扬州武馆馆长。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "男性",
+      "age": 45,
+      "room": "d/city/wuguan",
+      "room_src": "d/city/wuguan.c:14",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/chen.c:38",
+      "inquiry": [
+        "〖指南〗"
+      ],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/chen.c:58",
+      "buy_src": "d/city/npc/chen.c:57",
+      "goods": [
+        {
+          "raw": "\"/clone/book/basic-sword\"",
+          "src": "d/city/npc/chen.c:39",
+          "path": "clone/book/basic-sword"
+        },
+        {
+          "raw": "\"/clone/book/basic-blade\"",
+          "src": "d/city/npc/chen.c:40",
+          "path": "clone/book/basic-blade"
+        },
+        {
+          "raw": "\"/clone/book/basic-dagger\"",
+          "src": "d/city/npc/chen.c:41",
+          "path": "clone/book/basic-dagger"
+        },
+        {
+          "raw": "\"/clone/book/basic-unarmed\"",
+          "src": "d/city/npc/chen.c:42",
+          "path": "clone/book/basic-unarmed"
+        },
+        {
+          "raw": "\"/clone/book/basic-dodge\"",
+          "src": "d/city/npc/chen.c:43",
+          "path": "clone/book/basic-dodge"
+        },
+        {
+          "raw": "\"/clone/book/basic-parry\"",
+          "src": "d/city/npc/chen.c:44",
+          "path": "clone/book/basic-parry"
+        },
+        {
+          "raw": "\"/clone/book/basic-force\"",
+          "src": "d/city/npc/chen.c:45",
+          "path": "clone/book/basic-force"
+        },
+        {
+          "raw": "\"/clone/book/basic-staff\"",
+          "src": "d/city/npc/chen.c:46",
+          "path": "clone/book/basic-staff"
+        },
+        {
+          "raw": "\"/clone/book/basic-whip\"",
+          "src": "d/city/npc/chen.c:47",
+          "path": "clone/book/basic-whip"
+        },
+        {
+          "raw": "\"/clone/book/basic-club\"",
+          "src": "d/city/npc/chen.c:48",
+          "path": "clone/book/basic-club"
+        },
+        {
+          "raw": "\"/clone/book/basic-throwing\"",
+          "src": "d/city/npc/chen.c:49",
+          "path": "clone/book/basic-throwing"
+        }
+      ]
+    },
+    "d/city/npc/chuniang": {
+      "path": "d/city/npc/chuniang",
+      "name": "厨娘",
+      "name_plain": "厨娘",
+      "ids": [
+        "chu niang",
+        "chu",
+        "niang"
+      ],
+      "long": "她是一个看上去普普通通的厨娘，常年累月的在厨房烧菜作饭，一双粗糙的大手，油腻的围裙，貌不惊人，可是她做的饭菜深得却是扬州一绝，为人似乎十分傲慢，看来不是一般的人物。",
+      "title": null,
+      "nickname": null,
+      "gender": "女性",
+      "age": 30,
+      "room": "d/city/chufang",
+      "room_src": "d/city/chufang.c:15",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/chuniang.c:51",
+      "inquiry": [
+        "工作"
+      ],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/chuniang.c:61",
+      "buy_src": "d/city/npc/chuniang.c:62",
+      "goods": [
+        {
+          "raw": "\"/clone/misc/cailiao\"",
+          "src": "d/city/npc/chuniang.c:52",
+          "path": "clone/misc/cailiao"
+        }
+      ]
+    },
+    "d/city/npc/huanong": {
+      "path": "d/city/npc/huanong",
+      "name": "花农",
+      "name_plain": "花农",
+      "ids": [
+        "hua nong",
+        "nong"
+      ],
+      "long": "为了解决下岗工人问题，〖武林〗巫师组特别请了这个老实人在这里当小花园的花农。\n",
+      "title": null,
+      "nickname": "老实人",
+      "gender": "男性",
+      "age": null,
+      "room": "d/city/huafang",
+      "room_src": "d/city/huafang.c:18",
+      "shelf_kind": "mapping",
+      "shelf_src": "d/city/npc/huanong.c:26",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/huanong.c:44",
+      "buy_src": "d/city/npc/huanong.c:43",
+      "goods": [
+        {
+          "raw": "__DIR__\"obj/zhongzhi\"",
+          "src": "d/city/npc/huanong.c:27",
+          "price": 20,
+          "path": "d/city/npc/obj/zhongzhi"
+        }
+      ]
+    },
+    "d/city/npc/huoji": {
+      "path": "d/city/npc/huoji",
+      "name": "药铺伙计",
+      "name_plain": "药铺伙计",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "男性",
+      "age": 18,
+      "room": "d/city/yaopu",
+      "room_src": "d/city/yaopu.c:17",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/huoji.c:15",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/huoji.c:34",
+      "buy_src": "d/city/npc/huoji.c:35",
+      "goods": [
+        {
+          "raw": "\"/clone/misc/yanbo\"",
+          "src": "d/city/npc/huoji.c:16",
+          "path": "clone/misc/yanbo"
+        },
+        {
+          "raw": "\"/clone/misc/jinchuang\"",
+          "src": "d/city/npc/huoji.c:17",
+          "path": "clone/misc/jinchuang"
+        },
+        {
+          "raw": "\"/clone/misc/yangjing\"",
+          "src": "d/city/npc/huoji.c:18",
+          "path": "clone/misc/yangjing"
+        },
+        {
+          "raw": "\"/clone/misc/dust\"",
+          "src": "d/city/npc/huoji.c:19",
+          "path": "clone/misc/dust"
+        },
+        {
+          "raw": "\"/clone/misc/fashao\"",
+          "src": "d/city/npc/huoji.c:20",
+          "path": "clone/misc/fashao"
+        },
+        {
+          "raw": "\"/clone/misc/shanghan\"",
+          "src": "d/city/npc/huoji.c:21",
+          "path": "clone/misc/shanghan"
+        },
+        {
+          "raw": "\"/clone/misc/xiaoshu\"",
+          "src": "d/city/npc/huoji.c:22",
+          "path": "clone/misc/xiaoshu"
+        },
+        {
+          "raw": "\"/clone/misc/dongshang\"",
+          "src": "d/city/npc/huoji.c:23",
+          "path": "clone/misc/dongshang"
+        },
+        {
+          "raw": "\"/clone/misc/zhike\"",
+          "src": "d/city/npc/huoji.c:24",
+          "path": "clone/misc/zhike"
+        },
+        {
+          "raw": "\"/d/shenlong/obj/xionghuang\"",
+          "src": "d/city/npc/huoji.c:25",
+          "path": "d/shenlong/obj/xionghuang"
+        }
+      ]
+    },
+    "d/city/npc/lanlan": {
+      "path": "d/city/npc/lanlan",
+      "name": "兰兰",
+      "name_plain": "兰兰",
+      "ids": [
+        "lan lan",
+        "lan"
+      ],
+      "long": "她是angelus的未婚妻，在这里帮忙搭理成衣铺，卖些自己设计的衣服。\n有人说那都是angelus从2010年弄来的禁品。话这么说，生意照样红活的晕倒。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "女性",
+      "age": 20,
+      "room": "d/city/garments2",
+      "room_src": "d/city/garments2.c:16",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/lanlan.c:26",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/lanlan.c:49",
+      "buy_src": "d/city/npc/lanlan.c:50",
+      "goods": [
+        {
+          "raw": "__DIR__\"cloth/moon-dress\"",
+          "src": "d/city/npc/lanlan.c:27",
+          "path": "d/city/npc/cloth/moon-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/pink-dress\"",
+          "src": "d/city/npc/lanlan.c:28",
+          "path": "d/city/npc/cloth/pink-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/qi-dress\"",
+          "src": "d/city/npc/lanlan.c:29",
+          "path": "d/city/npc/cloth/qi-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/red-dress\"",
+          "src": "d/city/npc/lanlan.c:30",
+          "path": "d/city/npc/cloth/red-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/scarf\"",
+          "src": "d/city/npc/lanlan.c:31",
+          "path": "d/city/npc/cloth/scarf"
+        },
+        {
+          "raw": "__DIR__\"cloth/sha-dress\"",
+          "src": "d/city/npc/lanlan.c:32",
+          "path": "d/city/npc/cloth/sha-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/shoes\"",
+          "src": "d/city/npc/lanlan.c:33",
+          "path": "d/city/npc/cloth/shoes"
+        },
+        {
+          "raw": "__DIR__\"cloth/xian-cloth\"",
+          "src": "d/city/npc/lanlan.c:34",
+          "path": "d/city/npc/cloth/xian-cloth"
+        },
+        {
+          "raw": "__DIR__\"cloth/xiu-cloth\"",
+          "src": "d/city/npc/lanlan.c:35",
+          "path": "d/city/npc/cloth/xiu-cloth"
+        },
+        {
+          "raw": "__DIR__\"cloth/xiu-scarf\"",
+          "src": "d/city/npc/lanlan.c:36",
+          "path": "d/city/npc/cloth/xiu-scarf"
+        },
+        {
+          "raw": "__DIR__\"cloth/yan-dress\"",
+          "src": "d/city/npc/lanlan.c:37",
+          "path": "d/city/npc/cloth/yan-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/zi-dress\"",
+          "src": "d/city/npc/lanlan.c:38",
+          "path": "d/city/npc/cloth/zi-dress"
+        }
+      ]
+    },
+    "d/city/npc/liapo": {
+      "path": "d/city/npc/liapo",
+      "name": "李阿婆",
+      "name_plain": "李阿婆",
+      "ids": [
+        "li apo",
+        "li",
+        "apo"
+      ],
+      "long": "李阿婆在扬州活了几十年，就靠走街串巷卖净菜过日子。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "女性",
+      "age": 58,
+      "room": "d/city/guangchang",
+      "room_src": "d/city/guangchang.c:43",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/liapo.c:17",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/liapo.c:43",
+      "buy_src": "d/city/npc/liapo.c:44",
+      "goods": [
+        {
+          "raw": "\"/clone/misc/cailiao\"",
+          "src": "d/city/npc/liapo.c:18",
+          "path": "clone/misc/cailiao"
+        }
+      ]
+    },
+    "d/city/npc/qi": {
+      "path": "d/city/npc/qi",
+      "name": "戚长发",
+      "name_plain": "戚长发",
+      "ids": [
+        "qi changfa",
+        "qi"
+      ],
+      "long": "戚老板最近是爆发横财，所谓是三年不开张，开张管三年。\n",
+      "title": "躺尸剑门传人",
+      "nickname": "\u001b[1;31m宰人不用刀，\u001b[1;36m愿\u001b[1;31m者上钩\u001b[2;37;0m",
+      "gender": "男性",
+      "age": 48,
+      "room": "d/city/liaotian",
+      "room_src": "d/city/liaotian.c:21",
+      "shelf_kind": "mapping",
+      "shelf_src": "d/city/npc/qi.c:39",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/qi.c:67",
+      "buy_src": "d/city/npc/qi.c:66",
+      "goods": [
+        {
+          "raw": "\"/clone/medicine/baoming\"",
+          "src": "d/city/npc/qi.c:47",
+          "price": 3000000,
+          "path": "clone/medicine/baoming"
+        },
+        {
+          "raw": "\"/clone/medicine/jiuhua\"",
+          "src": "d/city/npc/qi.c:48",
+          "price": 3000000,
+          "path": "clone/medicine/jiuhua"
+        },
+        {
+          "raw": "\"/d/shenlong/obj/hua4\"",
+          "src": "d/city/npc/qi.c:49",
+          "price": 5000000,
+          "path": "d/shenlong/obj/hua4"
+        },
+        {
+          "raw": "\"/clone/misc/zhujingchan\"",
+          "src": "d/city/npc/qi.c:50",
+          "price": 15000000,
+          "path": "clone/misc/zhujingchan"
+        }
+      ]
+    },
+    "d/city/npc/sell_yao": {
+      "path": "d/city/npc/sell_yao",
+      "name": "内药铺伙计",
+      "name_plain": "内药铺伙计",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "男性",
+      "age": 18,
+      "room": "d/city/yaopu_neishi",
+      "room_src": "d/city/yaopu_neishi.c:14",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/sell_yao.c:16",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/sell_yao.c:37",
+      "buy_src": "d/city/npc/sell_yao.c:38",
+      "goods": [
+        {
+          "raw": "HERB(\"chaihu\")",
+          "src": "d/city/npc/sell_yao.c:17",
+          "path": "clone/herb/chaihu"
+        },
+        {
+          "raw": "HERB(\"chenpi\")",
+          "src": "d/city/npc/sell_yao.c:18",
+          "path": "clone/herb/chenpi"
+        },
+        {
+          "raw": "HERB(\"chuanwu\")",
+          "src": "d/city/npc/sell_yao.c:19",
+          "path": "clone/herb/chuanwu"
+        },
+        {
+          "raw": "HERB(\"dahuang\")",
+          "src": "d/city/npc/sell_yao.c:20",
+          "path": "clone/herb/dahuang"
+        },
+        {
+          "raw": "HERB(\"dangui\")",
+          "src": "d/city/npc/sell_yao.c:21",
+          "path": "clone/herb/dangui"
+        },
+        {
+          "raw": "HERB(\"duhuo\")",
+          "src": "d/city/npc/sell_yao.c:22",
+          "path": "clone/herb/duhuo"
+        },
+        {
+          "raw": "HERB(\"fangfeng\")",
+          "src": "d/city/npc/sell_yao.c:23",
+          "path": "clone/herb/fangfeng"
+        },
+        {
+          "raw": "HERB(\"fuzi\")",
+          "src": "d/city/npc/sell_yao.c:24",
+          "path": "clone/herb/fuzi"
+        },
+        {
+          "raw": "HERB(\"gsliu\")",
+          "src": "d/city/npc/sell_yao.c:25",
+          "path": "clone/herb/gsliu"
+        },
+        {
+          "raw": "HERB(\"guiwei\")",
+          "src": "d/city/npc/sell_yao.c:26",
+          "path": "clone/herb/guiwei"
+        },
+        {
+          "raw": "HERB(\"hafen\")",
+          "src": "d/city/npc/sell_yao.c:27",
+          "path": "clone/herb/hafen"
+        },
+        {
+          "raw": "HERB(\"heshouwu\")",
+          "src": "d/city/npc/sell_yao.c:28",
+          "path": "clone/herb/heshouwu"
+        }
+      ]
+    },
+    "d/city/npc/sell_yao1": {
+      "path": "d/city/npc/sell_yao1",
+      "name": "东药铺伙计",
+      "name_plain": "东药铺伙计",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "男性",
+      "age": 18,
+      "room": "d/city/yaopu_neishi1",
+      "room_src": "d/city/yaopu_neishi1.c:14",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/sell_yao1.c:16",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/sell_yao1.c:38",
+      "buy_src": "d/city/npc/sell_yao1.c:39",
+      "goods": [
+        {
+          "raw": "HERB(\"honghua\")",
+          "src": "d/city/npc/sell_yao1.c:17",
+          "path": "clone/herb/honghua"
+        },
+        {
+          "raw": "HERB(\"hugu\")",
+          "src": "d/city/npc/sell_yao1.c:18",
+          "path": "clone/herb/hugu"
+        },
+        {
+          "raw": "HERB(\"juhua\")",
+          "src": "d/city/npc/sell_yao1.c:19",
+          "path": "clone/herb/juhua"
+        },
+        {
+          "raw": "HERB(\"lanhua\")",
+          "src": "d/city/npc/sell_yao1.c:20",
+          "path": "clone/herb/lanhua"
+        },
+        {
+          "raw": "HERB(\"lingxian\")",
+          "src": "d/city/npc/sell_yao1.c:21",
+          "path": "clone/herb/lingxian"
+        },
+        {
+          "raw": "HERB(\"lingzhi\")",
+          "src": "d/city/npc/sell_yao1.c:22",
+          "path": "clone/herb/lingzhi"
+        },
+        {
+          "raw": "HERB(\"lurong\")",
+          "src": "d/city/npc/sell_yao1.c:23",
+          "path": "clone/herb/lurong"
+        },
+        {
+          "raw": "HERB(\"mahuang\")",
+          "src": "d/city/npc/sell_yao1.c:24",
+          "path": "clone/herb/mahuang"
+        },
+        {
+          "raw": "HERB(\"moyao\")",
+          "src": "d/city/npc/sell_yao1.c:25",
+          "path": "clone/herb/moyao"
+        },
+        {
+          "raw": "HERB(\"niuhuang\")",
+          "src": "d/city/npc/sell_yao1.c:26",
+          "path": "clone/herb/niuhuang"
+        },
+        {
+          "raw": "HERB(\"niuxi\")",
+          "src": "d/city/npc/sell_yao1.c:27",
+          "path": "clone/herb/niuxi"
+        },
+        {
+          "raw": "HERB(\"qianjinzi\")",
+          "src": "d/city/npc/sell_yao1.c:28",
+          "path": "clone/herb/qianjinzi"
+        },
+        {
+          "raw": "HERB(\"renshen\")",
+          "src": "d/city/npc/sell_yao1.c:29",
+          "path": "clone/herb/renshen"
+        }
+      ]
+    },
+    "d/city/npc/sell_yao2": {
+      "path": "d/city/npc/sell_yao2",
+      "name": "西药铺伙计",
+      "name_plain": "西药铺伙计",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "男性",
+      "age": 18,
+      "room": "d/city/yaopu_neishi2",
+      "room_src": "d/city/yaopu_neishi2.c:14",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/sell_yao2.c:16",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/sell_yao2.c:37",
+      "buy_src": "d/city/npc/sell_yao2.c:38",
+      "goods": [
+        {
+          "raw": "HERB(\"ruxiang\")",
+          "src": "d/city/npc/sell_yao2.c:17",
+          "path": "clone/herb/ruxiang"
+        },
+        {
+          "raw": "HERB(\"shadan\")",
+          "src": "d/city/npc/sell_yao2.c:18",
+          "path": "clone/herb/shadan"
+        },
+        {
+          "raw": "HERB(\"shancha\")",
+          "src": "d/city/npc/sell_yao2.c:19",
+          "path": "clone/herb/shancha"
+        },
+        {
+          "raw": "HERB(\"shanjia\")",
+          "src": "d/city/npc/sell_yao2.c:20",
+          "path": "clone/herb/shanjia"
+        },
+        {
+          "raw": "HERB(\"shengdi\")",
+          "src": "d/city/npc/sell_yao2.c:21",
+          "path": "clone/herb/shengdi"
+        },
+        {
+          "raw": "HERB(\"shenglg\")",
+          "src": "d/city/npc/sell_yao2.c:22",
+          "path": "clone/herb/shenglg"
+        },
+        {
+          "raw": "HERB(\"sumu\")",
+          "src": "d/city/npc/sell_yao2.c:23",
+          "path": "clone/herb/sumu"
+        },
+        {
+          "raw": "HERB(\"taoxian\")",
+          "src": "d/city/npc/sell_yao2.c:24",
+          "path": "clone/herb/taoxian"
+        },
+        {
+          "raw": "HERB(\"tenghuang\")",
+          "src": "d/city/npc/sell_yao2.c:25",
+          "path": "clone/herb/tenghuang"
+        },
+        {
+          "raw": "HERB(\"tianqi\")",
+          "src": "d/city/npc/sell_yao2.c:26",
+          "path": "clone/herb/tianqi"
+        },
+        {
+          "raw": "HERB(\"tugou\")",
+          "src": "d/city/npc/sell_yao2.c:27",
+          "path": "clone/herb/tugou"
+        },
+        {
+          "raw": "HERB(\"wulingzhi\")",
+          "src": "d/city/npc/sell_yao2.c:28",
+          "path": "clone/herb/wulingzhi"
+        }
+      ]
+    },
+    "d/city/npc/sell_yao3": {
+      "path": "d/city/npc/sell_yao3",
+      "name": "北药铺伙计",
+      "name_plain": "北药铺伙计",
+      "ids": [
+        "yaopu huoji",
+        "huoji"
+      ],
+      "long": "他是平神医从乡下招来帮忙的。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "男性",
+      "age": 18,
+      "room": "d/city/yaopu_neishi3",
+      "room_src": "d/city/yaopu_neishi3.c:14",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/sell_yao3.c:16",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/sell_yao3.c:37",
+      "buy_src": "d/city/npc/sell_yao3.c:38",
+      "goods": [
+        {
+          "raw": "HERB(\"xiefen\")",
+          "src": "d/city/npc/sell_yao3.c:17",
+          "path": "clone/herb/xiefen"
+        },
+        {
+          "raw": "HERB(\"xijiao\")",
+          "src": "d/city/npc/sell_yao3.c:18",
+          "path": "clone/herb/xijiao"
+        },
+        {
+          "raw": "HERB(\"xiongdan\")",
+          "src": "d/city/npc/sell_yao3.c:19",
+          "path": "clone/herb/xiongdan"
+        },
+        {
+          "raw": "HERB(\"xionghuang\")",
+          "src": "d/city/npc/sell_yao3.c:20",
+          "path": "clone/herb/xionghuang"
+        },
+        {
+          "raw": "HERB(\"xuejie\")",
+          "src": "d/city/npc/sell_yao3.c:21",
+          "path": "clone/herb/xuejie"
+        },
+        {
+          "raw": "HERB(\"xuelian\")",
+          "src": "d/city/npc/sell_yao3.c:22",
+          "path": "clone/herb/xuelian"
+        },
+        {
+          "raw": "HERB(\"yanwo\")",
+          "src": "d/city/npc/sell_yao3.c:23",
+          "path": "clone/herb/yanwo"
+        },
+        {
+          "raw": "HERB(\"yjhua\")",
+          "src": "d/city/npc/sell_yao3.c:24",
+          "path": "clone/herb/yjhua"
+        },
+        {
+          "raw": "HERB(\"yuanzhi\")",
+          "src": "d/city/npc/sell_yao3.c:25",
+          "path": "clone/herb/yuanzhi"
+        },
+        {
+          "raw": "HERB(\"zihua\")",
+          "src": "d/city/npc/sell_yao3.c:26",
+          "path": "clone/herb/zihua"
+        },
+        {
+          "raw": "HERB(\"zzfen\")",
+          "src": "d/city/npc/sell_yao3.c:27",
+          "path": "clone/herb/zzfen"
+        },
+        {
+          "raw": "HERB(\"shedan\")",
+          "src": "d/city/npc/sell_yao3.c:28",
+          "path": "clone/herb/shedan"
+        }
+      ]
+    },
+    "d/city/npc/smith": {
+      "path": "d/city/npc/smith",
+      "name": "铁匠",
+      "name_plain": "铁匠",
+      "ids": [
+        "tie jiang",
+        "tie",
+        "smith"
+      ],
+      "long": "铁匠正用铁钳夹住一块红热的铁块放进炉中。\n",
+      "title": "铁匠铺老板",
+      "nickname": null,
+      "gender": "男性",
+      "age": 33,
+      "room": "d/city/datiepu",
+      "room_src": "d/city/datiepu.c:14",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/smith.c:17",
+      "inquiry": [
+        "血海无边"
+      ],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "inherit/char/smith.c:18",
+      "buy_src": "inherit/char/smith.c:19",
+      "goods": [
+        {
+          "raw": "\"/clone/weapon/changjian\"",
+          "src": "d/city/npc/smith.c:18",
+          "path": "clone/weapon/changjian"
+        },
+        {
+          "raw": "\"/clone/weapon/hammer\"",
+          "src": "d/city/npc/smith.c:19",
+          "path": "clone/weapon/hammer"
+        },
+        {
+          "raw": "\"/clone/weapon/tudao\"",
+          "src": "d/city/npc/smith.c:20",
+          "path": "clone/weapon/tudao"
+        },
+        {
+          "raw": "\"/clone/weapon/dagger\"",
+          "src": "d/city/npc/smith.c:21",
+          "path": "clone/weapon/dagger"
+        },
+        {
+          "raw": "\"/clone/weapon/tiegun\"",
+          "src": "d/city/npc/smith.c:22",
+          "path": "clone/weapon/tiegun"
+        },
+        {
+          "raw": "\"/clone/weapon/gangdao\"",
+          "src": "d/city/npc/smith.c:23",
+          "path": "clone/weapon/gangdao"
+        },
+        {
+          "raw": "\"/clone/cloth/tiejia\"",
+          "src": "d/city/npc/smith.c:24",
+          "path": "clone/cloth/tiejia"
+        },
+        {
+          "raw": "\"/d/item/obj/jingtie\"",
+          "src": "d/city/npc/smith.c:25",
+          "path": "d/item/obj/jingtie"
+        },
+        {
+          "raw": "\"/clone/weapon/arrow\"",
+          "src": "d/city/npc/smith.c:26",
+          "path": "clone/weapon/arrow"
+        },
+        {
+          "raw": "\"/clone/weapon/wolfarrow\"",
+          "src": "d/city/npc/smith.c:27",
+          "path": "clone/weapon/wolfarrow"
+        },
+        {
+          "raw": "\"/clone/weapon/bow\"",
+          "src": "d/city/npc/smith.c:28",
+          "path": "clone/weapon/bow"
+        },
+        {
+          "raw": "\"/clone/weapon/longbow\"",
+          "src": "d/city/npc/smith.c:29",
+          "path": "clone/weapon/longbow"
+        }
+      ]
+    },
+    "d/city/npc/xian": {
+      "path": "d/city/npc/xian",
+      "name": "冼老板",
+      "name_plain": "冼老板",
+      "ids": [
+        "xian laoban",
+        "xian"
+      ],
+      "long": "洗老板经营祖传下来的醉仙楼已有多年。\n",
+      "title": "醉仙楼老板",
+      "nickname": null,
+      "gender": "男性",
+      "age": 45,
+      "room": "d/city/zuixianlou2",
+      "room_src": "d/city/zuixianlou2.c:16",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/xian.c:24",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/xian.c:35",
+      "buy_src": "d/city/npc/xian.c:36",
+      "goods": [
+        {
+          "raw": "__DIR__\"obj/hdjiudai\"",
+          "src": "d/city/npc/xian.c:25",
+          "path": "d/city/npc/obj/hdjiudai"
+        },
+        {
+          "raw": "__DIR__\"obj/kaoya\"",
+          "src": "d/city/npc/xian.c:26",
+          "path": "d/city/npc/obj/kaoya"
+        }
+      ]
+    },
+    "d/city/npc/xiaoer2": {
+      "path": "d/city/npc/xiaoer2",
+      "name": "店小二",
+      "name_plain": "店小二",
+      "ids": [
+        "xiao er",
+        "xiao",
+        "waiter"
+      ],
+      "long": "这位店小二正笑咪咪地忙著，还不时拿起挂在脖子上的抹布擦脸。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "男性",
+      "age": 22,
+      "room": "d/city/zuixianlou",
+      "room_src": "d/city/zuixianlou.c:19",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/xiaoer2.c:22",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/xiaoer2.c:47",
+      "buy_src": "d/city/npc/xiaoer2.c:46",
+      "goods": [
+        {
+          "raw": "__DIR__\"obj/jitui\"",
+          "src": "d/city/npc/xiaoer2.c:23",
+          "path": "d/city/npc/obj/jitui"
+        },
+        {
+          "raw": "__DIR__\"obj/jiudai\"",
+          "src": "d/city/npc/xiaoer2.c:24",
+          "path": "d/city/npc/obj/jiudai"
+        },
+        {
+          "raw": "__DIR__\"obj/baozi\"",
+          "src": "d/city/npc/xiaoer2.c:25",
+          "path": "d/city/npc/obj/baozi"
+        },
+        {
+          "raw": "__DIR__\"obj/kaoya\"",
+          "src": "d/city/npc/xiaoer2.c:26",
+          "path": "d/city/npc/obj/kaoya"
+        }
+      ]
+    },
+    "d/city/npc/yang": {
+      "path": "d/city/npc/yang",
+      "name": "杨永福",
+      "name_plain": "杨永福",
+      "ids": [
+        "yang yongfu",
+        "yang"
+      ],
+      "long": "杨老板是土生土长的扬州人，做了几十年的小买卖。\n",
+      "title": "杂货铺老板",
+      "nickname": null,
+      "gender": "男性",
+      "age": 45,
+      "room": "d/city/zahuopu",
+      "room_src": "d/city/zahuopu.c:20",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/yang.c:22",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/yang.c:45",
+      "buy_src": "d/city/npc/yang.c:46",
+      "goods": [
+        {
+          "raw": "\"/clone/cloth/cuttonp\"",
+          "src": "d/city/npc/yang.c:23",
+          "path": "clone/cloth/cuttonp"
+        },
+        {
+          "raw": "\"/clone/pants/piqun\"",
+          "src": "d/city/npc/yang.c:24",
+          "path": "clone/pants/piqun"
+        },
+        {
+          "raw": "\"/clone/misc/sleepbag\"",
+          "src": "d/city/npc/yang.c:25",
+          "path": "clone/misc/sleepbag"
+        },
+        {
+          "raw": "__DIR__\"obj/mabudai\"",
+          "src": "d/city/npc/yang.c:26",
+          "path": "d/city/npc/obj/mabudai"
+        },
+        {
+          "raw": "__DIR__\"obj/baoguo\"",
+          "src": "d/city/npc/yang.c:27",
+          "path": "d/city/npc/obj/baoguo"
+        },
+        {
+          "raw": "__DIR__\"obj/beixin\"",
+          "src": "d/city/npc/yang.c:28",
+          "path": "d/city/npc/obj/beixin"
+        },
+        {
+          "raw": "__DIR__\"obj/toukui\"",
+          "src": "d/city/npc/yang.c:29",
+          "path": "d/city/npc/obj/toukui"
+        },
+        {
+          "raw": "__DIR__\"obj/cycle\"",
+          "src": "d/city/npc/yang.c:30",
+          "path": "d/city/npc/obj/cycle"
+        },
+        {
+          "raw": "__DIR__\"obj/shield\"",
+          "src": "d/city/npc/yang.c:32",
+          "path": "d/city/npc/obj/shield"
+        },
+        {
+          "raw": "__DIR__\"obj/huwan\"",
+          "src": "d/city/npc/yang.c:33",
+          "path": "d/city/npc/obj/huwan"
+        },
+        {
+          "raw": "__DIR__\"obj/zhitao\"",
+          "src": "d/city/npc/yang.c:34",
+          "path": "d/city/npc/obj/zhitao"
+        },
+        {
+          "raw": "__DIR__\"obj/huyao\"",
+          "src": "d/city/npc/yang.c:35",
+          "path": "d/city/npc/obj/huyao"
+        },
+        {
+          "raw": "__DIR__\"obj/caoxie\"",
+          "src": "d/city/npc/yang.c:36",
+          "path": "d/city/npc/obj/caoxie"
+        }
+      ]
+    },
+    "d/city/npc/zeng": {
+      "path": "d/city/npc/zeng",
+      "name": "曾柔",
+      "name_plain": "曾柔",
+      "ids": [
+        "zeng rou"
+      ],
+      "long": "她是韦爵爷不知道第几房的小妾，在这里开个成衣铺，卖些不知道哪来的衣服。有人说那都是韦爵爷从宫中弄出来的禁品。话这么说，生意照样红火。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "女性",
+      "age": 16,
+      "room": "d/city/garments",
+      "room_src": "d/city/garments.c:18",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/zeng.c:34",
+      "inquiry": [
+        "工作"
+      ],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/zeng.c:59",
+      "buy_src": "d/city/npc/zeng.c:60",
+      "goods": [
+        {
+          "raw": "__DIR__\"cloth/belt\"",
+          "src": "d/city/npc/zeng.c:35",
+          "path": "d/city/npc/cloth/belt"
+        },
+        {
+          "raw": "__DIR__\"cloth/boots\"",
+          "src": "d/city/npc/zeng.c:36",
+          "path": "d/city/npc/cloth/boots"
+        },
+        {
+          "raw": "__DIR__\"cloth/bu-shoes\"",
+          "src": "d/city/npc/zeng.c:37",
+          "path": "d/city/npc/cloth/bu-shoes"
+        },
+        {
+          "raw": "__DIR__\"cloth/cloth\"",
+          "src": "d/city/npc/zeng.c:38",
+          "path": "d/city/npc/cloth/cloth"
+        },
+        {
+          "raw": "__DIR__\"cloth/color-dress\"",
+          "src": "d/city/npc/zeng.c:39",
+          "path": "d/city/npc/cloth/color-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/fu-cloth\"",
+          "src": "d/city/npc/zeng.c:40",
+          "path": "d/city/npc/cloth/fu-cloth"
+        },
+        {
+          "raw": "__DIR__\"cloth/gui-dress\"",
+          "src": "d/city/npc/zeng.c:41",
+          "path": "d/city/npc/cloth/gui-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/hat\"",
+          "src": "d/city/npc/zeng.c:42",
+          "path": "d/city/npc/cloth/hat"
+        },
+        {
+          "raw": "__DIR__\"cloth/jade-belt\"",
+          "src": "d/city/npc/zeng.c:43",
+          "path": "d/city/npc/cloth/jade-belt"
+        },
+        {
+          "raw": "__DIR__\"cloth/liu-dress\"",
+          "src": "d/city/npc/zeng.c:44",
+          "path": "d/city/npc/cloth/liu-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/marry-dress\"",
+          "src": "d/city/npc/zeng.c:45",
+          "path": "d/city/npc/cloth/marry-dress"
+        },
+        {
+          "raw": "__DIR__\"cloth/mini-dress\"",
+          "src": "d/city/npc/zeng.c:46",
+          "path": "d/city/npc/cloth/mini-dress"
+        }
+      ]
+    },
+    "d/city/npc/zhu": {
+      "path": "d/city/npc/zhu",
+      "name": "朱熹",
+      "name_plain": "朱熹",
+      "ids": [
+        "zhu xi"
+      ],
+      "long": "朱先生被称为当世第一大文学家，肚子里的墨水比海还要深。\n",
+      "title": null,
+      "nickname": null,
+      "gender": "男性",
+      "age": 65,
+      "room": "d/city/shuyuan",
+      "room_src": "d/city/shuyuan.c:36",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/zhu.c:38",
+      "inquiry": [
+        "买书",
+        "借书"
+      ],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/zhu.c:57",
+      "buy_src": "d/city/npc/zhu.c:58",
+      "goods": [
+        {
+          "raw": "\"/clone/book/lbook1\"",
+          "src": "d/city/npc/zhu.c:39",
+          "path": "clone/book/lbook1"
+        },
+        {
+          "raw": "\"/clone/book/lbook2\"",
+          "src": "d/city/npc/zhu.c:40",
+          "path": "clone/book/lbook2"
+        },
+        {
+          "raw": "\"/clone/book/lbook3\"",
+          "src": "d/city/npc/zhu.c:41",
+          "path": "clone/book/lbook3"
+        }
+      ]
+    },
+    "d/city/npc/zhushou": {
+      "path": "d/city/npc/zhushou",
+      "name": "助手",
+      "name_plain": "助手",
+      "ids": [
+        "zhushou",
+        "shou"
+      ],
+      "long": "伙计是土生土长的扬州人，在杂货铺干了好几年了。\n",
+      "title": "杂货铺伙计",
+      "nickname": null,
+      "gender": "男性",
+      "age": 29,
+      "room": "d/city/zahuo_neishi",
+      "room_src": "d/city/zahuo_neishi.c:15",
+      "shelf_kind": "array",
+      "shelf_src": "d/city/npc/zhushou.c:23",
+      "inquiry": [],
+      "list_action": true,
+      "buy_action": true,
+      "list_src": "d/city/npc/zhushou.c:44",
+      "buy_src": "d/city/npc/zhushou.c:45",
+      "goods": [
+        {
+          "raw": "__DIR__\"obj/pixue\"",
+          "src": "d/city/npc/zhushou.c:24",
+          "path": "d/city/npc/obj/pixue"
+        },
+        {
+          "raw": "__DIR__\"obj/shoutao\"",
+          "src": "d/city/npc/zhushou.c:25",
+          "path": "d/city/npc/obj/shoutao"
+        },
+        {
+          "raw": "__DIR__\"obj/tieshou\"",
+          "src": "d/city/npc/zhushou.c:26",
+          "path": "d/city/npc/obj/tieshou"
+        },
+        {
+          "raw": "__DIR__\"obj/jinsijia\"",
+          "src": "d/city/npc/zhushou.c:27",
+          "path": "d/city/npc/obj/jinsijia"
+        },
+        {
+          "raw": "\"/d/xingxiu/obj/fire\"",
+          "src": "d/city/npc/zhushou.c:28",
+          "path": "d/xingxiu/obj/fire"
+        },
+        {
+          "raw": "\"/clone/pants/piku\"",
+          "src": "d/city/npc/zhushou.c:29",
+          "path": "clone/pants/piku"
+        },
+        {
+          "raw": "\"/d/item/obj/chanhs\"",
+          "src": "d/city/npc/zhushou.c:30",
+          "path": "d/item/obj/chanhs"
+        },
+        {
+          "raw": "\"/d/city/obj/rrose\"",
+          "src": "d/city/npc/zhushou.c:31",
+          "path": "d/city/obj/rrose"
+        },
+        {
+          "raw": "\"/d/city/obj/yrose\"",
+          "src": "d/city/npc/zhushou.c:32",
+          "path": "d/city/obj/yrose"
+        },
+        {
+          "raw": "\"/clone/misc/wood\"",
+          "src": "d/city/npc/zhushou.c:33",
+          "path": "clone/misc/wood"
+        },
+        {
+          "raw": "\"/clone/misc/shoeshine\"",
+          "src": "d/city/npc/zhushou.c:34",
+          "path": "clone/misc/shoeshine"
+        },
+        {
+          "raw": "\"/clone/misc/brush\"",
+          "src": "d/city/npc/zhushou.c:35",
+          "path": "clone/misc/brush"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "vendor_goods 的路径已按原件展开 __DIR__ 与 HERB() 宏；找不到源文件时只记录 unresolved，不伪造定义。",
+    "价格：mapping 形式先记 price（feature/dealer.c:158 的覆盖值），array 形式用物品 value/base_value。",
+    "字段行号取自 set_name/set(...)/set_weight 的原件行；buy/sell 的文案行号见 zfxx_kernel/merchant.py 顶部。",
+    "list_action/buy_action 沿 inherit 链解析 add_action(\"do_list\"/\"do_buy\")，真正注册处见 list_src/buy_src；sell 是全局命令 cmds/usr/sellob.c，不由 NPC 注册，故不登记为商人能力。"
+  ]
+}

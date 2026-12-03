@@ -1,0 +1,1924 @@
+{
+  "area": "d/xiakedao",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/xiakedao/neiting"
+      },
+      "file": "d/xiakedao/chashi.c",
+      "id": "d/xiakedao/chashi",
+      "item_desc": [
+        {
+          "label": "【木桌】",
+          "text": "一张精致的木制小桌，上面放着一些茶具。\n"
+        },
+        {
+          "label": "【竹椅】",
+          "text": "一只青竹打制的靠椅，躺上去摇摇晃晃，好舒服耶！\n\u001b009做下:sit chair\n"
+        }
+      ],
+      "line": 14,
+      "long": "这是一个石洞，三枝红烛照耀得全洞明亮。洞内坐满了人，一个\n童子忙前忙后，满屋的果香和茶香，沁人心脾。屋里四周得体地摆着\n些桌子(table)和椅子(chair)。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/tongzi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tongzi\""
+        },
+        {
+          "path": "d/wudang/obj/mitao",
+          "quantity": 4,
+          "raw": "\"/d/wudang/obj/mitao\""
+        },
+        {
+          "path": "d/wudang/obj/xiangcha",
+          "quantity": 1,
+          "raw": "\"/d/wudang/obj/xiangcha\""
+        }
+      ],
+      "short": "茶室",
+      "source": "d/xiakedao/chashi.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/xiakedao/dahai.c",
+      "id": "d/xiakedao/dahai",
+      "line": 5,
+      "long": "你正处在茫茫大海之中。你极目远望，只见海天一线，周围连个\n黑点都没有。耳边只有海浪的拍打声。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "大海",
+      "source": "d/xiakedao/dahai.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shufang",
+        "north": "d/xiakedao/shidong5",
+        "west": "d/xiakedao/wuqiku"
+      },
+      "file": "d/xiakedao/dating.c",
+      "id": "d/xiakedao/dating",
+      "item_desc": [
+        {
+          "label": "【屏风】",
+          "text": "这是一个非常漂亮的玉石屏风，不知道推(push)开它后面是什么。\n\u001b009推开:push pingfeng\n"
+        }
+      ],
+      "line": 8,
+      "long": "这是『侠客岛』的大厅，四周点满了牛油蜡烛，南面放着一个大\n屏风。洞内摆着一百来张桌子，宾客正络绎进来，数百名黄衣汉子穿\n索般来去，引导宾客入座。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/dizi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "大厅",
+      "source": "d/xiakedao/dating.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/xiakedao/yingbin",
+        "west": "d/xiakedao/shidong1"
+      },
+      "file": "d/xiakedao/dongmen.c",
+      "id": "d/xiakedao/dongmen",
+      "line": 7,
+      "long": "你的面前突然一亮，眼前赫然出现一道玉石砌成的洞门，门额上\n雕有三个大字迎宾馆，两旁石粱雕龙刻凤，不知凝聚着多少名工巧匠\n的心血！更体现出主人的富有和奢侈。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/dizi1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi1\""
+        }
+      ],
+      "short": "洞门",
+      "source": "d/xiakedao/dongmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/xiakedao/duchuan.c",
+      "id": "d/xiakedao/duchuan",
+      "line": 9,
+      "long": "这是一只几尺见方的小舟，除了船尾划桨的黄衣侠客岛接送弟子\n外，再不能坐第三个人了。海面几乎和船帮平齐。还好没什么风浪，\n你正暗自庆幸。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "小舟",
+      "source": "d/xiakedao/duchuan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/xiakedao/gudi.c",
+      "id": "d/xiakedao/gudi",
+      "item_desc": [
+        {
+          "label": "【山峰】",
+          "text": "看什么呀? 这么高的山你是爬不上去的。\n\u001b009攀登:climb shan\n"
+        },
+        {
+          "label": "【老者】",
+          "text": "你仔细一看，这位老者已经仙去很多年了，留下的只是他的遗骨(gu)，好可怜呀!\n\u001b009掩埋:mai gu\n"
+        },
+        {
+          "label": "【大海】",
+          "text": "看什么呀? 你难道想游泳吗? \n\u001b009游泳:swim sea\n"
+        }
+      ],
+      "line": 13,
+      "long": "这就是悬崖谷底了，三面是高耸的山峰，一面是大海，四周没有\n出口，谷底的烟雾很大，走着走着，你隐隐约约见到前面盘膝坐着一\n位老者(Oldman)。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "谷底",
+      "source": "d/xiakedao/gudi.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/xkroad4",
+        "west": "d/xiakedao/zhuwu"
+      },
+      "file": "d/xiakedao/haibin.c",
+      "id": "d/xiakedao/haibin",
+      "line": 7,
+      "long": "这里就是大陆的南端，向南望去是一望无际的碧海，与辽阔的蓝\n天相映，让人顿生渺小之感。湛蓝海水、岸边礁石、浪拍沙滩卷起层\n层细沫，或有阳光绕出白云尽情笼照青草绿树，让人心生退隐江湖之\n意，只想在此隐居修行，追求武道至高境界。",
+      "objects": [],
+      "short": "南海之滨",
+      "source": "d/xiakedao/haibin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/xkroad4"
+      },
+      "file": "d/xiakedao/haigang.c",
+      "id": "d/xiakedao/haigang",
+      "item_desc": [
+        {
+          "label": "【大船】",
+          "text": "这是侠客岛对外联系的大船。岛上的客人只要上船(enter)就可以去侠客岛。\n\u001b009上船:enter boat\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是个小小渔港。南面海面漂浮着几艘小船，抬眼望，海天相\n连，无边无际。海鸥掠过浪尖，悠悠翩然。有几个渔夫懒洋洋的呆在\n海边，附近停泊了一些小船(boat)。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/renter",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/renter\""
+        }
+      ],
+      "short": "渔港",
+      "source": "d/xiakedao/haigang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/lin1"
+      },
+      "file": "d/xiakedao/haitan.c",
+      "id": "d/xiakedao/haitan",
+      "item_desc": [
+        {
+          "label": "【大船】",
+          "text": "这是侠客岛对外联系的大船。岛上的客人只要上船(enter)就可以回中原。\n\u001b009上船:enter boat\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里就是侠客岛了。北边是一望无际的大海；往南则是一片树林。\n岛上的空气似乎非常新鲜，咸湿的海风中带着一股花香，这是好大的\n一片沙滩，东首石崖下停着四十多艘大小的船只(boat)。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/shizhe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shizhe\""
+        }
+      ],
+      "short": "海滩",
+      "source": "d/xiakedao/haitan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/lin1",
+        "north": "d/xiakedao/haitan",
+        "south": "d/xiakedao/lin2",
+        "west": "d/xiakedao/lin1"
+      },
+      "file": "d/xiakedao/lin1.c",
+      "id": "d/xiakedao/lin1",
+      "line": 7,
+      "long": "这是一片茂密的树林，似乎有人在这里设计了一个迷阵，一走进\n来，你就迷失了方向。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/lin1（原文 '\"east\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/xiakedao/lin1（原文 '\"west\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiakedao/lin1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/lin3",
+        "north": "d/xiakedao/lin2",
+        "northeast": "d/xiakedao/lin2",
+        "south": "d/xiakedao/lin2",
+        "southeast": "d/xiakedao/lin2",
+        "west": "d/xiakedao/lin1"
+      },
+      "file": "d/xiakedao/lin2.c",
+      "id": "d/xiakedao/lin2",
+      "line": 7,
+      "long": "这是一片茂密的树林，似乎有人在这里设计了一个迷阵，一走进\n来，你就迷失了方向。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/xiakedao/lin2（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xiakedao/lin2（原文 '\"north\" : __FILE__'）",
+        "出口 southeast 经静态展开解析为 d/xiakedao/lin2（原文 '\"southeast\" : __FILE__'）",
+        "出口 northeast 经静态展开解析为 d/xiakedao/lin2（原文 '\"northeast\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiakedao/lin2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/lin3",
+        "north": "d/xiakedao/lin3",
+        "northeast": "d/xiakedao/lin3",
+        "south": "d/xiakedao/lin3",
+        "southeast": "d/xiakedao/lin4",
+        "west": "d/xiakedao/lin2"
+      },
+      "file": "d/xiakedao/lin3.c",
+      "id": "d/xiakedao/lin3",
+      "line": 7,
+      "long": "这是一片茂密的树林，似乎有人在这里设计了一个迷阵，一走进\n来，你就迷失了方向。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/lin3（原文 '\"east\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xiakedao/lin3（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xiakedao/lin3（原文 '\"north\" : __FILE__'）",
+        "出口 northeast 经静态展开解析为 d/xiakedao/lin3（原文 '\"northeast\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiakedao/lin3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/lin4",
+        "north": "d/xiakedao/lin4",
+        "northwest": "d/xiakedao/lin3",
+        "south": "d/xiakedao/lin4",
+        "southeast": "d/xiakedao/lin4",
+        "west": "d/xiakedao/lin5"
+      },
+      "file": "d/xiakedao/lin4.c",
+      "id": "d/xiakedao/lin4",
+      "line": 7,
+      "long": "这是一片茂密的树林，似乎有人在这里设计了一个迷阵，一走进\n来，你就迷失了方向。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/lin4（原文 '\"east\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xiakedao/lin4（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xiakedao/lin4（原文 '\"north\" : __FILE__'）",
+        "出口 southeast 经静态展开解析为 d/xiakedao/lin4（原文 '\"southeast\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiakedao/lin4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/lin4",
+        "north": "d/xiakedao/lin5",
+        "northwest": "d/xiakedao/lin6",
+        "south": "d/xiakedao/lin5",
+        "southeast": "d/xiakedao/lin5",
+        "west": "d/xiakedao/lin5"
+      },
+      "file": "d/xiakedao/lin5.c",
+      "id": "d/xiakedao/lin5",
+      "line": 7,
+      "long": "这是一片茂密的树林，似乎有人在这里设计了一个迷阵，一走进\n来，你就迷失了方向。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/xiakedao/lin5（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xiakedao/lin5（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xiakedao/lin5（原文 '\"north\" : __FILE__'）",
+        "出口 southeast 经静态展开解析为 d/xiakedao/lin5（原文 '\"southeast\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiakedao/lin5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/lin7",
+        "north": "d/xiakedao/lin6",
+        "northwest": "d/xiakedao/lin6",
+        "south": "d/xiakedao/lin6",
+        "southeast": "d/xiakedao/lin5",
+        "west": "d/xiakedao/lin6"
+      },
+      "file": "d/xiakedao/lin6.c",
+      "id": "d/xiakedao/lin6",
+      "line": 7,
+      "long": "这是一片茂密的树林，似乎有人在这里设计了一个迷阵，一走进\n来，你就迷失了方向。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/xiakedao/lin6（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xiakedao/lin6（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xiakedao/lin6（原文 '\"north\" : __FILE__'）",
+        "出口 northwest 经静态展开解析为 d/xiakedao/lin6（原文 '\"northwest\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiakedao/lin6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/lin7",
+        "north": "d/xiakedao/lin7",
+        "northwest": "d/xiakedao/lin7",
+        "south": "d/xiakedao/lin8",
+        "southeast": "d/xiakedao/lin7",
+        "west": "d/xiakedao/lin6"
+      },
+      "file": "d/xiakedao/lin7.c",
+      "id": "d/xiakedao/lin7",
+      "line": 7,
+      "long": "这是一片茂密的树林，似乎有人在这里设计了一个迷阵，一走进\n来，你就迷失了方向。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/lin7（原文 '\"east\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xiakedao/lin7（原文 '\"north\" : __FILE__'）",
+        "出口 southeast 经静态展开解析为 d/xiakedao/lin7（原文 '\"southeast\" : __FILE__'）",
+        "出口 northwest 经静态展开解析为 d/xiakedao/lin7（原文 '\"northwest\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiakedao/lin7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/lin7",
+        "south": "d/xiakedao/shanmen"
+      },
+      "file": "d/xiakedao/lin8.c",
+      "id": "d/xiakedao/lin8",
+      "line": 7,
+      "long": "终于走出了树林，你不禁长长的松了口气。和煦的阳光照在你的\n身上，使你感到无比的温暖。南边是一座高耸的石山，山上郁郁苍苍，\n生满树木。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/xiakedao/lin8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/midao2",
+        "north": "d/xiakedao/midao1",
+        "south": "d/xiakedao/midao1",
+        "west": "d/xiakedao/midao1"
+      },
+      "file": "d/xiakedao/midao1.c",
+      "id": "d/xiakedao/midao1",
+      "line": 8,
+      "long": "这是一条很长的秘密通道，也许好久没人来过了，密道中充满\n了一种潮湿的气味，隐约可以感觉到四周是冰冷的石壁，你什么也\n看不见，只可以靠摸索着前进。",
+      "notes": [
+        "出口 north 经静态展开解析为 d/xiakedao/midao1（原文 '\"north\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/xiakedao/midao1（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xiakedao/midao1（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "秘密通道",
+      "source": "d/xiakedao/midao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/midao2",
+        "north": "d/xiakedao/midao2",
+        "south": "d/xiakedao/midao3",
+        "west": "d/xiakedao/midao1"
+      },
+      "file": "d/xiakedao/midao2.c",
+      "id": "d/xiakedao/midao2",
+      "line": 7,
+      "long": "这是一条很长的秘密通道，也许好久没人来过了，密道中充满了\n一种潮湿的气味，隐约可以感觉到四周是冰冷的石壁，你什么也看不\n见，只可以靠摸索着前进。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/midao2（原文 '\"east\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xiakedao/midao2（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "秘密通道",
+      "source": "d/xiakedao/midao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/midao3",
+        "north": "d/xiakedao/midao2",
+        "south": "d/xiakedao/midao3",
+        "west": "d/xiakedao/midao4"
+      },
+      "file": "d/xiakedao/midao3.c",
+      "id": "d/xiakedao/midao3",
+      "line": 7,
+      "long": "这是一条很长的秘密通道，也许好久没人来过了，密道中充满了\n一种潮湿的气味，隐约可以感觉到四周是冰冷的石壁，你什么也看不\n见，只可以靠摸索着前进。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/midao3（原文 '\"east\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xiakedao/midao3（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "秘密通道",
+      "source": "d/xiakedao/midao3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/midao3"
+      },
+      "file": "d/xiakedao/midao4.c",
+      "id": "d/xiakedao/midao4",
+      "item_desc": [
+        {
+          "label": "shibi",
+          "text": "石壁有什么可看的，不过这侧的石壁和其他的不同却是真的。\n呀，它是一个石门(men)！\n"
+        }
+      ],
+      "line": 9,
+      "long": "这是一条很长的秘密通道，四周是坚硬的石壁，你什么也看不见，\n只能摸索前进。突然你走到了路的尽头，这是个死路，你还是回去吧。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/xiakedao/midao4.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/midao4",
+        "out": "d/xiakedao/neiting"
+      },
+      "file": "d/xiakedao/midao5.c",
+      "id": "d/xiakedao/midao5",
+      "line": 7,
+      "long": "这是一个石室，隐约可以感觉到四周是冰冷而坚硬的石壁，地上\n和角落都是灰尘，大概好久没人来过了。",
+      "objects": [
+        {
+          "path": "d/xiakedao/obj/jiu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/jiu\""
+        }
+      ],
+      "short": "秘密通道",
+      "source": "d/xiakedao/midao5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/midao7"
+      },
+      "file": "d/xiakedao/midao6.c",
+      "id": "d/xiakedao/midao6",
+      "line": 15,
+      "long": "这是一个石洞，地上和石壁满是灰尘，看得出好久没人来过了靠\n左侧石壁是一排书架，上面也满是灰尘，还有一些破旧的书籍。墙角\n有一张石床。虽然很脏，却也能休息。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "石洞",
+      "source": "d/xiakedao/midao6.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/midao6",
+        "northup": "d/xiakedao/midao8",
+        "out": "d/xiakedao/dating"
+      },
+      "file": "d/xiakedao/midao7.c",
+      "id": "d/xiakedao/midao7",
+      "line": 7,
+      "long": "这是一个石室，地上和角落都是灰尘，大概好久没人来过了。",
+      "objects": [],
+      "short": "秘密通道",
+      "source": "d/xiakedao/midao7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/xiakedao/midao7"
+      },
+      "file": "d/xiakedao/midao8.c",
+      "id": "d/xiakedao/midao8",
+      "line": 9,
+      "long": "这是一条长长的密道，地面和石壁满是灰尘，很久没人来过了。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/xiakedao/midao8.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shibi",
+        "enter": "d/xiakedao/shihole1",
+        "north": "d/xiakedao/xiuxis2",
+        "west": "d/xiakedao/chashi"
+      },
+      "file": "d/xiakedao/neiting.c",
+      "id": "d/xiakedao/neiting",
+      "line": 7,
+      "long": "这是一个石洞，此洞硕大无朋，四周点满了火把，把整个大厅照\n耀得十分明亮，中间放着很多石桌和石凳，有很多的江湖人物在石室\n在参悟武功之余，在这里休息一会。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/shipotian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shipotian\""
+        },
+        {
+          "path": "d/xiakedao/npc/daoseng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/daoseng\""
+        },
+        {
+          "path": "d/xiakedao/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "内厅",
+      "source": "d/xiakedao/neiting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/road4"
+      },
+      "file": "d/xiakedao/pubu.c",
+      "id": "d/xiakedao/pubu",
+      "item_desc": [
+        {
+          "label": "【瀑布】",
+          "text": "你仔细一看，瀑布里面好象有出口，你似乎可以跳(jump)进去。\n\u001b009跳进去:jump pubu\n"
+        },
+        {
+          "label": "【悬崖】",
+          "text": "下面弥漫着烟雾，什么也看不见，没一定的轻身功夫掉(plump)下去绝对死翘翘！\n\u001b009跳下去:plump xuanya\n"
+        }
+      ],
+      "line": 12,
+      "long": "你猛听得水声响亮，轰轰隆隆，便如潮水大至一般，抬头一看，只\n见一条大瀑布(pubu)，犹如银河倒悬，从高崖上直泻下来下面是万丈\n悬崖(xuanya)，云雾弥漫，望不到尽头！",
+      "objects": [],
+      "short": "瀑布",
+      "source": "d/xiakedao/pubu.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/shanmen",
+        "southup": "d/xiakedao/road2"
+      },
+      "file": "d/xiakedao/road1.c",
+      "id": "d/xiakedao/road1",
+      "line": 7,
+      "long": "走在青石铺成的小路上，脚步十分轻捷。两旁都是密林，枝叶遮\n天蔽日，阴沉沉的很不舒服。林中鸟雀叽喳，与呼呼的风声混成一片。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiakedao/road1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/road1",
+        "southup": "d/xiakedao/road3"
+      },
+      "file": "d/xiakedao/road2.c",
+      "id": "d/xiakedao/road2",
+      "line": 6,
+      "long": "小路曲曲折折地通向山顶，脚步声惊起一群飞鸟，扑簌簌地消失\n在空中。空气中却有些腥气，路边草丛间不时传来沙沙的轻响，可能\n是毒蛇，还是快点离开的好。",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "quantity": 2,
+          "raw": "\"/clone/beast/dushe\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/xiakedao/road2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/road2",
+        "southup": "d/xiakedao/road4"
+      },
+      "file": "d/xiakedao/road3.c",
+      "id": "d/xiakedao/road3",
+      "line": 6,
+      "long": "这是通往山顶的小路，路旁杂草丛生，夹杂着一些不知名的野花。\n四周静悄悄地没有人声。你深深吸口气，一阵山野的芬芳直入心扉。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiakedao/road3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/road3",
+        "southup": "d/xiakedao/pubu"
+      },
+      "file": "d/xiakedao/road4.c",
+      "id": "d/xiakedao/road4",
+      "line": 6,
+      "long": "你走在一条岩石嶙峋的山道上，左临深涧，涧水缓急，激石有声。\n右边是悬崖，抬头隐约可见笼罩在云雾中的山峰，一路沿着山潼渐行\n渐高。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiakedao/road4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shidong8",
+        "southup": "d/xiakedao/road6"
+      },
+      "file": "d/xiakedao/road5.c",
+      "id": "d/xiakedao/road5",
+      "line": 7,
+      "long": "这是侠客岛的后山，你走在一条岩石嶙峋的山道上，这是通向侠\n客岛 \"望云台\" 的唯一路径，旁边是万丈悬崖，抬头隐约可见笼罩在\n云雾中的山峰，一条山路环山而行。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiakedao/road5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/road5",
+        "southup": "d/xiakedao/road7"
+      },
+      "file": "d/xiakedao/road6.c",
+      "id": "d/xiakedao/road6",
+      "line": 7,
+      "long": "你走在一条岩石嶙峋的山道上，这是通向侠客岛望云台的唯一路\n径，旁边是万丈悬崖，抬头隐约可见笼罩在云雾中的山峰，一条山路\n环山而行。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xiakedao/road6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/road6",
+        "southup": "d/xiakedao/road8"
+      },
+      "file": "d/xiakedao/road7.c",
+      "id": "d/xiakedao/road7",
+      "line": 9,
+      "long": "这里便是夹鳖石。此处山势陡峭，行人到此无不心惊胆颤，不敢\n大声说话，只求平安过去。登山的人一个不小心，很容易便会跌堕到\n崖谷之中。",
+      "objects": [],
+      "short": "夹鳖石",
+      "source": "d/xiakedao/road7.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/road7",
+        "southup": "d/xiakedao/wangyun"
+      },
+      "file": "d/xiakedao/road8.c",
+      "id": "d/xiakedao/road8",
+      "line": 9,
+      "long": "这里便是一线天。此处山势甚是陡峭，两旁都是无底的深渊，中\n间是一条近似九十度的坡形山路。行人到此无不心惊胆颤，只盯着自\n己的脚，生怕一不小心掉下深渊。",
+      "objects": [],
+      "short": "一线天",
+      "source": "d/xiakedao/road8.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/lin8",
+        "southup": "d/xiakedao/road1"
+      },
+      "file": "d/xiakedao/shanmen.c",
+      "id": "d/xiakedao/shanmen",
+      "line": 7,
+      "long": "你的面前是一座林木繁茂的高山，几座山峰在云雾中隐约可见，\n一条山径向山上延伸，不时有几个江湖好汉从你身边走过，他们都是\n到侠客岛来专研武功的。石壁上刻着三个大字 \"侠客岛\" ，这就是江\n湖上传闻的侠客岛。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/dizi2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi2\""
+        }
+      ],
+      "short": "山门",
+      "source": "d/xiakedao/shanmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/wuchang",
+        "out": "d/xiakedao/shimen",
+        "west": "d/xiakedao/neiting"
+      },
+      "file": "d/xiakedao/shibi.c",
+      "id": "d/xiakedao/shibi",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "\n石壁上有首诗：\n∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷\n∷∷∷　　　　　侠客行　　　　　　∷∷∷\n∷∷∷　　　　　　　　　　　　　　∷∷∷\n∷∷∷　赵客缦胡缨，吴钩霜雪明。　∷∷∷\n∷∷∷　银鞍照白马，飒沓如流星。　∷∷∷\n∷∷∷　　　　　　　　　　　　　　∷∷∷\n∷∷∷　十步杀一人，千里不留行，　∷∷∷\n∷∷∷　事了拂衣去，深藏身与名。　∷∷∷\n∷∷∷　　　　　　　　　　　　　　∷∷∷\n∷∷∷　闲过信陵饮，脱剑膝前横。　∷∷∷\n∷∷∷　将炙啖朱亥，持觞劝侯嬴。　∷∷∷\n∷∷∷　　　　　　　　　　　　　　∷∷∷\n∷∷∷　三杯吐然诺，五岳倒为轻。　∷∷∷\n∷∷∷　眼花耳热后，意气素霓生。　∷∷∷\n∷∷∷　　　　　　　　　　　　　　∷∷∷\n∷∷∷　救赵挥金锤，邯郸先震惊，　∷∷∷\n∷∷∷　千秋二壮士，煊赫大梁城。　∷∷∷\n∷∷∷　　　　　　　　　　　　　　∷∷∷\n∷∷∷　纵死侠骨香，不惭世上英，　∷∷∷\n∷∷∷　谁能书阁下，白首太玄经。　∷∷∷\n∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷∷\n"
+        }
+      ],
+      "line": 7,
+      "long": "你的面前是块打磨光滑的大石壁(shibi)。 石壁边上点燃着八根\n大火把，照耀明亮。石室中已有十多人，有的注目凝思，有的打坐练\n功，有的毕目喃喃自语，更有几人在大声争辩。",
+      "objects": [],
+      "short": "石壁",
+      "source": "d/xiakedao/shibi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/dongmen",
+        "north": "d/xiakedao/yongdao2",
+        "south": "d/xiakedao/shidong6"
+      },
+      "file": "d/xiakedao/shidong1.c",
+      "id": "d/xiakedao/shidong1",
+      "line": 6,
+      "long": "这是一个石洞，也不知走了多久，只觉越走越低，洞中出现了流\n水之声，淙淙争争，清脆悦耳，如击玉磬。",
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shidong9",
+        "out": "d/xiakedao/dating"
+      },
+      "file": "d/xiakedao/shidong10.c",
+      "id": "d/xiakedao/shidong10",
+      "line": 7,
+      "long": "这是一个石室，隐约可以感觉到四周是冰冷而坚硬的石壁，石洞\n内干干净净，一尘不染。",
+      "objects": [
+        {
+          "path": "d/xiakedao/obj/baihongjian",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/baihongjian\""
+        }
+      ],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shidong3",
+        "north": "d/xiakedao/yingbin",
+        "south": "d/xiakedao/shidong2",
+        "west": "d/xiakedao/shidong2"
+      },
+      "file": "d/xiakedao/shidong2.c",
+      "id": "d/xiakedao/shidong2",
+      "line": 7,
+      "long": "这是一个石洞，四周点着八盏油灯，使得整个房间非常明亮。山\n洞中支路甚多，你可要小心，别走错了路。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/xiakedao/shidong2（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xiakedao/shidong2（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shidong3",
+        "north": "d/xiakedao/yingbin",
+        "south": "d/xiakedao/shidong4",
+        "west": "d/xiakedao/shidong3"
+      },
+      "file": "d/xiakedao/shidong3.c",
+      "id": "d/xiakedao/shidong3",
+      "line": 7,
+      "long": "这是一个石洞，四周点着八盏油灯，使得整个房间非常明亮。山\n洞中支路甚多，你可要小心，别走错了路。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/shidong3（原文 '\"east\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/xiakedao/shidong3（原文 '\"west\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shidong4",
+        "north": "d/xiakedao/yingbin",
+        "south": "d/xiakedao/shidong4",
+        "west": "d/xiakedao/shidong5"
+      },
+      "file": "d/xiakedao/shidong4.c",
+      "id": "d/xiakedao/shidong4",
+      "line": 7,
+      "long": "这是一个石洞，四周点着八盏油灯，使得整个房间非常明亮。山\n洞中支路甚多，你可要小心，别走错了路。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/shidong4（原文 '\"east\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xiakedao/shidong4（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shidong5",
+        "north": "d/xiakedao/yingbin",
+        "south": "d/xiakedao/dating",
+        "west": "d/xiakedao/shidong5"
+      },
+      "file": "d/xiakedao/shidong5.c",
+      "id": "d/xiakedao/shidong5",
+      "line": 7,
+      "long": "这是一个石洞，四周点着八盏油灯，使得整个房间非常明亮。山\n洞中支路甚多，你可要小心，别走错了路。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xiakedao/shidong5（原文 '\"east\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/xiakedao/shidong5（原文 '\"west\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shidong1",
+        "south": "d/xiakedao/shidong7"
+      },
+      "file": "d/xiakedao/shidong6.c",
+      "id": "d/xiakedao/shidong6",
+      "line": 7,
+      "long": "这是一个石洞，略显狭窄，仅容两人并肩而过。顶壁也甚是低矮，\n伸手便可触及。油灯晃动，在身后拉出长长的阴影。脚步踢嗒石洞彼\n端响起阵阵回声，感觉有些异样。",
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shidong6",
+        "west": "d/xiakedao/shidong8"
+      },
+      "file": "d/xiakedao/shidong7.c",
+      "id": "d/xiakedao/shidong7",
+      "line": 7,
+      "long": "这是一个石洞，两旁是光滑的石壁，洞内干干净净，一尘不染却\n不见一人，洞内周围有灯球火把，把石洞照耀明亮非凡。",
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shidong7",
+        "south": "d/xiakedao/road5"
+      },
+      "file": "d/xiakedao/shidong8.c",
+      "id": "d/xiakedao/shidong8",
+      "item_desc": [
+        {
+          "label": "door",
+          "text": "这是一扇极厚的石门。\n"
+        }
+      ],
+      "line": 9,
+      "long": "这是一个石洞，四周是光滑的石壁，石洞内干干净净，一尘不染。\n两旁点着火把，非常明亮。南面有一扇虚掩的石门。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/dizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong8.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/yadi",
+        "west": "d/xiakedao/shidong10"
+      },
+      "file": "d/xiakedao/shidong9.c",
+      "id": "d/xiakedao/shidong9",
+      "line": 7,
+      "long": "这是一个很小的石洞，两边点着红烛，光线虽暗，却也能辩得\n出方向。走着走着，你隐约看见在前面有一个身影，只见他身穿青\n色长衫，眼视前方，一副唯我独尊的样子。",
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shidong9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shiroom03",
+        "enter": "d/xiakedao/shihole2",
+        "north": "d/xiakedao/shiroom01",
+        "out": "d/xiakedao/neiting",
+        "south": "d/xiakedao/shiroom02",
+        "west": "d/xiakedao/shiroom04"
+      },
+      "file": "d/xiakedao/shihole1.c",
+      "id": "d/xiakedao/shihole1",
+      "line": 7,
+      "long": "这里依次是六个石洞，各自通向四句诗的石室。后人研习「侠客\n行」武功，悟出六句总纲，也分别刻在这里。此洞一色青布帷幔，侍\n立的弟子均是青衣长剑。正面壁上，粗隶刻着前四句诗的总纲「一剑\n飞鸿」。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/wangwu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wangwu\""
+        }
+      ],
+      "short": "石洞",
+      "source": "d/xiakedao/shihole1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shiroom07",
+        "enter": "d/xiakedao/shihole3",
+        "north": "d/xiakedao/shiroom05",
+        "out": "d/xiakedao/shihole1",
+        "south": "d/xiakedao/shiroom06",
+        "west": "d/xiakedao/shiroom08"
+      },
+      "file": "d/xiakedao/shihole2.c",
+      "id": "d/xiakedao/shihole2",
+      "line": 7,
+      "long": "此洞通向第二组石室。洞中水声淙淙，右面恰巧一道山泉流过。\n中间四个草书大字深入石壁「飘渺烟云」，两侧均是蓝色帷幔环绕。\n几名蓝衣弟子侍立。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/maliu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/maliu\""
+        }
+      ],
+      "short": "石洞",
+      "source": "d/xiakedao/shihole2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shiroom11",
+        "enter": "d/xiakedao/shihole4",
+        "north": "d/xiakedao/shiroom09",
+        "out": "d/xiakedao/shihole2",
+        "south": "d/xiakedao/shiroom10",
+        "west": "d/xiakedao/shiroom12"
+      },
+      "file": "d/xiakedao/shihole3.c",
+      "id": "d/xiakedao/shihole3",
+      "line": 7,
+      "long": "迎面可见四个行书大字「水银泻地」，极具神韵。洞中陈设奢华，\n洁白的大理石砖，汉白玉栏杆。几个香炉烟雾缭绕，白衣婢女垂手侍\n立，依稀是豪门内宅一般。",
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shihole3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shiroom15",
+        "enter": "d/xiakedao/shihole5",
+        "north": "d/xiakedao/shiroom13",
+        "out": "d/xiakedao/shihole3",
+        "south": "d/xiakedao/shiroom14",
+        "west": "d/xiakedao/shiroom16"
+      },
+      "file": "d/xiakedao/shihole4.c",
+      "id": "d/xiakedao/shihole4",
+      "line": 7,
+      "long": "此洞气氛却又大不相同，却似来到火焰山一般。只见一色红布帷\n幔，八支粗大的红烛分列四角。一旁站立的是虬髯大汉，各佩弯刀，\n刀柄上红樱低垂。正中大字是雄健的魏碑体：「烈焰豪情」。",
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shihole4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shiroom19",
+        "enter": "d/xiakedao/shihole6",
+        "north": "d/xiakedao/shiroom17",
+        "out": "d/xiakedao/shihole4",
+        "south": "d/xiakedao/shiroom18",
+        "west": "d/xiakedao/shiroom20"
+      },
+      "file": "d/xiakedao/shihole5.c",
+      "id": "d/xiakedao/shihole5",
+      "line": 7,
+      "long": "进洞便觉脚下有些不同，原来特意垫了半尺厚的黄土，不知有什\n麽妙用。正面也是刻着这四句的总纲：「落花残阳」，却是笔致圆润，\n似出女子之手。周围帘幕低垂，一色淡黄。",
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shihole5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shiroom23",
+        "north": "d/xiakedao/shiroom21",
+        "out": "d/xiakedao/shihole5",
+        "south": "d/xiakedao/shiroom22",
+        "west": "d/xiakedao/shiroom24"
+      },
+      "file": "d/xiakedao/shihole6.c",
+      "id": "d/xiakedao/shihole6",
+      "item_desc": [
+        {
+          "label": "【小字】",
+          "text": "小字写的是：「昔年余等沉溺无术，惟石公妙悟神功，盖因...」，后面的字迹已模糊难辨。\n"
+        }
+      ],
+      "line": 7,
+      "long": "眼前烛光黯淡，四周未见任何装饰，光秃粗糙的石壁上四字小篆，\n正是最后一句总纲：「天人归真」，下面又有一行小字(xiaozi)。几\n张石桌石凳随意地摆放着，似是杂乱无章，又似内藏玄机。",
+      "objects": [],
+      "short": "石洞",
+      "source": "d/xiakedao/shihole6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/xiakedao/shibi",
+        "north": "d/xiakedao/yongdao3"
+      },
+      "file": "d/xiakedao/shimen.c",
+      "id": "d/xiakedao/shimen",
+      "line": 8,
+      "long": "这里已是甬道尽头，面前一道厚重的石门。门上刻着三个斗大的\n古篆：「侠客行」。年深日久，那笔划的凹下之处都积满了青苔，越\n发显得沧桑，你心中的敬意油然而生。\n    里面是一块大石壁，在石壁下好象有很多人。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/dizi3",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi3\""
+        }
+      ],
+      "short": "石门",
+      "source": "d/xiakedao/shimen.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/shihole1"
+      },
+      "file": "d/xiakedao/shiroom01.c",
+      "id": "d/xiakedao/shiroom01",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「赵客缦胡缨」几个大字。字的下方刻着一幅图，图中是一个书生，他左手持扇，右手飞掌，神态甚是优雅潇洒……旁有一行注解云：须从威猛刚硬处着手。另有无数小字，密密麻麻。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是第一间石室。不少人走来走去，已经颇为拥挤。那些人有的\n注目凝思，有的打坐练功，有的闭目喃喃自语，更有的正在大声争辩。\n东面是块打磨光滑的大石壁(wall)，石壁旁点燃着火把，把整间石室\n照耀得白昼相仿。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom01.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shihole1"
+      },
+      "file": "d/xiakedao/shiroom02.c",
+      "id": "d/xiakedao/shiroom02",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「吴钩霜雪明」几个大字。大字的下方又密密麻麻地刻满了数千小字，笔划各异，大小不同。第一行是：鲍照乐府：“锦带配吴钩”。又有一行写的是：白居易诗云：“勿轻直折剑，犹胜曲全钩”。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "进入第二间石室，只觉眼前一花，端的是剑气纵横。数人各持长\n剑，正在捉对较量，兵刃撞击，铮铮不绝。地上遗弃着几柄长短不一\n的断剑，墙上也有些兵器劈砍的斑痕。旁边有两位老者正在争论着什\n麽。石壁(wall)上有若干字迹。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom02.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/shihole1"
+      },
+      "file": "d/xiakedao/shiroom03.c",
+      "id": "d/xiakedao/shiroom03",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「银鞍照白马」几个大字。字的下方刻着一匹骏马，昂首奔行，脚下云气弥漫，便如是在天空中飞行一般。只见一团团云雾似乎在不断向前排涌，直如意欲破壁飞出。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "洞中风声劲急，数道身影正在洞中迅速异常地奔跑，直带得满\n室生风。一人身法轻灵飘逸，另一人则古朴稳健，更有一人无甚特\n异之处，却也十分迅捷。几人奔跑中兀自不停争论，而语气甚是平\n静。旁边石壁(wall)上也是有图有字。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom03.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shihole1"
+      },
+      "file": "d/xiakedao/shiroom04.c",
+      "id": "d/xiakedao/shiroom04",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「飒沓如流星」几个大字。字的下方刻有一张黄道星空图，其中北斗七星大而明显。旁有图注：虽云“流星”，然动从静中求，毋舍本逐末也。又一行小注：春雪似锦秋风飒。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "此洞中仍是较为拥挤。有几人脚踏北斗七星方位，或正或逆地行\n走；一名老者端坐于北极星位闭目打坐，头顶隐隐透出丝丝白气另有\n两个黄衫女子并肩而立，在石壁(wall)上指指点点。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom04.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/shihole2"
+      },
+      "file": "d/xiakedao/shiroom05.c",
+      "id": "d/xiakedao/shiroom05",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「十步杀一人」几个大字。其下的图案却是一副工笔山水，画的是山边密林，那树木的枝条长短不一，前后纵横，倒也笔力雄健，栩栩如生。图旁有无数小注。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "一位仙风道骨的老者正和一位高大的西域人切磋武功，两人均是\n虚持空剑，招式忽快忽慢，阵阵劲风将室内得火把激荡得明暗不定，\n石壁(wall)上图案亦是班驳陆离。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom05.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shihole2"
+      },
+      "file": "d/xiakedao/shiroom06.c",
+      "id": "d/xiakedao/shiroom06",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「千里不留行」几个大字。字的下方刻有图案，乃是一条普通的驿道。远处一架马车若隐若现，道上烟尘四起，渐渐地与空中的云雾交织成一片。旁边的注解甚多，一时也辨认不清。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这间石室中却恰巧无人观看图谱，端的是冷冷清清，隔壁传来隐\n隐的喧嚣。墙上火把静静地燃烧着，偶尔发出轻微的毕驳之声，空中\n有阵阵松脂的气味，石壁(wall)也被熏黑了几处。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom06.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/shihole2"
+      },
+      "file": "d/xiakedao/shiroom07.c",
+      "id": "d/xiakedao/shiroom07",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「事了拂衣去」几个大字。字的下方刻的是林中的一名女子，长发披肩，背向而立。林中也有雾气环绕。旁有注云：小径红衿，终无计留住。另一行注：拂者，柔中之力。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里亦有数人研习武功。几名女子都显得颇有心得，面色凝重地\n对照着石壁(wall)练习步法，旁边的两个白衣青年却满脸迷惑，似乎\n未窥门径。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom07.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shihole2"
+      },
+      "file": "d/xiakedao/shiroom08.c",
+      "id": "d/xiakedao/shiroom08",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「深藏身与名」几个大字。字的下方刻的是一个脍炙人口的故事：范蠡与西施功成身退，泛舟湖上。只见图中美女星目含情，旁边是范大夫微笑不语。舟下的水纹荡漾，与远方天色连成一体。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "石洞正中，一位白眉僧人和一位青袍之人正比试武功。一对男女\n在旁边并肩奔行，趋退之际，步法配合甚是和谐。另有一人神色不屑\n地站在墙角，边指点石壁(wall)，边指摘众人的招式。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom08.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/shihole3"
+      },
+      "file": "d/xiakedao/shiroom09.c",
+      "id": "d/xiakedao/shiroom09",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「闲过信陵饮」几个大字。字的下方刻的正是「侠客行」诗中三人饮酒的故事。只见一人剑眉入鬓，高冠华服，却坐在下首相陪，不问可知是信陵君; 另一人干瘦白须，乃是侯嬴。第三人是背影，肩宽膀阔。图画之侧小注无数。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是石洞深处，较为气闷。此石室内甚是安静，一名虬髯大汉\n和一名道士相对而立，正在缓缓地推手。一人站在远处墙角，将墙上\n的火把取下来擎在手中，紧盯着石壁(wall)，鼻子似乎已经贴了上去。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom09.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shihole3"
+      },
+      "file": "d/xiakedao/shiroom10.c",
+      "id": "d/xiakedao/shiroom10",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「脱剑膝前横」几个大字。字的下方未见图画，只是大大小小，以各种字体写满了注释。一行草书是：杜工部诗云：一舞剑器动四方。又一行隶书入石甚深：江南山水通志：岭南有石，瘦长似剑传有神异，土人多膜拜。名为横另有寥寥几个蝇头小楷：戴，而后脱之。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里却也安静。右面地上一人横卧，似是过度疲倦，已经沉沉\n睡去。一个布衣男子袖手而立，呆呆地望着石壁(wall)出神他身旁\n站着一位美貌少妇。旁边的火把将要燃尽，摇曳不定。地上横七竖\n八丢弃了一些破损的兵刃。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/shihole3"
+      },
+      "file": "d/xiakedao/shiroom11.c",
+      "id": "d/xiakedao/shiroom11",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「将炙啖朱亥」几个大字。字的下方刻的是信陵君拜访朱亥的故事。传说那朱亥杀猪为生，画中之人袒胸持刀，满脸剽悍之色。魏公子无忌在一旁站立，神色恭谨。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "进门便觉得室中潮气极重，呼吸不畅，想来是深入山腹之故。数\n人也是或坐或立，默不做声地各自研习武功,火把却不知为何少了几\n支，石壁(wall)上投下了大片阴影。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shihole3"
+      },
+      "file": "d/xiakedao/shiroom12.c",
+      "id": "d/xiakedao/shiroom12",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「持觞劝侯嬴」几个大字。下面的图却似与诗句毫不相干。那画中是一个手持柴刀的樵夫，臂上肌肉隆起。几十条木柴或横或直，杂乱地散落在他面前。图的四周亦是密密的数百字小注。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "大约是刀法仅绘于此石室之故，这里层层叠叠站了不少人。刀光\n霍霍，一名藏僧手持大环刀，呼喝之声不绝，与三个少年正斗得走马\n灯相仿。其中绿衣的少年背靠石壁(wall)，似乎极是吃力。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/shihole4"
+      },
+      "file": "d/xiakedao/shiroom13.c",
+      "id": "d/xiakedao/shiroom13",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「三杯吐然诺」几个大字。字的下方却刻的是一副淡淡的伏羲八卦图案，颇有些文不对题。一旁有注：经曰：困于酒食，朱绂方来，利用享祀。又有注云：老子曰：致虚极，守静笃。另有些篆字小注，语意艰深。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "石室正中三人席地而坐，各自闭目吐纳，隐然是天地人三才的阵\n势。一个书生手持几根短竹，在地下来回摆弄，似乎正在占卜。偶尔\n抬头望望石壁(wall)，若有所悟。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shihole4"
+      },
+      "file": "d/xiakedao/shiroom14.c",
+      "id": "d/xiakedao/shiroom14",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "这面墙的字迹却与众不同，几个大字「五岳倒为轻」刻在正中。在大字的比划中间，是密密的一段段小注，深浅不一。远远看去，却又颇似图画。识得一行注是：象曰：山下有泽，损，君子以惩忿窒欲。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里光线黯淡，水珠时而从头顶的石壁上滴下，略略有些霉气把\n石室照得明亮。壁上刻得有图有字。右侧一位老乞丐正在对着独自石\n壁(wall)练拳，拳劲十足。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/shihole4"
+      },
+      "file": "d/xiakedao/shiroom15.c",
+      "id": "d/xiakedao/shiroom15",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「眼花耳热後」几个大字。下面刻的是鲁智深醉闹山门的故事，画中的胖和尚大醉如泥，惟妙惟肖。空中又绘着无数落叶，随风飞舞。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里酒气浓重，地上抛弃了不少酒袋或葫芦。东侧两人说话已经\n含糊不清，兀自向嘴里不停倒酒，踉跄地模仿石壁(wall)上的图案。\n距二人丈许外一个女子掩鼻而立，面带厌恶之色。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shihole4"
+      },
+      "file": "d/xiakedao/shiroom16.c",
+      "id": "d/xiakedao/shiroom16",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "这面墙却另有奇处，「意气素霓生」几个大字在最下面。其上刻的是几个唐装舞女，姿态柔顺轻盈。侧面斜斜的一行注：白乐天诗：渔阳鼙鼓动地来，惊破霓裳羽衣曲。另一行注字迹潦草：至柔而动也刚。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "进门便听得急促的呼吸之声。只见一人面向石壁(wall)而坐，肩\n头耸动，喘息连连，似是练功到了紧要关头。另一名大汉双掌按在前\n人的后心，头顶也是白气氤氲。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/shihole5"
+      },
+      "file": "d/xiakedao/shiroom17.c",
+      "id": "d/xiakedao/shiroom17",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「救赵挥金槌」几个大字。下面的图画波澜壮阔，豪气逼人。正是岳武穆大破金兵，八大锤闹朱仙镇。只见刀枪蔽日，血肉横飞。旁边注释不多，均是笔力雄健。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里铿锵之声不绝，一个身材矮小的汉子手持黄金棍，与使蛾眉\n刺的少妇双战一个瘦子。那瘦子在一片黄光中身形晃动，丝毫不落下\n风。兵刃劲风激荡之下，火把也熄灭了两支。石壁(wall)上的图谱隐\n约可见。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom17.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shihole5"
+      },
+      "file": "d/xiakedao/shiroom18.c",
+      "id": "d/xiakedao/shiroom18",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "此墙上「邯郸先震惊」几个大字刻在左侧直排。右面图案甚为奇特，乃是一只巨足踏在平地，别无他物。巨足之上肌肉的纹理有百余条之多，相互交错，倒也活灵活现。底部有注：壮于趾，征凶，有孚。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "石室之中平平无奇，也是数人切磋武功，或指点石壁(wall)相互\n辩论。偶尔众人默然，便听到头顶传来潺潺的水声，想必此处乃是溪\n流之下。脚下石砖上遍布青苔，若不小心便要滑倒。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom18.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/shihole5"
+      },
+      "file": "d/xiakedao/shiroom19.c",
+      "id": "d/xiakedao/shiroom19",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「千秋二壮士」几个大字。下方绘出侯嬴与朱亥二人携手而行，正是古风“侠客行”原意。侧面一行小楷：子曰：知者乐水，仁者乐山。知者动，仁者静。又注：庄子秋水篇：不知何时止而不盈，尾闾泻之。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里极为低矮，身材稍高之人便要低头。室内仅余西北角一支火\n把，其余的均已燃为灰烬，在昏暗的光线中，仅有一人盘膝而坐，对\n照石壁(wall)比划着。只见掌指交替，繁杂无比。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom19.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shihole5"
+      },
+      "file": "d/xiakedao/shiroom20.c",
+      "id": "d/xiakedao/shiroom20",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「煊赫大梁城」几个大字。下方图案极为简单，绘了一团烈焰腾空而起，远观却又似混沌太极之形。一行注解写在图案正中：刚不可久，柔不可守。图外亦注：《光武纪》：气佳哉！郁郁葱葱然。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "进得门来，便觉阵阵有形无质的气浪逼人，功力稍差之人似乎要\n站立不稳。几位老者正在场中互较内功，身上衣衫高高蓬起。几名旁\n观者均背靠石壁(wall)而立，神色紧张。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom20.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/shihole6"
+      },
+      "file": "d/xiakedao/shiroom21.c",
+      "id": "d/xiakedao/shiroom21",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「纵死侠骨香」几个大字。下面绘的是春秋时另一个惨烈的故事「要离刺庆忌」。那要离身材既矮，且又独臂，但一股杀气直是摄人魂魄。一行注云：韩昌黎诗：想当施手时，巨刃摩天扬。又注：叱咤则风云变色。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "进门便觉精神一振，原来上方有一尺许见方的通风孔，不似其他\n石室那般气闷。一抹阳光从孔中透入，投在对面的石壁(wall)上。隐\n隐也能听见外面的鸟雀叽嚓飞过，令人片刻间神游物外。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom21.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/shihole6"
+      },
+      "file": "d/xiakedao/shiroom22.c",
+      "id": "d/xiakedao/shiroom22",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙上「不惭世上英」几个大字自左上斜至右下。右上及左下各绘两幅小图，均是手持棍棒的人形，并无故事。图侧及大字之间亦是密布小注。一行注云：心惭混沌。又一行注：象曰：元吉在上，大有庆也。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "只听劈啪之声不断，两个长脸汉子各持齐眉棍，正自印证武功。\n一旁的两人却是默不作声，以指作棍，在空中虚点虚刺。一名少女斜\n倚石壁(wall)，甚是疲倦，右侧长衫男子端着一盘点心，神色关注。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom22.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/shihole6"
+      },
+      "file": "d/xiakedao/shiroom23.c",
+      "id": "d/xiakedao/shiroom23",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "几个大字「谁能书阁下」在右侧直排。左边图上绘的是一名高瘦老者，正自端坐抚琴。只见他左手捻弦，右手虚扬，面上的微笑也甚是优雅。一行淡淡的注云：李侍郎致酒行：空将笺上两行书。又注：《道德经》云：反者道之动，弱者道之用。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "石室中有三个蒲团，仅正中蒲团坐有一人，正与一个面色焦黄的\n女子对掌。那女子似是行有余力，尚有闲暇不时瞟一眼石壁(wall)，\n空着的左手也在虚拟作势。一个书生手持笔墨，在地下随写随抹，摇\n头晃脑地很是得意。",
+      "objects": [],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom23.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/shihole6"
+      },
+      "file": "d/xiakedao/shiroom24.c",
+      "id": "d/xiakedao/shiroom24",
+      "item_desc": [
+        {
+          "label": "【石壁】",
+          "text": "墙的正上方刻着「白首太玄经」几个大字。字的下方刻的是密密麻麻的蝌蚪文，成千上万。文字排列甚不整齐，或横或竖，或直或斜。左下的大片甚至混成一团难分次序，委实难以辨认。\n\u001b009观摩:study wall\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里火光昏暗，只见那龙岛主与木岛主盘膝坐在锦垫之上，面对\n石壁(wall)，凝神苦思。此石室已是山腹最深处，却宽阔高大，足可\n容下近百人。洞中火把亦是其他洞的二三倍之多。",
+      "objects": [
+        {
+          "path": "kungfu/class/xiakedao/long",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xiakedao\") + \"/long\""
+        },
+        {
+          "path": "kungfu/class/xiakedao/mu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xiakedao\") + \"/mu\""
+        }
+      ],
+      "short": "石室",
+      "source": "d/xiakedao/shiroom24.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/dating"
+      },
+      "file": "d/xiakedao/shufang.c",
+      "id": "d/xiakedao/shufang",
+      "line": 14,
+      "long": "这里是书房，靠墙是一排书架，摆满了当今武林各个门派的武功\n密藉。石洞中间放着石桌和几个石凳，侠客岛龙木二岛主常常在这里\n读书。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "books[random(sizeof(books))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "书房",
+      "source": "d/xiakedao/shufang.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xiakedao/road8"
+      },
+      "file": "d/xiakedao/wangyun.c",
+      "id": "d/xiakedao/wangyun",
+      "item_desc": [
+        {
+          "label": "【小草】",
+          "text": "几珠碧绿的小草，你不禁想拿(take)起来。\n\u001b009拿下:take cao\n"
+        }
+      ],
+      "line": 10,
+      "long": "这里就是侠客岛最高的 \"望云台\" 。在这里你可以远望大海，\n运气好的时候还能看见一大奇景-- \"云海\" 。在石缝之间长着一颗\n松树，俗称 \"可怜松\" 。在松树周围还顽强的生长着几颗小草(cao)。",
+      "objects": [],
+      "short": "望云台",
+      "source": "d/xiakedao/wangyun.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/shibi"
+      },
+      "file": "d/xiakedao/wuchang.c",
+      "id": "d/xiakedao/wuchang",
+      "line": 6,
+      "long": "这是一个宽大的石洞，足可以装下几百人，两旁放着十八般兵器\n。四周零散的放着许多椅子，中间一大块铺着猩红色的地毯，武士们\n可以在这比试武功。",
+      "objects": [],
+      "short": "武场",
+      "source": "d/xiakedao/wuchang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/dating"
+      },
+      "file": "d/xiakedao/wuqiku.c",
+      "id": "d/xiakedao/wuqiku",
+      "line": 7,
+      "long": "这里是侠客岛的武器库，架上摆满了各种武器，任由来岛的武士\n们挑选。",
+      "objects": [
+        {
+          "path": "clone/weapon/zhujian",
+          "quantity": 2,
+          "raw": "\"/clone/weapon/zhujian\""
+        },
+        {
+          "path": "clone/weapon/zhubang",
+          "quantity": 2,
+          "raw": "\"/clone/weapon/zhubang\""
+        },
+        {
+          "path": "clone/weapon/changbian",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/changbian\""
+        },
+        {
+          "path": "clone/weapon/duanjian",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/duanjian\""
+        },
+        {
+          "path": "clone/weapon/gangdao",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/gangdao\""
+        }
+      ],
+      "short": "武器库",
+      "source": "d/xiakedao/wuqiku.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xiakedao/yingbin"
+      },
+      "file": "d/xiakedao/xiaodian.c",
+      "id": "d/xiakedao/xiaodian",
+      "line": 6,
+      "long": "这个小吃店布置简易，空空的石壁什么也没有，但生意却很好。\n顾客多是匆匆的江湖人，买点包子、鸡腿、米酒就赶路去了。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "小吃店",
+      "source": "d/xiakedao/xiaodian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/yingbin"
+      },
+      "file": "d/xiakedao/xiuxis.c",
+      "id": "d/xiakedao/xiuxis",
+      "line": 7,
+      "long": "这是一间石洞，洞内中间摆着几张大床，几张桌子，看来是个休\n息的地方，室中光线柔和，使人更增睡意。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/xiakedao/xiuxis.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/neiting"
+      },
+      "file": "d/xiakedao/xiuxis2.c",
+      "id": "d/xiakedao/xiuxis2",
+      "line": 8,
+      "long": "这是一间石洞，洞内中间摆着几张大床，几张桌子，看来是个休\n息的地方，室中光线柔和，使人更增睡意。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/xiakedao/xiuxis2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/henshan/hsroad9",
+        "south": "d/xiakedao/xkroad2"
+      },
+      "file": "d/xiakedao/xkroad1.c",
+      "id": "d/xiakedao/xkroad1",
+      "line": 6,
+      "long": "这里是南岭的一个山口。南面就是佛山了，北面是横亘湖南广东\n的五岭。这里地气炎热，百物速生快长，口音也远异中原了。",
+      "objects": [],
+      "short": "南岭山口",
+      "source": "d/xiakedao/xkroad1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/xkroad1",
+        "south": "d/xiakedao/xkroad3"
+      },
+      "file": "d/xiakedao/xkroad2.c",
+      "id": "d/xiakedao/xkroad2",
+      "line": 6,
+      "long": "佛山是岭南繁华大镇，廛市街井，处处笙歌悦耳。",
+      "objects": [],
+      "short": "佛山",
+      "source": "d/xiakedao/xkroad2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/foshan/southgate",
+        "south": "d/xiakedao/xkroad4"
+      },
+      "file": "d/xiakedao/xkroad3.c",
+      "id": "d/xiakedao/xkroad3",
+      "line": 5,
+      "long": "你走在珠江三角洲的平原小路上。此处向称鱼米之乡，有花果之\n都美誉，物产丰饶，民风淳朴。在这里隐居相必不错。",
+      "objects": [],
+      "short": "平原小路",
+      "source": "d/xiakedao/xkroad3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/xkroad5",
+        "north": "d/xiakedao/xkroad3",
+        "south": "d/xiakedao/haibin",
+        "west": "d/xiakedao/haigang"
+      },
+      "file": "d/xiakedao/xkroad4.c",
+      "id": "d/xiakedao/xkroad4",
+      "line": 6,
+      "long": "这是南海沿岸的偏僻小村，稀稀落落的几户人家。空地上晾着几\n顶渔网。南面就是波涛浩淼的南海了。向西走好象还有个渔港。东面\n是小村的沙滩晒网场。",
+      "objects": [],
+      "short": "南海渔村",
+      "source": "d/xiakedao/xkroad4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/xkroad6",
+        "west": "d/xiakedao/xkroad4"
+      },
+      "file": "d/xiakedao/xkroad5.c",
+      "id": "d/xiakedao/xkroad5",
+      "line": 7,
+      "long": "小村不大，却有个好大的晒网场。几个小孩在场中无忧地玩耍，\n声音喧闹。靠南海边上，有个渔夫面向大海，悠然垂钓。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/boy",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boy\""
+        },
+        {
+          "path": "d/xiakedao/npc/girl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girl\""
+        },
+        {
+          "path": "d/xiakedao/npc/yufu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yufu\""
+        }
+      ],
+      "short": "渔村晒网场",
+      "source": "d/xiakedao/xkroad5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xiakedao/xkroad5"
+      },
+      "file": "d/xiakedao/xkroad6.c",
+      "id": "d/xiakedao/xkroad6",
+      "line": 6,
+      "long": "小村的渔民小屋十分简陋，几乎没什么家当，壁上挂满了早用旧\n了的渔具。大概大人都出海了，只有一个小孩在屋里，看到你进来一\n脸惊惶。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/kid",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "渔村小屋",
+      "source": "d/xiakedao/xkroad6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/xiakedao/yadi.c",
+      "id": "d/xiakedao/yadi",
+      "item_desc": [
+        {
+          "label": "【水潭】",
+          "text": "碧绿碧绿的水，在阳光照耀下美丽级了，你不禁想游泳了(swim)。\n\u001b009游泳:swim water\n"
+        }
+      ],
+      "line": 11,
+      "long": "这就是悬崖谷底面了，出乎意料这是一个天然的湖泊，你现在在\n湖底，四周全是水(water)，不时有几条美丽的小鱼从你身边游过，四\n面并无明显出口。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "崖底",
+      "source": "d/xiakedao/yadi.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/xiaodian",
+        "out": "d/xiakedao/dongmen",
+        "south": "d/xiakedao/shidong2",
+        "west": "d/xiakedao/xiuxis"
+      },
+      "file": "d/xiakedao/yingbin.c",
+      "id": "d/xiakedao/yingbin",
+      "line": 7,
+      "long": "这是一个石洞，地下的青石板铺得甚是整齐，两旁有一些木制家\n具，整个房间并无特殊之处，但收拾得干干净净，一尘不染。东面是\n一个小吃店，西面是休息室。",
+      "objects": [],
+      "short": "迎宾馆",
+      "source": "d/xiakedao/yingbin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/pubu",
+        "south": "d/xiakedao/yongdao2"
+      },
+      "file": "d/xiakedao/yongdao1.c",
+      "id": "d/xiakedao/yongdao1",
+      "line": 8,
+      "long": "这是一条长长的甬道，两边点着油灯，光线虽暗，却也可辨道\n路，外面隐约能听见瀑布的隆隆水声，洞口水花飞溅，地面甚是湿润。",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/xiakedao/yongdao1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/yongdao1",
+        "south": "d/xiakedao/shidong1"
+      },
+      "file": "d/xiakedao/yongdao2.c",
+      "id": "d/xiakedao/yongdao2",
+      "line": 8,
+      "long": "这是一条长长的甬道，两边点着油灯，光线虽暗，却也可辨道\n路，甬道依着山腹中天然洞穴修凿而成，此处开凿的豁然开朗，有很\n多的江湖豪杰在此休息。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/haoke",
+          "quantity": 2,
+          "raw": "\"/d/huashan/npc/haoke\""
+        }
+      ],
+      "short": "甬道",
+      "source": "d/xiakedao/yongdao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xiakedao/dating",
+        "south": "d/xiakedao/shimen"
+      },
+      "file": "d/xiakedao/yongdao3.c",
+      "id": "d/xiakedao/yongdao3",
+      "line": 7,
+      "long": "这里往来者甚多，多数是急匆匆武林人物，亦有不少青衣弟子。\n许多人都手持食物边走边吃，惟恐耽误了时间。几个衣衫褴褛的乞丐\n便在墙边鼾然入睡。一个小僮踮起脚尖，正在添加灯油。",
+      "objects": [
+        {
+          "path": "d/xiakedao/npc/tongzi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tongzi\""
+        }
+      ],
+      "short": "甬道",
+      "source": "d/xiakedao/yongdao3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/haibin",
+        "west": "d/xiakedao/zhuwu2"
+      },
+      "file": "d/xiakedao/zhuwu.c",
+      "id": "d/xiakedao/zhuwu",
+      "line": 7,
+      "long": "这是一个用碗口粗大的竹子搭建的屋子，离地不足三尺。有一小竹梯\n搭在门口。",
+      "objects": [],
+      "short": "竹屋",
+      "source": "d/xiakedao/zhuwu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xiakedao/zhuwu"
+      },
+      "file": "d/xiakedao/zhuwu2.c",
+      "id": "d/xiakedao/zhuwu2",
+      "line": 7,
+      "long": "这是竹屋内部，里面几乎没有什么摆设，倒是有一盏古灯燃着，映得旁边的一尊泥佛的影子不住的晃动。整个屋子布置得极其朴素，看来主人是能耐的清苦的人。",
+      "objects": [],
+      "short": "竹屋",
+      "source": "d/xiakedao/zhuwu2.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/xiakedao/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 221,
+    "exits_dynamic": 0,
+    "exits_resolved": 221,
+    "exits_static": 221,
+    "exits_unresolved": 0,
+    "object_ref_entries": 34,
+    "rooms": 98,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 23,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 4
+  },
+  "strict_exits": false
+}

@@ -1,0 +1,579 @@
+{
+  "area": "d/xuedao",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "west": "d/xuedao/shandong2"
+      },
+      "file": "d/xuedao/eyabi.c",
+      "id": "d/xuedao/eyabi",
+      "line": 7,
+      "long": "这里是一处非常陡峭的崖壁，由于地方太狭窄，因此来这里练功的\n人并不多，但是血刀门弟子也有真不怕死的狠命之徒放了几个木人在这\n里练功。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "东崖壁",
+      "source": "d/xuedao/eyabi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/xuedao/sroad3"
+      },
+      "file": "d/xuedao/hollow.c",
+      "id": "d/xuedao/hollow",
+      "item_desc": [
+        {
+          "label": "【坑洞】",
+          "text": "一个深邃幽暗的洞穴。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是大雪山脚下的一个雪坑。丢满了各种杂物， 还有丐帮弟\n子收集的破铜烂铁等。坑边上有一个小洞。",
+      "objects": [
+        {
+          "path": "d/xuedao/npc/zhizhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhizhu\""
+        }
+      ],
+      "short": "雪坑",
+      "source": "d/xuedao/hollow.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuedao/jingji/east",
+        "north": "d/xuedao/jingji/north",
+        "south": "d/xuedao/jingji/south",
+        "west": "d/xuedao/jingji/west"
+      },
+      "file": "d/xuedao/jingji/center.c",
+      "id": "d/xuedao/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/xuedao/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xuedao/jingji/north",
+        "southwest": "d/xuedao/jingji/south",
+        "west": "d/xuedao/jingji/center"
+      },
+      "file": "d/xuedao/jingji/east.c",
+      "id": "d/xuedao/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/xuedao/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xuedao/wangyougu"
+      },
+      "file": "d/xuedao/jingji/enter.c",
+      "id": "d/xuedao/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/xuedao/wangyougu（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/xuedao/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xuedao/jingji/center",
+        "southeast": "d/xuedao/jingji/east",
+        "southwest": "d/xuedao/jingji/west"
+      },
+      "file": "d/xuedao/jingji/north.c",
+      "id": "d/xuedao/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/xuedao/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xuedao/jingji/center",
+        "northeast": "d/xuedao/jingji/east",
+        "northwest": "d/xuedao/jingji/west"
+      },
+      "file": "d/xuedao/jingji/south.c",
+      "id": "d/xuedao/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/xuedao/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuedao/jingji/center",
+        "northeast": "d/xuedao/jingji/north",
+        "southeast": "d/xuedao/jingji/south"
+      },
+      "file": "d/xuedao/jingji/west.c",
+      "id": "d/xuedao/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/xuedao/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xuedao/nroad5",
+        "southup": "d/xuedao/sroad3",
+        "westup": "d/xuedao/nroad2"
+      },
+      "file": "d/xuedao/nroad1.c",
+      "id": "d/xuedao/nroad1",
+      "line": 7,
+      "long": "山路越走越窄，能隐隐望见前方又分出了几条叉路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuedao/nroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuedao/nroad1",
+        "westup": "d/xuedao/nroad3"
+      },
+      "file": "d/xuedao/nroad2.c",
+      "id": "d/xuedao/nroad2",
+      "line": 7,
+      "long": "你走在一山路上，四周有一座座小山丘。能遥望见西南方大雪山\n的北麓。山前隐隐约约象是有一座寺院。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/guest",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/guest\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/xuedao/nroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuedao/nroad2",
+        "south": "d/xuedao/nroad4"
+      },
+      "file": "d/xuedao/nroad3.c",
+      "id": "d/xuedao/nroad3",
+      "line": 6,
+      "long": "这里山势比大雪山东面稍缓，也不是十分的严寒。山道两旁长得\n有稀稀拉拉的一些野草。四下毫无人迹，只有几只秃鹰在高处盘旋，\n俯视着茫茫雪山。",
+      "objects": [
+        {
+          "path": "d/xuedao/npc/eagle",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/eagle\""
+        }
+      ],
+      "short": "大雪山北麓",
+      "source": "d/xuedao/nroad3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xueshan/jingji/enter",
+        "north": "d/xuedao/nroad3",
+        "westup": "d/xueshan/shanmen"
+      },
+      "file": "d/xuedao/nroad4.c",
+      "id": "d/xuedao/nroad4",
+      "line": 6,
+      "long": "大雪山北麓的地势不是甚高，周围还有一些小山丘。西面有一座\n寺院依山而建。显得异常高大。寺院呈平顶梯型，多由大石砌成，墙\n体厚实，窗口窄小。",
+      "objects": [],
+      "short": "大雪山山路",
+      "source": "d/xuedao/nroad4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xuedao/nroad6",
+        "southup": "d/xuedao/nroad1"
+      },
+      "file": "d/xuedao/nroad5.c",
+      "id": "d/xuedao/nroad5",
+      "line": 5,
+      "long": "这是一条崎岖的山路，马队到了这里就不能在上去了。山路两旁杂草从\n生，路开始越来越难走。",
+      "objects": [
+        {
+          "path": "d/xuedao/npc/eagle",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/eagle\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/xuedao/nroad5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xuedao/nroad7",
+        "southup": "d/xuedao/nroad5"
+      },
+      "file": "d/xuedao/nroad6.c",
+      "id": "d/xuedao/nroad6",
+      "line": 5,
+      "long": "你走在一山路上，四周有一座座小山丘。远处可以看见终年积雪\n的山尖。周围的树草已经很难看得到了。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuedao/nroad6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xueshan/shanjiao",
+        "south": "d/xuedao/nroad6"
+      },
+      "file": "d/xuedao/nroad7.c",
+      "id": "d/xuedao/nroad7",
+      "line": 5,
+      "long": "你走在一山路上，四周有一座座小山丘。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuedao/nroad7.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xuedao/shandong2"
+      },
+      "file": "d/xuedao/nyabi.c",
+      "id": "d/xuedao/nyabi",
+      "line": 6,
+      "long": "这里是一处陡峭的崖壁，地上到处是被踩得黑乎乎的积雪。零零落\n落的有几个血刀弟子在练功。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "北崖壁",
+      "source": "d/xuedao/nyabi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/xuedao/sroad8"
+      },
+      "file": "d/xuedao/shandong1.c",
+      "id": "d/xuedao/shandong1",
+      "line": 5,
+      "long": "空空荡荡一个山洞，倒也还算干净，尽头摆了一张石床。",
+      "objects": [
+        {
+          "path": "d/xuedao/obj/dachang",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/dachang\""
+        }
+      ],
+      "short": "山洞",
+      "source": "d/xuedao/shandong1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuedao/eyabi",
+        "enter": "d/xuedao/shandong3",
+        "north": "d/xuedao/nyabi",
+        "south": "d/xuedao/syabi",
+        "west": "d/xuedao/sroad9"
+      },
+      "file": "d/xuedao/shandong2.c",
+      "id": "d/xuedao/shandong2",
+      "line": 7,
+      "long": "山谷里积雪被拢成几个雪堆，这里时常有人扫除积雪。你前面的峭\n壁下隐隐约约有一个山洞。南北两旁都是崖壁，东面则是一处峭壁，非\n常险要。",
+      "objects": [
+        {
+          "path": "kungfu/class/xuedao/baoxiang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xuedao\") + \"/baoxiang\""
+        }
+      ],
+      "short": "洞口",
+      "source": "d/xuedao/shandong2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuedao/xiuxishi",
+        "out": "d/xuedao/shandong2"
+      },
+      "file": "d/xuedao/shandong3.c",
+      "id": "d/xuedao/shandong3",
+      "line": 6,
+      "long": "这是一个小小的山洞，血刀老祖的藏身之地。由於此地比较隐秘，\n仇家很难寻到这来。洞底有一张供桌，上面供了什麽东西，你看不清。\n壁上画了一些模糊不清的文字图案，也不知道是些什么。",
+      "objects": [
+        {
+          "path": "kungfu/class/xuedao/laozu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xuedao\")+\"/laozu\""
+        },
+        {
+          "path": "d/xuedao/npc/x_lama",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/x_lama\""
+        }
+      ],
+      "short": "山洞",
+      "source": "d/xuedao/shandong3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/nanheqiaos",
+        "westup": "d/xuedao/sroad2"
+      },
+      "file": "d/xuedao/sroad1.c",
+      "id": "d/xuedao/sroad1",
+      "line": 5,
+      "long": "川西多是崇山峻岭，交通不便。一条山路蜿蜒在山间，连接着\n藏边和中原。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuedao/sroad1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuedao/sroad1",
+        "westup": "d/xuedao/sroad3"
+      },
+      "file": "d/xuedao/sroad2.c",
+      "id": "d/xuedao/sroad2",
+      "line": 5,
+      "long": "一条山路蜿蜒在山间。向西望去，可以见到大雪山的银色的雪\n顶在熠熠生辉。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuedao/sroad2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuedao/sroad2",
+        "northdown": "d/xuedao/nroad1",
+        "westup": "d/xuedao/sroad4"
+      },
+      "file": "d/xuedao/sroad3.c",
+      "id": "d/xuedao/sroad3",
+      "item_desc": [
+        {
+          "label": "【雪坑】",
+          "text": "一个雪坑，似乎可以跳(jump)下去。\n\u001b009跳下去:jump hollow\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是靠近川西的崇山峻岭，怪石嶙峋。再往东去就是川西边缘了。\n往西有一座雪山高耸入云。路边上有一个大雪坑(hollow)。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/xuedao/sroad3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuedao/sroad3",
+        "westup": "d/xuedao/sroad5"
+      },
+      "file": "d/xuedao/sroad4.c",
+      "id": "d/xuedao/sroad4",
+      "line": 5,
+      "long": "这里已经到了藏边，大雪山的山口。大雪山又叫岷山，位于川\n藏之间，由于山势高峻，山顶有终年不化的积雪，故而得名。四下\n毫无人迹，只有几只秃鹰在高处盘旋，俯视着茫茫雪山。",
+      "objects": [
+        {
+          "path": "d/xuedao/npc/eagle",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/eagle\""
+        }
+      ],
+      "short": "大雪山口",
+      "source": "d/xuedao/sroad4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuedao/sroad4",
+        "southup": "d/xuedao/sroad6"
+      },
+      "file": "d/xuedao/sroad5.c",
+      "id": "d/xuedao/sroad5",
+      "line": 5,
+      "long": "这儿遍地冰雪，你眼前白皑皑的一片。从东边爬上来的，心跳开始加速。",
+      "objects": [],
+      "short": "大雪山",
+      "source": "d/xuedao/sroad5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/xuedao/sroad5",
+        "westup": "d/xuedao/sroad7"
+      },
+      "file": "d/xuedao/sroad6.c",
+      "id": "d/xuedao/sroad6",
+      "line": 5,
+      "long": "冰天雪地，寒风刺骨。不是内力高深的人，已然经受不住了。",
+      "objects": [],
+      "short": "大雪山口",
+      "source": "d/xuedao/sroad6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xuedao/sroad6",
+        "southdown": "d/xuedao/sroad8"
+      },
+      "file": "d/xuedao/sroad7.c",
+      "id": "d/xuedao/sroad7",
+      "line": 8,
+      "long": "群山环绕，四周积雪终年不化。南边不远处有一个山谷。",
+      "objects": [
+        {
+          "path": "d/xuedao/npc/caiyaoren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/caiyaoren\""
+        }
+      ],
+      "short": "大雪山口",
+      "source": "d/xuedao/sroad7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/xuedao/shandong1",
+        "north": "d/xuedao/wangyougu",
+        "northup": "d/xuedao/sroad7"
+      },
+      "file": "d/xuedao/sroad8.c",
+      "id": "d/xuedao/sroad8",
+      "line": 9,
+      "long": "一个宽大山谷，群山环绕，山顶上全是白闪闪的积雪，山谷南方有\n两个山洞。附近有几棵说不出什么名字的古树，下面有一些乱七八糟的\n零碎(mash)堆摆在那里，不知道里面都有什么。",
+      "objects": [],
+      "short": "大雪山山谷",
+      "source": "d/xuedao/sroad8.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xuedao/shandong2",
+        "northdown": "d/xuedao/wangyougu"
+      },
+      "file": "d/xuedao/sroad9.c",
+      "id": "d/xuedao/sroad9",
+      "line": 5,
+      "long": "山谷里遍地积雪，四周都是峭壁。只北面有一个出口，东面似乎有\n个山洞。",
+      "objects": [
+        {
+          "path": "kungfu/class/xuedao/shengdi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xuedao\") + \"/shengdi\""
+        }
+      ],
+      "short": "大雪山山谷",
+      "source": "d/xuedao/sroad9.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xuedao/shandong2"
+      },
+      "file": "d/xuedao/syabi.c",
+      "id": "d/xuedao/syabi",
+      "line": 6,
+      "long": "这里是一处陡峭的崖壁，地上到处是被踩得黑乎乎的积雪。零零落\n落的有几个血刀弟子在练功。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "南崖壁",
+      "source": "d/xuedao/syabi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xuedao/jingji/enter",
+        "southeast": "d/xuedao/sroad9",
+        "southwest": "d/xuedao/sroad8"
+      },
+      "file": "d/xuedao/wangyougu.c",
+      "id": "d/xuedao/wangyougu",
+      "line": 5,
+      "long": "这里乃是大轮寺外一处僻静所在，四下绝无人迹。前前後後，大大\n小小几百座佛塔，被白得耀眼的雪被披盖着。银白色的山野、雪地里闪\n耀着红色和蓝色的光带，五彩缤纷，迷宫一样的琼楼仙阁在你眼前出现。\n南面一条小径不知通往何处。",
+      "objects": [
+        {
+          "path": "d/xuedao/npc/zhuoma",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhuoma\""
+        },
+        {
+          "path": "d/xuedao/npc/yangzong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yangzong\""
+        },
+        {
+          "path": "kungfu/class/xuedao/shanyong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xuedao\")+\"/shanyong\""
+        }
+      ],
+      "short": "忘忧谷",
+      "source": "d/xuedao/wangyougu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xuedao/shandong3"
+      },
+      "file": "d/xuedao/xiuxishi.c",
+      "id": "d/xuedao/xiuxishi",
+      "line": 7,
+      "long": "这里是一个小小的山洞，地上铺了很多茅草，非常干燥，光线\n有些昏暗，只是西面透出一些亮光。你不禁觉得有些累了，一时忍\n不住想躺下睡睡。",
+      "objects": [],
+      "short": "侧洞",
+      "source": "d/xuedao/xiuxishi.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/xuedao/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 69,
+    "exits_dynamic": 0,
+    "exits_resolved": 69,
+    "exits_static": 69,
+    "exits_unresolved": 0,
+    "object_ref_entries": 17,
+    "rooms": 31,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 14,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

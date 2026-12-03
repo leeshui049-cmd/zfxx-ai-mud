@@ -1,0 +1,838 @@
+{
+  "area": "d/wudie",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/wudie/wdt",
+        "north": "d/wudie/dyt"
+      },
+      "file": "d/wudie/cdt.c",
+      "id": "d/wudie/cdt",
+      "line": 8,
+      "long": "这就是艳蝶堂了，这里什么也没有，只是墙上挂着一副画，画着一\n美丽女子，相传就是香香公主，画上还题了一首陈家洛为了祭香香公主\n的诗：“浩浩愁，茫茫劫，短歌终，明月缺。郁郁佳城，中有碧血。碧\n亦有时尽，血亦有时灭，一缕香魂无断绝！是耶非耶？化为蝴蝶。”\n红尘自有痴情者，莫笑痴情太痴狂！若非一番寒彻骨，那得梅花扑鼻香！\n你或许可以从画像中领悟（yanzou）到什么。",
+      "objects": [],
+      "short": "彩蝶堂",
+      "source": "d/wudie/cdt.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudie/pjt",
+        "south": "d/wudie/cdt"
+      },
+      "file": "d/wudie/dyt.c",
+      "id": "d/wudie/dyt",
+      "line": 8,
+      "long": "这里是一处平地，是琼雅蝶练剑的地方，因为彩碟快要死的时候都\n会飞到这里来，死后就留下它那翅膀。微风吹过，片片彩碟的翅膀\n随风起舞，琼雅蝶就是在这里练成了旷世绝学---蝶翼剑法。你或许\n在这里能领悟（lianxi）蝶翼剑法的精髓。",
+      "objects": [],
+      "short": "蝶翼堂",
+      "source": "d/wudie/dyt.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudie/jingji/east",
+        "north": "d/wudie/jingji/north",
+        "south": "d/wudie/jingji/south",
+        "west": "d/wudie/jingji/west"
+      },
+      "file": "d/wudie/jingji/center.c",
+      "id": "d/wudie/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/wudie/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/jingji/north",
+        "southwest": "d/wudie/jingji/south",
+        "west": "d/wudie/jingji/center"
+      },
+      "file": "d/wudie/jingji/east.c",
+      "id": "d/wudie/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/wudie/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudie/jm"
+      },
+      "file": "d/wudie/jingji/enter.c",
+      "id": "d/wudie/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/wudie/jm（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/wudie/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudie/jingji/center",
+        "southeast": "d/wudie/jingji/east",
+        "southwest": "d/wudie/jingji/west"
+      },
+      "file": "d/wudie/jingji/north.c",
+      "id": "d/wudie/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/wudie/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/jingji/center",
+        "northeast": "d/wudie/jingji/east",
+        "northwest": "d/wudie/jingji/west"
+      },
+      "file": "d/wudie/jingji/south.c",
+      "id": "d/wudie/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/wudie/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudie/jingji/center",
+        "northeast": "d/wudie/jingji/north",
+        "southeast": "d/wudie/jingji/south"
+      },
+      "file": "d/wudie/jingji/west.c",
+      "id": "d/wudie/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/wudie/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudie/jingji/enter",
+        "north": "d/wudie/qjm",
+        "southdown": "d/wudie/shanlu40"
+      },
+      "file": "d/wudie/jm.c",
+      "id": "d/wudie/jm",
+      "line": 8,
+      "long": "这里去碟舞山庄的必经之路，群山尽收眼底，白云在你的脚下缭\n绕。只有一条铺着鹅卵石的小径向前伸延，小路两旁是一排茂密的松\n林。走在小路上，给人一种心旷神怡的感觉。",
+      "objects": [
+        {
+          "path": "d/wudie/npc/diefeng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/diefeng\""
+        }
+      ],
+      "short": "景门",
+      "source": "d/wudie/jm.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudie/rht",
+        "south": "d/wudie/wdt",
+        "west": "d/wudie/dyt"
+      },
+      "file": "d/wudie/pjt.c",
+      "id": "d/wudie/pjt",
+      "line": 8,
+      "long": "这里种满了珍贵的药材，不知从哪搜罗了这么多？有千年何首乌，\n长白山老人参。更让人不可思议的是在园子的一个角落里，有一堆雪终\n年不化，雪中开着几朵白花，这就是武林人士梦寐以求的天山雪莲。还\n有许许多多的药材。真是数不胜数。",
+      "objects": [],
+      "short": "飘锦园",
+      "source": "d/wudie/pjt.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/wdt",
+        "south": "d/wudie/qjm"
+      },
+      "file": "d/wudie/pxt.c",
+      "id": "d/wudie/pxt",
+      "line": 8,
+      "long": "刚一进园，一股很特别的香气扑面而来，不由深深的吸了一口，浑\n身的疲劳和饥饿完全消失了。园正中是一个池塘，池塘里盛开着几朵硕\n大的白花，原来香气正是这白花所放。向前一看，你惊呆了，前面居然\n有一片彩色的云在动，你情不自禁加快步伐......",
+      "objects": [],
+      "short": "飘香园",
+      "source": "d/wudie/pxt.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/pxt",
+        "south": "d/wudie/jm"
+      },
+      "file": "d/wudie/qjm.c",
+      "id": "d/wudie/qjm",
+      "line": 8,
+      "long": "来到园中，不由自主被园中的景物吸引。园中遍布不知名的奇花异\n草。前面是一帘巨大的瀑布。溅起层层水雾，在阳光照耀下，架起一座\n彩虹。瀑布下面是一个碧绿的水潭，倒影着奇花异草。水潭当中有一座\n假山。假山上肯定很好玩，还是跳(jump)上去耍一下。",
+      "objects": [],
+      "short": "琼景园",
+      "source": "d/wudie/qjm.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudie/ydt",
+        "west": "d/wudie/pjt"
+      },
+      "file": "d/wudie/rht.c",
+      "id": "d/wudie/rht",
+      "line": 8,
+      "long": "这是蝶翼山庄的花园，种有各种花卉，园正中有黄花排开来长达数\n丈，密密层层，奇香扑鼻。园四周的围墙上种满掉兰，墙边种着牡丹，\n皆是稀世珍品。不时不知从何处飞了蝴蝶在花间戏耍！",
+      "objects": [],
+      "short": "蕊花堂",
+      "source": "d/wudie/rht.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wudie/shanlu2",
+        "southeast": "d/hainan/underhill2"
+      },
+      "file": "d/wudie/shanlu.c",
+      "id": "d/wudie/shanlu",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu2"
+      },
+      "file": "d/wudie/shanlu1.c",
+      "id": "d/wudie/shanlu1",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu11",
+        "southwest": "d/wudie/shanlu9"
+      },
+      "file": "d/wudie/shanlu10.c",
+      "id": "d/wudie/shanlu10",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu12",
+        "southeast": "d/wudie/shanlu10"
+      },
+      "file": "d/wudie/shanlu11.c",
+      "id": "d/wudie/shanlu11",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu11.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu13",
+        "south": "d/wudie/shanlu11"
+      },
+      "file": "d/wudie/shanlu12.c",
+      "id": "d/wudie/shanlu12",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu12.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu14",
+        "southdown": "d/wudie/shanlu12"
+      },
+      "file": "d/wudie/shanlu13.c",
+      "id": "d/wudie/shanlu13",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu13.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu15",
+        "southdown": "d/wudie/shanlu13"
+      },
+      "file": "d/wudie/shanlu14.c",
+      "id": "d/wudie/shanlu14",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu14.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu16",
+        "southdown": "d/wudie/shanlu14"
+      },
+      "file": "d/wudie/shanlu15.c",
+      "id": "d/wudie/shanlu15",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu15.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu17",
+        "southeast": "d/wudie/shanlu15"
+      },
+      "file": "d/wudie/shanlu16.c",
+      "id": "d/wudie/shanlu16",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu16.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu18",
+        "southeast": "d/wudie/shanlu16"
+      },
+      "file": "d/wudie/shanlu17.c",
+      "id": "d/wudie/shanlu17",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu17.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu19",
+        "southeast": "d/wudie/shanlu17"
+      },
+      "file": "d/wudie/shanlu18.c",
+      "id": "d/wudie/shanlu18",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu18.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu20",
+        "southeast": "d/wudie/shanlu17"
+      },
+      "file": "d/wudie/shanlu19.c",
+      "id": "d/wudie/shanlu19",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu19.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu3",
+        "southdown": "d/wudie/shanlu1",
+        "southwest": "d/wudie/shanlu"
+      },
+      "file": "d/wudie/shanlu2.c",
+      "id": "d/wudie/shanlu2",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu21",
+        "southwest": "d/wudie/shanlu19"
+      },
+      "file": "d/wudie/shanlu20.c",
+      "id": "d/wudie/shanlu20",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu20.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu22",
+        "southdown": "d/wudie/shanlu20"
+      },
+      "file": "d/wudie/shanlu21.c",
+      "id": "d/wudie/shanlu21",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu21.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu23",
+        "south": "d/wudie/shanlu21"
+      },
+      "file": "d/wudie/shanlu22.c",
+      "id": "d/wudie/shanlu22",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu22.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu24",
+        "south": "d/wudie/shanlu22"
+      },
+      "file": "d/wudie/shanlu23.c",
+      "id": "d/wudie/shanlu23",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu23.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu25",
+        "southeast": "d/wudie/shanlu23"
+      },
+      "file": "d/wudie/shanlu24.c",
+      "id": "d/wudie/shanlu24",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu24.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu26",
+        "southeast": "d/wudie/shanlu24"
+      },
+      "file": "d/wudie/shanlu25.c",
+      "id": "d/wudie/shanlu25",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu25.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu27",
+        "southdown": "d/wudie/shanlu25"
+      },
+      "file": "d/wudie/shanlu26.c",
+      "id": "d/wudie/shanlu26",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu26.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu28",
+        "southeast": "d/wudie/shanlu26"
+      },
+      "file": "d/wudie/shanlu27.c",
+      "id": "d/wudie/shanlu27",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu27.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu29",
+        "south": "d/wudie/shanlu27"
+      },
+      "file": "d/wudie/shanlu28.c",
+      "id": "d/wudie/shanlu28",
+      "line": 8,
+      "long": "慢慢陡峭起来，举头隐见云间山峰。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu28.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wudie/shanlu30",
+        "southdown": "d/wudie/shanlu28"
+      },
+      "file": "d/wudie/shanlu29.c",
+      "id": "d/wudie/shanlu29",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu29.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu4",
+        "southeast": "d/wudie/shanlu2"
+      },
+      "file": "d/wudie/shanlu3.c",
+      "id": "d/wudie/shanlu3",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu31",
+        "southwest": "d/wudie/shanlu29"
+      },
+      "file": "d/wudie/shanlu30.c",
+      "id": "d/wudie/shanlu30",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [
+        {
+          "path": "d/wudie/npc/dieqing",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dieqing\""
+        }
+      ],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu30.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu32",
+        "south": "d/wudie/shanlu30"
+      },
+      "file": "d/wudie/shanlu31.c",
+      "id": "d/wudie/shanlu31",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu31.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu33",
+        "south": "d/wudie/shanlu31"
+      },
+      "file": "d/wudie/shanlu32.c",
+      "id": "d/wudie/shanlu32",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu32.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu34",
+        "southeast": "d/wudie/shanlu32"
+      },
+      "file": "d/wudie/shanlu33.c",
+      "id": "d/wudie/shanlu33",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu33.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu35",
+        "southdown": "d/wudie/shanlu33"
+      },
+      "file": "d/wudie/shanlu34.c",
+      "id": "d/wudie/shanlu34",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu34.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu36",
+        "southdown": "d/wudie/shanlu34"
+      },
+      "file": "d/wudie/shanlu35.c",
+      "id": "d/wudie/shanlu35",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu35.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu37",
+        "southdown": "d/wudie/shanlu35"
+      },
+      "file": "d/wudie/shanlu36.c",
+      "id": "d/wudie/shanlu36",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu36.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu38",
+        "south": "d/wudie/shanlu36"
+      },
+      "file": "d/wudie/shanlu37.c",
+      "id": "d/wudie/shanlu37",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu37.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudie/shanlu39",
+        "southeast": "d/wudie/shanlu37"
+      },
+      "file": "d/wudie/shanlu38.c",
+      "id": "d/wudie/shanlu38",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu38.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu40",
+        "southeast": "d/wudie/shanlu38"
+      },
+      "file": "d/wudie/shanlu39.c",
+      "id": "d/wudie/shanlu39",
+      "line": 8,
+      "long": "远远的你已经可以看见山顶的舞蝶山庄，山庄彩云琼绕。\n朵朵彩云在围绕在山庄周围看来那里是遥不可及的仙境。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu39.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudie/shanlu5",
+        "south": "d/wudie/shanlu3"
+      },
+      "file": "d/wudie/shanlu4.c",
+      "id": "d/wudie/shanlu4",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/jm",
+        "southdown": "d/wudie/shanlu39"
+      },
+      "file": "d/wudie/shanlu40.c",
+      "id": "d/wudie/shanlu40",
+      "line": 8,
+      "long": "前面就是舞蝶仙境了。虚无的仙境近在眼前，你似乎都不敢相信。",
+      "objects": [],
+      "short": "山路尽头",
+      "source": "d/wudie/shanlu40.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wudie/shanlu6",
+        "southup": "d/wudie/shanlu4"
+      },
+      "file": "d/wudie/shanlu5.c",
+      "id": "d/wudie/shanlu5",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/shanlu7",
+        "southwest": "d/wudie/shanlu5"
+      },
+      "file": "d/wudie/shanlu6.c",
+      "id": "d/wudie/shanlu6",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu8",
+        "south": "d/wudie/shanlu6"
+      },
+      "file": "d/wudie/shanlu7.c",
+      "id": "d/wudie/shanlu7",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wudie/shanlu9",
+        "southdown": "d/wudie/shanlu7"
+      },
+      "file": "d/wudie/shanlu8.c",
+      "id": "d/wudie/shanlu8",
+      "line": 8,
+      "long": "小路上人烟很少，周围景色秀美，犹如人间仙景。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wudie/shanlu10",
+        "southdown": "d/wudie/shanlu8"
+      },
+      "file": "d/wudie/shanlu9.c",
+      "id": "d/wudie/shanlu9",
+      "line": 8,
+      "long": "山间小路曲径通幽，雀鸣花响好不自在。",
+      "objects": [],
+      "short": "山间小路",
+      "source": "d/wudie/shanlu9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudie/ydt",
+        "north": "d/wudie/pjt",
+        "south": "d/wudie/pxt",
+        "west": "d/wudie/cdt"
+      },
+      "file": "d/wudie/wdt.c",
+      "id": "d/wudie/wdt",
+      "line": 8,
+      "long": "走进来一看，这哪是什么彩色的云，原来是漫天在飞的彩蝶，红\n的，黑的，黄的......什么颜色都有。园中有一石碑，碑上刻着一首诗：\n山青绿水花满地，舞蝶群群伴君行。\n遥视彩云落人间，确见花蝶满园香。",
+      "objects": [
+        {
+          "path": "d/wudie/npc/yadie",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yadie\""
+        }
+      ],
+      "short": "舞蝶堂",
+      "source": "d/wudie/wdt.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudie/rht",
+        "west": "d/wudie/wdt"
+      },
+      "file": "d/wudie/ydt.c",
+      "id": "d/wudie/ydt",
+      "line": 8,
+      "long": "这里是琼雅蝶休息的地方，布置的非常雅致，窗边放一张书桌，桌\n上摆满了秘籍，一张楠木床，床边有一张梳妆台，墙上挂着一把古色古\n香的宝剑。不时还有彩碟飞进飞出。",
+      "objects": [],
+      "short": "艳蝶堂",
+      "source": "d/wudie/ydt.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/wudie/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 121,
+    "exits_dynamic": 0,
+    "exits_resolved": 121,
+    "exits_static": 121,
+    "exits_unresolved": 0,
+    "object_ref_entries": 3,
+    "rooms": 56,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 3,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

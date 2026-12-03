@@ -1,0 +1,32 @@
+{
+  "telnet_port": 16001,
+  "ws_port": 16004,
+  "account_placeholder": "probeuser01║probe123║127.0.0.1║probe@invalid",
+  "checks": {
+    "telnet_16001_listening": true,
+    "ws_16004_listening": true,
+    "telnet_version_ok": true,
+    "telnet_login_esc0000008": true,
+    "telnet_create_silent": true,
+    "telnet_look_has_guangchang": true,
+    "telnet_look_has_title_marker": true,
+    "telnet_look_has_exit_row": true,
+    "telnet_go_reaches_dongdajie": true,
+    "telnet_exits_lists": true,
+    "ws_version_ok": true,
+    "ws_login_esc0000008": true,
+    "ws_create_silent": true,
+    "ws_look_has_guangchang": true,
+    "ws_look_has_title_marker": true,
+    "ws_go_reaches_dongdajie": true,
+    "ws_all_frames_binary": true,
+    "ws_subprotocol_ascii": true,
+    "ws_accept_matches_rfc6455": true,
+    "port_16001_released": true,
+    "port_16004_released": true
+  },
+  "exit_codes": {
+    "capture": 0,
+    "server": 1
+  }
+}

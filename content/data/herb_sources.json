@@ -1,0 +1,1992 @@
+{
+  "ingredients": {
+    "chenpi": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "陈皮",
+      "name_src": "clone/herb/chenpi.c:7",
+      "path": "clone/herb/chenpi",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dahuan",
+          "src": "clone/medicine/dahuan.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dieda",
+          "src": "clone/medicine/dieda.c:17"
+        },
+        {
+          "count": 1,
+          "id": "huojin",
+          "src": "clone/medicine/huojin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jiedu",
+          "src": "clone/medicine/jiedu.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jingqi",
+          "src": "clone/medicine/jingqi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tianxin",
+          "src": "clone/medicine/tianxin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:18",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "chuanwu": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "川乌",
+      "name_src": "clone/herb/chuanwu.c:7",
+      "path": "clone/herb/chuanwu",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "dahuan",
+          "src": "clone/medicine/dahuan.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dieda",
+          "src": "clone/medicine/dieda.c:17"
+        },
+        {
+          "count": 1,
+          "id": "huojin",
+          "src": "clone/medicine/huojin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jingqi",
+          "src": "clone/medicine/jingqi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "liuhe",
+          "src": "clone/medicine/liuhe.c:17"
+        },
+        {
+          "count": 1,
+          "id": "qingxin",
+          "src": "clone/medicine/qingxin.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tianxin",
+          "src": "clone/medicine/tianxin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:19",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "dangui": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "当归",
+      "name_src": "clone/herb/dangui.c:7",
+      "path": "clone/herb/dangui",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dahuan",
+          "src": "clone/medicine/dahuan.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dieda",
+          "src": "clone/medicine/dieda.c:17"
+        },
+        {
+          "count": 1,
+          "id": "huojin",
+          "src": "clone/medicine/huojin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jingqi",
+          "src": "clone/medicine/jingqi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        },
+        {
+          "count": 1,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:21",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "duhuo": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "独活",
+      "name_src": "clone/herb/duhuo.c:7",
+      "path": "clone/herb/duhuo",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        },
+        {
+          "count": 1,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tianxin",
+          "src": "clone/medicine/tianxin.c:17"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:22",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "fuzi": {
+      "drops": [],
+      "gathers": [
+        {
+          "default_static_reachable": false,
+          "quantity_expression": "random(2)",
+          "room": "d/kunlun/conglinggu",
+          "src": "d/kunlun/conglinggu.c:21",
+          "world": "full"
+        }
+      ],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": true,
+        "shop_items": false
+      },
+      "name": "附子",
+      "name_src": "clone/herb/fuzi.c:7",
+      "path": "clone/herb/fuzi",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "tianxin",
+          "src": "clone/medicine/tianxin.c:17"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:24",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "expression": "random(2)",
+          "kind": "dynamic_room_quantity",
+          "src": "d/kunlun/conglinggu.c:21"
+        },
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "gsliu": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "干石榴",
+      "name_src": "clone/herb/gsliu.c:7",
+      "path": "clone/herb/gsliu",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "jiedu",
+          "src": "clone/medicine/jiedu.c:17"
+        },
+        {
+          "count": 1,
+          "id": "liuhe",
+          "src": "clone/medicine/liuhe.c:17"
+        },
+        {
+          "count": 1,
+          "id": "qingxin",
+          "src": "clone/medicine/qingxin.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tianxin",
+          "src": "clone/medicine/tianxin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:25",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "guiwei": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "归尾",
+      "name_src": "clone/herb/guiwei.c:7",
+      "path": "clone/herb/guiwei",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:26",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "hafen": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "蛤粉",
+      "name_src": "clone/herb/hafen.c:7",
+      "path": "clone/herb/hafen",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:27",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "heshouwu": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "何首乌",
+      "name_src": "clone/herb/heshouwu.c:7",
+      "path": "clone/herb/heshouwu",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dahuan",
+          "src": "clone/medicine/dahuan.c:18"
+        },
+        {
+          "count": 2,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "huojin",
+          "src": "clone/medicine/huojin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        },
+        {
+          "count": 2,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        },
+        {
+          "count": 1,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao",
+          "price": null,
+          "room": "d/city/yaopu_neishi",
+          "room_src": "d/city/yaopu_neishi.c:15",
+          "src": "d/city/npc/sell_yao.c:28",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "honghua": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "红花",
+      "name_src": "clone/herb/honghua.c:7",
+      "path": "clone/herb/honghua",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dahuan",
+          "src": "clone/medicine/dahuan.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dieda",
+          "src": "clone/medicine/dieda.c:17"
+        },
+        {
+          "count": 1,
+          "id": "huojin",
+          "src": "clone/medicine/huojin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jingqi",
+          "src": "clone/medicine/jingqi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        },
+        {
+          "count": 1,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        },
+        {
+          "count": 1,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:17",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "juhua": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "菊花",
+      "name_src": "clone/herb/juhua.c:7",
+      "path": "clone/herb/juhua",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "jiedu",
+          "src": "clone/medicine/jiedu.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:19",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "lanhua": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "兰花",
+      "name_src": "clone/herb/lanhua.c:7",
+      "path": "clone/herb/lanhua",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "jiedu",
+          "src": "clone/medicine/jiedu.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:20",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "lingzhi": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "灵芝",
+      "name_src": "clone/herb/lingzhi.c:7",
+      "path": "clone/herb/lingzhi",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:22",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "lurong": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "鹿茸",
+      "name_src": "clone/herb/lurong.c:7",
+      "path": "clone/herb/lurong",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        },
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        },
+        {
+          "count": 1,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:23",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "mahuang": {
+      "drops": [],
+      "gathers": [
+        {
+          "default_static_reachable": false,
+          "quantity_expression": "random(2)",
+          "room": "d/kunlun/conglinggu",
+          "src": "d/kunlun/conglinggu.c:23",
+          "world": "full"
+        }
+      ],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": true,
+        "shop_items": false
+      },
+      "name": "麻黄",
+      "name_src": "clone/herb/mahuang.c:5",
+      "path": "clone/herb/mahuang",
+      "recipes": [
+        {
+          "count": 2,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:24",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "expression": "random(2)",
+          "kind": "dynamic_room_quantity",
+          "src": "d/kunlun/conglinggu.c:23"
+        },
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "moyao": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "没药",
+      "name_src": "clone/herb/moyao.c:7",
+      "path": "clone/herb/moyao",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dahuan",
+          "src": "clone/medicine/dahuan.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dieda",
+          "src": "clone/medicine/dieda.c:17"
+        },
+        {
+          "count": 1,
+          "id": "huojin",
+          "src": "clone/medicine/huojin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jingqi",
+          "src": "clone/medicine/jingqi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tianxin",
+          "src": "clone/medicine/tianxin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        },
+        {
+          "count": 1,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:25",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "niuxi": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "牛膝",
+      "name_src": "clone/herb/niuxi.c:7",
+      "path": "clone/herb/niuxi",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:27",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "renshen": {
+      "drops": [],
+      "gathers": [
+        {
+          "default_static_reachable": false,
+          "quantity_expression": "random(2)",
+          "room": "d/kunlun/conglinggu",
+          "src": "d/kunlun/conglinggu.c:22",
+          "world": "full"
+        }
+      ],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": true,
+        "shop_items": false
+      },
+      "name": "人参",
+      "name_src": "clone/herb/renshen.c:7",
+      "path": "clone/herb/renshen",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        },
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 2,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        },
+        {
+          "count": 1,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        },
+        {
+          "count": 1,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao1",
+          "price": null,
+          "room": "d/city/yaopu_neishi1",
+          "room_src": "d/city/yaopu_neishi1.c:15",
+          "src": "d/city/npc/sell_yao1.c:29",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "expression": "random(2)",
+          "kind": "dynamic_room_quantity",
+          "src": "d/kunlun/conglinggu.c:22"
+        },
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "shancha": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "山茶花",
+      "name_src": "clone/herb/shancha.c:7",
+      "path": "clone/herb/shancha",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        },
+        {
+          "count": 1,
+          "id": "liuhe",
+          "src": "clone/medicine/liuhe.c:17"
+        },
+        {
+          "count": 1,
+          "id": "qingxin",
+          "src": "clone/medicine/qingxin.c:18"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao2",
+          "price": null,
+          "room": "d/city/yaopu_neishi2",
+          "room_src": "d/city/yaopu_neishi2.c:15",
+          "src": "d/city/npc/sell_yao2.c:19",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "shedan": {
+      "drops": [
+        {
+          "chance": null,
+          "default_static_reachable": false,
+          "mechanism_verified": false,
+          "npc": "clone/beast/jinshewang",
+          "room": "d/wudu/caodi",
+          "room_src": "d/wudu/caodi.c:20",
+          "slot": "item1",
+          "src": "clone/beast/jinshewang.c:34",
+          "world": "full"
+        }
+      ],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "蛇胆",
+      "name_src": "clone/herb/shedan.c:7",
+      "path": "clone/herb/shedan",
+      "recipes": [
+        {
+          "count": 2,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:28",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "item slot is not proof of a drop; quarry handling requires verified inheritance and hunting conditions",
+          "kind": "drop_mechanism_unverified",
+          "src": "clone/beast/jinshewang.c:34"
+        },
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "shengdi": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "生地",
+      "name_src": "clone/herb/shengdi.c:7",
+      "path": "clone/herb/shengdi",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "dahuan",
+          "src": "clone/medicine/dahuan.c:18"
+        },
+        {
+          "count": 1,
+          "id": "dieda",
+          "src": "clone/medicine/dieda.c:17"
+        },
+        {
+          "count": 1,
+          "id": "huojin",
+          "src": "clone/medicine/huojin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jiedu",
+          "src": "clone/medicine/jiedu.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jingqi",
+          "src": "clone/medicine/jingqi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "tianxin",
+          "src": "clone/medicine/tianxin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao2",
+          "price": null,
+          "room": "d/city/yaopu_neishi2",
+          "room_src": "d/city/yaopu_neishi2.c:15",
+          "src": "d/city/npc/sell_yao2.c:21",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "tenghuang": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "藤黄",
+      "name_src": "clone/herb/tenghuang.c:5",
+      "path": "clone/herb/tenghuang",
+      "recipes": [
+        {
+          "count": 2,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao2",
+          "price": null,
+          "room": "d/city/yaopu_neishi2",
+          "room_src": "d/city/yaopu_neishi2.c:15",
+          "src": "d/city/npc/sell_yao2.c:25",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "tianqi": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "田七",
+      "name_src": "clone/herb/tianqi.c:7",
+      "path": "clone/herb/tianqi",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        },
+        {
+          "count": 1,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao2",
+          "price": null,
+          "room": "d/city/yaopu_neishi2",
+          "room_src": "d/city/yaopu_neishi2.c:15",
+          "src": "d/city/npc/sell_yao2.c:26",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "xiefen": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "蝎粉",
+      "name_src": "clone/herb/xiefen.c:7",
+      "path": "clone/herb/xiefen",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "jiedu",
+          "src": "clone/medicine/jiedu.c:17"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:17",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "xiongdan": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "熊胆",
+      "name_src": "clone/herb/xiongdan.c:7",
+      "path": "clone/herb/xiongdan",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        },
+        {
+          "count": 1,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "liuhe",
+          "src": "clone/medicine/liuhe.c:17"
+        },
+        {
+          "count": 1,
+          "id": "qingxin",
+          "src": "clone/medicine/qingxin.c:18"
+        },
+        {
+          "count": 1,
+          "id": "shengsheng",
+          "src": "clone/medicine/shengsheng.c:18"
+        },
+        {
+          "count": 1,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        },
+        {
+          "count": 3,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:19",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "xionghuang": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "雄黄",
+      "name_src": "clone/herb/xionghuang.c:5",
+      "path": "clone/herb/xionghuang",
+      "recipes": [
+        {
+          "count": 2,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:20",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "xuejie": {
+      "drops": [],
+      "gathers": [
+        {
+          "default_static_reachable": false,
+          "quantity_expression": "1",
+          "room": "d/quanzhen/fu-mishi",
+          "src": "d/quanzhen/fu-mishi.c:20",
+          "world": "full"
+        }
+      ],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": true,
+        "shop_items": false
+      },
+      "name": "血竭",
+      "name_src": "clone/herb/xuejie.c:7",
+      "path": "clone/herb/xuejie",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiedu",
+          "src": "clone/medicine/jiedu.c:17"
+        },
+        {
+          "count": 1,
+          "id": "liuhe",
+          "src": "clone/medicine/liuhe.c:17"
+        },
+        {
+          "count": 1,
+          "id": "qingxin",
+          "src": "clone/medicine/qingxin.c:18"
+        },
+        {
+          "count": 1,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:21",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "xuelian": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "雪莲",
+      "name_src": "clone/herb/xuelian.c:7",
+      "path": "clone/herb/xuelian",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        },
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        },
+        {
+          "count": 1,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:22",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "yanwo": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "燕窝",
+      "name_src": "clone/herb/yanwo.c:5",
+      "path": "clone/herb/yanwo",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baola",
+          "src": "clone/medicine/baola.c:16"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:23",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "yjhua": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "洋金花",
+      "name_src": "clone/herb/yjhua.c:7",
+      "path": "clone/herb/yjhua",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "dahuan",
+          "src": "clone/medicine/dahuan.c:18"
+        },
+        {
+          "count": 1,
+          "id": "huojin",
+          "src": "clone/medicine/huojin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jiedu",
+          "src": "clone/medicine/jiedu.c:17"
+        },
+        {
+          "count": 1,
+          "id": "jingqi",
+          "src": "clone/medicine/jingqi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        },
+        {
+          "count": 1,
+          "id": "liuhe",
+          "src": "clone/medicine/liuhe.c:17"
+        },
+        {
+          "count": 1,
+          "id": "qingxin",
+          "src": "clone/medicine/qingxin.c:18"
+        },
+        {
+          "count": 1,
+          "id": "tianxin",
+          "src": "clone/medicine/tianxin.c:17"
+        },
+        {
+          "count": 1,
+          "id": "tongmai",
+          "src": "clone/medicine/tongmai.c:19"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:24",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "zihua": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "紫花",
+      "name_src": "clone/herb/zihua.c:7",
+      "path": "clone/herb/zihua",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baihu",
+          "src": "clone/medicine/baihu.c:16"
+        },
+        {
+          "count": 1,
+          "id": "jiuhua",
+          "src": "clone/medicine/jiuhua.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:26",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    },
+    "zzfen": {
+      "drops": [],
+      "gathers": [],
+      "item_in_data": {
+        "merchant_stock_items": true,
+        "objects_full": false,
+        "shop_items": false
+      },
+      "name": "珍珠粉",
+      "name_src": "clone/herb/zzfen.c:7",
+      "path": "clone/herb/zzfen",
+      "recipes": [
+        {
+          "count": 1,
+          "id": "baoming",
+          "src": "clone/medicine/baoming.c:18"
+        },
+        {
+          "count": 1,
+          "id": "heishi",
+          "src": "clone/medicine/heishi.c:19"
+        },
+        {
+          "count": 1,
+          "id": "qingxin",
+          "src": "clone/medicine/qingxin.c:18"
+        },
+        {
+          "count": 1,
+          "id": "wuchang",
+          "src": "clone/medicine/wuchang.c:19"
+        },
+        {
+          "count": 1,
+          "id": "xiongshe",
+          "src": "clone/medicine/xiongshe.c:19"
+        },
+        {
+          "count": 1,
+          "id": "zhending",
+          "src": "clone/medicine/zhending.c:18"
+        }
+      ],
+      "shops": [
+        {
+          "default_static_reachable": true,
+          "npc": "d/city/npc/sell_yao3",
+          "price": null,
+          "room": "d/city/yaopu_neishi3",
+          "room_src": "d/city/yaopu_neishi3.c:15",
+          "src": "d/city/npc/sell_yao3.c:27",
+          "stock": null,
+          "world": "default_955"
+        }
+      ],
+      "unresolved": [
+        {
+          "detail": "price depends on dealer factor and payment logic; array stock/restocking is not established here",
+          "kind": "shop_price_stock_runtime",
+          "src": "feature/dealer.c:320"
+        }
+      ],
+      "world_status": "default_955_static_route"
+    }
+  },
+  "schema": "zfxx-herb-sources/1",
+  "scope": "static source candidates; room graph reachability is not gameplay availability",
+  "source_root": "ZFXX/zfxx",
+  "world_evidence": {
+    "default_graph_reachable_count": 558,
+    "default_manifest": "content/data/world_connected.json",
+    "default_room_count": 955,
+    "full_manifest": "content/data/world_full.json",
+    "full_room_count": 4774,
+    "start": "d/city/guangchang"
+  }
+}

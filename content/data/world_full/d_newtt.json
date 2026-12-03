@@ -1,0 +1,361 @@
+{
+  "area": "d/newtt",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/newtt/liu"
+      },
+      "file": "d/newtt/chang.c",
+      "id": "d/newtt/chang",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gate :)"
+        }
+      ],
+      "line": 11,
+      "long": "这里是长廊",
+      "objects": [
+        {
+          "path": "d/newtt/obj/y",
+          "quantity": 3,
+          "raw": "\"/d/newtt/obj/y\""
+        }
+      ],
+      "short": "长廊",
+      "source": "d/newtt/chang.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/newtt/xinglin1"
+      },
+      "file": "d/newtt/che.c",
+      "id": "d/newtt/che",
+      "item_desc": [
+        {
+          "label": "马车",
+          "text": "\u001b[1;33m专门为新人服务。\n\u001b009雇车:enter\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是一家车马行，里面挂着一个招牌，店里的马车停的满满的。",
+      "objects": [],
+      "short": "车马行",
+      "source": "d/newtt/che.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/newtt/jizhen"
+      },
+      "file": "d/newtt/huanpo.c",
+      "id": "d/newtt/huanpo",
+      "line": 6,
+      "long": "这是华山后山的陡峭山崖，做上方便是华山派掌门岳不群的居室，居室\n的窗户正对着你的头顶。",
+      "objects": [],
+      "short": "缓坡",
+      "source": "d/newtt/huanpo.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/newtt/za",
+        "north": "d/newtt/jizhen1",
+        "south": "d/newtt/huanpo",
+        "west": "d/newtt/xinglin1"
+      },
+      "file": "d/newtt/jizhen.c",
+      "id": "d/newtt/jizhen",
+      "line": 6,
+      "long": "这里是个并不繁荣，却显得极为安详的小镇，每个人脸上都是没有忧愁的笑脸，小道边时常有剑士侠客经过，快进去看看吧。",
+      "objects": [],
+      "short": "集镇广场",
+      "source": "d/newtt/jizhen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/newtt/shanzhuang",
+        "south": "d/newtt/jizhen"
+      },
+      "file": "d/newtt/jizhen1.c",
+      "id": "d/newtt/jizhen1",
+      "line": 6,
+      "long": "这里是个并不繁荣，却显得极为安详的小镇，每个人脸上都是没有忧愁的笑脸，小道边时常有剑士侠客经过，快进去看看吧。",
+      "objects": [],
+      "short": "集镇小道",
+      "source": "d/newtt/jizhen1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/newtt/xi2",
+        "north": "d/newtt/wu",
+        "south": "d/newtt/chang",
+        "west": "d/newtt/xi1"
+      },
+      "file": "d/newtt/liu.c",
+      "id": "d/newtt/liu",
+      "line": 6,
+      "long": "这里站着的人竟然是！！！！！！！",
+      "objects": [
+        {
+          "path": "d/newtt/obj/you",
+          "quantity": 1,
+          "raw": "\"/d/newtt/obj/you\""
+        }
+      ],
+      "short": "柳秀山庄",
+      "source": "d/newtt/liu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/newtt/weiminggu"
+      },
+      "file": "d/newtt/new1.c",
+      "id": "d/newtt/new1",
+      "item_desc": [
+        {
+          "label": "【设置邮箱】",
+          "text": "请务必填写正确的QQ邮箱：\n\u001b008QQ邮箱:email\n"
+        },
+        {
+          "label": "【指定洗点】",
+          "text": "投胎之前可以先洗一下属性点，直到自己满意：\n\u001b008指定洗点:washto\n"
+        },
+        {
+          "label": "【新手洗点】",
+          "text": "投胎前选择你想发展的路线。\n\u001b009$2,2,8,30#臂力流(降龙十八掌):washto 30 13 24 13$zj#悟性流(独孤九剑):washto 13 30 24 13$zj#根骨流(黯然销魂掌):washto 13 24 30 13$zj#身法流(辟邪剑法):washto 13 13 24 30$zj#\n"
+        },
+        {
+          "label": "【天赋】",
+          "text": "投胎之前可以先洗一下请刷出你想要的天赋！\n\u001b008刷新:tianfu msx\n"
+        },
+        {
+          "label": "【天性】",
+          "text": "投胎前选择你的天性。\n\u001b009$2,2,8,30#阴险狡诈:tianxing y$zj#光明磊落:tianxing g$zj#狡黠多变:tianxing j$zj#心狠手辣:tianxing x$zj#\n"
+        }
+      ],
+      "line": 44,
+      "long": "",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "洗心池",
+      "source": "d/newtt/new1.c:44",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/newtt/weiminggu"
+      },
+      "file": "d/newtt/new2.c",
+      "id": "d/newtt/new2",
+      "item_desc": [
+        {
+          "label": "转生",
+          "text": "投胎乃人生大事，切记不可草率！$br#请选择你的转生地点：\n\u001b008"
+        }
+      ],
+      "line": 43,
+      "long": "",
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "选择人氏",
+      "source": "d/newtt/new2.c:43",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/newtt/weiminggu"
+      },
+      "file": "d/newtt/qingshi.c",
+      "id": "d/newtt/qingshi",
+      "line": 8,
+      "long": "山谷中绿树成荫，却不见有多么明媚的花开于此，但你仍然能闻见远远飘来的花香。耳边听到了溪水叮咚的声音，原来不远处有一条蜿蜒的小溪，岸边似乎散落这一些物品。在山谷的北侧有条陡峭的山坡隐隐约约可以通往外界！",
+      "objects": [],
+      "short": "青石桥头",
+      "source": "d/newtt/qingshi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/newtt/jizhen1"
+      },
+      "file": "d/newtt/shanzhuang.c",
+      "id": "d/newtt/shanzhuang",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gate :)"
+        }
+      ],
+      "line": 9,
+      "long": "这里是边上柳秀山庄的大门了",
+      "objects": [],
+      "short": "山庄大门",
+      "source": "d/newtt/shanzhuang.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/newtt/weiminggu"
+      },
+      "file": "d/newtt/shulin1.c",
+      "id": "d/newtt/shulin1",
+      "line": 8,
+      "long": "山谷中绿树成荫，却不见有多么明媚的花开于此，但你仍然能闻见远远飘来的花香。耳边听到了溪水叮咚的声音，原来不远处有一条蜿蜒的小溪，岸边似乎散落这一些物品。在山谷的北侧有条陡峭的山坡隐隐约约可以通往外界！",
+      "objects": [],
+      "short": "树林",
+      "source": "d/newtt/shulin1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/newtt/weiminggu"
+      },
+      "file": "d/newtt/shulin2.c",
+      "id": "d/newtt/shulin2",
+      "line": 8,
+      "long": "山谷中绿树成荫，却不见有多么明媚的花开于此，但你仍然能闻见远远飘来的花香。耳边听到了溪水叮咚的声音，原来不远处有一条蜿蜒的小溪，岸边似乎散落这一些物品。在山谷的北侧有条陡峭的山坡隐隐约约可以通往外界！",
+      "objects": [],
+      "short": "树林",
+      "source": "d/newtt/shulin2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/newtt/shulin2",
+        "south": "d/newtt/qingshi",
+        "west": "d/newtt/shulin1"
+      },
+      "file": "d/newtt/weiminggu.c",
+      "id": "d/newtt/weiminggu",
+      "item_desc": [
+        {
+          "label": "小溪",
+          "text": "\u001b[1;33m这是一条清澈的小溪，也许你可以拿起地上的葫芦，或者找指导师要，研究下用来盛溪水喝。\u001b[2;37;0m\n"
+        },
+        {
+          "label": "山坡",
+          "text": "\u001b[1;33m这是一段陡峭的山坡，应该可以向上攀爬出去。\n\u001b009爬出去:enter\n"
+        }
+      ],
+      "line": 8,
+      "long": "山谷中绿树成荫，却不见有多么明媚的花开于此，但你仍然能闻见远远飘来的花香。耳边听到了溪水叮咚的声音，原来不远处有一条蜿蜒的小溪，岸边似乎散落这一些物品。在山谷的北侧有条陡峭的山坡隐隐约约可以通往外界！",
+      "objects": [
+        {
+          "path": "d/newtt/obj/hulu",
+          "quantity": 1,
+          "raw": "\"/d/newtt/obj/hulu\""
+        },
+        {
+          "path": "d/newtt/obj/yeguo",
+          "quantity": 1,
+          "raw": "\"/d/newtt/obj/yeguo\""
+        },
+        {
+          "path": "d/newtt/obj/wizard",
+          "quantity": 1,
+          "raw": "\"/d/newtt/obj/wizard\""
+        }
+      ],
+      "short": "未明谷",
+      "source": "d/newtt/weiminggu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/newtt/liu"
+      },
+      "file": "d/newtt/wu.c",
+      "id": "d/newtt/wu",
+      "line": 6,
+      "long": "这里是尚武堂",
+      "objects": [],
+      "short": "尚武堂",
+      "source": "d/newtt/wu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/newtt/liu"
+      },
+      "file": "d/newtt/xi1.c",
+      "id": "d/newtt/xi1",
+      "line": 6,
+      "long": "这里是西厢房",
+      "objects": [],
+      "short": "西厢房",
+      "source": "d/newtt/xi1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/newtt/liu"
+      },
+      "file": "d/newtt/xi2.c",
+      "id": "d/newtt/xi2",
+      "line": 6,
+      "long": "这里是东厢房",
+      "objects": [],
+      "short": "东厢房",
+      "source": "d/newtt/xi2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/newtt/jizhen",
+        "south": "d/newtt/che"
+      },
+      "file": "d/newtt/xinglin1.c",
+      "id": "d/newtt/xinglin1",
+      "line": 9,
+      "long": "一阵风来，四处的杏子沙沙作响，像极了一首曲子",
+      "objects": [],
+      "short": "杏子林",
+      "source": "d/newtt/xinglin1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/newtt/jizhen"
+      },
+      "file": "d/newtt/za.c",
+      "id": "d/newtt/za",
+      "line": 6,
+      "long": "一是一家杂货铺里面的商品五花八门",
+      "objects": [],
+      "short": "杂货铺",
+      "source": "d/newtt/za.c:6",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/newtt/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 28,
+    "exits_dynamic": 0,
+    "exits_resolved": 28,
+    "exits_static": 28,
+    "exits_unresolved": 0,
+    "object_ref_entries": 5,
+    "rooms": 18,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 3,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

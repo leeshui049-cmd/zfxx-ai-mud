@@ -1,0 +1,903 @@
+{
+  "schema": "zfxx-world-rooms/1",
+  "source_root": "mudlib",
+  "generator": "content/tools/extract_bridges.py",
+  "start": "d/city/guangchang",
+  "strict_exits": false,
+  "exit_overlays": [
+    {
+      "room": "d/shaolin/hanshui1",
+      "direction": "enter",
+      "target": "d/shaolin/duchuan",
+      "reason": "hanshui1.c:70-84 check_trigger() 在渡船靠岸时 set(\"exits/enter\", __DIR__\"duchuan\")"
+    },
+    {
+      "room": "d/shaolin/duchuan",
+      "direction": "south",
+      "target": "d/shaolin/hanshui1",
+      "reason": "hanshui1.c:75-77 上船时 duchuan->set(\"exits/out\", __FILE__)；静态投影为南岸登陆"
+    },
+    {
+      "room": "d/shaolin/duchuan",
+      "direction": "north",
+      "target": "d/shaolin/hanshui2",
+      "reason": "hanshui1.c:107-117 arrive() 把 duchuan 的 out 改到 __DIR__\"hanshui2\"；静态投影为北岸登陆"
+    },
+    {
+      "room": "d/shaolin/hanshui2",
+      "direction": "enter",
+      "target": "d/shaolin/duchuan",
+      "reason": "hanshui2.c check_trigger() 同样在靠岸时 set(\"exits/enter\", __DIR__\"duchuan\")"
+    },
+    {
+      "room": "d/shaolin/guangchang1",
+      "direction": "north",
+      "target": "d/shaolin/smdian",
+      "reason": "guangchang1.c:92-100 do_knock() 敲门后 set(\"exits/north\", __DIR__\"smdian\")"
+    },
+    {
+      "room": "d/shaolin/smdian",
+      "direction": "south",
+      "target": "d/shaolin/guangchang1",
+      "reason": "guangchang1.c:93-95 开门时 smdian->set(\"exits/south\", __FILE__)；smdian.c:50 close 时 delete"
+    }
+  ],
+  "bridge": {
+    "base_world": "content/data/world_rooms.json",
+    "layers": 2,
+    "walkable_directions": [
+      "down",
+      "east",
+      "eastdown",
+      "eastup",
+      "enter",
+      "north",
+      "northdown",
+      "northeast",
+      "northup",
+      "northwest",
+      "out",
+      "south",
+      "southdown",
+      "southeast",
+      "southup",
+      "southwest",
+      "up",
+      "west",
+      "westdown",
+      "westup"
+    ],
+    "seeds": [
+      "d/beijing/road10",
+      "d/emei/wdroad",
+      "d/heimuya/dukou2",
+      "d/heimuya/road5",
+      "d/henshan/hsroad1",
+      "d/henshan/hsroad8",
+      "d/pk/entry",
+      "d/quanzhen/guandao1",
+      "d/quanzhou/qzroad1",
+      "d/room/xiaoyuan",
+      "d/songshan/taishique",
+      "d/suzhou/road1",
+      "d/village/hsroad1",
+      "d/xiangyang/caodi3",
+      "d/xiangyang/caodi6",
+      "d/xiaoyao/shulin3",
+      "d/xingxiu/xxroad1",
+      "d/xuantian/work",
+      "d/xueshan/mishi",
+      "fuben/jlj/ljc"
+    ],
+    "seed_count": 20,
+    "expand_depth": {
+      "d/beijing/haigang": 2,
+      "d/beijing/road10": 1,
+      "d/beijing/road9": 2,
+      "d/emei/wdroad": 1,
+      "d/emei/xiaolu1": 2,
+      "d/heimuya/dukou2": 1,
+      "d/heimuya/road5": 1,
+      "d/heimuya/road6": 2,
+      "d/henshan/hsroad1": 1,
+      "d/henshan/hsroad2": 2,
+      "d/henshan/hsroad7": 2,
+      "d/henshan/hsroad8": 1,
+      "d/migong/12gong/toby1": 2,
+      "d/migong/migong1": 2,
+      "d/pk/entry": 1,
+      "d/pk/ready": 2,
+      "d/quanzhen/guandao1": 1,
+      "d/quanzhen/guandao2": 2,
+      "d/quanzhou/qzroad1": 1,
+      "d/quanzhou/qzroad2": 2,
+      "d/room/caihong/xiaoyuan": 2,
+      "d/room/dule/xiaoyuan": 2,
+      "d/room/panlong/dayuan": 2,
+      "d/room/xiaoyuan": 1,
+      "d/songshan/taishique": 1,
+      "d/songshan/tianzhongge": 2,
+      "d/suzhou/beimen": 2,
+      "d/suzhou/huqiu": 2,
+      "d/suzhou/road1": 1,
+      "d/village/hsroad1": 1,
+      "d/village/hsroad2": 2,
+      "d/xiangyang/caodi3": 1,
+      "d/xiangyang/caodi6": 1,
+      "d/xiangyang/northgate2": 2,
+      "d/xiangyang/southgate2": 2,
+      "d/xiaoyao/shulin2": 2,
+      "d/xiaoyao/shulin3": 1,
+      "d/xingxiu/xxroad1": 1,
+      "d/xingxiu/xxroad2": 2,
+      "d/xuantian/wall": 2,
+      "d/xuantian/work": 1,
+      "d/xueshan/midao": 2,
+      "d/xueshan/mishi": 1,
+      "fuben/jlj/ljc": 1,
+      "fuben/jlj/ljc1": 2,
+      "fuben/jlj/ljc5": 2,
+      "fuben/jlj/ljc9": 2
+    },
+    "skipped": [
+      {
+        "target": "d/xuantian/d/city/work1",
+        "reason": "source-missing",
+        "from": "d/xuantian/work"
+      }
+    ],
+    "missing_frontier_targets": [
+      {
+        "target": "d/gaibang/d/city/guangchang",
+        "refs": [
+          "d/gaibang/inhole"
+        ],
+        "ref_count": 1,
+        "directions": [
+          "out"
+        ]
+      },
+      {
+        "target": "d/gaibang/d/gaibang/jingji/enter",
+        "refs": [
+          "d/gaibang/inhole"
+        ],
+        "ref_count": 1,
+        "directions": [
+          "north"
+        ]
+      }
+    ]
+  },
+  "areas": [
+    {
+      "area": "d/beijing",
+      "rooms": 3
+    },
+    {
+      "area": "d/emei",
+      "rooms": 2
+    },
+    {
+      "area": "d/heimuya",
+      "rooms": 3
+    },
+    {
+      "area": "d/henshan",
+      "rooms": 4
+    },
+    {
+      "area": "d/migong",
+      "rooms": 2
+    },
+    {
+      "area": "d/pk",
+      "rooms": 2
+    },
+    {
+      "area": "d/quanzhen",
+      "rooms": 2
+    },
+    {
+      "area": "d/quanzhou",
+      "rooms": 2
+    },
+    {
+      "area": "d/room",
+      "rooms": 4
+    },
+    {
+      "area": "d/songshan",
+      "rooms": 2
+    },
+    {
+      "area": "d/suzhou",
+      "rooms": 3
+    },
+    {
+      "area": "d/village",
+      "rooms": 2
+    },
+    {
+      "area": "d/xiangyang",
+      "rooms": 4
+    },
+    {
+      "area": "d/xiaoyao",
+      "rooms": 2
+    },
+    {
+      "area": "d/xingxiu",
+      "rooms": 2
+    },
+    {
+      "area": "d/xuantian",
+      "rooms": 2
+    },
+    {
+      "area": "d/xueshan",
+      "rooms": 2
+    },
+    {
+      "area": "fuben/jlj",
+      "rooms": 4
+    }
+  ],
+  "stats": {
+    "base_rooms": 908,
+    "bridge_rooms": 47,
+    "merged_rooms": 955,
+    "areas": 18,
+    "exit_overlays": 6
+  },
+  "rooms": [
+    {
+      "id": "d/beijing/haigang",
+      "file": "d/beijing/haigang.c",
+      "short": "东海之滨",
+      "long": "这里就是大海之滨，浪花拍打着礁石，发出阵阵响声，海面上一群群海\n鸥『欧欧..』地叫着，不时有鱼儿跃出海面，溅起层层的浪花。边上有艘大\n船(chuan)， 船上坐着几个渔夫打扮的人，乘船可渡过大海到达海的另一端。\n西面一直走就是燕京了，东面是一望无际的大海。极目眺望不禁让人心胸开\n扩，神舒意畅，的确是一个好居处。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/tulong/tulong/haian",
+        "west": "d/beijing/road10"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/beijing/road10",
+      "file": "d/beijing/road10.c",
+      "short": "小道",
+      "long": "你走在一条尘土飞扬的大驿道上。四周人来人往。挑担子的、\n行商的、赶着大车的马夫、上京赶考的书生，熙熙攘攘，非常热闹。\n不时还有两三骑快马从身边飞驰而过，扬起一路尘埃。道路两旁是\n整整齐齐的杨树林。东边就是大海之滨了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/beijing/haigang",
+        "north": "d/beijing/road9",
+        "south": "d/shaolin/ruzhou"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/beijing/road9",
+      "file": "d/beijing/road9.c",
+      "short": "大驿道",
+      "long": "你走在一条尘土飞扬的大驿道上。四周人来人往。挑担子的、\n行商的、赶着大车的马夫、上京赶考的书生，熙熙攘攘，非常热闹。\n不时还有两三骑快马从身边飞驰而过，扬起一路尘埃。马上的人个\n个身着劲装，衣甲鲜明，有的还随身佩带着刀剑。看来都是些些习\n武的江湖人。道路两旁是整整齐齐的杨树林。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/beijing/road8",
+        "south": "d/beijing/road10"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/emei/wdroad",
+      "file": "d/emei/wdroad.c",
+      "short": "大道",
+      "long": "你走在一条黄土大道上，不时地有人挂剑跨马匆匆而过。\n    东北通向武当。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northeast": "d/wudang/sanbuguan",
+        "southwest": "d/emei/xiaolu1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/emei/xiaolu1",
+      "file": "d/emei/xiaolu1.c",
+      "short": "小路",
+      "long": "这是四川与湖北的交界。一条静悄悄的小土路，两旁有疏疏落落的农舍耕\n田，但路上行人很少，都匆匆赶路。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northeast": "d/emei/wdroad",
+        "west": "d/emei/xiaolu2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/heimuya/dukou2",
+      "file": "d/heimuya/dukou2.c",
+      "short": "龙门渡口",
+      "long": "渡口前就是汹涌澎湃的黄河(he)了。浊流滚滚，泥沙俱下，声震\n数里。两岸渡船来来往往，在波谷中穿行，甚为凶险。过了黄河，对\n面就是山西了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "southwest": "d/huanghe/weifen"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/heimuya/road5",
+      "file": "d/heimuya/road5.c",
+      "short": "黄土路",
+      "long": "你走在一条黄土路上。这里已经是陕西地面了，向南一条黄\n土大道，两边望不尽的黄土高坡，没有一丝吝啬的绿色。东北隐\n隐传来流水的声响。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northeast": "d/huanghe/weifen",
+        "south": "d/heimuya/road6"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/heimuya/road6",
+      "file": "d/heimuya/road6.c",
+      "short": "黄土路",
+      "long": "你走在一条黄土路上。陕西的地面，就是看不尽的黄土。向\n南方望，远远有高山插云，近处好象有个小小村落。隐隐传来犬\n吠鸡啼，给你长途的奔波带来一丝生气。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/heimuya/road5",
+        "southeast": "d/village/wexit"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/henshan/hsroad1",
+      "file": "d/henshan/hsroad1.c",
+      "short": "土路",
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。这里向北通往\n扬州，往南就进入湖南地界了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northdown": "d/wudang/wdroad4",
+        "southeast": "d/henshan/hsroad2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/henshan/hsroad2",
+      "file": "d/henshan/hsroad2.c",
+      "short": "土路",
+      "long": "你走在一条尘土飞扬的黄土路上，两旁是阴森森的树林。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northwest": "d/henshan/hsroad1",
+        "southeast": "d/fuzhou/fzroad7",
+        "southwest": "d/henshan/hsroad3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/henshan/hsroad7",
+      "file": "d/henshan/hsroad7.c",
+      "short": "林间大道",
+      "long": "这里是一条林间大道，在树丛中蜿蜒。这里是湖北境内。南边是\n湖南。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/henshan/hsroad8",
+        "south": "d/henshan/hsroad6"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/henshan/hsroad8",
+      "file": "d/henshan/hsroad8.c",
+      "short": "林间道",
+      "long": "这里是一条林间小道，在树丛中蜿蜒。西北方连着一条黄土路，南\n面的道路要宽一些。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northwest": "d/wudang/wdroad9",
+        "south": "d/henshan/hsroad7"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/migong/12gong/toby1",
+      "file": "d/migong/12gong/toby1.c",
+      "short": "山路",
+      "long": "这是一条通向，迷宫出口的山路。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/migong/12gong/toby2",
+        "west": "d/xiangyang/caodi3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/migong/migong1",
+      "file": "d/migong/migong1.c",
+      "short": "山路",
+      "long": "   这是一条崎岖的山路，四周都是茂密的灌木丛，时不时传来\n一声野兽的吼叫声。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/migong/d/xiangyang/caodi3",
+        "west": "d/migong/migong2"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "出口 east 使用纯相对名 'd/xiangyang/caodi3'，按 LPC 规则相对房间目录解析为 d/migong/d/xiangyang/caodi3；若原意为 mudlib 根路径需写前导 \"/\""
+      ]
+    },
+    {
+      "id": "d/pk/entry",
+      "file": "d/pk/entry.c",
+      "short": "友谊场入口",
+      "long": "这里是一间不算大的小屋，当中摆了一个桌子，后面做着一个人，\n正笑吟吟的看着你。他身后有一扇门，虚掩着，里面黑乎乎的，也不知\n道通往哪里。西面望出去是宽阔敞亮的大街，让人无限向往。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/pk/ready",
+        "west": "d/changan/yongtai-dadao2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/pk/ready",
+      "file": "d/pk/ready.c",
+      "short": "友谊场休息室",
+      "long": "这里黑乎乎的，地上还有一些粘满了血迹的布条，偶然也看得到断\n了的长剑、钢刀什么的。北面的门紧紧的锁着，里面散发出一阵阵血腥\n的气味。",
+      "long_kind": "heredoc",
+      "exits": {
+        "south": "d/pk/entry"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/quanzhen/guandao1",
+      "file": "d/quanzhen/guandao1.c",
+      "short": "官道",
+      "long": "这是一条大道，西面通往武功镇，东北方则是长安城。道上的\n行人很多，大多是低着头自己赶自己的路。忽然在你的身后响起得\n得的马蹄声，不一会儿，几匹骏马从你身边飞驰而过，掠起了一片\n黄沙。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northeast": "d/changan/nan-chengmen",
+        "west": "d/quanzhen/guandao2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/quanzhen/guandao2",
+      "file": "d/quanzhen/guandao2.c",
+      "short": "官道",
+      "long": "这是一条官府修建的大道，西面隐约可以看见武功镇的东门。\n远处好象可以看见巍峨的城墙。往东是通往中原的路。走在这里，\n你似乎有了一种‘劝君更进一杯酒，西出阳关无故人’的感觉。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/quanzhen/guandao1",
+        "west": "d/quanzhen/dongmen"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/quanzhou/qzroad1",
+      "file": "d/quanzhou/qzroad1.c",
+      "short": "山路",
+      "long": "你走在一条山路上。时值春日，路旁的山坡上开满了金黄色的油菜花。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northwest": "d/taishan/yidao1",
+        "south": "d/quanzhou/qzroad2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/quanzhou/qzroad2",
+      "file": "d/quanzhou/qzroad2.c",
+      "short": "山路",
+      "long": "你走在一条山路上。时值春日，路旁的山坡上开满了金黄色的油菜花。\n东面是江南名城嘉兴。西边就是天下名城苏州府了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/quanzhou/jiaxing",
+        "north": "d/quanzhou/qzroad1",
+        "south": "d/quanzhou/qzroad3",
+        "west": "d/suzhou/dongmen"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/room/caihong/xiaoyuan",
+      "file": "d/room/caihong/xiaoyuan.c",
+      "short": "小院",
+      "long": "这里是一个四四方方的院子，院墙都是用红砖砌成，不算高，但是非\n常清爽利落。院中几棵古木成荫，隐然有一种世外桃源的感觉。穿过院子\n有一扇木门。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/room/caihong/dating",
+        "out": "d/room/xiaoyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/room/dule/xiaoyuan",
+      "file": "d/room/dule/xiaoyuan.c",
+      "short": "小院",
+      "long": "这里是一个不大的院子，角落里栽了几棵树，地上零零散散有一些碎\n落叶片。院门虚掩，穿过院子就是一个小屋，非常精致。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/room/dule/dulewu",
+        "out": "d/room/xiaoyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/room/panlong/dayuan",
+      "file": "d/room/panlong/dayuan.c",
+      "short": "大院",
+      "long": "这是一个宽阔的院落，种着各种树木，阳光照下来透过树荫投下层层\n影子。有一条大路通向里面。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/room/panlong/qianting",
+        "out": "d/room/xiaoyuan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/room/xiaoyuan",
+      "file": "d/room/xiaoyuan.c",
+      "short": "小院",
+      "long": "这里是一个不大的院子，到处摆放着木料砖瓦。院中坐着一个人，丰\n神飘洒，颇具宗匠之风。四周围着几个弟子，专心致志的在老师听课。院\n角的一棵树上挂着一个牌子，上书：代建各种房屋，有意者敬请与鲁班洽\n谈。",
+      "long_kind": "heredoc",
+      "exits": {
+        "caihong": "d/room/caihong/xiaoyuan",
+        "dule": "d/room/dule/xiaoyuan",
+        "panlong": "d/room/panlong/dayuan",
+        "west": "d/shaolin/yidao2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/songshan/taishique",
+      "file": "d/songshan/taishique.c",
+      "short": "太室阙",
+      "long": "嵩山古称方外，又称崇山，为五岳中的中岳，由太室少室二山沿\n绵而成。汉武帝时称 \"嵩高\" ，取自诗经 \"嵩岳维高，峻极于天\" ，\n道教以之为第六小洞天。阕高丈余，南面刻 \"中岳太室阳城\" 六字，\n篆文古朴，苍劲有力。向西就是去少室山少林寺的路，北走一里许便\n是中岳庙了，南面有一小屋。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/shaolin/ruzhou",
+        "north": "d/songshan/tianzhongge",
+        "south": "d/shaolin/maowu",
+        "west": "d/shaolin/shijie1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/songshan/tianzhongge",
+      "file": "d/songshan/tianzhongge.c",
+      "short": "天中阁",
+      "long": "天中阁是中岳庙的大门，原称黄中阁。庙内有古柏三百余株，金\n石碑碣百余座。庙前石翁仲，雕制古朴。南面是嵩山的出口太室阙。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/songshan/chongsheng",
+        "south": "d/songshan/taishique"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/suzhou/beimen",
+      "file": "d/suzhou/beimen.c",
+      "short": "北门",
+      "long": "这是苏州府的北城门。出门远远可见西面的虎丘山。放眼\n望去尽是绿的田，翠的草和清清的小河。门边官兵身后贴着一\n份告示(gaoshi)。南北一条笔直的官道。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/suzhou/road1",
+        "south": "d/suzhou/beidajie2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/suzhou/huqiu",
+      "file": "d/suzhou/huqiu.c",
+      "short": "虎丘山",
+      "long": "虎丘山因其山形似蹲虎而得名。又相传吴王葬后，有白虎\n出现其墓上，故名虎丘。山前绝岩幽谷，花木繁茂，景色绮丽，\n后山空蒙宽广，石壁树立，气势雄浑。有“山藏寺里”的特色，\n被誉为“吴中第一名胜”。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northeast": "d/suzhou/road1",
+        "south": "d/suzhou/toumenshan"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/suzhou/road1",
+      "file": "d/suzhou/road1.c",
+      "short": "青石官道",
+      "long": "你走在一条青石大道上，人来人往非常繁忙，不时地有人\n骑着马匆匆而过。大道两旁有一些小货摊，似乎是一处集市。\n南面就是苏州城了。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northwest": "d/guiyun/shanlu2",
+        "south": "d/suzhou/beimen",
+        "southwest": "d/suzhou/huqiu"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/village/hsroad1",
+      "file": "d/village/hsroad1.c",
+      "short": "青石大道",
+      "long": "你走在一条青石大道上，人来人往非常繁忙，不时地有人骑着马匆匆而过。\n大道两旁有一些小货摊，似乎是一处集市。南边通向扬州城。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/village/hsroad2",
+        "south": "d/changan/road2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/village/hsroad2",
+      "file": "d/village/hsroad2.c",
+      "short": "青石大道",
+      "long": "你走在一条青石大道上，南边隐约可见到扬州城的城墙。北面两条土路分\n岔通向山里。",
+      "long_kind": "heredoc",
+      "exits": {
+        "northeast": "d/huashan/jzroad1",
+        "northwest": "d/village/hsroad3",
+        "south": "d/village/hsroad1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xiangyang/caodi3",
+      "file": "d/xiangyang/caodi3.c",
+      "short": "草地",
+      "long": "这是襄阳城外的草地。蒙古兵进犯以来，这里的百姓全进\n城了，蒙古兵驰骋来去，以为牧场，尘土飞扬，甚是嚣张。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/migong/12gong/toby1",
+        "north": "d/changan/hanguguan",
+        "south": "d/xiangyang/northgate2",
+        "west": "d/migong/migong1"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xiangyang/caodi6",
+      "file": "d/xiangyang/caodi6.c",
+      "short": "草地",
+      "long": "这是襄阳城外的草地。蒙古兵进犯以来，这里的百姓全进\n城了，虽然蒙古兵没来到南门，但肃杀氛围丝毫不减。",
+      "long_kind": "heredoc",
+      "exits": {
+        "north": "d/xiangyang/southgate2",
+        "south": "d/wudang/wdroad5"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xiangyang/northgate2",
+      "file": "d/xiangyang/northgate2.c",
+      "short": "玄武外门",
+      "long": "这里是襄阳城的北城门，只见城门上方是三个大字。\n\n\t\t      玄武门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是很大的草地。\n",
+      "long_kind": "literal",
+      "exits": {
+        "east": "d/xiangyang/caodi1",
+        "north": "d/xiangyang/caodi3",
+        "south": "d/xiangyang/northgate1",
+        "west": "d/xiangyang/caodi2"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "long 原文含宏 ['HIB', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/xiangyang/southgate2",
+      "file": "d/xiangyang/southgate2.c",
+      "short": "朱雀外门",
+      "long": "这里是襄阳城的南城门，只见城门上方是三个大字。\n\n\t\t      朱雀门\n\n近年来蒙古屡次侵犯襄阳城，故这儿把守相当严密，一些官兵\n们正在盘查要离襄阳城的人。两边是很大的草地。\n",
+      "long_kind": "literal",
+      "exits": {
+        "east": "d/xiangyang/caodi4",
+        "north": "d/xiangyang/southgate1",
+        "south": "d/xiangyang/caodi6",
+        "west": "d/xiangyang/caodi5"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容"
+      ]
+    },
+    {
+      "id": "d/xiaoyao/shulin2",
+      "file": "d/xiaoyao/shulin2.c",
+      "short": "树林",
+      "long": "这是一片茂密的树林。很多棵几十丈高的大树聚在一块，象一把把琼天\n大伞，连日月都被遮蔽得暗然无光。树林中还不时可以听到大自然发出的声响。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/xiaoyao/shulin2",
+        "north": "d/xiaoyao/shulin3",
+        "south": "d/xiaoyao/shulin1",
+        "west": "d/xiaoyao/shulin2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xiaoyao/shulin3",
+      "file": "d/xiaoyao/shulin3.c",
+      "short": "树林",
+      "long": "这是一片茂密的树林。很多棵几十丈高的大树聚在一块，象一把把琼天\n大伞，连日月都被遮蔽得暗然无光。树林中还不时可以听到大自然发出的声响。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/xiaoyao/shulin2",
+        "north": "d/xiaoyao/shulin3",
+        "south": "d/xiaoyao/shulin3",
+        "west": "d/wudang/wdroad4"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xingxiu/xxroad1",
+      "file": "d/xingxiu/xxroad1.c",
+      "short": "大道",
+      "long": "你走在一条青石大道上，尘土飞扬。东面是一座大城池，看城\n墙上旗帜飘扬，好象就是长安了。西面望去一片黄土和荒野。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/changan/xi-chengmen",
+        "west": "d/xingxiu/xxroad2"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xingxiu/xxroad2",
+      "file": "d/xingxiu/xxroad2.c",
+      "short": "大道",
+      "long": "这是一条青石大道。东面隐约可以看到长安城的城墙。北面有\n座小山丘。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/xingxiu/xxroad1",
+        "northup": "d/xingxiu/xxroad3"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xuantian/wall",
+      "file": "d/xuantian/wall.c",
+      "short": "墙上",
+      "long": "你爬上墙头，四周黑蒙蒙的，忽然一个人影出现在你面前。",
+      "long_kind": "heredoc",
+      "exits": {
+        "west": "d/xuantian/work"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xuantian/work",
+      "file": "d/xuantian/work.c",
+      "short": "谷物加工厂",
+      "long": "这是一间谷物加工厂，这里是谷子脱壳成米的地方。米厂老板是一\n个一看就知道是十分精明的干瘦的中年人，老是带着一脸奸笑。你可以\n看到许多人正在忙忙碌碌的工作着，门口挂著一块牌子(sign)。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/xuantian/wall",
+        "west": "d/xuantian/d/city/work1"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "出口 west 使用纯相对名 'd/city/work1'，按 LPC 规则相对房间目录解析为 d/xuantian/d/city/work1；若原意为 mudlib 根路径需写前导 \"/\""
+      ]
+    },
+    {
+      "id": "d/xueshan/midao",
+      "file": "d/xueshan/midao.c",
+      "short": "密道",
+      "long": "这是一条狭窄的暗道。阴森可怕，到处积满了灰尘，\n结满了蛛网，也不知道通往何处。",
+      "long_kind": "heredoc",
+      "exits": {
+        "east": "d/xueshan/neidian",
+        "north": "d/xueshan/mishi"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "d/xueshan/mishi",
+      "file": "d/xueshan/mishi.c",
+      "short": "密室",
+      "long": "这是一条小房间。什么东西都没有，只是一个黑乎乎的小洞口，\n不知道下面都隐藏了些什么。",
+      "long_kind": "heredoc",
+      "exits": {
+        "down": "d/city/xsmidao5",
+        "south": "d/xueshan/midao"
+      },
+      "unresolved_exits": [],
+      "notes": []
+    },
+    {
+      "id": "fuben/jlj/ljc",
+      "file": "fuben/jlj/ljc.c",
+      "short": "垃圾场",
+      "long": "这里是垃圾场",
+      "long_kind": "literal",
+      "exits": {
+        "east": "fuben/jlj/ljc1",
+        "north": "d/city/lajichang",
+        "south": "fuben/jlj/ljc9",
+        "west": "fuben/jlj/ljc5"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "fuben/jlj/ljc1",
+      "file": "fuben/jlj/ljc1.c",
+      "short": "垃圾场",
+      "long": "这里是垃圾场",
+      "long_kind": "literal",
+      "exits": {
+        "east": "fuben/jlj/ljc2",
+        "west": "fuben/jlj/ljc"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "fuben/jlj/ljc5",
+      "file": "fuben/jlj/ljc5.c",
+      "short": "垃圾场",
+      "long": "这里是垃圾场",
+      "long_kind": "literal",
+      "exits": {
+        "east": "fuben/jlj/ljc",
+        "west": "fuben/jlj/ljc6"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ]
+    },
+    {
+      "id": "fuben/jlj/ljc9",
+      "file": "fuben/jlj/ljc9.c",
+      "short": "垃圾场",
+      "long": "这里是垃圾场",
+      "long_kind": "literal",
+      "exits": {
+        "east": "fuben/jlj/ljc24",
+        "north": "fuben/jlj/ljc",
+        "south": "fuben/jlj/ljc10",
+        "west": "fuben/jlj/ljc19"
+      },
+      "unresolved_exits": [],
+      "notes": [
+        "short 原文含宏 ['NOR']，已保留宏后的字面量"
+      ]
+    }
+  ]
+}

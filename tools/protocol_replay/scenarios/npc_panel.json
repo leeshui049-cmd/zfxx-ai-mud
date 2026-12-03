@@ -1,0 +1,11 @@
+{
+  "name": "npc_panel",
+  "description": "点 NPC 面板：北大街 → 宝昌客栈 → look /d/city/npc/xiaoer，断言 007 长面板（$br# 结构）与 009 动作菜单（$zj# 结构）。本内核的 look 只支持 /路径 形式（look.c:155 的 present 子集）。",
+  "account": {"id_prefix": "proto_npc", "password": "pass123", "email": "proto_npc@example.com"},
+  "create": {"gender": "男性", "avatar": "", "nickname": "糖果"},
+  "steps": [
+    {"name": "move_north", "send": "north", "timeout": 2.0},
+    {"name": "move_east", "send": "east", "timeout": 2.0},
+    {"name": "look_npc", "send": "look /d/city/npc/xiaoer", "timeout": 2.5}
+  ]
+}

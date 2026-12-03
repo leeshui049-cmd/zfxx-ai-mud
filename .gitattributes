@@ -1,0 +1,24 @@
+# 默认按文本处理；二进制显式标记，避免行尾转换破坏产物
+* text=auto
+
+*.sh   text eol=lf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# mudlib 源码多为 GBK，禁止行尾转换
+*.c   -text
+*.h   -text
+
+*.exe binary
+*.dll binary
+*.apk binary
+*.o   binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.7z binary
+*.rar binary
+*.jar binary

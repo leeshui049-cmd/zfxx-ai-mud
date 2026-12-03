@@ -1,0 +1,288 @@
+{
+  "generator": "content/tools/extract_poison_items.py",
+  "items": {
+    "clone/medicine/jiedu": {
+      "base_unit": "粒",
+      "base_value": 1400,
+      "base_weight": 55,
+      "combined": true,
+      "evidence": [
+        {
+          "field": "apply/dispel_poison",
+          "file": "clone/medicine/jiedu.c",
+          "line": 56,
+          "value": 100
+        },
+        {
+          "field": "exert_function",
+          "file": "clone/medicine/jiedu.c",
+          "line": 57,
+          "raw": "SKILL_D(\"force\")->exert_function(me, \"dispel\")"
+        },
+        {
+          "field": "cooldown",
+          "file": "clone/medicine/jiedu.c",
+          "line": 38,
+          "value": 20
+        }
+      ],
+      "file": "clone/medicine/jiedu.c",
+      "ids": [
+        "jiedu wan",
+        "wan"
+      ],
+      "long": "这是一粒黄色的药丸，用牛黄辅以原料制成，具有不错的解毒效果。\n",
+      "name": "\u001b[1;33m牛黄解毒丸\u001b[2;37;0m",
+      "only_do_effect": true,
+      "path": "clone/medicine/jiedu",
+      "source": "clone/medicine/jiedu.c:56",
+      "unit": null,
+      "use_effect": {
+        "bonus": 100,
+        "consume": "amount",
+        "cooldown": 20,
+        "cooldown_key": "last_eat/jiedu",
+        "kind": "dispel",
+        "requires_mapped_force": true
+      },
+      "value": 0,
+      "weight": 0
+    },
+    "clone/misc/duwan": {
+      "base_unit": null,
+      "base_value": 0,
+      "base_weight": 0,
+      "combined": false,
+      "evidence": [
+        {
+          "field": "poison",
+          "file": "clone/misc/duwan.c",
+          "line": 20,
+          "raw": "set(\"poison\", ([...]))"
+        },
+        {
+          "field": "poison_type",
+          "file": "clone/misc/duwan.c",
+          "line": 16,
+          "raw": "set(\"poison_type\", \"poison\")"
+        }
+      ],
+      "file": "clone/misc/duwan.c",
+      "ids": [
+        "du wan",
+        "poison",
+        "wan",
+        "duwan"
+      ],
+      "long": "这是一粒由毒虫毒液精制而成的毒药，要是你想不开了，可以尝尝！\n",
+      "name": "\u001b[31m毒丸\u001b[2;37;0m",
+      "only_do_effect": true,
+      "path": "clone/misc/duwan",
+      "source": "clone/misc/duwan.c:20",
+      "unit": "粒",
+      "use_effect": {
+        "condition": "poison",
+        "consume": "destroy",
+        "duration": 15,
+        "id": "丁春秋",
+        "kind": "poison",
+        "level": 200,
+        "message": "$N一仰脖，把毒药全部倒入了嘴中。\n",
+        "name": "毒"
+      },
+      "value": 50,
+      "weight": 50
+    },
+    "clone/misc/shedu": {
+      "base_unit": null,
+      "base_value": 0,
+      "base_weight": 0,
+      "combined": false,
+      "evidence": [
+        {
+          "field": "poison",
+          "file": "clone/misc/shedu.c",
+          "line": 20,
+          "raw": "set(\"poison\", ([...]))"
+        },
+        {
+          "field": "poison_type",
+          "file": "clone/misc/shedu.c",
+          "line": 16,
+          "raw": "set(\"poison_type\", \"poison\")"
+        }
+      ],
+      "file": "clone/misc/shedu.c",
+      "ids": [
+        "she du",
+        "du",
+        "shedu"
+      ],
+      "long": "这是一粒由蛇毒毒液精制而成的毒药，只要一丁点就可以置人于死地！\n",
+      "name": "\u001b[1;32m蛇毒\u001b[2;37;0m",
+      "only_do_effect": true,
+      "path": "clone/misc/shedu",
+      "source": "clone/misc/shedu.c:20",
+      "unit": "粒",
+      "use_effect": {
+        "condition": "poison",
+        "consume": "destroy",
+        "duration": 20,
+        "id": "欧阳峰",
+        "kind": "poison",
+        "level": 250,
+        "message": "$N一仰脖，把毒药全部倒入了嘴中。\n",
+        "name": "蛇毒"
+      },
+      "value": 50,
+      "weight": 50
+    },
+    "d/wudu/obj/jiedudan": {
+      "base_unit": null,
+      "base_value": 0,
+      "base_weight": 0,
+      "combined": false,
+      "evidence": [
+        {
+          "condition": "tianchan_zhang",
+          "field": "clear_condition",
+          "file": "d/wudu/obj/jiedudan.c",
+          "line": 26
+        },
+        {
+          "condition": "sha_poison",
+          "field": "clear_condition",
+          "file": "d/wudu/obj/jiedudan.c",
+          "line": 29
+        },
+        {
+          "field": "start_busy",
+          "file": "d/wudu/obj/jiedudan.c",
+          "line": 31,
+          "raw": "start_busy(2)"
+        }
+      ],
+      "file": "d/wudu/obj/jiedudan.c",
+      "ids": [
+        "ningbing dan",
+        "dan"
+      ],
+      "long": "\u001b[1;37m五毒教的神丹，能解蟾毒及砂毒。\n\u001b[2;37;0m",
+      "name": "\u001b[1;37m凝冰丹\u001b[2;37;0m",
+      "only_do_effect": true,
+      "path": "d/wudu/obj/jiedudan",
+      "source": "d/wudu/obj/jiedudan.c:26",
+      "unit": "粒",
+      "use_effect": {
+        "busy": 2,
+        "conditions": [
+          "tianchan_zhang",
+          "sha_poison"
+        ],
+        "consume": "destroy",
+        "kind": "clear",
+        "message": "\u001b[1;37m$N\u001b[1;37m仰脖吞下一粒凝冰丹。\n\u001b[2;37;0m"
+      },
+      "value": 3000,
+      "weight": 0
+    },
+    "d/wudu/obj/wuxing": {
+      "base_unit": null,
+      "base_value": 0,
+      "base_weight": 0,
+      "combined": false,
+      "evidence": [
+        {
+          "field": "poison",
+          "file": "d/wudu/obj/wuxing.c",
+          "line": 20,
+          "raw": "set(\"poison\", ([...]))"
+        },
+        {
+          "field": "poison_type",
+          "file": "d/wudu/obj/wuxing.c",
+          "line": 16,
+          "raw": "set(\"poison_type\", \"poison\")"
+        }
+      ],
+      "file": "d/wudu/obj/wuxing.c",
+      "ids": [
+        "wuxing du",
+        "yao"
+      ],
+      "long": "这是一包五毒教的秘制的毒药，吃了它必死无疑。\n",
+      "name": "无形之毒",
+      "only_do_effect": true,
+      "path": "d/wudu/obj/wuxing",
+      "source": "d/wudu/obj/wuxing.c:20",
+      "unit": "包",
+      "use_effect": {
+        "condition": "poison",
+        "consume": "destroy",
+        "duration": 15,
+        "id": "ding chunqiu",
+        "kind": "poison",
+        "level": 200,
+        "message": "$N一仰脖，把毒药全部倒入了嘴中。\n",
+        "name": "毒"
+      },
+      "value": 50,
+      "weight": 50
+    },
+    "d/xingxiu/obj/sanxiaosan": {
+      "base_unit": null,
+      "base_value": 0,
+      "base_weight": 0,
+      "combined": false,
+      "evidence": [
+        {
+          "field": "poison",
+          "file": "d/xingxiu/obj/sanxiaosan.c",
+          "line": 19,
+          "raw": "set(\"poison\", ([...]))"
+        },
+        {
+          "field": "poison_type",
+          "file": "d/xingxiu/obj/sanxiaosan.c",
+          "line": 15,
+          "raw": "set(\"poison_type\", \"sanxiao_poison\")"
+        }
+      ],
+      "file": "d/xingxiu/obj/sanxiaosan.c",
+      "ids": [
+        "sanxiao san",
+        "san"
+      ],
+      "long": "一包无色的粉末, 看样子不是寻常物品. \n",
+      "name": "三笑逍遥散",
+      "only_do_effect": true,
+      "path": "d/xingxiu/obj/sanxiaosan",
+      "source": "d/xingxiu/obj/sanxiaosan.c:19",
+      "unit": "包",
+      "use_effect": {
+        "condition": "sanxiao_poison",
+        "consume": "destroy",
+        "duration": 20,
+        "id": "丁春秋",
+        "kind": "poison",
+        "level": 200,
+        "name": "三笑逍遥散毒"
+      },
+      "value": 2000,
+      "weight": 0
+    }
+  },
+  "schema": "zfxx-next-poison-items/1",
+  "source_root": "mudlib",
+  "stats": {
+    "candidates": 6,
+    "items": 6,
+    "kinds": {
+      "clear": 1,
+      "dispel": 1,
+      "poison": 4
+    },
+    "unresolved": 0
+  },
+  "unresolved": []
+}

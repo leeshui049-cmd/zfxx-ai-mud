@@ -1,0 +1,2405 @@
+{
+  "area": "d/hangzhou",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/hangzhou/duanqiao",
+        "southwest": "d/hangzhou/pinghuqiuyue"
+      },
+      "file": "d/hangzhou/baiti.c",
+      "id": "d/hangzhou/baiti",
+      "line": 7,
+      "long": "白堤横旦湖上，把西湖分成里湖与外湖。堤上种满了杨柳，碧桃。\n每逢春至，“翩翩柳丝泛绿，树树桃颜带笑”。白居易曾有“乱花渐\n欲迷人眼，浅草才能没马蹄。最爱湖东行不足，绿杨荫里白沙堤。”\n来描述这里的景色。朝西南走过了锦带桥便是“平湖秋月”。东边则\n是断桥。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "白堤",
+      "source": "d/hangzhou/baiti.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/hangzhou/baoshuta",
+        "southdown": "d/hangzhou/road8"
+      },
+      "file": "d/hangzhou/baoshishan.c",
+      "id": "d/hangzhou/baoshishan",
+      "line": 7,
+      "long": "宝石山不是很高，山上多奇峰怪石。山路旁有一座亭子“来凤亭”，\n亭前有块卵形大石，临空搁置在山巅，叫落星石，又称寿星石。再往\n北上就到了保淑塔，往南下便回到大道了。",
+      "objects": [
+        {
+          "path": "d/hangzhou/obj/shitou",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shitou\""
+        },
+        {
+          "path": "d/hangzhou/obj/eluanshi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/eluanshi\""
+        }
+      ],
+      "short": "宝石山",
+      "source": "d/hangzhou/baoshishan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/hangzhou/baoshishan"
+      },
+      "file": "d/hangzhou/baoshuta.c",
+      "id": "d/hangzhou/baoshuta",
+      "line": 7,
+      "long": "保淑塔姿态秀丽挺拔，塔基极小，却负荷了极高的塔身。传说吴\n越王钱弘淑奉召入京，久留未返，他大臣吴延爽为祝原其平安归来，\n而建此塔，故名保淑塔。往南是下山的路。",
+      "objects": [],
+      "short": "保淑塔",
+      "source": "d/hangzhou/baoshuta.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/hangzhou/longjing"
+      },
+      "file": "d/hangzhou/chashi.c",
+      "id": "d/hangzhou/chashi",
+      "line": 7,
+      "long": "这里是龙井茶茶室。在这里可以品到最新鲜的龙井。",
+      "objects": [],
+      "short": "茶室",
+      "source": "d/hangzhou/chashi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hangzhou/jiulou"
+      },
+      "file": "d/hangzhou/chufang.c",
+      "id": "d/hangzhou/chufang",
+      "line": 6,
+      "long": "这是楼外楼后面的厨房，几个大水池前面有不少的伙计在摘菜和\n清洗碗碟，还有一些伙计站在油烟直冒的油锅面前努力的翻炒着各色\n菜肴，而一个粗手大脚的中年厨娘大声吆喝，指手画脚的却不干活。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/chuniang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chuniang\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/hangzhou/chufang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/hangzhou/qinglindong"
+      },
+      "file": "d/hangzhou/cuiweiting.c",
+      "id": "d/hangzhou/cuiweiting",
+      "line": 7,
+      "long": "翠微亭建在飞来峰的半山间，是名将韩世忠为纪念岳飞而建的。\n岳飞有“经年尘土满征衣，特特寻芳上翠微”的诗句，故亭名“翠微”。\n西边是下山的路。",
+      "objects": [],
+      "short": "翠微亭",
+      "source": "d/hangzhou/cuiweiting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/road5",
+        "south": "d/hangzhou/dadao2",
+        "west": "d/hangzhou/guozhuang"
+      },
+      "file": "d/hangzhou/dadao1.c",
+      "id": "d/hangzhou/dadao1",
+      "line": 7,
+      "long": "一条宽敞的大道上却游人稀少。原来这里沿路住着的都是达官贵\n人。本来风景秀丽之处，却显的一片萧瑟。路的西边是一座庄园，大\n道向南北延伸。",
+      "objects": [],
+      "short": "沿湖大道",
+      "source": "d/hangzhou/dadao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/dadao1",
+        "southwest": "d/hangzhou/dalu1"
+      },
+      "file": "d/hangzhou/dadao2.c",
+      "id": "d/hangzhou/dadao2",
+      "line": 7,
+      "long": "一条宽敞的大道上却游人稀少。原来这里沿路住着的都是达官贵\n人。本来风景秀丽之处，却显的一片萧瑟。大道向西南和北延伸。",
+      "objects": [],
+      "short": "沿湖大道",
+      "source": "d/hangzhou/dadao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/dalu1",
+        "south": "d/hangzhou/road19",
+        "west": "d/hangzhou/liuzhuang"
+      },
+      "file": "d/hangzhou/dadao3.c",
+      "id": "d/hangzhou/dadao3",
+      "line": 7,
+      "long": "一条宽敞的大道上却游人稀少。原来这里沿路住着的都是达官贵\n人。本来风景秀丽之处，却显的一片萧瑟。路的西边是一座庄园，大\n道向南北延伸。",
+      "objects": [],
+      "short": "沿湖大道",
+      "source": "d/hangzhou/dadao3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/dadao2",
+        "south": "d/hangzhou/dadao3"
+      },
+      "file": "d/hangzhou/dalu1.c",
+      "id": "d/hangzhou/dalu1",
+      "line": 7,
+      "long": "路的东边是一座小山。山上郁郁葱葱，种满了树。山上本是一处\n观赏西湖的好地方，但却被丁财主占为私有。大路向东北和南延伸。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/tiao-fu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tiao-fu\""
+        },
+        {
+          "path": "d/hangzhou/npc/honghua1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/honghua1\""
+        }
+      ],
+      "short": "大路",
+      "source": "d/hangzhou/dalu1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/road9",
+        "west": "d/hangzhou/baiti"
+      },
+      "file": "d/hangzhou/duanqiao.c",
+      "id": "d/hangzhou/duanqiao",
+      "line": 7,
+      "long": "断桥正好在外湖和里湖的分水点上。这里亭轩错落，掩映在绿树佳荫之下。\n“山明水秀轩扉启，落日渔歌过里湖”，就是描述这里傍晚的景色。在断桥\n上可浏览环湖诸山和湖中诸岛的风光。每当雪後，站在桥头，只见一切都被\n覆上白雪，玉琢银楼的湖山风貌就是西湖十景之一的“断桥残雪”。民间神\n话“白蛇传”中的白娘娘和许仙就在这里相会的。\n    过桥往西走便是白堤了。东北边可通往青石大道。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/poorman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/poorman\""
+        }
+      ],
+      "short": "断桥",
+      "source": "d/hangzhou/duanqiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/hangzhou/dxbaodian2",
+        "south": "d/hangzhou/tianwangdian"
+      },
+      "file": "d/hangzhou/dxbaodian1.c",
+      "id": "d/hangzhou/dxbaodian1",
+      "line": 7,
+      "long": "天王殿後是另一座高达三十几米的大殿。匾上写着“大雄宝殿”。\n殿前有两座八角九层石塔。往南又进了天王殿。",
+      "objects": [],
+      "short": "大雄宝殿",
+      "source": "d/hangzhou/dxbaodian1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hangzhou/dxbaodian1"
+      },
+      "file": "d/hangzhou/dxbaodian2.c",
+      "id": "d/hangzhou/dxbaodian2",
+      "line": 7,
+      "long": "殿内正中一尊如来佛像，两旁塑有二十尊诸天的佛像，大殿後壁\n有五十三参海岛像，岛上有姿态各异的大小佛像一百五十个。",
+      "objects": [],
+      "short": "大雄宝殿",
+      "source": "d/hangzhou/dxbaodian2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hangzhou/shanlu1",
+        "southup": "d/hangzhou/shanlu2"
+      },
+      "file": "d/hangzhou/fajingsi.c",
+      "id": "d/hangzhou/fajingsi",
+      "line": 7,
+      "long": "法镜寺建在小溪旁，格外的幽雅。进香的游客不时的进进出出。\n南上往中天竺。朝北是下山的路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/shami",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shami\""
+        },
+        {
+          "path": "d/hangzhou/npc/guest",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guest\""
+        }
+      ],
+      "short": "法镜寺",
+      "source": "d/hangzhou/fajingsi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hangzhou/shanlu2",
+        "southup": "d/hangzhou/shanlu3"
+      },
+      "file": "d/hangzhou/fajinsi.c",
+      "id": "d/hangzhou/fajinsi",
+      "line": 7,
+      "long": "法净寺依山而立，寺前小溪流水。进香的游客不时的进进出出。\n南上往上天竺。朝北是下山的路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/shami",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shami\""
+        },
+        {
+          "path": "d/hangzhou/npc/guest",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guest\""
+        }
+      ],
+      "short": "法净寺",
+      "source": "d/hangzhou/fajinsi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/hangzhou/pinghuqiuyue",
+        "southwest": "d/hangzhou/gushan"
+      },
+      "file": "d/hangzhou/fangheting.c",
+      "id": "d/hangzhou/fangheting",
+      "line": 7,
+      "long": "亭四周种满了梅花。一到冬末春初，梅花盛放，蔚然可观。此亭\n是为了纪念北宋隐逸诗人林和靖而建。他酷爱梅花。“疏影横斜水清\n浅，暗香浮动月黄昏”就是他的咏梅名句。据传说，诗人还养鹤一只，\n取名：“鸣苯”每逢自己外出散步而恰有客人来访时，童子就开笼放\n鹤，诗人见鹤，便回家接客，故流传有“梅妻鹤子”的故事。朝东南\n走便是平湖秋月。西南边则是孤山。",
+      "objects": [],
+      "short": "放鹤亭",
+      "source": "d/hangzhou/fangheting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/shanlu4",
+        "northdown": "d/hangzhou/shanlu3"
+      },
+      "file": "d/hangzhou/faxisi.c",
+      "id": "d/hangzhou/faxisi",
+      "line": 7,
+      "long": "法喜寺是天竺三寺中最敞朗深幽的一座。进香的游客不时的进进\n出出。往东可达龙井，朝北是下山的路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/guest",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/guest\""
+        },
+        {
+          "path": "d/hangzhou/npc/seng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/seng\""
+        }
+      ],
+      "short": "法喜寺",
+      "source": "d/hangzhou/faxisi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/hangzhou/qinglindong",
+        "north": "d/hangzhou/road1",
+        "westup": "d/hangzhou/longhongdong"
+      },
+      "file": "d/hangzhou/feilaifeng.c",
+      "id": "d/hangzhou/feilaifeng",
+      "line": 6,
+      "long": "飞来峰又名灵鹫峰。延着盘山小道往上走，只见溪盘岩石壁间雕\n着一尊袒腹露胸，喜笑自若的弭勒佛。旁边是一座气魄胸伟的多闻天\n王。北边是下山的路。小路往上延伸向东西两边。",
+      "objects": [],
+      "short": "飞来峰",
+      "source": "d/hangzhou/feilaifeng.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/dadao1"
+      },
+      "file": "d/hangzhou/guozhuang.c",
+      "id": "d/hangzhou/guozhuang",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": "朱红的大门紧闭着，敲敲(knock)看吧。\n\u001b009$2,2,8,30#敲门:knock\n"
+        }
+      ],
+      "line": 8,
+      "long": "庄园的大匾上是“郭庄”两个大字。大门(gate)紧闭，里面静悄\n悄的一点声音都没有。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/wolfdog",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/wolfdog\""
+        }
+      ],
+      "short": "郭庄",
+      "source": "d/hangzhou/guozhuang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/pinghuqiuyue",
+        "northeast": "d/hangzhou/fangheting",
+        "northwest": "d/hangzhou/xilingqiao",
+        "southup": "d/hangzhou/gushanpingtai",
+        "westup": "d/meizhuang/shijie"
+      },
+      "file": "d/hangzhou/gushan.c",
+      "id": "d/hangzhou/gushan",
+      "line": 7,
+      "long": "通过林荫道向前，迎面石壁上刻有“孤山”两个丹红大字。朝南\n拾级登山便是平台。东北边便是发鹤亭。东南边则是平湖秋月。西北\n边通往西泠桥。",
+      "objects": [],
+      "short": "孤山",
+      "source": "d/hangzhou/gushan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hangzhou/gushan"
+      },
+      "file": "d/hangzhou/gushanpingtai.c",
+      "id": "d/hangzhou/gushanpingtai",
+      "item_desc": [
+        {
+          "label": "duilian",
+          "text": "水\t      晴\n山\t      雨\n处\t      时\n处\t      时\n明\t      好\n秀\t      奇\n"
+        }
+      ],
+      "line": 7,
+      "long": "平台北面有“西湖天下景”亭阁，亭柱两旁有一对联(duilian)。\n这里还有曲桥水池，临池有叠石假山，布置得高低参差，疏密有致。\n北边是下山的路。",
+      "objects": [],
+      "short": "孤山平台",
+      "source": "d/hangzhou/gushanpingtai.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/road4",
+        "southwest": "d/hangzhou/road3"
+      },
+      "file": "d/hangzhou/hongchunqiao.c",
+      "id": "d/hangzhou/hongchunqiao",
+      "item_desc": [
+        {
+          "label": "【双峰】",
+          "text": "南高峰在西湖之西南，北高峰在西湖之西北。南北遥遥相对，只见宿雨初收，双峰隐现在轻风薄雾之中，或浓或淡，时有时无；雾层飘移，卷舒断续，变幻无穹。\n"
+        }
+      ],
+      "line": 6,
+      "long": "从这里可以看到西湖十景之一的双峰插云(scenery)。大道通向北\n边，再向西南是通往灵隐寺的路。",
+      "objects": [],
+      "short": "洪春桥",
+      "source": "d/hangzhou/hongchunqiao.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/suti6"
+      },
+      "file": "d/hangzhou/huagang.c",
+      "id": "d/hangzhou/huagang",
+      "line": 7,
+      "long": "只见湖中有一小岛，一座曲桥横跨湖面。曲桥上人群熙攘，倚栏\n投饵。桥下红鱼，争食欢跳。谢觉哉游园时曾作诗一首“鱼国群粼乐\n有余，观鱼才觉我非鱼。虞诈两忘欣共处，鱼犹如此况人乎。”",
+      "objects": [],
+      "short": "花港观鱼",
+      "source": "d/hangzhou/huagang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hangzhou/shanlu8"
+      },
+      "file": "d/hangzhou/huanglongdong.c",
+      "id": "d/hangzhou/huanglongdong",
+      "line": 7,
+      "long": "一进山门，松篁交翠，别有洞天。石壁陡削，苔痕常绿；回廊临\n之间有一小峰，上题：“有龙则灵”。",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/dushe\""
+        }
+      ],
+      "short": "黄龙洞",
+      "source": "d/hangzhou/huanglongdong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hangzhou/road3",
+        "southdown": "d/hangzhou/maojiabu"
+      },
+      "file": "d/hangzhou/huangniling.c",
+      "id": "d/hangzhou/huangniling",
+      "line": 7,
+      "long": "一条黄土路弯弯曲曲，四周非常的安静。偶而才看见些游人匆匆而过。\n南北分别是下山的路。",
+      "objects": [],
+      "short": "黄泥岭",
+      "source": "d/hangzhou/huangniling.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road17"
+      },
+      "file": "d/hangzhou/hupaoquan.c",
+      "id": "d/hangzhou/hupaoquan",
+      "line": 7,
+      "long": "只见泉水从沙岩中渗流而出，清澈见底。相传有位名叫性空的和\n尚深爱此山风景灵秀，便住了下来。後因水源奇缺，准备迁走。一夜，\n梦神告诉他说“南岳衡山童子泉，当遣二虎移来。”第二天，果然看\n见两只老虎跑地作穴，涌出泉水，所以定名为“虎跑泉”。",
+      "objects": [],
+      "short": "虎跑泉",
+      "source": "d/hangzhou/hupaoquan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hangzhou/jingcisi"
+      },
+      "file": "d/hangzhou/jingci.c",
+      "id": "d/hangzhou/jingci",
+      "line": 7,
+      "long": "净慈寺有前，中，後三殿，以中间的大雄宝殿最为壮观。大雄宝殿，\n外观两层，黄色琉璃瓦屋顶，特别显的精美宏伟。寺廊的钟声在苍烟暮\n霭中回荡，抑扬动听，这就是西湖十景之一“南屏晚钟”的来历。",
+      "objects": [],
+      "short": "净慈寺",
+      "source": "d/hangzhou/jingci.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/hangzhou/jingci",
+        "north": "d/hangzhou/road16"
+      },
+      "file": "d/hangzhou/jingcisi.c",
+      "id": "d/hangzhou/jingcisi",
+      "line": 7,
+      "long": "净慈寺，原名慧日永明院，又叫兴教寺。净慈寺面向西湖，後拥\n苍然挺秀的南屏山。往北就回到大道上。",
+      "objects": [],
+      "short": "净慈寺",
+      "source": "d/hangzhou/jingcisi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/chufang",
+        "up": "d/hangzhou/loveroom",
+        "west": "d/hangzhou/road10"
+      },
+      "file": "d/hangzhou/jiulou.c",
+      "id": "d/hangzhou/jiulou",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "\n东坡肉(Pork)      ：一两白银又二十文铜板\n西湖醋鱼(Fish)    ：一两白银又二十文铜板\n百果油包(Baozi)   ：七十文铜板\n龙井虾仁(Shrimp)  ：五十文铜板\n叫化童鸡(Chicken) ：一两白银又二十文铜板\n桂花鲜栗羹(Guihua geng)：一两白银又二十文铜板\n酒瓶(Jiuping)     ：十六两白银\n"
+        }
+      ],
+      "line": 6,
+      "long": "提起“楼外楼”方圆百里无人不知。这里各式名菜是杭州一绝。\n来游湖的人们都一定会来这里尝尝。整个大堂闹哄哄的挤满了各式人\n等。店小儿跑来跑去，忙着招呼客人。墙上挂着价格牌子。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "楼外楼",
+      "source": "d/hangzhou/jiulou.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/qingbomen",
+        "northeast": "d/hangzhou/liulangqiao"
+      },
+      "file": "d/hangzhou/jujingyuan.c",
+      "id": "d/hangzhou/jujingyuan",
+      "line": 7,
+      "long": "漫步园中，只见湖傍遍置垂柳。柳树丛中，种了不少碧桃。东风\n送暖之时，这里“杨柳千条拂面丝，绿烟金穗不胜吹”。诗人刘禹锡\n的“桃红李白皆夸好，须得垂杨相发挥”形容的恰到好处。东面是清\n波门，往东北便是柳浪桥。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/jian-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jian-ke\""
+        },
+        {
+          "path": "d/hangzhou/npc/honghua2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/honghua2\""
+        }
+      ],
+      "short": "聚景园",
+      "source": "d/hangzhou/jujingyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/majiu",
+        "up": "d/hangzhou/kedian2",
+        "west": "d/hangzhou/road13"
+      },
+      "file": "d/hangzhou/kedian.c",
+      "id": "d/hangzhou/kedian",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "楼上雅房，每夜五两白银。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是杭州最有名的客店，里面雕梁画壁，装饰有如宫殿，你可以在这里\n打听到各地的风土人情。店小二里里外外忙得团团转，接待着南腔北调的客\n人。墙上挂着一个牌子(paizi)。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "天外天客店",
+      "source": "d/hangzhou/kedian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/kedian",
+        "enter": "d/hangzhou/kedian3"
+      },
+      "file": "d/hangzhou/kedian2.c",
+      "id": "d/hangzhou/kedian2",
+      "line": 7,
+      "long": "你正走在天外天客店二楼的走廊上，可以听到从客房里不时地呼呼\n的打酣声，一阵高过一阵。不时有睡意朦胧的旅客进进出出，到楼下的\n掌柜处付了钱再上来睡觉。",
+      "objects": [],
+      "short": "天外天客店二楼",
+      "source": "d/hangzhou/kedian2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hangzhou/kedian2"
+      },
+      "file": "d/hangzhou/kedian3.c",
+      "id": "d/hangzhou/kedian3",
+      "line": 6,
+      "long": "天外天客店果然名不虚传，好大的一间客房，一张精致的床，窗外\n是美丽的西湖，无边的宜人景致。暖暖的风吹得你昏昏欲睡，这里正是\n睡觉的好地方。",
+      "objects": [],
+      "short": "天外天客店二楼",
+      "source": "d/hangzhou/kedian3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/kslu2",
+        "west": "d/hangzhou/road17"
+      },
+      "file": "d/hangzhou/kslu.c",
+      "id": "d/hangzhou/kslu",
+      "line": 9,
+      "long": "这是一条碎石子铺就的路，路上人来人往，赶着大车，看来是在\n运什么东西。地上零零散散的遗落了一些蓝色的石头。往东就是江南\n盛产铜矿的宝山了。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/hangzhou/kslu.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/kuangshan",
+        "west": "d/hangzhou/kslu"
+      },
+      "file": "d/hangzhou/kslu2.c",
+      "id": "d/hangzhou/kslu2",
+      "line": 7,
+      "long": "这是一条碎石子铺就的路，路上人来人往，赶着大车，看来是在\n运什么东西。地上零零散散的遗落了一些蓝色的石头。往东就是江南\n盛产铜矿的宝山了。",
+      "objects": [],
+      "short": "碎石路",
+      "source": "d/hangzhou/kslu2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/hangzhou/kslu2"
+      },
+      "file": "d/hangzhou/kuangshan.c",
+      "id": "d/hangzhou/kuangshan",
+      "line": 10,
+      "long": "这里是山脚，山坡蜿蜒并不陡峭，很多地方挖开了一些洞口，不\n少人出出入入、来来往往，在搬运一些东西。你看到地上有着不少石\n头，蓝色晶莹，好像是宝石一般，似乎质地不是很纯，有些地方泛着\n白花花的杂质。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/jiangong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiangong\""
+        }
+      ],
+      "short": "铜矿山",
+      "source": "d/hangzhou/kuangshan.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/hangzhou/tianwangdian",
+        "south": "d/hangzhou/road1"
+      },
+      "file": "d/hangzhou/lingyinsi.c",
+      "id": "d/hangzhou/lingyinsi",
+      "line": 6,
+      "long": "灵隐寺又名云林寺，寺前有清澈的小溪，溪旁建有冷泉亭和赫雷\n亭。天王殿举目可见，殿外有两座经幢。往南便回到大道。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/seng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/seng\""
+        }
+      ],
+      "short": "灵隐寺",
+      "source": "d/hangzhou/lingyinsi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hangzhou/liuheta",
+        "up": "d/hangzhou/liuhe2"
+      },
+      "file": "d/hangzhou/liuhe1.c",
+      "id": "d/hangzhou/liuhe1",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的底层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/an",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/an\""
+        },
+        {
+          "path": "d/hangzhou/honghua/meng",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/meng\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe1",
+        "up": "d/hangzhou/liuhe3"
+      },
+      "file": "d/hangzhou/liuhe2.c",
+      "id": "d/hangzhou/liuhe2",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的二层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/xinyan",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/xinyan\""
+        },
+        {
+          "path": "d/hangzhou/honghua/zhouyi",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/zhouyi\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe2",
+        "up": "d/hangzhou/liuhe4"
+      },
+      "file": "d/hangzhou/liuhe3.c",
+      "id": "d/hangzhou/liuhe3",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的三层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/jiang",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/jiang\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe3",
+        "up": "d/hangzhou/liuhe5"
+      },
+      "file": "d/hangzhou/liuhe4.c",
+      "id": "d/hangzhou/liuhe4",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的四层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/shi",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/shi\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe4",
+        "up": "d/hangzhou/liuhe6"
+      },
+      "file": "d/hangzhou/liuhe5.c",
+      "id": "d/hangzhou/liuhe5",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的五层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/wei",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/wei\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe5",
+        "up": "d/hangzhou/liuhe7"
+      },
+      "file": "d/hangzhou/liuhe6.c",
+      "id": "d/hangzhou/liuhe6",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的六层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/yang",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/yang\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe6",
+        "up": "d/hangzhou/liuhe8"
+      },
+      "file": "d/hangzhou/liuhe7.c",
+      "id": "d/hangzhou/liuhe7",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的七层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/xu",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/xu\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe7",
+        "up": "d/hangzhou/liuhe9"
+      },
+      "file": "d/hangzhou/liuhe8.c",
+      "id": "d/hangzhou/liuhe8",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的八层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/chang1",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/chang1\""
+        },
+        {
+          "path": "d/hangzhou/honghua/chang2",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/chang2\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe8",
+        "up": "d/hangzhou/liuhea"
+      },
+      "file": "d/hangzhou/liuhe9.c",
+      "id": "d/hangzhou/liuhe9",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的九层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/zhao",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/zhao\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhe9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhe9",
+        "up": "d/hangzhou/liuheb"
+      },
+      "file": "d/hangzhou/liuhea.c",
+      "id": "d/hangzhou/liuhea",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的十层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/zhou",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/zhou\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhea.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhea",
+        "up": "d/hangzhou/liuhec"
+      },
+      "file": "d/hangzhou/liuheb.c",
+      "id": "d/hangzhou/liuheb",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的十一层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/lu",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/lu\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuheb.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuheb",
+        "up": "d/hangzhou/liuhed"
+      },
+      "file": "d/hangzhou/liuhec.c",
+      "id": "d/hangzhou/liuhec",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的十二层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/wuchen",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/wuchen\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhec.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/liuhec"
+      },
+      "file": "d/hangzhou/liuhed.c",
+      "id": "d/hangzhou/liuhed",
+      "item_desc": [
+        {
+          "label": "window",
+          "text": "从窗口望出去，钱江东去。近处农田中，有一农夫正荷锄耕耘。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是六和塔的十三层。窗(window)外是浓妆淡抹的西子湖，塔\n中玲珑八角，青砖砌地，雕栏飞檐间粘连了些许蛛网。这里是塔的最\n高处，往外望去，西湖美景尽收眼底。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/chen",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/chen\""
+        },
+        {
+          "path": "d/hangzhou/npc/qianlong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/qianlong\""
+        }
+      ],
+      "short": "六和塔",
+      "source": "d/hangzhou/liuhed.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/qiantang",
+        "enter": "d/hangzhou/liuhe1"
+      },
+      "file": "d/hangzhou/liuheta.c",
+      "id": "d/hangzhou/liuheta",
+      "line": 7,
+      "long": "爬上月轮山，便来到了六和塔之前。六和塔亦名六合塔，“六和”\n之名来之佛家的六种规约，“六合”就是“天，地，四方”的意思。\n这座八角塔有十三层，在它的飞檐翘角上括有一百零四只大铁铃。",
+      "objects": [],
+      "short": "六和塔底",
+      "source": "d/hangzhou/liuheta.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/hangzhou/jujingyuan"
+      },
+      "file": "d/hangzhou/liulangqiao.c",
+      "id": "d/hangzhou/liulangqiao",
+      "line": 7,
+      "long": "每当春至，站在桥上，沿湖垂柳在风中摇曳如翠浪翻空，黄莺在\n枝头迎春嬉戏，鸣声婉转，故得名“浪桥闻莺”。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/maque",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/maque\""
+        },
+        {
+          "path": "d/hangzhou/npc/wuya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wuya\""
+        }
+      ],
+      "short": "柳浪桥",
+      "source": "d/hangzhou/liulangqiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/dadao3",
+        "north": "d/hangzhou/liuzhuang2",
+        "south": "d/hangzhou/liuzhuang1"
+      },
+      "file": "d/hangzhou/liuzhuang.c",
+      "id": "d/hangzhou/liuzhuang",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": "朱红的大门紧闭着，敲敲(knock)看吧。\n\u001b009$2,2,8,30#敲门:knock\n"
+        }
+      ],
+      "line": 8,
+      "long": "庄园的大匾上是“刘庄”两个大字。大门(gate)紧闭，里面静悄\n悄的一点声音都没有。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/guanjia",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guanjia\""
+        },
+        {
+          "path": "d/hangzhou/npc/jiading",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/jiading\""
+        }
+      ],
+      "short": "刘庄",
+      "source": "d/hangzhou/liuzhuang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/liuzhuang"
+      },
+      "file": "d/hangzhou/liuzhuang1.c",
+      "id": "d/hangzhou/liuzhuang1",
+      "line": 9,
+      "long": "这里是刘庄旁边的院子，你走到这里不禁有些惊奇，居然摆了几\n个江湖上练武之人才用的练功木人，旁边有几个护院家丁模样的人坐\n在一旁指手画脚的不知道在说些什么。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/jiading",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/jiading\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "刘庄侧院",
+      "source": "d/hangzhou/liuzhuang1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hangzhou/liuzhuang"
+      },
+      "file": "d/hangzhou/liuzhuang2.c",
+      "id": "d/hangzhou/liuzhuang2",
+      "line": 9,
+      "long": "这里是刘庄旁边的院子，你走到这里不禁有些惊奇，居然摆了几\n个江湖上练武之人才用的练功木人，旁边有几个护院家丁模样的人坐\n在一旁指手画脚的不知道在说些什么。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/jiading",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/jiading\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "刘庄侧院",
+      "source": "d/hangzhou/liuzhuang2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/feilaifeng",
+        "northwest": "d/hangzhou/shexudong"
+      },
+      "file": "d/hangzhou/longhongdong.c",
+      "id": "d/hangzhou/longhongdong",
+      "line": 7,
+      "long": "又叫通天洞。在洞口的岩壁上刻有姿态各异，一丈多高的佛像六\n尊。左下方有两组浮雕。前一组记述了唐僧取经的故事；後一组为白\n马驮经，刻有“竺法阑”，“聂摩腾”字样。东边是下山的路。小路\n往上延伸向西北。",
+      "objects": [],
+      "short": "龙泓洞",
+      "source": "d/hangzhou/longhongdong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/chashi",
+        "south": "d/hangzhou/shanlu5"
+      },
+      "file": "d/hangzhou/longjing.c",
+      "id": "d/hangzhou/longjing",
+      "item_desc": [
+        {
+          "label": "jing",
+          "text": "井水清澈见底，井底部有一些豆状小颗粒叠起的小堆。\n"
+        }
+      ],
+      "line": 7,
+      "long": "只见井(jing)水澈可见底而且清冷异常。龙井原名龙泓涧，传说\n此井与海相通，其中必定有龙，祈祷必雨，故名“龙井”。苏东坡曾\n有诗“人言山佳水亦佳，下有万古蛟龙潭”。井旁建有茶室。往南便\n回大路。\n  蒙面人(Mengmian ren)",
+      "objects": [],
+      "short": "龙井",
+      "source": "d/hangzhou/longjing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/hangzhou/jiulou"
+      },
+      "file": "d/hangzhou/loveroom.c",
+      "id": "d/hangzhou/loveroom",
+      "item_desc": [
+        {
+          "label": "menu",
+          "text": "\torder party :   浓情幽会    (200两银子)\n\n\torder end   :   结束狂欢\n\n\tclose door  :   关闭房门\n\n\topen door   :   打开房门"
+        }
+      ],
+      "line": 51,
+      "long": "楼外楼的相约轩，四面通窗。湖风拂面，淡淡生暖。远望苏堤一\n线，映波，锁澜，望山，压堤，东浦，跨虹六桥断续连沿，烟柳笼纱，\n流莺娇啼。近处白堤横亘湖上，堤上杨柳覆地，芳草寒茵如一段碧绸\n飘然湖面。室内一张精巧的小桌。桌上一纸精致的菜单(menu)。",
+      "notes": [
+        "long 无法静态解析：'longstr'",
+        "long 无法静态解析：'longstr'",
+        "long 无法静态解析：'longstr'",
+        "long 定义了 7 次"
+      ],
+      "objects": [],
+      "short": "相约轩",
+      "source": "d/hangzhou/loveroom.c:51",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/hangzhou/kedian"
+      },
+      "file": "d/hangzhou/majiu.c",
+      "id": "d/hangzhou/majiu",
+      "line": 7,
+      "long": "这是天外天客店后的马厩，常年供应新鲜草料。杭州自古号称天堂，\n杭州的客店汇集四海宾客。马夫们会把马牵到马厩好生照看，将它们喂饱\n饮足，再洗刷得干乾净净，一直伺候到客人上路。马厩雨檐下的烂木柱上\n钉着一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/hangzhou/majiu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/shiwudong",
+        "westup": "d/hangzhou/shuiledong"
+      },
+      "file": "d/hangzhou/manjuelong.c",
+      "id": "d/hangzhou/manjuelong",
+      "line": 7,
+      "long": "山路旁有一个小村落，村落四周桂花成林。每当仲秋，桂花盛开，\n飘香数里。被称为“金雪世界”。西上是水乐洞，东下石屋洞。",
+      "objects": [],
+      "short": "满觉陇",
+      "source": "d/hangzhou/manjuelong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/hangzhou/huangniling",
+        "southwest": "d/hangzhou/tulu1"
+      },
+      "file": "d/hangzhou/maojiabu.c",
+      "id": "d/hangzhou/maojiabu",
+      "line": 7,
+      "long": "路两旁盖着几座小土房。房门口一位老大娘正在喂鸡，几个小孩\n正在追逐嬉戏。北边是上黄泥岭。南面是丁家山。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/boy",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boy\""
+        },
+        {
+          "path": "d/hangzhou/npc/oldwoman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/oldwoman\""
+        },
+        {
+          "path": "d/hangzhou/npc/camel",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/camel\""
+        }
+      ],
+      "short": "茅家埠",
+      "source": "d/hangzhou/maojiabu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road10"
+      },
+      "file": "d/hangzhou/marryroom.c",
+      "id": "d/hangzhou/marryroom",
+      "line": 9,
+      "long": "你现在正站在风光秀丽的西子湖畔的红娘庄里，临水凭窗，隔着\n碧绿的湖面，就是断桥了。",
+      "objects": [],
+      "short": "红娘庄",
+      "source": "d/hangzhou/marryroom.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/baiti",
+        "northwest": "d/hangzhou/fangheting",
+        "west": "d/hangzhou/gushan"
+      },
+      "file": "d/hangzhou/pinghuqiuyue.c",
+      "id": "d/hangzhou/pinghuqiuyue",
+      "line": 7,
+      "long": "平湖秋月三面临水，四面曲栏画廊，直挹波际。曾有“万顷湖平\n长似镜，四时月好最宜秋”的联句来描写这里秋夜时皓月当空的幽美\n景色。朝西北走便是放鹤亭。东北边则是白堤。西边就是孤山。",
+      "objects": [],
+      "short": "平湖秋月",
+      "source": "d/hangzhou/pinghuqiuyue.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/road17",
+        "westup": "d/hangzhou/liuheta"
+      },
+      "file": "d/hangzhou/qiantang.c",
+      "id": "d/hangzhou/qiantang",
+      "line": 10,
+      "long": "钱塘江，每年八月十八是观潮的好日子。“八月十八潮，壮观天\n下无”，乃是杭州一大奇景。西上月轮山便到了六和塔。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/jian-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jian-ke\""
+        }
+      ],
+      "short": "钱塘江畔",
+      "source": "d/hangzhou/qiantang.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road14",
+        "west": "d/hangzhou/jujingyuan"
+      },
+      "file": "d/hangzhou/qingbomen.c",
+      "id": "d/hangzhou/qingbomen",
+      "line": 7,
+      "long": "园门口有一大门楼，大匾上刻着“清波门”。门楼下站着几个嬉\n嬉哈哈的少女，惹人坠步相观。在往西就进了聚景，往东便回到大路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/girl",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/girl\""
+        }
+      ],
+      "short": "清波门",
+      "source": "d/hangzhou/qingbomen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/hangzhou/cuiweiting",
+        "westdown": "d/hangzhou/feilaifeng"
+      },
+      "file": "d/hangzhou/qinglindong.c",
+      "id": "d/hangzhou/qinglindong",
+      "line": 7,
+      "long": "又叫老虎洞。只见靠右雕有弭陀，观音，大势至三尊小佛。洞口\n东侧壁上还刻着一组“庐舍那佛会”浮雕，它上刻花头龛，中间坐着\n释迦牟尼，左右分列文殊，普贤，还有天王佛像。西边是下山的路。\n小路往上延伸向东。",
+      "objects": [],
+      "short": "清林洞",
+      "source": "d/hangzhou/qinglindong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/suti2",
+        "enter": "d/hangzhou/quyuanfenghe"
+      },
+      "file": "d/hangzhou/quyuanbei.c",
+      "id": "d/hangzhou/quyuanbei",
+      "line": 7,
+      "long": "跨过小拱桥，迎面有一亭院，旁边立着石碑，上题“曲院风荷。”\n往东是回苏堤。",
+      "objects": [],
+      "short": "曲院风荷",
+      "source": "d/hangzhou/quyuanbei.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/hangzhou/quyuanbei"
+      },
+      "file": "d/hangzhou/quyuanfenghe.c",
+      "id": "d/hangzhou/quyuanfenghe",
+      "item_desc": [
+        {
+          "label": "duilian",
+          "text": "\n\n\t身\t      眼\n\t在\t      明\n\t荷\t      小\n\t香\t      阁\n\t水\t      浮\n\t影\t      烟\n\t中\t      翠\n"
+        }
+      ],
+      "line": 7,
+      "long": "走进亭院，只见临湖一座小榭。柱上有一对联(duilian)。 依榭\n观湖，只见荷花满湖，茭荷深处，香远益清。杨万里曾有题咏“毕竟\n西湖六月中，风光不与四时同。接天莲叶无穷碧，映日荷花别样红”。",
+      "objects": [],
+      "short": "曲院风荷",
+      "source": "d/hangzhou/quyuanfenghe.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/lingyinsi",
+        "northeast": "d/hangzhou/road2",
+        "northwest": "d/quanzhou/jxnanmen",
+        "south": "d/hangzhou/feilaifeng"
+      },
+      "file": "d/hangzhou/road1.c",
+      "id": "d/hangzhou/road1",
+      "line": 10,
+      "long": "大道上挤满了来灵隐寺上香和上飞来峰的游客。北边过了小溪就\n是灵隐寺了。南边是上飞来峰的路。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/jiulou",
+        "north": "d/hangzhou/road9",
+        "south": "d/hangzhou/road11",
+        "west": "d/hangzhou/marryroom"
+      },
+      "file": "d/hangzhou/road10.c",
+      "id": "d/hangzhou/road10",
+      "line": 7,
+      "long": "沿湖大道旁店铺林立，长街故朴，屋舍鳞次栉比，道上人来车往，\n一片太平热闹景象。街的东边是一座酒楼。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/tiejiangpu",
+        "north": "d/hangzhou/road10",
+        "south": "d/hangzhou/road12"
+      },
+      "file": "d/hangzhou/road11.c",
+      "id": "d/hangzhou/road11",
+      "line": 7,
+      "long": "沿湖大道旁店铺林立，长街故朴，屋舍鳞次栉比，道上人来车往，\n一片太平热闹景象。街东边的一家店铺里传来叮叮当当的打铁声。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/shuyuan",
+        "north": "d/hangzhou/road11",
+        "south": "d/hangzhou/road13"
+      },
+      "file": "d/hangzhou/road12.c",
+      "id": "d/hangzhou/road12",
+      "line": 7,
+      "long": "沿湖大道旁店铺林立，长街故朴，屋舍鳞次栉比，道上人来车往，\n一片太平热闹景象。街东边是一古朴书院，书院里不时传来朗朗的笑声。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/likexiu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/likexiu\""
+        },
+        {
+          "path": "d/hangzhou/npc/qingbing",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/qingbing\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/kedian",
+        "north": "d/hangzhou/road12",
+        "southwest": "d/hangzhou/road14"
+      },
+      "file": "d/hangzhou/road13.c",
+      "id": "d/hangzhou/road13",
+      "line": 7,
+      "long": "沿湖大道旁店铺林立，长街故朴，屋舍鳞次栉比，道上人来车往，\n一片太平热闹景象。街东边有一家客店。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/yaodian",
+        "northeast": "d/hangzhou/road13",
+        "southwest": "d/hangzhou/road15",
+        "west": "d/hangzhou/qingbomen"
+      },
+      "file": "d/hangzhou/road14.c",
+      "id": "d/hangzhou/road14",
+      "line": 7,
+      "long": "沿湖大道旁店铺林立，长街故朴，屋舍鳞次栉比，道上人来车往，\n一片太平热闹景象。西边有一花园，游人进进出出，十分热闹。东边\n是名医胡庆余开的药铺。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/wen",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/wen\""
+        },
+        {
+          "path": "d/hangzhou/honghua/luo",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/luo\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/road14",
+        "southwest": "d/hangzhou/yuhuangsj",
+        "west": "d/hangzhou/road16"
+      },
+      "file": "d/hangzhou/road15.c",
+      "id": "d/hangzhou/road15",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。东北和西边各是一条大道。西南边是上玉皇山的山路。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road15",
+        "northup": "d/hangzhou/xizhaoshan",
+        "south": "d/hangzhou/jingcisi",
+        "west": "d/hangzhou/road20"
+      },
+      "file": "d/hangzhou/road16.c",
+      "id": "d/hangzhou/road16",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。北边可上雷峰，南边是净慈寺。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/baizhen",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/baizhen\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/kslu",
+        "north": "d/hangzhou/road18",
+        "south": "d/hangzhou/qiantang",
+        "west": "d/hangzhou/hupaoquan"
+      },
+      "file": "d/hangzhou/road17.c",
+      "id": "d/hangzhou/road17",
+      "line": 10,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。大道伸向南北两边，往西是虎跑泉，往东是一条碎石路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/tiao-fu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tiao-fu\""
+        },
+        {
+          "path": "d/hangzhou/npc/chuyuan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chuyuan\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road17.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/yuhuangshan",
+        "northeast": "d/hangzhou/road19",
+        "south": "d/hangzhou/road17",
+        "west": "d/hangzhou/shiwudong"
+      },
+      "file": "d/hangzhou/road18.c",
+      "id": "d/hangzhou/road18",
+      "line": 10,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。大道伸向东北和南两边，往西是石屋洞，往东是一条山路。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road18.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road20",
+        "north": "d/hangzhou/dadao3",
+        "southwest": "d/hangzhou/road18"
+      },
+      "file": "d/hangzhou/road19.c",
+      "id": "d/hangzhou/road19",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。大道伸向东和西南两边，往北是另一条大道。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/dao-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dao-ke\""
+        },
+        {
+          "path": "d/hangzhou/npc/longjun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/longjun\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road19.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/road3",
+        "southup": "d/hangzhou/shanlu1",
+        "southwest": "d/hangzhou/road1"
+      },
+      "file": "d/hangzhou/road2.c",
+      "id": "d/hangzhou/road2",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n边是灵隐寺和飞来峰。往南是上天竺。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/xianghuo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xianghuo\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road16",
+        "north": "d/hangzhou/suti7",
+        "west": "d/hangzhou/road19"
+      },
+      "file": "d/hangzhou/road20.c",
+      "id": "d/hangzhou/road20",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。大道伸向东西两边，往北是苏堤。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road20.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/hongchunqiao",
+        "southup": "d/hangzhou/huangniling",
+        "southwest": "d/hangzhou/road2"
+      },
+      "file": "d/hangzhou/road3.c",
+      "id": "d/hangzhou/road3",
+      "line": 7,
+      "long": "大道两边遍植青松，满目苍翠，偃盖如雪。被称为“九里雪松”。\n东北边是洪春桥。再向西南便到了灵隐寺。南边是一条土路。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/road5",
+        "south": "d/hangzhou/hongchunqiao"
+      },
+      "file": "d/hangzhou/road4.c",
+      "id": "d/hangzhou/road4",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。往南是洪春桥。大道则延伸向东北边。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road6",
+        "south": "d/hangzhou/dadao1",
+        "southwest": "d/hangzhou/road4",
+        "westup": "d/hangzhou/yuquan"
+      },
+      "file": "d/hangzhou/road5.c",
+      "id": "d/hangzhou/road5",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。往西是去玉泉寺的路。大道则延伸向东边和西南边。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/honghua1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/honghua1\""
+        },
+        {
+          "path": "d/hangzhou/npc/tiao-fu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tiao-fu\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road7",
+        "north": "d/hangzhou/yuelang",
+        "south": "d/hangzhou/suti1",
+        "west": "d/hangzhou/road5"
+      },
+      "file": "d/hangzhou/road6.c",
+      "id": "d/hangzhou/road6",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。大道延伸向东西两边。南边则通往苏堤。北边是岳王庙。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/liumang",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/liumang\""
+        },
+        {
+          "path": "d/hangzhou/npc/liumangtou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liumangtou\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/shanlu8",
+        "northeast": "d/hangzhou/road8",
+        "south": "d/hangzhou/xilingqiao",
+        "west": "d/hangzhou/road6"
+      },
+      "file": "d/hangzhou/road7.c",
+      "id": "d/hangzhou/road7",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。大道延伸向西边和东北边。朝北走便是上北山。南边则通往西泠\n桥。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/youfang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youfang\""
+        }
+      ],
+      "short": "青石大道",
+      "source": "d/hangzhou/road7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road9",
+        "northup": "d/hangzhou/baoshishan",
+        "southwest": "d/hangzhou/road7"
+      },
+      "file": "d/hangzhou/road8.c",
+      "id": "d/hangzhou/road8",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。大道延伸向东边和西南边。朝北走便是上宝石山。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hangzhou/road10",
+        "southwest": "d/hangzhou/duanqiao",
+        "west": "d/hangzhou/road8"
+      },
+      "file": "d/hangzhou/road9.c",
+      "id": "d/hangzhou/road9",
+      "line": 7,
+      "long": "大道上游人，或步行，或乘轿，或骑马。个个喜气洋洋的来游西\n湖。大道延伸向西边。断桥在大道的西南边。南边则是另一条大道。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/hangzhou/road9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hangzhou/road2",
+        "southup": "d/hangzhou/fajingsi"
+      },
+      "file": "d/hangzhou/shanlu1.c",
+      "id": "d/hangzhou/shanlu1",
+      "line": 8,
+      "long": "一条被人走出来的山路，弯弯曲曲地向上延伸。走在山路上，只\n见两旁峰峦秀丽，景色怡人。一时间你都起了常住这里的念头。不时\n有进香客擦肩而过。南上便到了下天竺，北下就是大道。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/hangzhou/shanlu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hangzhou/fajingsi",
+        "southup": "d/hangzhou/fajinsi"
+      },
+      "file": "d/hangzhou/shanlu2.c",
+      "id": "d/hangzhou/shanlu2",
+      "line": 8,
+      "long": "走在这条不是很宽的山路上，只见两旁峰峦秀丽，景色怡人。一\n条小溪在路边潺潺流过，溪畔有一农家。山村小景，使人有退隐江湖\n之意。南上便到了中天竺。北下就是下天竺。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/honghua2",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/honghua2\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/hangzhou/shanlu2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/hangzhou/fajinsi",
+        "southup": "d/hangzhou/faxisi"
+      },
+      "file": "d/hangzhou/shanlu3.c",
+      "id": "d/hangzhou/shanlu3",
+      "line": 8,
+      "long": "小溪横过山路，跨溪有一座小石桥。溪边农家小孩在嬉戏玩乐。\n如此情趣让你不禁慨然生叹，一时间颇有远避江湖之意。南上便到了\n上天竺，北下就是中天竺。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/boy",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/boy\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/hangzhou/shanlu3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/shanlu5",
+        "westup": "d/hangzhou/faxisi"
+      },
+      "file": "d/hangzhou/shanlu4.c",
+      "id": "d/hangzhou/shanlu4",
+      "line": 8,
+      "long": "走在这弯弯的小路上，看着沿途山峰云影，松竹青葱，岩石斑驳。\n不禁感到胸怀舒畅，颇想长居此地。西上便到了上天竺，东下就到了\n龙井。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/hangzhou/shanlu4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/yanxiadong",
+        "north": "d/hangzhou/longjing",
+        "northeast": "d/hangzhou/tulu1",
+        "westup": "d/hangzhou/shanlu4"
+      },
+      "file": "d/hangzhou/shanlu5.c",
+      "id": "d/hangzhou/shanlu5",
+      "line": 8,
+      "long": "走在小路上，只见漫山遍野都是绿油油的茶蓬。农家少女们在欢\n笑声中采茶，到此不由得尽忘江湖仇杀，只想久居此地。。山路延伸\n向东西两边，北边就是龙井，东北边有一条土路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/caichanu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/caichanu\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/hangzhou/shanlu5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/hangzhou/yuhuangsd",
+        "westdown": "d/hangzhou/yuhuangshan"
+      },
+      "file": "d/hangzhou/shanlu6.c",
+      "id": "d/hangzhou/shanlu6",
+      "line": 8,
+      "long": "山路崎岖，曲折蜿延。四周林木苍翠，修竹茂密。山路旁有一山\n洞，据说洞里有时会传出虎哮声，故名老虎洞，虽然如此，景色如此\n宜人，怎能不让人心生长住之意？西边是下山的路，往东下山便到了\n山底。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/laohu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laohu\""
+        },
+        {
+          "path": "d/hangzhou/obj/shuzhi",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shuzhi\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/hangzhou/shanlu6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/yuhuangsj",
+        "westup": "d/hangzhou/yuhuangsd"
+      },
+      "file": "d/hangzhou/shanlu7.c",
+      "id": "d/hangzhou/shanlu7",
+      "line": 8,
+      "long": "山路崎岖，曲折蜿延。四周林木苍翠，修竹茂密。山路旁是涵碧\n亭，在这里极目远眺，群山环湖尽收眼底，的确是隐居得好去处。西\n边是上山的路，往东便是下山的路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/hangzhou/shanlu7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/huanglongdong",
+        "south": "d/hangzhou/road7"
+      },
+      "file": "d/hangzhou/shanlu8.c",
+      "id": "d/hangzhou/shanlu8",
+      "line": 7,
+      "long": "山上林木茂密，就是炎夏这里还是清凉依旧。朝北走便到了黄龙洞。\n南边则是下山的路。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/hangzhou/shanlu8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/hangzhou/longhongdong"
+      },
+      "file": "d/hangzhou/shexudong.c",
+      "id": "d/hangzhou/shexudong",
+      "line": 7,
+      "long": "洞後侧穹顶上的石罅间可仰见一束天光，故又名“一线天”。东\n南边是下山的路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/mengmian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mengmian\""
+        }
+      ],
+      "short": "射旭洞",
+      "source": "d/hangzhou/shexudong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/hangzhou/road18",
+        "westup": "d/hangzhou/manjuelong"
+      },
+      "file": "d/hangzhou/shiwudong.c",
+      "id": "d/hangzhou/shiwudong",
+      "line": 7,
+      "long": "山路旁是石屋洞。石屋洞，洞中有洞，洞洞相连。主洞高大宽敞，\n洁净明亮，上宽下窄，状如浮螺。西上便到了满觉陇；山路的尽头连着\n一条由北至南的大道。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/xiezi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiezi\""
+        }
+      ],
+      "short": "石屋洞",
+      "source": "d/hangzhou/shiwudong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/manjuelong",
+        "westup": "d/hangzhou/yanxiadong"
+      },
+      "file": "d/hangzhou/shuiledong.c",
+      "id": "d/hangzhou/shuiledong",
+      "line": 7,
+      "long": "水乐洞有两个洞口，洞的左口有股山泉从石缝中涌出。泉水声如\n金石，和谐悦耳。旁有“天然琴声”，“听无弦琴”等石刻字句。洞\n内两壁有很多钟乳石。往东是下山的路，西上便到了烟霞洞。",
+      "objects": [],
+      "short": "水乐洞",
+      "source": "d/hangzhou/shuiledong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/hangzhou/road12"
+      },
+      "file": "d/hangzhou/shuyuan.c",
+      "id": "d/hangzhou/shuyuan",
+      "line": 7,
+      "long": "书院正中有一匾“凤池书院”。书院里坐着两位老者，他们正在\n吟诗作对。他们身旁的桌上铺着宣纸和笔墨。",
+      "objects": [],
+      "short": "凤池书院",
+      "source": "d/hangzhou/shuyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/road6",
+        "south": "d/hangzhou/suti2"
+      },
+      "file": "d/hangzhou/suti1.c",
+      "id": "d/hangzhou/suti1",
+      "line": 7,
+      "long": "苏堤是诗人苏东坡在主持浚深西湖时用湖泥和草筑成的。苏东坡\n曾有诗记述此事；“我在钱塘拓湖渌，大堤士女争昌丰。六桥横绝天\n汉上，北山始与南屏通。忽惊二十五万丈，老葑席卷苍烟空。”往北\n便是大道，南边是跨虹桥。跨虹桥乃苏堤六桥由北至南的第一座。桥\n一边是岳湖，桥的另一边是西湖。",
+      "objects": [],
+      "short": "苏堤",
+      "source": "d/hangzhou/suti1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/suti1",
+        "south": "d/hangzhou/suti3",
+        "west": "d/hangzhou/quyuanbei"
+      },
+      "file": "d/hangzhou/suti2.c",
+      "id": "d/hangzhou/suti2",
+      "line": 7,
+      "long": "苏堤上，游客们有的林荫大道上漫步吟诗，高谈阔论；有的随机\n就石，临水而坐；有的伶立湖边，静享湖景。北边是跨虹桥，南面是\n东浦桥，西面是去曲园风荷。",
+      "objects": [],
+      "short": "苏堤",
+      "source": "d/hangzhou/suti2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/suti2",
+        "south": "d/hangzhou/suti4"
+      },
+      "file": "d/hangzhou/suti3.c",
+      "id": "d/hangzhou/suti3",
+      "line": 7,
+      "long": "寒冬，瑞雪霏霏中，不少游人踏雪观景。从堤上极目远眺，只见\n四周玉树琼林。北边是东浦桥，南面是压堤桥。",
+      "objects": [],
+      "short": "苏堤",
+      "source": "d/hangzhou/suti3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/suti3",
+        "south": "d/hangzhou/suti5"
+      },
+      "file": "d/hangzhou/suti4.c",
+      "id": "d/hangzhou/suti4",
+      "line": 7,
+      "long": "春晓，漫步林荫道上，烟柳笼纱，雀鸟欢鸣，一片生机。苏堤春\n晓被列为西湖十景之首，果然名不虚传。北边是压堤桥，南面是望山\n桥。东面一片梅林，林后似乎有座院落，但看不真切。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/liyuanzhi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liyuanzhi\""
+        },
+        {
+          "path": "d/hangzhou/npc/wuya",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wuya\""
+        },
+        {
+          "path": "d/hangzhou/npc/maque",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/maque\""
+        }
+      ],
+      "short": "苏堤",
+      "source": "d/hangzhou/suti4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/suti4",
+        "south": "d/hangzhou/suti6"
+      },
+      "file": "d/hangzhou/suti5.c",
+      "id": "d/hangzhou/suti5",
+      "line": 7,
+      "long": "每当盛夏，游客到此纷纷寻荫小息，堤上绿树交柯，鸣蝉噪鼓。\n北边是望山桥，南面锁澜桥。",
+      "objects": [],
+      "short": "苏堤",
+      "source": "d/hangzhou/suti5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/suti5",
+        "south": "d/hangzhou/suti7",
+        "west": "d/hangzhou/huagang"
+      },
+      "file": "d/hangzhou/suti6.c",
+      "id": "d/hangzhou/suti6",
+      "line": 7,
+      "long": "秋月之夜，月下观湖，满湖银波粼粼，阵阵微风，风中桂子飘香，\n令人为之心醉。堤边泊着小舟是送游客去三潭映月的。往西边是去\n花港，东面可见三潭映月遥立湖中，北边是锁澜桥，南面映波桥。",
+      "objects": [],
+      "short": "苏堤",
+      "source": "d/hangzhou/suti6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/suti6",
+        "south": "d/hangzhou/road20"
+      },
+      "file": "d/hangzhou/suti7.c",
+      "id": "d/hangzhou/suti7",
+      "line": 7,
+      "long": "苏堤是诗人苏东坡在主持浚深西湖时用湖泥和草筑成的。苏东坡\n曾有诗记述此事；“我在钱塘拓湖渌，大堤士女争昌丰。六桥横绝天\n汉上，北山始与南屏通。忽惊二十五万丈，老葑席卷苍烟空。”往南\n便是大道，北边是映波桥。映波桥乃苏堤六桥由至北南的第一座。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/shu-sheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shu-sheng\""
+        }
+      ],
+      "short": "苏堤",
+      "source": "d/hangzhou/suti7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/dxbaodian1",
+        "out": "d/hangzhou/lingyinsi"
+      },
+      "file": "d/hangzhou/tianwangdian.c",
+      "id": "d/hangzhou/tianwangdian",
+      "line": 7,
+      "long": "走进大殿，只见正面坐着袒胸露腹的弭勒佛，两旁是四大天王，\n後面是神态威严的韦驮菩萨。天王殿後面便是大雄宝殿。",
+      "objects": [],
+      "short": "天王殿",
+      "source": "d/hangzhou/tianwangdian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/hangzhou/road11"
+      },
+      "file": "d/hangzhou/tiejiangpu.c",
+      "id": "d/hangzhou/tiejiangpu",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "若要'铸剑'，请找欧冶师傅。\n如果想在你的兵器上刻下带色的字，可以在宝剑名\n前面加上$XXX$，在宝剑名后记得恢复为$NOR$。\n$BLK$ - 黑色\t    $NOR$ - 恢复正常颜色\n$RED$ - 红色\t    $HIR$ - 亮红色\n$GRN$ - 绿色\t    $HIG$ - 亮绿色\n$YEL$ - 土黄色\t  $HIY$ - 黄色\n$BLU$ - 深蓝色\t  $HIB$ - 蓝色\n$MAG$ - 浅紫色\t  $HIM$ - 粉红色\n$CYN$ - 蓝绿色\t  $HIC$ - 天青色\n$WHT$ - 浅灰色\t  $HIW$ - 白色\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是一家不小的打铁铺，店里摆了几座火炉，一位铁匠正在火炉\n旁满头大汗地打造东西。一位老者坐在边上。火炉边放着不少打好了\n的铁器。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/smith",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/smith\""
+        }
+      ],
+      "short": "铁匠铺",
+      "source": "d/hangzhou/tiejiangpu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/maojiabu",
+        "southwest": "d/hangzhou/shanlu5"
+      },
+      "file": "d/hangzhou/tulu1.c",
+      "id": "d/hangzhou/tulu1",
+      "item_desc": [
+        {
+          "label": "fish",
+          "text": "“哗”一条大鱼跃水而出，“噗”的一声又掉回水里。渐得男孩一身水。\n"
+        }
+      ],
+      "line": 10,
+      "long": "路旁一条小溪。溪水哗哗地流着，不时有鱼儿(fish)跃出水面。\n溪旁几各男孩正低着头专心在钓鱼。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/boy",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/boy\""
+        }
+      ],
+      "short": "土路",
+      "source": "d/hangzhou/tulu1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/road7",
+        "southeast": "d/hangzhou/gushan"
+      },
+      "file": "d/hangzhou/xilingqiao.c",
+      "id": "d/hangzhou/xilingqiao",
+      "item_desc": [
+        {
+          "label": "【小洞】",
+          "text": "一个在桥下隐藏得很好的小洞。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "西泠桥衔结孤山，跨过里西湖。桥的东南边是孤山。北边则是一 \n条青石大道。桥下有一个小洞。",
+      "objects": [],
+      "short": "西泠桥",
+      "source": "d/hangzhou/xilingqiao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/hangzhou/road16"
+      },
+      "file": "d/hangzhou/xizhaoshan.c",
+      "id": "d/hangzhou/xizhaoshan",
+      "line": 7,
+      "long": "夕照山上遍植栖树和红枫。每逢深秋，层林尽染，分外壮观。山\n顶有一座塔，雷峰塔。神话“白蛇传”中的白娘娘就是被法海禁锢在\n这座塔里。每当夕阳西下，彩云缭绕，塔影幢幢，这就是西湖十景之一\n的“雷峰夕照”。",
+      "objects": [],
+      "short": "夕照山",
+      "source": "d/hangzhou/xizhaoshan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/shuiledong",
+        "west": "d/hangzhou/shanlu5"
+      },
+      "file": "d/hangzhou/yanxiadong.c",
+      "id": "d/hangzhou/yanxiadong",
+      "line": 7,
+      "long": "据说站在山头，清晨观看山村缭绕炊烟，傍晚仰望蓝天彩霞，景\n色优美，故称“烟霞”。洞口两旁有精美的“观音”和“大势至菩萨”\n洞内两壁的天然岩穴里有各代的石刻。往东是下山的路。西边是去龙\n井。",
+      "objects": [],
+      "short": "烟霞洞",
+      "source": "d/hangzhou/yanxiadong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/hangzhou/road14"
+      },
+      "file": "d/hangzhou/yaodian.c",
+      "id": "d/hangzhou/yaodian",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "本店出售各类药品。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是一家明净宽敞的药堂，後墙上是一个大药柜。几个伙计正忙\n着爬上爬下地从小抽屉里抓药。药柜前摆着一张桌子，桌旁一位老者\n正在为人把脉。他就是名医胡庆余。\n    柜台上方高挂一个大牌子.",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/huqingyu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huqingyu\""
+        }
+      ],
+      "short": "胡庆余堂",
+      "source": "d/hangzhou/yaodian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/hangzhou/yuelang"
+      },
+      "file": "d/hangzhou/yuefen.c",
+      "id": "d/hangzhou/yuefen",
+      "item_desc": [
+        {
+          "label": "statue",
+          "text": "北边两个是秦烩和他的妻子王氏；南边两个是同谋杀害岳飞的奸臣，\n张俊和万俟屑。四个铁像都反翦着手，向岳墓跪着。\n"
+        },
+        {
+          "label": "word",
+          "text": "墙上有“精忠报国”四个大字。这是岳母当年训子时在岳飞背上刻的字。\n"
+        }
+      ],
+      "line": 7,
+      "long": "墓道两旁有石虎，石羊，石马和三对翁仲。正中古柏交柯，便是岳飞的坟墓。\n墓碑刻着“宋岳鄂王墓”。 岳王墓的左面，便是岳飞之子岳云的墓，墓碑上\n刻着“宋继忠侯岳云之墓”.  在岳坟前面两边四个铁像(statue)。东首墙上\n有四个大字(word)。",
+      "objects": [],
+      "short": "岳坟",
+      "source": "d/hangzhou/yuefen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/hangzhou/yuefen",
+        "south": "d/hangzhou/road6"
+      },
+      "file": "d/hangzhou/yuelang.c",
+      "id": "d/hangzhou/yuelang",
+      "line": 7,
+      "long": "岳王庙的匾上是“心昭天日”四个大字。步入大殿，正中是岳飞\n的塑像，身後的匾上题着“还我河山”。北边的门通向岳坟，往南是\n出去的路。",
+      "objects": [
+        {
+          "path": "d/mingjiao/npc/chengchaofeng",
+          "quantity": 1,
+          "raw": "\"/d/mingjiao/npc/chengchaofeng\""
+        },
+        {
+          "path": "d/hangzhou/npc/honghua2",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/honghua2\""
+        }
+      ],
+      "short": "岳廊",
+      "source": "d/hangzhou/yuelang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/shanlu7",
+        "westdown": "d/hangzhou/shanlu6"
+      },
+      "file": "d/hangzhou/yuhuangsd.c",
+      "id": "d/hangzhou/yuhuangsd",
+      "line": 7,
+      "long": "登上玉皇山，俯瞰山下，可以看到“八卦田”。据说这是皇帝祭\n先农时亲耕的籍田。山顶有福星观，建於唐朝。廊宇旁有天一池和白\n石井，并建有望湖亭。东西两边各有一条下山的路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/yu",
+          "quantity": 1,
+          "raw": "__DIR__\"honghua/yu\""
+        }
+      ],
+      "short": "玉皇山顶",
+      "source": "d/hangzhou/yuhuangsd.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/hangzhou/shanlu6",
+        "west": "d/hangzhou/road18"
+      },
+      "file": "d/hangzhou/yuhuangshan.c",
+      "id": "d/hangzhou/yuhuangshan",
+      "line": 10,
+      "long": "山脚有一座小亭，德意亭。不少游客登山前或下山後都在此小歇。\n山路蜿延往东向上。西边有一条大路。",
+      "objects": [],
+      "short": "玉皇山",
+      "source": "d/hangzhou/yuhuangshan.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/hangzhou/road15",
+        "westup": "d/hangzhou/shanlu7"
+      },
+      "file": "d/hangzhou/yuhuangsj.c",
+      "id": "d/hangzhou/yuhuangsj",
+      "line": 7,
+      "long": "只见往上的山路曲折蜿延。山路旁有一座小六角亭，几个游人正\n在亭里歇脚。东北边是一条青石大道，往西是上山的路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/honghua1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/honghua1\""
+        }
+      ],
+      "short": "玉皇山脚",
+      "source": "d/hangzhou/yuhuangsj.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/hangzhou/road5"
+      },
+      "file": "d/hangzhou/yuquan.c",
+      "id": "d/hangzhou/yuquan",
+      "item_desc": [
+        {
+          "label": "pond",
+          "text": "池旁的石碑刻着“古珍珠泉”，池内偶有小水泡上涌，好象一串珍珠\n"
+        }
+      ],
+      "line": 7,
+      "long": "玉泉寺建在玉泉山上，原名清涟寺。走进玉泉寺，只见这里有几个水池(pond)。\n朝东就是出寺下山的路。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/you-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/you-ke\""
+        },
+        {
+          "path": "d/hangzhou/npc/yuenv",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yuenv\""
+        }
+      ],
+      "short": "玉泉",
+      "source": "d/hangzhou/yuquan.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/hangzhou/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 254,
+    "exits_dynamic": 0,
+    "exits_resolved": 254,
+    "exits_static": 254,
+    "exits_unresolved": 0,
+    "object_ref_entries": 90,
+    "rooms": 120,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 60,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

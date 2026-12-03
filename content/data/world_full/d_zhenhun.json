@@ -1,0 +1,5428 @@
+{
+  "area": "d/zhenhun",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/d/zhenhun/enter",
+        "north": "d/zhenhun/chuji/chuji1"
+      },
+      "file": "d/zhenhun/chuji/chuji.c",
+      "id": "d/zhenhun/chuji/chuji",
+      "line": 7,
+      "long": "经验限制200w以下",
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量",
+        "出口 east 使用纯相对名 'd/zhenhun/enter'，按 LPC 规则相对房间目录解析为 d/zhenhun/chuji/d/zhenhun/enter；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "初级区入口",
+      "source": "d/zhenhun/chuji/chuji.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji2",
+        "north": "d/zhenhun/chuji/chuji4",
+        "south": "d/zhenhun/chuji/chuji",
+        "west": "d/zhenhun/chuji/chuji3"
+      },
+      "file": "d/zhenhun/chuji/chuji1.c",
+      "id": "d/zhenhun/chuji/chuji1",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji21",
+        "north": "d/zhenhun/chuji/chuji11",
+        "south": "d/zhenhun/chuji/chuji5",
+        "west": "d/zhenhun/chuji/chuji22"
+      },
+      "file": "d/zhenhun/chuji/chuji10.c",
+      "id": "d/zhenhun/chuji/chuji10",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji20",
+        "north": "d/zhenhun/chuji/chuji12",
+        "south": "d/zhenhun/chuji/chuji10",
+        "west": "d/zhenhun/chuji/chuji23"
+      },
+      "file": "d/zhenhun/chuji/chuji11.c",
+      "id": "d/zhenhun/chuji/chuji11",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu1b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu1b\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji19",
+        "north": "d/zhenhun/chuji/chuji13",
+        "south": "d/zhenhun/chuji/chuji11",
+        "west": "d/zhenhun/chuji/chuji24"
+      },
+      "file": "d/zhenhun/chuji/chuji12.c",
+      "id": "d/zhenhun/chuji/chuji12",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji18",
+        "north": "d/zhenhun/chuji/chuji14",
+        "south": "d/zhenhun/chuji/chuji12",
+        "west": "d/zhenhun/chuji/chuji25"
+      },
+      "file": "d/zhenhun/chuji/chuji13.c",
+      "id": "d/zhenhun/chuji/chuji13",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji17",
+        "north": "d/zhenhun/chuji/chuji15",
+        "south": "d/zhenhun/chuji/chuji13",
+        "west": "d/zhenhun/chuji/chuji26"
+      },
+      "file": "d/zhenhun/chuji/chuji14.c",
+      "id": "d/zhenhun/chuji/chuji14",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji16",
+        "south": "d/zhenhun/chuji/chuji14",
+        "west": "d/zhenhun/chuji/chuji27"
+      },
+      "file": "d/zhenhun/chuji/chuji15.c",
+      "id": "d/zhenhun/chuji/chuji15",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji55",
+        "south": "d/zhenhun/chuji/chuji17",
+        "west": "d/zhenhun/chuji/chuji15"
+      },
+      "file": "d/zhenhun/chuji/chuji16.c",
+      "id": "d/zhenhun/chuji/chuji16",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji56",
+        "north": "d/zhenhun/chuji/chuji16",
+        "south": "d/zhenhun/chuji/chuji18",
+        "west": "d/zhenhun/chuji/chuji14"
+      },
+      "file": "d/zhenhun/chuji/chuji17.c",
+      "id": "d/zhenhun/chuji/chuji17",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji17.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji57",
+        "north": "d/zhenhun/chuji/chuji17",
+        "south": "d/zhenhun/chuji/chuji19",
+        "west": "d/zhenhun/chuji/chuji13"
+      },
+      "file": "d/zhenhun/chuji/chuji18.c",
+      "id": "d/zhenhun/chuji/chuji18",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji18.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji58",
+        "north": "d/zhenhun/chuji/chuji18",
+        "south": "d/zhenhun/chuji/chuji20",
+        "west": "d/zhenhun/chuji/chuji12"
+      },
+      "file": "d/zhenhun/chuji/chuji19.c",
+      "id": "d/zhenhun/chuji/chuji19",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji19.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji63",
+        "north": "d/zhenhun/chuji/chuji7",
+        "west": "d/zhenhun/chuji/chuji1"
+      },
+      "file": "d/zhenhun/chuji/chuji2.c",
+      "id": "d/zhenhun/chuji/chuji2",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji59",
+        "north": "d/zhenhun/chuji/chuji19",
+        "south": "d/zhenhun/chuji/chuji21",
+        "west": "d/zhenhun/chuji/chuji11"
+      },
+      "file": "d/zhenhun/chuji/chuji20.c",
+      "id": "d/zhenhun/chuji/chuji20",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji20.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji60",
+        "north": "d/zhenhun/chuji/chuji20",
+        "south": "d/zhenhun/chuji/chuji9",
+        "west": "d/zhenhun/chuji/chuji10"
+      },
+      "file": "d/zhenhun/chuji/chuji21.c",
+      "id": "d/zhenhun/chuji/chuji21",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji21.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji10",
+        "north": "d/zhenhun/chuji/chuji23",
+        "south": "d/zhenhun/chuji/chuji8",
+        "west": "d/zhenhun/chuji/chuji33"
+      },
+      "file": "d/zhenhun/chuji/chuji22.c",
+      "id": "d/zhenhun/chuji/chuji22",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji22.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji11",
+        "north": "d/zhenhun/chuji/chuji24",
+        "south": "d/zhenhun/chuji/chuji22",
+        "west": "d/zhenhun/chuji/chuji32"
+      },
+      "file": "d/zhenhun/chuji/chuji23.c",
+      "id": "d/zhenhun/chuji/chuji23",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji23.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji12",
+        "north": "d/zhenhun/chuji/chuji25",
+        "south": "d/zhenhun/chuji/chuji23",
+        "west": "d/zhenhun/chuji/chuji31"
+      },
+      "file": "d/zhenhun/chuji/chuji24.c",
+      "id": "d/zhenhun/chuji/chuji24",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji24.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji13",
+        "north": "d/zhenhun/chuji/chuji26",
+        "south": "d/zhenhun/chuji/chuji24",
+        "west": "d/zhenhun/chuji/chuji30"
+      },
+      "file": "d/zhenhun/chuji/chuji25.c",
+      "id": "d/zhenhun/chuji/chuji25",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji25.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji14",
+        "north": "d/zhenhun/chuji/chuji27",
+        "south": "d/zhenhun/chuji/chuji25",
+        "west": "d/zhenhun/chuji/chuji29"
+      },
+      "file": "d/zhenhun/chuji/chuji26.c",
+      "id": "d/zhenhun/chuji/chuji26",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji26.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji15",
+        "south": "d/zhenhun/chuji/chuji26",
+        "west": "d/zhenhun/chuji/chuji28"
+      },
+      "file": "d/zhenhun/chuji/chuji27.c",
+      "id": "d/zhenhun/chuji/chuji27",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji27.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji27",
+        "south": "d/zhenhun/chuji/chuji29",
+        "west": "d/zhenhun/chuji/chuji45"
+      },
+      "file": "d/zhenhun/chuji/chuji28.c",
+      "id": "d/zhenhun/chuji/chuji28",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji28.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji26",
+        "north": "d/zhenhun/chuji/chuji28",
+        "south": "d/zhenhun/chuji/chuji30",
+        "west": "d/zhenhun/chuji/chuji44"
+      },
+      "file": "d/zhenhun/chuji/chuji29.c",
+      "id": "d/zhenhun/chuji/chuji29",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji29.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji1",
+        "north": "d/zhenhun/chuji/chuji6",
+        "west": "d/zhenhun/chuji/chuji36"
+      },
+      "file": "d/zhenhun/chuji/chuji3.c",
+      "id": "d/zhenhun/chuji/chuji3",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji25",
+        "north": "d/zhenhun/chuji/chuji29",
+        "south": "d/zhenhun/chuji/chuji31",
+        "west": "d/zhenhun/chuji/chuji43"
+      },
+      "file": "d/zhenhun/chuji/chuji30.c",
+      "id": "d/zhenhun/chuji/chuji30",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji30.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji24",
+        "north": "d/zhenhun/chuji/chuji30",
+        "south": "d/zhenhun/chuji/chuji32",
+        "west": "d/zhenhun/chuji/chuji42"
+      },
+      "file": "d/zhenhun/chuji/chuji31.c",
+      "id": "d/zhenhun/chuji/chuji31",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji31.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji23",
+        "north": "d/zhenhun/chuji/chuji31",
+        "south": "d/zhenhun/chuji/chuji33",
+        "west": "d/zhenhun/chuji/chuji41"
+      },
+      "file": "d/zhenhun/chuji/chuji32.c",
+      "id": "d/zhenhun/chuji/chuji32",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji32.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji22",
+        "north": "d/zhenhun/chuji/chuji32",
+        "south": "d/zhenhun/chuji/chuji34",
+        "west": "d/zhenhun/chuji/chuji40"
+      },
+      "file": "d/zhenhun/chuji/chuji33.c",
+      "id": "d/zhenhun/chuji/chuji33",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji33.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji8",
+        "north": "d/zhenhun/chuji/chuji33",
+        "south": "d/zhenhun/chuji/chuji35",
+        "west": "d/zhenhun/chuji/chuji39"
+      },
+      "file": "d/zhenhun/chuji/chuji34.c",
+      "id": "d/zhenhun/chuji/chuji34",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji34.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji6",
+        "north": "d/zhenhun/chuji/chuji34",
+        "south": "d/zhenhun/chuji/chuji36",
+        "west": "d/zhenhun/chuji/chuji38"
+      },
+      "file": "d/zhenhun/chuji/chuji35.c",
+      "id": "d/zhenhun/chuji/chuji35",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji35.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji3",
+        "north": "d/zhenhun/chuji/chuji35",
+        "west": "d/zhenhun/chuji/chuji37"
+      },
+      "file": "d/zhenhun/chuji/chuji36.c",
+      "id": "d/zhenhun/chuji/chuji36",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji36.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji36",
+        "north": "d/zhenhun/chuji/chuji38",
+        "west": "d/zhenhun/chuji/chuji54"
+      },
+      "file": "d/zhenhun/chuji/chuji37.c",
+      "id": "d/zhenhun/chuji/chuji37",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji37.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji35",
+        "north": "d/zhenhun/chuji/chuji39",
+        "south": "d/zhenhun/chuji/chuji37",
+        "west": "d/zhenhun/chuji/chuji53"
+      },
+      "file": "d/zhenhun/chuji/chuji38.c",
+      "id": "d/zhenhun/chuji/chuji38",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu1b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu1b\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji38.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji34",
+        "north": "d/zhenhun/chuji/chuji40",
+        "south": "d/zhenhun/chuji/chuji38",
+        "west": "d/zhenhun/chuji/chuji52"
+      },
+      "file": "d/zhenhun/chuji/chuji39.c",
+      "id": "d/zhenhun/chuji/chuji39",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji39.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji7",
+        "north": "d/zhenhun/chuji/chuji5",
+        "south": "d/zhenhun/chuji/chuji1",
+        "west": "d/zhenhun/chuji/chuji6"
+      },
+      "file": "d/zhenhun/chuji/chuji4.c",
+      "id": "d/zhenhun/chuji/chuji4",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji33",
+        "north": "d/zhenhun/chuji/chuji41",
+        "south": "d/zhenhun/chuji/chuji39",
+        "west": "d/zhenhun/chuji/chuji51"
+      },
+      "file": "d/zhenhun/chuji/chuji40.c",
+      "id": "d/zhenhun/chuji/chuji40",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji40.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji32",
+        "north": "d/zhenhun/chuji/chuji42",
+        "south": "d/zhenhun/chuji/chuji40",
+        "west": "d/zhenhun/chuji/chuji50"
+      },
+      "file": "d/zhenhun/chuji/chuji41.c",
+      "id": "d/zhenhun/chuji/chuji41",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji41.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji31",
+        "north": "d/zhenhun/chuji/chuji43",
+        "south": "d/zhenhun/chuji/chuji41",
+        "west": "d/zhenhun/chuji/chuji49"
+      },
+      "file": "d/zhenhun/chuji/chuji42.c",
+      "id": "d/zhenhun/chuji/chuji42",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji42.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji30",
+        "north": "d/zhenhun/chuji/chuji44",
+        "south": "d/zhenhun/chuji/chuji42",
+        "west": "d/zhenhun/chuji/chuji48"
+      },
+      "file": "d/zhenhun/chuji/chuji43.c",
+      "id": "d/zhenhun/chuji/chuji43",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji43.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji29",
+        "north": "d/zhenhun/chuji/chuji45",
+        "south": "d/zhenhun/chuji/chuji43",
+        "west": "d/zhenhun/chuji/chuji47"
+      },
+      "file": "d/zhenhun/chuji/chuji44.c",
+      "id": "d/zhenhun/chuji/chuji44",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu1b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu1b\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji44.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji28",
+        "south": "d/zhenhun/chuji/chuji44",
+        "west": "d/zhenhun/chuji/chuji46"
+      },
+      "file": "d/zhenhun/chuji/chuji45.c",
+      "id": "d/zhenhun/chuji/chuji45",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji45.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji45",
+        "south": "d/zhenhun/chuji/chuji47"
+      },
+      "file": "d/zhenhun/chuji/chuji46.c",
+      "id": "d/zhenhun/chuji/chuji46",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji46.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji44",
+        "north": "d/zhenhun/chuji/chuji46",
+        "south": "d/zhenhun/chuji/chuji48"
+      },
+      "file": "d/zhenhun/chuji/chuji47.c",
+      "id": "d/zhenhun/chuji/chuji47",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji47.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji43",
+        "north": "d/zhenhun/chuji/chuji47",
+        "south": "d/zhenhun/chuji/chuji49"
+      },
+      "file": "d/zhenhun/chuji/chuji48.c",
+      "id": "d/zhenhun/chuji/chuji48",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji48.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji42",
+        "north": "d/zhenhun/chuji/chuji48",
+        "south": "d/zhenhun/chuji/chuji50"
+      },
+      "file": "d/zhenhun/chuji/chuji49.c",
+      "id": "d/zhenhun/chuji/chuji49",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji49.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji9",
+        "north": "d/zhenhun/chuji/chuji10",
+        "south": "d/zhenhun/chuji/chuji4",
+        "west": "d/zhenhun/chuji/chuji8"
+      },
+      "file": "d/zhenhun/chuji/chuji5.c",
+      "id": "d/zhenhun/chuji/chuji5",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji41",
+        "north": "d/zhenhun/chuji/chuji49",
+        "south": "d/zhenhun/chuji/chuji51"
+      },
+      "file": "d/zhenhun/chuji/chuji50.c",
+      "id": "d/zhenhun/chuji/chuji50",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji50.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji40",
+        "north": "d/zhenhun/chuji/chuji50",
+        "south": "d/zhenhun/chuji/chuji52"
+      },
+      "file": "d/zhenhun/chuji/chuji51.c",
+      "id": "d/zhenhun/chuji/chuji51",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji51.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji39",
+        "north": "d/zhenhun/chuji/chuji51",
+        "south": "d/zhenhun/chuji/chuji53"
+      },
+      "file": "d/zhenhun/chuji/chuji52.c",
+      "id": "d/zhenhun/chuji/chuji52",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji52.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji38",
+        "north": "d/zhenhun/chuji/chuji52",
+        "south": "d/zhenhun/chuji/chuji54"
+      },
+      "file": "d/zhenhun/chuji/chuji53.c",
+      "id": "d/zhenhun/chuji/chuji53",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji53.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji37",
+        "north": "d/zhenhun/chuji/chuji53"
+      },
+      "file": "d/zhenhun/chuji/chuji54.c",
+      "id": "d/zhenhun/chuji/chuji54",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji54.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji72",
+        "south": "d/zhenhun/chuji/chuji56",
+        "west": "d/zhenhun/chuji/chuji16"
+      },
+      "file": "d/zhenhun/chuji/chuji55.c",
+      "id": "d/zhenhun/chuji/chuji55",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji55.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji71",
+        "north": "d/zhenhun/chuji/chuji55",
+        "south": "d/zhenhun/chuji/chuji57",
+        "west": "d/zhenhun/chuji/chuji17"
+      },
+      "file": "d/zhenhun/chuji/chuji56.c",
+      "id": "d/zhenhun/chuji/chuji56",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji56.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji70",
+        "north": "d/zhenhun/chuji/chuji56",
+        "south": "d/zhenhun/chuji/chuji58",
+        "west": "d/zhenhun/chuji/chuji18"
+      },
+      "file": "d/zhenhun/chuji/chuji57.c",
+      "id": "d/zhenhun/chuji/chuji57",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji57.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji69",
+        "north": "d/zhenhun/chuji/chuji57",
+        "south": "d/zhenhun/chuji/chuji59",
+        "west": "d/zhenhun/chuji/chuji19"
+      },
+      "file": "d/zhenhun/chuji/chuji58.c",
+      "id": "d/zhenhun/chuji/chuji58",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji58.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji68",
+        "north": "d/zhenhun/chuji/chuji58",
+        "south": "d/zhenhun/chuji/chuji60",
+        "west": "d/zhenhun/chuji/chuji20"
+      },
+      "file": "d/zhenhun/chuji/chuji59.c",
+      "id": "d/zhenhun/chuji/chuji59",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji59.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji4",
+        "north": "d/zhenhun/chuji/chuji8",
+        "south": "d/zhenhun/chuji/chuji3",
+        "west": "d/zhenhun/chuji/chuji35"
+      },
+      "file": "d/zhenhun/chuji/chuji6.c",
+      "id": "d/zhenhun/chuji/chuji6",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji67",
+        "north": "d/zhenhun/chuji/chuji59",
+        "south": "d/zhenhun/chuji/chuji61",
+        "west": "d/zhenhun/chuji/chuji21"
+      },
+      "file": "d/zhenhun/chuji/chuji60.c",
+      "id": "d/zhenhun/chuji/chuji60",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji60.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji66",
+        "north": "d/zhenhun/chuji/chuji60",
+        "south": "d/zhenhun/chuji/chuji62",
+        "west": "d/zhenhun/chuji/chuji9"
+      },
+      "file": "d/zhenhun/chuji/chuji61.c",
+      "id": "d/zhenhun/chuji/chuji61",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji61.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji65",
+        "north": "d/zhenhun/chuji/chuji61",
+        "south": "d/zhenhun/chuji/chuji63",
+        "west": "d/zhenhun/chuji/chuji7"
+      },
+      "file": "d/zhenhun/chuji/chuji62.c",
+      "id": "d/zhenhun/chuji/chuji62",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji62.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji64",
+        "north": "d/zhenhun/chuji/chuji62",
+        "west": "d/zhenhun/chuji/chuji2"
+      },
+      "file": "d/zhenhun/chuji/chuji63.c",
+      "id": "d/zhenhun/chuji/chuji63",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji63.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji81",
+        "north": "d/zhenhun/chuji/chuji65",
+        "west": "d/zhenhun/chuji/chuji63"
+      },
+      "file": "d/zhenhun/chuji/chuji64.c",
+      "id": "d/zhenhun/chuji/chuji64",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji64.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji80",
+        "north": "d/zhenhun/chuji/chuji66",
+        "south": "d/zhenhun/chuji/chuji64",
+        "west": "d/zhenhun/chuji/chuji62"
+      },
+      "file": "d/zhenhun/chuji/chuji65.c",
+      "id": "d/zhenhun/chuji/chuji65",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu1b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu1b\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji65.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji79",
+        "north": "d/zhenhun/chuji/chuji67",
+        "south": "d/zhenhun/chuji/chuji65",
+        "west": "d/zhenhun/chuji/chuji61"
+      },
+      "file": "d/zhenhun/chuji/chuji66.c",
+      "id": "d/zhenhun/chuji/chuji66",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji66.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji78",
+        "north": "d/zhenhun/chuji/chuji68",
+        "south": "d/zhenhun/chuji/chuji66",
+        "west": "d/zhenhun/chuji/chuji60"
+      },
+      "file": "d/zhenhun/chuji/chuji67.c",
+      "id": "d/zhenhun/chuji/chuji67",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji67.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji77",
+        "north": "d/zhenhun/chuji/chuji69",
+        "south": "d/zhenhun/chuji/chuji67",
+        "west": "d/zhenhun/chuji/chuji59"
+      },
+      "file": "d/zhenhun/chuji/chuji68.c",
+      "id": "d/zhenhun/chuji/chuji68",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji68.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji76",
+        "north": "d/zhenhun/chuji/chuji70",
+        "south": "d/zhenhun/chuji/chuji68",
+        "west": "d/zhenhun/chuji/chuji58"
+      },
+      "file": "d/zhenhun/chuji/chuji69.c",
+      "id": "d/zhenhun/chuji/chuji69",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji69.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji62",
+        "north": "d/zhenhun/chuji/chuji9",
+        "south": "d/zhenhun/chuji/chuji2",
+        "west": "d/zhenhun/chuji/chuji4"
+      },
+      "file": "d/zhenhun/chuji/chuji7.c",
+      "id": "d/zhenhun/chuji/chuji7",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji75",
+        "north": "d/zhenhun/chuji/chuji71",
+        "south": "d/zhenhun/chuji/chuji69",
+        "west": "d/zhenhun/chuji/chuji57"
+      },
+      "file": "d/zhenhun/chuji/chuji70.c",
+      "id": "d/zhenhun/chuji/chuji70",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji70.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji74",
+        "north": "d/zhenhun/chuji/chuji72",
+        "south": "d/zhenhun/chuji/chuji70",
+        "west": "d/zhenhun/chuji/chuji56"
+      },
+      "file": "d/zhenhun/chuji/chuji71.c",
+      "id": "d/zhenhun/chuji/chuji71",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu1b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu1b\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji71.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji73",
+        "south": "d/zhenhun/chuji/chuji71",
+        "west": "d/zhenhun/chuji/chuji55"
+      },
+      "file": "d/zhenhun/chuji/chuji72.c",
+      "id": "d/zhenhun/chuji/chuji72",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji72.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/zhenhun/chuji/chuji74",
+        "west": "d/zhenhun/chuji/chuji72"
+      },
+      "file": "d/zhenhun/chuji/chuji73.c",
+      "id": "d/zhenhun/chuji/chuji73",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji73.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/chuji/chuji73",
+        "south": "d/zhenhun/chuji/chuji75",
+        "west": "d/zhenhun/chuji/chuji71"
+      },
+      "file": "d/zhenhun/chuji/chuji74.c",
+      "id": "d/zhenhun/chuji/chuji74",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji74.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/chuji/chuji74",
+        "south": "d/zhenhun/chuji/chuji76",
+        "west": "d/zhenhun/chuji/chuji70"
+      },
+      "file": "d/zhenhun/chuji/chuji75.c",
+      "id": "d/zhenhun/chuji/chuji75",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji75.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/chuji/chuji75",
+        "south": "d/zhenhun/chuji/chuji77",
+        "west": "d/zhenhun/chuji/chuji69"
+      },
+      "file": "d/zhenhun/chuji/chuji76.c",
+      "id": "d/zhenhun/chuji/chuji76",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji76.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/chuji/chuji76",
+        "south": "d/zhenhun/chuji/chuji78",
+        "west": "d/zhenhun/chuji/chuji68"
+      },
+      "file": "d/zhenhun/chuji/chuji77.c",
+      "id": "d/zhenhun/chuji/chuji77",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji77.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/chuji/chuji77",
+        "south": "d/zhenhun/chuji/chuji79",
+        "west": "d/zhenhun/chuji/chuji67"
+      },
+      "file": "d/zhenhun/chuji/chuji78.c",
+      "id": "d/zhenhun/chuji/chuji78",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji78.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/chuji/chuji78",
+        "south": "d/zhenhun/chuji/chuji80",
+        "west": "d/zhenhun/chuji/chuji66"
+      },
+      "file": "d/zhenhun/chuji/chuji79.c",
+      "id": "d/zhenhun/chuji/chuji79",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji79.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji5",
+        "north": "d/zhenhun/chuji/chuji22",
+        "south": "d/zhenhun/chuji/chuji6",
+        "west": "d/zhenhun/chuji/chuji34"
+      },
+      "file": "d/zhenhun/chuji/chuji8.c",
+      "id": "d/zhenhun/chuji/chuji8",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/chuji/chuji79",
+        "south": "d/zhenhun/chuji/chuji81",
+        "west": "d/zhenhun/chuji/chuji65"
+      },
+      "file": "d/zhenhun/chuji/chuji80.c",
+      "id": "d/zhenhun/chuji/chuji80",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji80.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/chuji/chuji80",
+        "west": "d/zhenhun/chuji/chuji64"
+      },
+      "file": "d/zhenhun/chuji/chuji81.c",
+      "id": "d/zhenhun/chuji/chuji81",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji81.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/chuji/chuji61",
+        "north": "d/zhenhun/chuji/chuji21",
+        "south": "d/zhenhun/chuji/chuji7",
+        "west": "d/zhenhun/chuji/chuji5"
+      },
+      "file": "d/zhenhun/chuji/chuji9.c",
+      "id": "d/zhenhun/chuji/chuji9",
+      "line": 7,
+      "long": "初级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu1",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu1\""
+        }
+      ],
+      "short": "初级区",
+      "source": "d/zhenhun/chuji/chuji9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/d/zhenhun/zhongji/zhongji",
+        "north": "d/zhenhun/d/zhenhun/gaoji/gaoji",
+        "west": "d/zhenhun/d/zhenhun/chuji/chuji"
+      },
+      "file": "d/zhenhun/enter.c",
+      "id": "d/zhenhun/enter",
+      "line": 7,
+      "long": "这里是画饼一族镇压墓地的地方。\n北走选择合适区域。",
+      "notes": [
+        "出口 north 使用纯相对名 'd/zhenhun/gaoji/gaoji'，按 LPC 规则相对房间目录解析为 d/zhenhun/d/zhenhun/gaoji/gaoji；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 west 使用纯相对名 'd/zhenhun/chuji/chuji'，按 LPC 规则相对房间目录解析为 d/zhenhun/d/zhenhun/chuji/chuji；若原意为 mudlib 根路径需写前导 \"/\"",
+        "出口 east 使用纯相对名 'd/zhenhun/zhongji/zhongji'，按 LPC 规则相对房间目录解析为 d/zhenhun/d/zhenhun/zhongji/zhongji；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "镇魂街区入口",
+      "source": "d/zhenhun/enter.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji1",
+        "south": "d/zhenhun/gaoji/d/zhenhun/enter"
+      },
+      "file": "d/zhenhun/gaoji/gaoji.c",
+      "id": "d/zhenhun/gaoji/gaoji",
+      "line": 7,
+      "long": "经验条件1000-3000w",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "出口 south 使用纯相对名 'd/zhenhun/enter'，按 LPC 规则相对房间目录解析为 d/zhenhun/gaoji/d/zhenhun/enter；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "高级区入口",
+      "source": "d/zhenhun/gaoji/gaoji.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji2",
+        "north": "d/zhenhun/gaoji/gaoji4",
+        "south": "d/zhenhun/gaoji/gaoji",
+        "west": "d/zhenhun/gaoji/gaoji3"
+      },
+      "file": "d/zhenhun/gaoji/gaoji1.c",
+      "id": "d/zhenhun/gaoji/gaoji1",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji21",
+        "north": "d/zhenhun/gaoji/gaoji11",
+        "south": "d/zhenhun/gaoji/gaoji5",
+        "west": "d/zhenhun/gaoji/gaoji22"
+      },
+      "file": "d/zhenhun/gaoji/gaoji10.c",
+      "id": "d/zhenhun/gaoji/gaoji10",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji20",
+        "north": "d/zhenhun/gaoji/gaoji12",
+        "south": "d/zhenhun/gaoji/gaoji10",
+        "west": "d/zhenhun/gaoji/gaoji23"
+      },
+      "file": "d/zhenhun/gaoji/gaoji11.c",
+      "id": "d/zhenhun/gaoji/gaoji11",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu3b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu3b\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji19",
+        "north": "d/zhenhun/gaoji/gaoji13",
+        "south": "d/zhenhun/gaoji/gaoji11",
+        "west": "d/zhenhun/gaoji/gaoji24"
+      },
+      "file": "d/zhenhun/gaoji/gaoji12.c",
+      "id": "d/zhenhun/gaoji/gaoji12",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji18",
+        "north": "d/zhenhun/gaoji/gaoji14",
+        "south": "d/zhenhun/gaoji/gaoji12",
+        "west": "d/zhenhun/gaoji/gaoji25"
+      },
+      "file": "d/zhenhun/gaoji/gaoji13.c",
+      "id": "d/zhenhun/gaoji/gaoji13",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji17",
+        "north": "d/zhenhun/gaoji/gaoji15",
+        "south": "d/zhenhun/gaoji/gaoji13",
+        "west": "d/zhenhun/gaoji/gaoji26"
+      },
+      "file": "d/zhenhun/gaoji/gaoji14.c",
+      "id": "d/zhenhun/gaoji/gaoji14",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji16",
+        "south": "d/zhenhun/gaoji/gaoji14",
+        "west": "d/zhenhun/gaoji/gaoji27"
+      },
+      "file": "d/zhenhun/gaoji/gaoji15.c",
+      "id": "d/zhenhun/gaoji/gaoji15",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji55",
+        "south": "d/zhenhun/gaoji/gaoji17",
+        "west": "d/zhenhun/gaoji/gaoji15"
+      },
+      "file": "d/zhenhun/gaoji/gaoji16.c",
+      "id": "d/zhenhun/gaoji/gaoji16",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji56",
+        "north": "d/zhenhun/gaoji/gaoji16",
+        "south": "d/zhenhun/gaoji/gaoji18",
+        "west": "d/zhenhun/gaoji/gaoji14"
+      },
+      "file": "d/zhenhun/gaoji/gaoji17.c",
+      "id": "d/zhenhun/gaoji/gaoji17",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji17.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji57",
+        "north": "d/zhenhun/gaoji/gaoji17",
+        "south": "d/zhenhun/gaoji/gaoji19",
+        "west": "d/zhenhun/gaoji/gaoji13"
+      },
+      "file": "d/zhenhun/gaoji/gaoji18.c",
+      "id": "d/zhenhun/gaoji/gaoji18",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji18.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji58",
+        "north": "d/zhenhun/gaoji/gaoji18",
+        "south": "d/zhenhun/gaoji/gaoji20",
+        "west": "d/zhenhun/gaoji/gaoji12"
+      },
+      "file": "d/zhenhun/gaoji/gaoji19.c",
+      "id": "d/zhenhun/gaoji/gaoji19",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji19.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji63",
+        "north": "d/zhenhun/gaoji/gaoji7",
+        "west": "d/zhenhun/gaoji/gaoji1"
+      },
+      "file": "d/zhenhun/gaoji/gaoji2.c",
+      "id": "d/zhenhun/gaoji/gaoji2",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji59",
+        "north": "d/zhenhun/gaoji/gaoji19",
+        "south": "d/zhenhun/gaoji/gaoji21",
+        "west": "d/zhenhun/gaoji/gaoji11"
+      },
+      "file": "d/zhenhun/gaoji/gaoji20.c",
+      "id": "d/zhenhun/gaoji/gaoji20",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji20.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji60",
+        "north": "d/zhenhun/gaoji/gaoji20",
+        "south": "d/zhenhun/gaoji/gaoji9",
+        "west": "d/zhenhun/gaoji/gaoji10"
+      },
+      "file": "d/zhenhun/gaoji/gaoji21.c",
+      "id": "d/zhenhun/gaoji/gaoji21",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji21.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji10",
+        "north": "d/zhenhun/gaoji/gaoji23",
+        "south": "d/zhenhun/gaoji/gaoji8",
+        "west": "d/zhenhun/gaoji/gaoji33"
+      },
+      "file": "d/zhenhun/gaoji/gaoji22.c",
+      "id": "d/zhenhun/gaoji/gaoji22",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji22.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji11",
+        "north": "d/zhenhun/gaoji/gaoji24",
+        "south": "d/zhenhun/gaoji/gaoji22",
+        "west": "d/zhenhun/gaoji/gaoji32"
+      },
+      "file": "d/zhenhun/gaoji/gaoji23.c",
+      "id": "d/zhenhun/gaoji/gaoji23",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji23.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji12",
+        "north": "d/zhenhun/gaoji/gaoji25",
+        "south": "d/zhenhun/gaoji/gaoji23",
+        "west": "d/zhenhun/gaoji/gaoji31"
+      },
+      "file": "d/zhenhun/gaoji/gaoji24.c",
+      "id": "d/zhenhun/gaoji/gaoji24",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji24.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji13",
+        "north": "d/zhenhun/gaoji/gaoji26",
+        "south": "d/zhenhun/gaoji/gaoji24",
+        "west": "d/zhenhun/gaoji/gaoji30"
+      },
+      "file": "d/zhenhun/gaoji/gaoji25.c",
+      "id": "d/zhenhun/gaoji/gaoji25",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji25.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji14",
+        "north": "d/zhenhun/gaoji/gaoji27",
+        "south": "d/zhenhun/gaoji/gaoji25",
+        "west": "d/zhenhun/gaoji/gaoji29"
+      },
+      "file": "d/zhenhun/gaoji/gaoji26.c",
+      "id": "d/zhenhun/gaoji/gaoji26",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji26.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji15",
+        "south": "d/zhenhun/gaoji/gaoji26",
+        "west": "d/zhenhun/gaoji/gaoji28"
+      },
+      "file": "d/zhenhun/gaoji/gaoji27.c",
+      "id": "d/zhenhun/gaoji/gaoji27",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji27.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji27",
+        "south": "d/zhenhun/gaoji/gaoji29",
+        "west": "d/zhenhun/gaoji/gaoji45"
+      },
+      "file": "d/zhenhun/gaoji/gaoji28.c",
+      "id": "d/zhenhun/gaoji/gaoji28",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji28.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji26",
+        "north": "d/zhenhun/gaoji/gaoji28",
+        "south": "d/zhenhun/gaoji/gaoji30",
+        "west": "d/zhenhun/gaoji/gaoji44"
+      },
+      "file": "d/zhenhun/gaoji/gaoji29.c",
+      "id": "d/zhenhun/gaoji/gaoji29",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji29.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji1",
+        "north": "d/zhenhun/gaoji/gaoji6",
+        "west": "d/zhenhun/gaoji/gaoji36"
+      },
+      "file": "d/zhenhun/gaoji/gaoji3.c",
+      "id": "d/zhenhun/gaoji/gaoji3",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji25",
+        "north": "d/zhenhun/gaoji/gaoji29",
+        "south": "d/zhenhun/gaoji/gaoji31",
+        "west": "d/zhenhun/gaoji/gaoji43"
+      },
+      "file": "d/zhenhun/gaoji/gaoji30.c",
+      "id": "d/zhenhun/gaoji/gaoji30",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji30.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji24",
+        "north": "d/zhenhun/gaoji/gaoji30",
+        "south": "d/zhenhun/gaoji/gaoji32",
+        "west": "d/zhenhun/gaoji/gaoji42"
+      },
+      "file": "d/zhenhun/gaoji/gaoji31.c",
+      "id": "d/zhenhun/gaoji/gaoji31",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji31.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji23",
+        "north": "d/zhenhun/gaoji/gaoji31",
+        "south": "d/zhenhun/gaoji/gaoji33",
+        "west": "d/zhenhun/gaoji/gaoji41"
+      },
+      "file": "d/zhenhun/gaoji/gaoji32.c",
+      "id": "d/zhenhun/gaoji/gaoji32",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji32.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji22",
+        "north": "d/zhenhun/gaoji/gaoji32",
+        "south": "d/zhenhun/gaoji/gaoji34",
+        "west": "d/zhenhun/gaoji/gaoji40"
+      },
+      "file": "d/zhenhun/gaoji/gaoji33.c",
+      "id": "d/zhenhun/gaoji/gaoji33",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji33.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji8",
+        "north": "d/zhenhun/gaoji/gaoji33",
+        "south": "d/zhenhun/gaoji/gaoji35",
+        "west": "d/zhenhun/gaoji/gaoji39"
+      },
+      "file": "d/zhenhun/gaoji/gaoji34.c",
+      "id": "d/zhenhun/gaoji/gaoji34",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji34.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji6",
+        "north": "d/zhenhun/gaoji/gaoji34",
+        "south": "d/zhenhun/gaoji/gaoji36",
+        "west": "d/zhenhun/gaoji/gaoji38"
+      },
+      "file": "d/zhenhun/gaoji/gaoji35.c",
+      "id": "d/zhenhun/gaoji/gaoji35",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji35.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji3",
+        "north": "d/zhenhun/gaoji/gaoji35",
+        "west": "d/zhenhun/gaoji/gaoji37"
+      },
+      "file": "d/zhenhun/gaoji/gaoji36.c",
+      "id": "d/zhenhun/gaoji/gaoji36",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji36.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji36",
+        "north": "d/zhenhun/gaoji/gaoji38",
+        "west": "d/zhenhun/gaoji/gaoji54"
+      },
+      "file": "d/zhenhun/gaoji/gaoji37.c",
+      "id": "d/zhenhun/gaoji/gaoji37",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji37.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji35",
+        "north": "d/zhenhun/gaoji/gaoji39",
+        "south": "d/zhenhun/gaoji/gaoji37",
+        "west": "d/zhenhun/gaoji/gaoji53"
+      },
+      "file": "d/zhenhun/gaoji/gaoji38.c",
+      "id": "d/zhenhun/gaoji/gaoji38",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu3b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu3b\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji38.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji34",
+        "north": "d/zhenhun/gaoji/gaoji40",
+        "south": "d/zhenhun/gaoji/gaoji38",
+        "west": "d/zhenhun/gaoji/gaoji52"
+      },
+      "file": "d/zhenhun/gaoji/gaoji39.c",
+      "id": "d/zhenhun/gaoji/gaoji39",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji39.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji7",
+        "north": "d/zhenhun/gaoji/gaoji5",
+        "south": "d/zhenhun/gaoji/gaoji1",
+        "west": "d/zhenhun/gaoji/gaoji6"
+      },
+      "file": "d/zhenhun/gaoji/gaoji4.c",
+      "id": "d/zhenhun/gaoji/gaoji4",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji33",
+        "north": "d/zhenhun/gaoji/gaoji41",
+        "south": "d/zhenhun/gaoji/gaoji39",
+        "west": "d/zhenhun/gaoji/gaoji51"
+      },
+      "file": "d/zhenhun/gaoji/gaoji40.c",
+      "id": "d/zhenhun/gaoji/gaoji40",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji40.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji32",
+        "north": "d/zhenhun/gaoji/gaoji42",
+        "south": "d/zhenhun/gaoji/gaoji40",
+        "west": "d/zhenhun/gaoji/gaoji50"
+      },
+      "file": "d/zhenhun/gaoji/gaoji41.c",
+      "id": "d/zhenhun/gaoji/gaoji41",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji41.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji31",
+        "north": "d/zhenhun/gaoji/gaoji43",
+        "south": "d/zhenhun/gaoji/gaoji41",
+        "west": "d/zhenhun/gaoji/gaoji49"
+      },
+      "file": "d/zhenhun/gaoji/gaoji42.c",
+      "id": "d/zhenhun/gaoji/gaoji42",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji42.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji30",
+        "north": "d/zhenhun/gaoji/gaoji44",
+        "south": "d/zhenhun/gaoji/gaoji42",
+        "west": "d/zhenhun/gaoji/gaoji48"
+      },
+      "file": "d/zhenhun/gaoji/gaoji43.c",
+      "id": "d/zhenhun/gaoji/gaoji43",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji43.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji29",
+        "north": "d/zhenhun/gaoji/gaoji45",
+        "south": "d/zhenhun/gaoji/gaoji43",
+        "west": "d/zhenhun/gaoji/gaoji47"
+      },
+      "file": "d/zhenhun/gaoji/gaoji44.c",
+      "id": "d/zhenhun/gaoji/gaoji44",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu3b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu3b\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji44.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji28",
+        "south": "d/zhenhun/gaoji/gaoji44",
+        "west": "d/zhenhun/gaoji/gaoji46"
+      },
+      "file": "d/zhenhun/gaoji/gaoji45.c",
+      "id": "d/zhenhun/gaoji/gaoji45",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji45.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji45",
+        "south": "d/zhenhun/gaoji/gaoji47"
+      },
+      "file": "d/zhenhun/gaoji/gaoji46.c",
+      "id": "d/zhenhun/gaoji/gaoji46",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji46.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji44",
+        "north": "d/zhenhun/gaoji/gaoji46",
+        "south": "d/zhenhun/gaoji/gaoji48"
+      },
+      "file": "d/zhenhun/gaoji/gaoji47.c",
+      "id": "d/zhenhun/gaoji/gaoji47",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji47.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji43",
+        "north": "d/zhenhun/gaoji/gaoji47",
+        "south": "d/zhenhun/gaoji/gaoji49"
+      },
+      "file": "d/zhenhun/gaoji/gaoji48.c",
+      "id": "d/zhenhun/gaoji/gaoji48",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji48.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji42",
+        "north": "d/zhenhun/gaoji/gaoji48",
+        "south": "d/zhenhun/gaoji/gaoji50"
+      },
+      "file": "d/zhenhun/gaoji/gaoji49.c",
+      "id": "d/zhenhun/gaoji/gaoji49",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji49.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji9",
+        "north": "d/zhenhun/gaoji/gaoji10",
+        "south": "d/zhenhun/gaoji/gaoji4",
+        "west": "d/zhenhun/gaoji/gaoji8"
+      },
+      "file": "d/zhenhun/gaoji/gaoji5.c",
+      "id": "d/zhenhun/gaoji/gaoji5",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji41",
+        "north": "d/zhenhun/gaoji/gaoji49",
+        "south": "d/zhenhun/gaoji/gaoji51"
+      },
+      "file": "d/zhenhun/gaoji/gaoji50.c",
+      "id": "d/zhenhun/gaoji/gaoji50",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji50.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji40",
+        "north": "d/zhenhun/gaoji/gaoji50",
+        "south": "d/zhenhun/gaoji/gaoji52"
+      },
+      "file": "d/zhenhun/gaoji/gaoji51.c",
+      "id": "d/zhenhun/gaoji/gaoji51",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji51.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji39",
+        "north": "d/zhenhun/gaoji/gaoji51",
+        "south": "d/zhenhun/gaoji/gaoji53"
+      },
+      "file": "d/zhenhun/gaoji/gaoji52.c",
+      "id": "d/zhenhun/gaoji/gaoji52",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji52.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji38",
+        "north": "d/zhenhun/gaoji/gaoji52",
+        "south": "d/zhenhun/gaoji/gaoji54"
+      },
+      "file": "d/zhenhun/gaoji/gaoji53.c",
+      "id": "d/zhenhun/gaoji/gaoji53",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji53.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji37",
+        "north": "d/zhenhun/gaoji/gaoji53"
+      },
+      "file": "d/zhenhun/gaoji/gaoji54.c",
+      "id": "d/zhenhun/gaoji/gaoji54",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji54.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji72",
+        "south": "d/zhenhun/gaoji/gaoji56",
+        "west": "d/zhenhun/gaoji/gaoji16"
+      },
+      "file": "d/zhenhun/gaoji/gaoji55.c",
+      "id": "d/zhenhun/gaoji/gaoji55",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji55.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji71",
+        "north": "d/zhenhun/gaoji/gaoji55",
+        "south": "d/zhenhun/gaoji/gaoji57",
+        "west": "d/zhenhun/gaoji/gaoji17"
+      },
+      "file": "d/zhenhun/gaoji/gaoji56.c",
+      "id": "d/zhenhun/gaoji/gaoji56",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji56.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji70",
+        "north": "d/zhenhun/gaoji/gaoji56",
+        "south": "d/zhenhun/gaoji/gaoji58",
+        "west": "d/zhenhun/gaoji/gaoji18"
+      },
+      "file": "d/zhenhun/gaoji/gaoji57.c",
+      "id": "d/zhenhun/gaoji/gaoji57",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji57.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji69",
+        "north": "d/zhenhun/gaoji/gaoji57",
+        "south": "d/zhenhun/gaoji/gaoji59",
+        "west": "d/zhenhun/gaoji/gaoji19"
+      },
+      "file": "d/zhenhun/gaoji/gaoji58.c",
+      "id": "d/zhenhun/gaoji/gaoji58",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji58.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji68",
+        "north": "d/zhenhun/gaoji/gaoji58",
+        "south": "d/zhenhun/gaoji/gaoji60",
+        "west": "d/zhenhun/gaoji/gaoji20"
+      },
+      "file": "d/zhenhun/gaoji/gaoji59.c",
+      "id": "d/zhenhun/gaoji/gaoji59",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji59.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji4",
+        "north": "d/zhenhun/gaoji/gaoji8",
+        "south": "d/zhenhun/gaoji/gaoji3",
+        "west": "d/zhenhun/gaoji/gaoji35"
+      },
+      "file": "d/zhenhun/gaoji/gaoji6.c",
+      "id": "d/zhenhun/gaoji/gaoji6",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji67",
+        "north": "d/zhenhun/gaoji/gaoji59",
+        "south": "d/zhenhun/gaoji/gaoji61",
+        "west": "d/zhenhun/gaoji/gaoji21"
+      },
+      "file": "d/zhenhun/gaoji/gaoji60.c",
+      "id": "d/zhenhun/gaoji/gaoji60",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji60.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji66",
+        "north": "d/zhenhun/gaoji/gaoji60",
+        "south": "d/zhenhun/gaoji/gaoji62",
+        "west": "d/zhenhun/gaoji/gaoji9"
+      },
+      "file": "d/zhenhun/gaoji/gaoji61.c",
+      "id": "d/zhenhun/gaoji/gaoji61",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji61.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji65",
+        "north": "d/zhenhun/gaoji/gaoji61",
+        "south": "d/zhenhun/gaoji/gaoji63",
+        "west": "d/zhenhun/gaoji/gaoji7"
+      },
+      "file": "d/zhenhun/gaoji/gaoji62.c",
+      "id": "d/zhenhun/gaoji/gaoji62",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji62.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji64",
+        "north": "d/zhenhun/gaoji/gaoji62",
+        "west": "d/zhenhun/gaoji/gaoji2"
+      },
+      "file": "d/zhenhun/gaoji/gaoji63.c",
+      "id": "d/zhenhun/gaoji/gaoji63",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji63.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji81",
+        "north": "d/zhenhun/gaoji/gaoji65",
+        "west": "d/zhenhun/gaoji/gaoji63"
+      },
+      "file": "d/zhenhun/gaoji/gaoji64.c",
+      "id": "d/zhenhun/gaoji/gaoji64",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji64.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji80",
+        "north": "d/zhenhun/gaoji/gaoji66",
+        "south": "d/zhenhun/gaoji/gaoji64",
+        "west": "d/zhenhun/gaoji/gaoji62"
+      },
+      "file": "d/zhenhun/gaoji/gaoji65.c",
+      "id": "d/zhenhun/gaoji/gaoji65",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu3b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu3b\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji65.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji79",
+        "north": "d/zhenhun/gaoji/gaoji67",
+        "south": "d/zhenhun/gaoji/gaoji65",
+        "west": "d/zhenhun/gaoji/gaoji61"
+      },
+      "file": "d/zhenhun/gaoji/gaoji66.c",
+      "id": "d/zhenhun/gaoji/gaoji66",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji66.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji78",
+        "north": "d/zhenhun/gaoji/gaoji68",
+        "south": "d/zhenhun/gaoji/gaoji66",
+        "west": "d/zhenhun/gaoji/gaoji60"
+      },
+      "file": "d/zhenhun/gaoji/gaoji67.c",
+      "id": "d/zhenhun/gaoji/gaoji67",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji67.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji77",
+        "north": "d/zhenhun/gaoji/gaoji69",
+        "south": "d/zhenhun/gaoji/gaoji67",
+        "west": "d/zhenhun/gaoji/gaoji59"
+      },
+      "file": "d/zhenhun/gaoji/gaoji68.c",
+      "id": "d/zhenhun/gaoji/gaoji68",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji68.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji76",
+        "north": "d/zhenhun/gaoji/gaoji70",
+        "south": "d/zhenhun/gaoji/gaoji68",
+        "west": "d/zhenhun/gaoji/gaoji58"
+      },
+      "file": "d/zhenhun/gaoji/gaoji69.c",
+      "id": "d/zhenhun/gaoji/gaoji69",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji69.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji62",
+        "north": "d/zhenhun/gaoji/gaoji9",
+        "south": "d/zhenhun/gaoji/gaoji2",
+        "west": "d/zhenhun/gaoji/gaoji4"
+      },
+      "file": "d/zhenhun/gaoji/gaoji7.c",
+      "id": "d/zhenhun/gaoji/gaoji7",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji75",
+        "north": "d/zhenhun/gaoji/gaoji71",
+        "south": "d/zhenhun/gaoji/gaoji69",
+        "west": "d/zhenhun/gaoji/gaoji57"
+      },
+      "file": "d/zhenhun/gaoji/gaoji70.c",
+      "id": "d/zhenhun/gaoji/gaoji70",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji70.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji74",
+        "north": "d/zhenhun/gaoji/gaoji72",
+        "south": "d/zhenhun/gaoji/gaoji70",
+        "west": "d/zhenhun/gaoji/gaoji56"
+      },
+      "file": "d/zhenhun/gaoji/gaoji71.c",
+      "id": "d/zhenhun/gaoji/gaoji71",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu3b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu3b\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji71.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji73",
+        "south": "d/zhenhun/gaoji/gaoji71",
+        "west": "d/zhenhun/gaoji/gaoji55"
+      },
+      "file": "d/zhenhun/gaoji/gaoji72.c",
+      "id": "d/zhenhun/gaoji/gaoji72",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji72.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/zhenhun/gaoji/gaoji74",
+        "west": "d/zhenhun/gaoji/gaoji72"
+      },
+      "file": "d/zhenhun/gaoji/gaoji73.c",
+      "id": "d/zhenhun/gaoji/gaoji73",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji73.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji73",
+        "south": "d/zhenhun/gaoji/gaoji75",
+        "west": "d/zhenhun/gaoji/gaoji71"
+      },
+      "file": "d/zhenhun/gaoji/gaoji74.c",
+      "id": "d/zhenhun/gaoji/gaoji74",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji74.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji74",
+        "south": "d/zhenhun/gaoji/gaoji76",
+        "west": "d/zhenhun/gaoji/gaoji70"
+      },
+      "file": "d/zhenhun/gaoji/gaoji75.c",
+      "id": "d/zhenhun/gaoji/gaoji75",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji75.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji75",
+        "south": "d/zhenhun/gaoji/gaoji77",
+        "west": "d/zhenhun/gaoji/gaoji69"
+      },
+      "file": "d/zhenhun/gaoji/gaoji76.c",
+      "id": "d/zhenhun/gaoji/gaoji76",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji76.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji76",
+        "south": "d/zhenhun/gaoji/gaoji78",
+        "west": "d/zhenhun/gaoji/gaoji68"
+      },
+      "file": "d/zhenhun/gaoji/gaoji77.c",
+      "id": "d/zhenhun/gaoji/gaoji77",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji77.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji77",
+        "south": "d/zhenhun/gaoji/gaoji79",
+        "west": "d/zhenhun/gaoji/gaoji67"
+      },
+      "file": "d/zhenhun/gaoji/gaoji78.c",
+      "id": "d/zhenhun/gaoji/gaoji78",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji78.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji78",
+        "south": "d/zhenhun/gaoji/gaoji80",
+        "west": "d/zhenhun/gaoji/gaoji66"
+      },
+      "file": "d/zhenhun/gaoji/gaoji79.c",
+      "id": "d/zhenhun/gaoji/gaoji79",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji79.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji5",
+        "north": "d/zhenhun/gaoji/gaoji22",
+        "south": "d/zhenhun/gaoji/gaoji6",
+        "west": "d/zhenhun/gaoji/gaoji34"
+      },
+      "file": "d/zhenhun/gaoji/gaoji8.c",
+      "id": "d/zhenhun/gaoji/gaoji8",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji79",
+        "south": "d/zhenhun/gaoji/gaoji81",
+        "west": "d/zhenhun/gaoji/gaoji65"
+      },
+      "file": "d/zhenhun/gaoji/gaoji80.c",
+      "id": "d/zhenhun/gaoji/gaoji80",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji80.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/gaoji/gaoji80",
+        "west": "d/zhenhun/gaoji/gaoji64"
+      },
+      "file": "d/zhenhun/gaoji/gaoji81.c",
+      "id": "d/zhenhun/gaoji/gaoji81",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji81.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/gaoji/gaoji61",
+        "north": "d/zhenhun/gaoji/gaoji21",
+        "south": "d/zhenhun/gaoji/gaoji7",
+        "west": "d/zhenhun/gaoji/gaoji5"
+      },
+      "file": "d/zhenhun/gaoji/gaoji9.c",
+      "id": "d/zhenhun/gaoji/gaoji9",
+      "line": 7,
+      "long": "高级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu3",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu3\""
+        }
+      ],
+      "short": "高级区",
+      "source": "d/zhenhun/gaoji/gaoji9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji1",
+        "west": "d/zhenhun/zhongji/d/zhenhun/enter"
+      },
+      "file": "d/zhenhun/zhongji/zhongji.c",
+      "id": "d/zhenhun/zhongji/zhongji",
+      "line": 7,
+      "long": "经验限制300-800w",
+      "notes": [
+        "short 原文含宏 ['HIY']，已保留宏后的字面量",
+        "出口 west 使用纯相对名 'd/zhenhun/enter'，按 LPC 规则相对房间目录解析为 d/zhenhun/zhongji/d/zhenhun/enter；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [],
+      "short": "中级区入口",
+      "source": "d/zhenhun/zhongji/zhongji.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji2",
+        "north": "d/zhenhun/zhongji/zhongji4",
+        "south": "d/zhenhun/zhongji/zhongji",
+        "west": "d/zhenhun/zhongji/zhongji3"
+      },
+      "file": "d/zhenhun/zhongji/zhongji1.c",
+      "id": "d/zhenhun/zhongji/zhongji1",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji21",
+        "north": "d/zhenhun/zhongji/zhongji11",
+        "south": "d/zhenhun/zhongji/zhongji5",
+        "west": "d/zhenhun/zhongji/zhongji22"
+      },
+      "file": "d/zhenhun/zhongji/zhongji10.c",
+      "id": "d/zhenhun/zhongji/zhongji10",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji20",
+        "north": "d/zhenhun/zhongji/zhongji12",
+        "south": "d/zhenhun/zhongji/zhongji10",
+        "west": "d/zhenhun/zhongji/zhongji23"
+      },
+      "file": "d/zhenhun/zhongji/zhongji11.c",
+      "id": "d/zhenhun/zhongji/zhongji11",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu2b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu2b\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji11.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji19",
+        "north": "d/zhenhun/zhongji/zhongji13",
+        "south": "d/zhenhun/zhongji/zhongji11",
+        "west": "d/zhenhun/zhongji/zhongji24"
+      },
+      "file": "d/zhenhun/zhongji/zhongji12.c",
+      "id": "d/zhenhun/zhongji/zhongji12",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji12.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji18",
+        "north": "d/zhenhun/zhongji/zhongji14",
+        "south": "d/zhenhun/zhongji/zhongji12",
+        "west": "d/zhenhun/zhongji/zhongji25"
+      },
+      "file": "d/zhenhun/zhongji/zhongji13.c",
+      "id": "d/zhenhun/zhongji/zhongji13",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji13.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji17",
+        "north": "d/zhenhun/zhongji/zhongji15",
+        "south": "d/zhenhun/zhongji/zhongji13",
+        "west": "d/zhenhun/zhongji/zhongji26"
+      },
+      "file": "d/zhenhun/zhongji/zhongji14.c",
+      "id": "d/zhenhun/zhongji/zhongji14",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji14.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji16",
+        "south": "d/zhenhun/zhongji/zhongji14",
+        "west": "d/zhenhun/zhongji/zhongji27"
+      },
+      "file": "d/zhenhun/zhongji/zhongji15.c",
+      "id": "d/zhenhun/zhongji/zhongji15",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji15.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji55",
+        "south": "d/zhenhun/zhongji/zhongji17",
+        "west": "d/zhenhun/zhongji/zhongji15"
+      },
+      "file": "d/zhenhun/zhongji/zhongji16.c",
+      "id": "d/zhenhun/zhongji/zhongji16",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji16.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji56",
+        "north": "d/zhenhun/zhongji/zhongji16",
+        "south": "d/zhenhun/zhongji/zhongji18",
+        "west": "d/zhenhun/zhongji/zhongji14"
+      },
+      "file": "d/zhenhun/zhongji/zhongji17.c",
+      "id": "d/zhenhun/zhongji/zhongji17",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji17.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji57",
+        "north": "d/zhenhun/zhongji/zhongji17",
+        "south": "d/zhenhun/zhongji/zhongji19",
+        "west": "d/zhenhun/zhongji/zhongji13"
+      },
+      "file": "d/zhenhun/zhongji/zhongji18.c",
+      "id": "d/zhenhun/zhongji/zhongji18",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji18.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji58",
+        "north": "d/zhenhun/zhongji/zhongji18",
+        "south": "d/zhenhun/zhongji/zhongji20",
+        "west": "d/zhenhun/zhongji/zhongji12"
+      },
+      "file": "d/zhenhun/zhongji/zhongji19.c",
+      "id": "d/zhenhun/zhongji/zhongji19",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji19.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji63",
+        "north": "d/zhenhun/zhongji/zhongji7",
+        "west": "d/zhenhun/zhongji/zhongji1"
+      },
+      "file": "d/zhenhun/zhongji/zhongji2.c",
+      "id": "d/zhenhun/zhongji/zhongji2",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji59",
+        "north": "d/zhenhun/zhongji/zhongji19",
+        "south": "d/zhenhun/zhongji/zhongji21",
+        "west": "d/zhenhun/zhongji/zhongji11"
+      },
+      "file": "d/zhenhun/zhongji/zhongji20.c",
+      "id": "d/zhenhun/zhongji/zhongji20",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji20.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji60",
+        "north": "d/zhenhun/zhongji/zhongji20",
+        "south": "d/zhenhun/zhongji/zhongji9",
+        "west": "d/zhenhun/zhongji/zhongji10"
+      },
+      "file": "d/zhenhun/zhongji/zhongji21.c",
+      "id": "d/zhenhun/zhongji/zhongji21",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji21.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji10",
+        "north": "d/zhenhun/zhongji/zhongji23",
+        "south": "d/zhenhun/zhongji/zhongji8",
+        "west": "d/zhenhun/zhongji/zhongji33"
+      },
+      "file": "d/zhenhun/zhongji/zhongji22.c",
+      "id": "d/zhenhun/zhongji/zhongji22",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji22.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji11",
+        "north": "d/zhenhun/zhongji/zhongji24",
+        "south": "d/zhenhun/zhongji/zhongji22",
+        "west": "d/zhenhun/zhongji/zhongji32"
+      },
+      "file": "d/zhenhun/zhongji/zhongji23.c",
+      "id": "d/zhenhun/zhongji/zhongji23",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji23.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji12",
+        "north": "d/zhenhun/zhongji/zhongji25",
+        "south": "d/zhenhun/zhongji/zhongji23",
+        "west": "d/zhenhun/zhongji/zhongji31"
+      },
+      "file": "d/zhenhun/zhongji/zhongji24.c",
+      "id": "d/zhenhun/zhongji/zhongji24",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji24.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji13",
+        "north": "d/zhenhun/zhongji/zhongji26",
+        "south": "d/zhenhun/zhongji/zhongji24",
+        "west": "d/zhenhun/zhongji/zhongji30"
+      },
+      "file": "d/zhenhun/zhongji/zhongji25.c",
+      "id": "d/zhenhun/zhongji/zhongji25",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji25.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji14",
+        "north": "d/zhenhun/zhongji/zhongji27",
+        "south": "d/zhenhun/zhongji/zhongji25",
+        "west": "d/zhenhun/zhongji/zhongji29"
+      },
+      "file": "d/zhenhun/zhongji/zhongji26.c",
+      "id": "d/zhenhun/zhongji/zhongji26",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji26.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji15",
+        "south": "d/zhenhun/zhongji/zhongji26",
+        "west": "d/zhenhun/zhongji/zhongji28"
+      },
+      "file": "d/zhenhun/zhongji/zhongji27.c",
+      "id": "d/zhenhun/zhongji/zhongji27",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji27.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji27",
+        "south": "d/zhenhun/zhongji/zhongji29",
+        "west": "d/zhenhun/zhongji/zhongji45"
+      },
+      "file": "d/zhenhun/zhongji/zhongji28.c",
+      "id": "d/zhenhun/zhongji/zhongji28",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji28.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji26",
+        "north": "d/zhenhun/zhongji/zhongji28",
+        "south": "d/zhenhun/zhongji/zhongji30",
+        "west": "d/zhenhun/zhongji/zhongji44"
+      },
+      "file": "d/zhenhun/zhongji/zhongji29.c",
+      "id": "d/zhenhun/zhongji/zhongji29",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji29.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji1",
+        "north": "d/zhenhun/zhongji/zhongji6",
+        "west": "d/zhenhun/zhongji/zhongji36"
+      },
+      "file": "d/zhenhun/zhongji/zhongji3.c",
+      "id": "d/zhenhun/zhongji/zhongji3",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji25",
+        "north": "d/zhenhun/zhongji/zhongji29",
+        "south": "d/zhenhun/zhongji/zhongji31",
+        "west": "d/zhenhun/zhongji/zhongji43"
+      },
+      "file": "d/zhenhun/zhongji/zhongji30.c",
+      "id": "d/zhenhun/zhongji/zhongji30",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji30.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji24",
+        "north": "d/zhenhun/zhongji/zhongji30",
+        "south": "d/zhenhun/zhongji/zhongji32",
+        "west": "d/zhenhun/zhongji/zhongji42"
+      },
+      "file": "d/zhenhun/zhongji/zhongji31.c",
+      "id": "d/zhenhun/zhongji/zhongji31",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji31.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji23",
+        "north": "d/zhenhun/zhongji/zhongji31",
+        "south": "d/zhenhun/zhongji/zhongji33",
+        "west": "d/zhenhun/zhongji/zhongji41"
+      },
+      "file": "d/zhenhun/zhongji/zhongji32.c",
+      "id": "d/zhenhun/zhongji/zhongji32",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji32.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji22",
+        "north": "d/zhenhun/zhongji/zhongji32",
+        "south": "d/zhenhun/zhongji/zhongji34",
+        "west": "d/zhenhun/zhongji/zhongji40"
+      },
+      "file": "d/zhenhun/zhongji/zhongji33.c",
+      "id": "d/zhenhun/zhongji/zhongji33",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji33.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji8",
+        "north": "d/zhenhun/zhongji/zhongji33",
+        "south": "d/zhenhun/zhongji/zhongji35",
+        "west": "d/zhenhun/zhongji/zhongji39"
+      },
+      "file": "d/zhenhun/zhongji/zhongji34.c",
+      "id": "d/zhenhun/zhongji/zhongji34",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji34.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji6",
+        "north": "d/zhenhun/zhongji/zhongji34",
+        "south": "d/zhenhun/zhongji/zhongji36",
+        "west": "d/zhenhun/zhongji/zhongji38"
+      },
+      "file": "d/zhenhun/zhongji/zhongji35.c",
+      "id": "d/zhenhun/zhongji/zhongji35",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji35.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji3",
+        "north": "d/zhenhun/zhongji/zhongji35",
+        "west": "d/zhenhun/zhongji/zhongji37"
+      },
+      "file": "d/zhenhun/zhongji/zhongji36.c",
+      "id": "d/zhenhun/zhongji/zhongji36",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji36.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji36",
+        "north": "d/zhenhun/zhongji/zhongji38",
+        "west": "d/zhenhun/zhongji/zhongji54"
+      },
+      "file": "d/zhenhun/zhongji/zhongji37.c",
+      "id": "d/zhenhun/zhongji/zhongji37",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji37.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji35",
+        "north": "d/zhenhun/zhongji/zhongji39",
+        "south": "d/zhenhun/zhongji/zhongji37",
+        "west": "d/zhenhun/zhongji/zhongji53"
+      },
+      "file": "d/zhenhun/zhongji/zhongji38.c",
+      "id": "d/zhenhun/zhongji/zhongji38",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu2b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu2b\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji38.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji34",
+        "north": "d/zhenhun/zhongji/zhongji40",
+        "south": "d/zhenhun/zhongji/zhongji38",
+        "west": "d/zhenhun/zhongji/zhongji52"
+      },
+      "file": "d/zhenhun/zhongji/zhongji39.c",
+      "id": "d/zhenhun/zhongji/zhongji39",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji39.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji7",
+        "north": "d/zhenhun/zhongji/zhongji5",
+        "south": "d/zhenhun/zhongji/zhongji1",
+        "west": "d/zhenhun/zhongji/zhongji6"
+      },
+      "file": "d/zhenhun/zhongji/zhongji4.c",
+      "id": "d/zhenhun/zhongji/zhongji4",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji33",
+        "north": "d/zhenhun/zhongji/zhongji41",
+        "south": "d/zhenhun/zhongji/zhongji39",
+        "west": "d/zhenhun/zhongji/zhongji51"
+      },
+      "file": "d/zhenhun/zhongji/zhongji40.c",
+      "id": "d/zhenhun/zhongji/zhongji40",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji40.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji32",
+        "north": "d/zhenhun/zhongji/zhongji42",
+        "south": "d/zhenhun/zhongji/zhongji40",
+        "west": "d/zhenhun/zhongji/zhongji50"
+      },
+      "file": "d/zhenhun/zhongji/zhongji41.c",
+      "id": "d/zhenhun/zhongji/zhongji41",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji41.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji31",
+        "north": "d/zhenhun/zhongji/zhongji43",
+        "south": "d/zhenhun/zhongji/zhongji41",
+        "west": "d/zhenhun/zhongji/zhongji49"
+      },
+      "file": "d/zhenhun/zhongji/zhongji42.c",
+      "id": "d/zhenhun/zhongji/zhongji42",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji42.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji30",
+        "north": "d/zhenhun/zhongji/zhongji44",
+        "south": "d/zhenhun/zhongji/zhongji42",
+        "west": "d/zhenhun/zhongji/zhongji48"
+      },
+      "file": "d/zhenhun/zhongji/zhongji43.c",
+      "id": "d/zhenhun/zhongji/zhongji43",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji43.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji29",
+        "north": "d/zhenhun/zhongji/zhongji45",
+        "south": "d/zhenhun/zhongji/zhongji43",
+        "west": "d/zhenhun/zhongji/zhongji47"
+      },
+      "file": "d/zhenhun/zhongji/zhongji44.c",
+      "id": "d/zhenhun/zhongji/zhongji44",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu2b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu2b\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji44.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji28",
+        "south": "d/zhenhun/zhongji/zhongji44",
+        "west": "d/zhenhun/zhongji/zhongji46"
+      },
+      "file": "d/zhenhun/zhongji/zhongji45.c",
+      "id": "d/zhenhun/zhongji/zhongji45",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji45.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji45",
+        "south": "d/zhenhun/zhongji/zhongji47"
+      },
+      "file": "d/zhenhun/zhongji/zhongji46.c",
+      "id": "d/zhenhun/zhongji/zhongji46",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji46.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji44",
+        "north": "d/zhenhun/zhongji/zhongji46",
+        "south": "d/zhenhun/zhongji/zhongji48"
+      },
+      "file": "d/zhenhun/zhongji/zhongji47.c",
+      "id": "d/zhenhun/zhongji/zhongji47",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji47.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji43",
+        "north": "d/zhenhun/zhongji/zhongji47",
+        "south": "d/zhenhun/zhongji/zhongji49"
+      },
+      "file": "d/zhenhun/zhongji/zhongji48.c",
+      "id": "d/zhenhun/zhongji/zhongji48",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji48.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji42",
+        "north": "d/zhenhun/zhongji/zhongji48",
+        "south": "d/zhenhun/zhongji/zhongji50"
+      },
+      "file": "d/zhenhun/zhongji/zhongji49.c",
+      "id": "d/zhenhun/zhongji/zhongji49",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji49.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji9",
+        "north": "d/zhenhun/zhongji/zhongji10",
+        "south": "d/zhenhun/zhongji/zhongji4",
+        "west": "d/zhenhun/zhongji/zhongji8"
+      },
+      "file": "d/zhenhun/zhongji/zhongji5.c",
+      "id": "d/zhenhun/zhongji/zhongji5",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji41",
+        "north": "d/zhenhun/zhongji/zhongji49",
+        "south": "d/zhenhun/zhongji/zhongji51"
+      },
+      "file": "d/zhenhun/zhongji/zhongji50.c",
+      "id": "d/zhenhun/zhongji/zhongji50",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji50.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji40",
+        "north": "d/zhenhun/zhongji/zhongji50",
+        "south": "d/zhenhun/zhongji/zhongji52"
+      },
+      "file": "d/zhenhun/zhongji/zhongji51.c",
+      "id": "d/zhenhun/zhongji/zhongji51",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji51.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji39",
+        "north": "d/zhenhun/zhongji/zhongji51",
+        "south": "d/zhenhun/zhongji/zhongji53"
+      },
+      "file": "d/zhenhun/zhongji/zhongji52.c",
+      "id": "d/zhenhun/zhongji/zhongji52",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji52.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji38",
+        "north": "d/zhenhun/zhongji/zhongji52",
+        "south": "d/zhenhun/zhongji/zhongji54"
+      },
+      "file": "d/zhenhun/zhongji/zhongji53.c",
+      "id": "d/zhenhun/zhongji/zhongji53",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji53.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji37",
+        "north": "d/zhenhun/zhongji/zhongji53"
+      },
+      "file": "d/zhenhun/zhongji/zhongji54.c",
+      "id": "d/zhenhun/zhongji/zhongji54",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji54.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji72",
+        "south": "d/zhenhun/zhongji/zhongji56",
+        "west": "d/zhenhun/zhongji/zhongji16"
+      },
+      "file": "d/zhenhun/zhongji/zhongji55.c",
+      "id": "d/zhenhun/zhongji/zhongji55",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji55.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji71",
+        "north": "d/zhenhun/zhongji/zhongji55",
+        "south": "d/zhenhun/zhongji/zhongji57",
+        "west": "d/zhenhun/zhongji/zhongji17"
+      },
+      "file": "d/zhenhun/zhongji/zhongji56.c",
+      "id": "d/zhenhun/zhongji/zhongji56",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji56.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji70",
+        "north": "d/zhenhun/zhongji/zhongji56",
+        "south": "d/zhenhun/zhongji/zhongji58",
+        "west": "d/zhenhun/zhongji/zhongji18"
+      },
+      "file": "d/zhenhun/zhongji/zhongji57.c",
+      "id": "d/zhenhun/zhongji/zhongji57",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji57.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji69",
+        "north": "d/zhenhun/zhongji/zhongji57",
+        "south": "d/zhenhun/zhongji/zhongji59",
+        "west": "d/zhenhun/zhongji/zhongji19"
+      },
+      "file": "d/zhenhun/zhongji/zhongji58.c",
+      "id": "d/zhenhun/zhongji/zhongji58",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji58.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji68",
+        "north": "d/zhenhun/zhongji/zhongji58",
+        "south": "d/zhenhun/zhongji/zhongji60",
+        "west": "d/zhenhun/zhongji/zhongji20"
+      },
+      "file": "d/zhenhun/zhongji/zhongji59.c",
+      "id": "d/zhenhun/zhongji/zhongji59",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji59.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji4",
+        "north": "d/zhenhun/zhongji/zhongji8",
+        "south": "d/zhenhun/zhongji/zhongji3",
+        "west": "d/zhenhun/zhongji/zhongji35"
+      },
+      "file": "d/zhenhun/zhongji/zhongji6.c",
+      "id": "d/zhenhun/zhongji/zhongji6",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji67",
+        "north": "d/zhenhun/zhongji/zhongji59",
+        "south": "d/zhenhun/zhongji/zhongji61",
+        "west": "d/zhenhun/zhongji/zhongji21"
+      },
+      "file": "d/zhenhun/zhongji/zhongji60.c",
+      "id": "d/zhenhun/zhongji/zhongji60",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji60.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji66",
+        "north": "d/zhenhun/zhongji/zhongji60",
+        "south": "d/zhenhun/zhongji/zhongji62",
+        "west": "d/zhenhun/zhongji/zhongji9"
+      },
+      "file": "d/zhenhun/zhongji/zhongji61.c",
+      "id": "d/zhenhun/zhongji/zhongji61",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji61.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji65",
+        "north": "d/zhenhun/zhongji/zhongji61",
+        "south": "d/zhenhun/zhongji/zhongji63",
+        "west": "d/zhenhun/zhongji/zhongji7"
+      },
+      "file": "d/zhenhun/zhongji/zhongji62.c",
+      "id": "d/zhenhun/zhongji/zhongji62",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji62.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji64",
+        "north": "d/zhenhun/zhongji/zhongji62",
+        "west": "d/zhenhun/zhongji/zhongji2"
+      },
+      "file": "d/zhenhun/zhongji/zhongji63.c",
+      "id": "d/zhenhun/zhongji/zhongji63",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji63.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji81",
+        "north": "d/zhenhun/zhongji/zhongji65",
+        "west": "d/zhenhun/zhongji/zhongji63"
+      },
+      "file": "d/zhenhun/zhongji/zhongji64.c",
+      "id": "d/zhenhun/zhongji/zhongji64",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji64.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji80",
+        "north": "d/zhenhun/zhongji/zhongji66",
+        "south": "d/zhenhun/zhongji/zhongji64",
+        "west": "d/zhenhun/zhongji/zhongji62"
+      },
+      "file": "d/zhenhun/zhongji/zhongji65.c",
+      "id": "d/zhenhun/zhongji/zhongji65",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu2b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu2b\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji65.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji79",
+        "north": "d/zhenhun/zhongji/zhongji67",
+        "south": "d/zhenhun/zhongji/zhongji65",
+        "west": "d/zhenhun/zhongji/zhongji61"
+      },
+      "file": "d/zhenhun/zhongji/zhongji66.c",
+      "id": "d/zhenhun/zhongji/zhongji66",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji66.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji78",
+        "north": "d/zhenhun/zhongji/zhongji68",
+        "south": "d/zhenhun/zhongji/zhongji66",
+        "west": "d/zhenhun/zhongji/zhongji60"
+      },
+      "file": "d/zhenhun/zhongji/zhongji67.c",
+      "id": "d/zhenhun/zhongji/zhongji67",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji67.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji77",
+        "north": "d/zhenhun/zhongji/zhongji69",
+        "south": "d/zhenhun/zhongji/zhongji67",
+        "west": "d/zhenhun/zhongji/zhongji59"
+      },
+      "file": "d/zhenhun/zhongji/zhongji68.c",
+      "id": "d/zhenhun/zhongji/zhongji68",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji68.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji76",
+        "north": "d/zhenhun/zhongji/zhongji70",
+        "south": "d/zhenhun/zhongji/zhongji68",
+        "west": "d/zhenhun/zhongji/zhongji58"
+      },
+      "file": "d/zhenhun/zhongji/zhongji69.c",
+      "id": "d/zhenhun/zhongji/zhongji69",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji69.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji62",
+        "north": "d/zhenhun/zhongji/zhongji9",
+        "south": "d/zhenhun/zhongji/zhongji2",
+        "west": "d/zhenhun/zhongji/zhongji4"
+      },
+      "file": "d/zhenhun/zhongji/zhongji7.c",
+      "id": "d/zhenhun/zhongji/zhongji7",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji75",
+        "north": "d/zhenhun/zhongji/zhongji71",
+        "south": "d/zhenhun/zhongji/zhongji69",
+        "west": "d/zhenhun/zhongji/zhongji57"
+      },
+      "file": "d/zhenhun/zhongji/zhongji70.c",
+      "id": "d/zhenhun/zhongji/zhongji70",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji70.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji74",
+        "north": "d/zhenhun/zhongji/zhongji72",
+        "south": "d/zhenhun/zhongji/zhongji70",
+        "west": "d/zhenhun/zhongji/zhongji56"
+      },
+      "file": "d/zhenhun/zhongji/zhongji71.c",
+      "id": "d/zhenhun/zhongji/zhongji71",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        },
+        {
+          "path": "d/zhenhun/npc/qiutu2b",
+          "quantity": null,
+          "quantity_raw": "1 + random(3)",
+          "raw": "\"/d/zhenhun/npc/qiutu2b\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji71.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji73",
+        "south": "d/zhenhun/zhongji/zhongji71",
+        "west": "d/zhenhun/zhongji/zhongji55"
+      },
+      "file": "d/zhenhun/zhongji/zhongji72.c",
+      "id": "d/zhenhun/zhongji/zhongji72",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji72.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/zhenhun/zhongji/zhongji74",
+        "west": "d/zhenhun/zhongji/zhongji72"
+      },
+      "file": "d/zhenhun/zhongji/zhongji73.c",
+      "id": "d/zhenhun/zhongji/zhongji73",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji73.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji73",
+        "south": "d/zhenhun/zhongji/zhongji75",
+        "west": "d/zhenhun/zhongji/zhongji71"
+      },
+      "file": "d/zhenhun/zhongji/zhongji74.c",
+      "id": "d/zhenhun/zhongji/zhongji74",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji74.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji74",
+        "south": "d/zhenhun/zhongji/zhongji76",
+        "west": "d/zhenhun/zhongji/zhongji70"
+      },
+      "file": "d/zhenhun/zhongji/zhongji75.c",
+      "id": "d/zhenhun/zhongji/zhongji75",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji75.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji75",
+        "south": "d/zhenhun/zhongji/zhongji77",
+        "west": "d/zhenhun/zhongji/zhongji69"
+      },
+      "file": "d/zhenhun/zhongji/zhongji76.c",
+      "id": "d/zhenhun/zhongji/zhongji76",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji76.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji76",
+        "south": "d/zhenhun/zhongji/zhongji78",
+        "west": "d/zhenhun/zhongji/zhongji68"
+      },
+      "file": "d/zhenhun/zhongji/zhongji77.c",
+      "id": "d/zhenhun/zhongji/zhongji77",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji77.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji77",
+        "south": "d/zhenhun/zhongji/zhongji79",
+        "west": "d/zhenhun/zhongji/zhongji67"
+      },
+      "file": "d/zhenhun/zhongji/zhongji78.c",
+      "id": "d/zhenhun/zhongji/zhongji78",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji78.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji78",
+        "south": "d/zhenhun/zhongji/zhongji80",
+        "west": "d/zhenhun/zhongji/zhongji66"
+      },
+      "file": "d/zhenhun/zhongji/zhongji79.c",
+      "id": "d/zhenhun/zhongji/zhongji79",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji79.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji5",
+        "north": "d/zhenhun/zhongji/zhongji22",
+        "south": "d/zhenhun/zhongji/zhongji6",
+        "west": "d/zhenhun/zhongji/zhongji34"
+      },
+      "file": "d/zhenhun/zhongji/zhongji8.c",
+      "id": "d/zhenhun/zhongji/zhongji8",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji79",
+        "south": "d/zhenhun/zhongji/zhongji81",
+        "west": "d/zhenhun/zhongji/zhongji65"
+      },
+      "file": "d/zhenhun/zhongji/zhongji80.c",
+      "id": "d/zhenhun/zhongji/zhongji80",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji80.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/zhenhun/zhongji/zhongji80",
+        "west": "d/zhenhun/zhongji/zhongji64"
+      },
+      "file": "d/zhenhun/zhongji/zhongji81.c",
+      "id": "d/zhenhun/zhongji/zhongji81",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji81.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/zhenhun/zhongji/zhongji61",
+        "north": "d/zhenhun/zhongji/zhongji21",
+        "south": "d/zhenhun/zhongji/zhongji7",
+        "west": "d/zhenhun/zhongji/zhongji5"
+      },
+      "file": "d/zhenhun/zhongji/zhongji9.c",
+      "id": "d/zhenhun/zhongji/zhongji9",
+      "line": 7,
+      "long": "中级区",
+      "objects": [
+        {
+          "path": "d/zhenhun/npc/qiutu2",
+          "quantity": 3,
+          "raw": "\"/d/zhenhun/npc/qiutu2\""
+        }
+      ],
+      "short": "中级区",
+      "source": "d/zhenhun/zhongji/zhongji9.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/zhenhun/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 876,
+    "exits_dynamic": 0,
+    "exits_resolved": 876,
+    "exits_static": 876,
+    "exits_unresolved": 0,
+    "object_ref_entries": 258,
+    "rooms": 247,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 243,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

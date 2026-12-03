@@ -1,0 +1,50 @@
+{
+  "reg_npc_panel_007_gap": {
+    "look_youxun": {
+      "channels": [
+        7,
+        8,
+        9
+      ],
+      "contains": [
+        "资料展示设置"
+      ],
+      "not_contains": [
+        "出手似乎极轻",
+        "他的武功达到了",
+        "他的体质达到了",
+        "他的内力达到了",
+        "他装备着："
+      ],
+      "fields": [
+        {
+          "channel": 7,
+          "contains": "游讯"
+        }
+      ]
+    }
+  },
+  "reg_score_panel_rows_gap": {
+    "score": {
+      "channels": [
+        7
+      ],
+      "contains": [
+        "【布衣平民】",
+        "普通百姓",
+        "暂无人氏"
+      ],
+      "not_contains": [
+        "【生辰】",
+        "注册时间",
+        "什么？"
+      ],
+      "fields": [
+        {
+          "channel": 7,
+          "contains": "【资质】"
+        }
+      ]
+    }
+  }
+}

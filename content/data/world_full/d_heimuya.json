@@ -1,0 +1,1693 @@
+{
+  "area": "d/heimuya",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/heimuya/baigate1",
+        "west": "d/heimuya/dating2"
+      },
+      "file": "d/heimuya/baigate.c",
+      "id": "d/heimuya/baigate",
+      "line": 6,
+      "long": "这是日月神教下第二大堂白虎堂的大门，门前摆放着两座\n石狮，镇守着朱漆大门。大门两旁站着数名轻装弟子，双手握\n着钢刀，警惕地注视着周围的一切。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi4",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi4\""
+        }
+      ],
+      "short": "白虎堂大门",
+      "source": "d/heimuya/baigate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/heimuya/baigate2",
+        "west": "d/heimuya/baigate"
+      },
+      "file": "d/heimuya/baigate1.c",
+      "id": "d/heimuya/baigate1",
+      "line": 6,
+      "long": "这里是一条碎石小道，向西可到达日月神教下第二大堂白\n虎堂的大门，这里不时有白虎堂的弟子走动。",
+      "objects": [],
+      "short": "碎石小道",
+      "source": "d/heimuya/baigate1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/baigate1",
+        "south": "d/heimuya/linjxd3"
+      },
+      "file": "d/heimuya/baigate2.c",
+      "id": "d/heimuya/baigate2",
+      "line": 6,
+      "long": "这里是一条碎石小道，向西可到达日月神教下第二大堂白\n虎堂的大门，这里不时有白虎堂的弟子走动。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi4",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi4\""
+        }
+      ],
+      "short": "碎石小道",
+      "source": "d/heimuya/baigate2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/baistep2",
+        "south": "d/heimuya/chitang"
+      },
+      "file": "d/heimuya/baihutang.c",
+      "id": "d/heimuya/baihutang",
+      "line": 5,
+      "long": "这里是黑木崖的第二大堂“白虎堂”。堂内青砖铺地，堂内\n横尸满地。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/shanggy",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shanggy\""
+        }
+      ],
+      "short": "白虎堂",
+      "source": "d/heimuya/baihutang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/dating2",
+        "south": "d/heimuya/baistep2"
+      },
+      "file": "d/heimuya/baistep1.c",
+      "id": "d/heimuya/baistep1",
+      "line": 5,
+      "long": "这里是白虎堂的长廊。两边一片狼籍，看样子刚被洗劫一场，\n遍地横尸，残不忍睹。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/jiaotu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiaotu\""
+        }
+      ],
+      "short": "长廊",
+      "source": "d/heimuya/baistep1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/baistep1",
+        "south": "d/heimuya/baihutang"
+      },
+      "file": "d/heimuya/baistep2.c",
+      "id": "d/heimuya/baistep2",
+      "line": 5,
+      "long": "这里是白虎堂的长廊。两边一片狼籍，看样子刚被洗劫一场，\n遍地横尸，残不忍玩。",
+      "objects": [],
+      "short": "长廊",
+      "source": "d/heimuya/baistep2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/heimuya/basket.c",
+      "id": "d/heimuya/basket",
+      "line": 6,
+      "long": "这是一只大竹篓，足可装得十来石米。抬头上望，只见头顶\n有天风崖壁，这黑木崖着实高得厉害。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "竹篓",
+      "source": "d/heimuya/basket.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/baituo/xijie",
+        "northwest": "d/baituo/guangchang"
+      },
+      "file": "d/heimuya/bridge.c",
+      "id": "d/heimuya/bridge",
+      "line": 7,
+      "long": "这是一座小竹桥，黑木崖顶上的冰雪融化形成一条清澈的小\n溪，从桥下缓缓流过。不时有顽皮的小鱼跃出水面，在阳光下划\n出一条银白色的弧线。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/cungu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cungu\""
+        }
+      ],
+      "short": "小桥",
+      "source": "d/heimuya/bridge.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westup": "d/heimuya/shandao1"
+      },
+      "file": "d/heimuya/changtan.c",
+      "id": "d/heimuya/changtan",
+      "item_desc": [
+        {
+          "label": "【河边】",
+          "text": "一叶小舟静森森地靠在芦苇畔，喊(yell)一声试看。\n\u001b009叫船:yell boat\n"
+        }
+      ],
+      "line": 12,
+      "long": "这片长滩不时有日月教教众乘船(boat)往来，滩头插着一面\n日月教的旗帜，表明这里是日月教的所控制的，所以尽管江面上\n往来的船只很多，但是并没有船敢在这里停留，要过对岸只有靠\n日月教自己的船只了。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/huangboliu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huangboliu\""
+        },
+        {
+          "path": "d/heimuya/npc/heiyiren",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/heiyiren\""
+        }
+      ],
+      "short": "长滩",
+      "source": "d/heimuya/changtan.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/huoting",
+        "westdown": "d/heimuya/up4"
+      },
+      "file": "d/heimuya/chengdedian.c",
+      "id": "d/heimuya/chengdedian",
+      "line": 6,
+      "long": "这就是日月神教教主平日发号施令的地方，殿中无窗，殿口\n点着明晃晃的蜡烛，大殿彼端高设一座，坐着一个英俊的中年人，\n自是名震江湖的东方不败的姘头杨莲亭了！ ",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        },
+        {
+          "path": "d/heimuya/npc/yang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yang\""
+        }
+      ],
+      "short": "成德殿",
+      "source": "d/heimuya/chengdedian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/chufang2",
+        "north": "d/heimuya/baihutang",
+        "west": "d/heimuya/shenggu"
+      },
+      "file": "d/heimuya/chitang.c",
+      "id": "d/heimuya/chitang",
+      "line": 6,
+      "long": "这是一个小池塘，池塘里有数对鸳鸯悠游其间，池边还有四\n只白鹤在觅食。",
+      "objects": [
+        {
+          "path": "d/dali/npc/xianhe",
+          "quantity": 4,
+          "raw": "\"/d/dali/npc/xianhe\""
+        }
+      ],
+      "short": "池塘",
+      "source": "d/heimuya/chitang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/dating3",
+        "south": "d/heimuya/chlang2"
+      },
+      "file": "d/heimuya/chlang1.c",
+      "id": "d/heimuya/chlang1",
+      "line": 6,
+      "long": "这里是非常气派的长廊。两边站着数十个刀斧手，警卫森严，\n透着腾腾杀气。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/jiaotu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiaotu\""
+        }
+      ],
+      "short": "长廊",
+      "source": "d/heimuya/chlang1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/chlang1",
+        "south": "d/heimuya/qing"
+      },
+      "file": "d/heimuya/chlang2.c",
+      "id": "d/heimuya/chlang2",
+      "line": 6,
+      "long": "这里是非常气派的长廊。但是却没什么人在这里，南边是青\n龙堂的大厅。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/shinu1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shinu1\""
+        }
+      ],
+      "short": "长廊",
+      "source": "d/heimuya/chlang2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/grass2"
+      },
+      "file": "d/heimuya/chufang1.c",
+      "id": "d/heimuya/chufang1",
+      "item_desc": [
+        {
+          "label": "note",
+          "text": "人是铁，饭是钢，一顿不吃饿得慌。\n"
+        }
+      ],
+      "line": 5,
+      "long": "你走在一条阴暗的林间小道上，两旁是阴森森的树林。一阵\n这是风雷堂的厨房，一位美丽侍女满脸堆笑。整个房间菜香\n胭脂香迷漫。墙上贴着一张醒目的启事(note)。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/shinu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shinu\""
+        },
+        {
+          "path": "d/heimuya/obj/tea",
+          "quantity": null,
+          "quantity_raw": "random(6)",
+          "raw": "__DIR__\"obj/tea\""
+        },
+        {
+          "path": "d/heimuya/obj/sherou",
+          "quantity": null,
+          "quantity_raw": "random(4)",
+          "raw": "__DIR__\"obj/sherou\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/heimuya/chufang1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/heimuya/chitang"
+      },
+      "file": "d/heimuya/chufang2.c",
+      "id": "d/heimuya/chufang2",
+      "item_desc": [
+        {
+          "label": "note",
+          "text": "最难消受女人福，红颜祸水。----->岳不群题\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是圣姑堂的厨房，一位美丽侍女满脸堆笑。整个房间菜香\n胭脂香迷漫。墙上贴着一张醒目的启事(note)。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/shinu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shinu\""
+        },
+        {
+          "path": "d/heimuya/obj/tea",
+          "quantity": null,
+          "quantity_raw": "random(6)",
+          "raw": "__DIR__\"obj/tea\""
+        },
+        {
+          "path": "d/heimuya/obj/sherou",
+          "quantity": null,
+          "quantity_raw": "random(4)",
+          "raw": "__DIR__\"obj/sherou\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/heimuya/chufang2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/heimuya/linjxd5",
+        "south": "d/heimuya/grass2"
+      },
+      "file": "d/heimuya/dating1.c",
+      "id": "d/heimuya/dating1",
+      "item_desc": [
+        {
+          "label": "vote",
+          "text": "日月神教，文成武德，泽被苍生。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是『日月神教』下第一大堂：风雷堂的大厅，四目望去，\n满朴素的，堂梁上有一副联子(vote)。\\n\"",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/jiaotu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/jiaotu\""
+        }
+      ],
+      "short": "堂厅",
+      "source": "d/heimuya/dating1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/linjxd6",
+        "west": "d/heimuya/baistep1"
+      },
+      "file": "d/heimuya/dating2.c",
+      "id": "d/heimuya/dating2",
+      "item_desc": [
+        {
+          "label": "bian",
+          "text": "上面写到：长河落日，白虎在天；\n\t\t     千秋万载，一统江湖 。\n"
+        },
+        {
+          "label": "zi",
+          "text": "上面写到：华山弟子，势杀邪教。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是『日月神教』下第二大堂：白虎堂的大厅，四目望去，\n一地都是鲜血，显然不久前这里有一场大战。堂梁上有一块旧木\n匾(bian)。堂上北壁上有几个血字(zi)。",
+      "objects": [],
+      "short": "白虎堂",
+      "source": "d/heimuya/dating2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/heimuya/guang",
+        "south": "d/heimuya/chlang1"
+      },
+      "file": "d/heimuya/dating3.c",
+      "id": "d/heimuya/dating3",
+      "item_desc": [
+        {
+          "label": "【匾】",
+          "text": "上面写到：长虹贯日，青龙飞天。千秋万载，一统江湖 。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是『日月神教』下第三大堂：青龙堂的大厅，十分气派，\n又或有一条青龙时隐时现。堂梁上有一块匾(bian)。",
+      "objects": [],
+      "short": "青龙堂",
+      "source": "d/heimuya/dating3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/heimuya/tian1",
+        "west": "d/heimuya/road1"
+      },
+      "file": "d/heimuya/dating4.c",
+      "id": "d/heimuya/dating4",
+      "item_desc": [
+        {
+          "label": "【匾】",
+          "text": "上面写到：天香堂---日月神教圣姑住地。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是『日月神教』下第四大堂：天香堂的大厅，远远望去郁\n郁渺渺，好似不食人间烟火。堂梁上有一块匾(bian)。",
+      "objects": [],
+      "short": "天香堂",
+      "source": "d/heimuya/dating4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/didao2",
+        "south": "d/heimuya/didao5",
+        "west": "d/heimuya/didao1"
+      },
+      "file": "d/heimuya/didao1.c",
+      "id": "d/heimuya/didao1",
+      "line": 6,
+      "long": "这是一条异常幽静的走廊，四周漆黑一团，你好象什么都看\n不见似的走在里面，你不觉想到这似乎在每个角落都藏着无限杀\n机，太恐怖了，四周毫无声息，好象掉下一根针都可能听到。",
+      "objects": [],
+      "short": "秘道",
+      "source": "d/heimuya/didao1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/heimuya/didao5",
+        "west": "d/heimuya/didao1"
+      },
+      "file": "d/heimuya/didao2.c",
+      "id": "d/heimuya/didao2",
+      "line": 6,
+      "long": "你来到了一条秘道，看样子它不太平常，若隐若显的几盏油\n灯，昏暗如豆但是看上去前方似有光亮，你要是觉得害怕，现在\n回头还是可以的，不过这异常的幽静却也极大激发了你的好奇心，\n大丈夫死又何足道载，真是勇气可佳。",
+      "objects": [],
+      "short": "秘道",
+      "source": "d/heimuya/didao2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/didao3",
+        "north": "d/heimuya/didao4",
+        "south": "d/heimuya/didao1",
+        "west": "d/heimuya/didao3"
+      },
+      "file": "d/heimuya/didao3.c",
+      "id": "d/heimuya/didao3",
+      "line": 6,
+      "long": "走在里面，你不觉想到这似乎在每个角落都藏着无限杀机，\n你感到近了近了，越来越近了。",
+      "objects": [],
+      "short": "秘道",
+      "source": "d/heimuya/didao3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/didao1",
+        "south": "d/heimuya/didao4",
+        "southup": "d/heimuya/didao6",
+        "west": "d/heimuya/didao3"
+      },
+      "file": "d/heimuya/didao4.c",
+      "id": "d/heimuya/didao4",
+      "line": 6,
+      "long": "你忽觉前方有一亮光，真是别有洞天，前方好想别有地方。",
+      "objects": [],
+      "short": "秘道尽头",
+      "source": "d/heimuya/didao4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/didao3",
+        "north": "d/heimuya/didao2",
+        "south": "d/heimuya/didao1",
+        "west": "d/heimuya/didao3"
+      },
+      "file": "d/heimuya/didao5.c",
+      "id": "d/heimuya/didao5",
+      "line": 6,
+      "long": "走在里面，你不觉想到这似乎在每个角落都藏着无限杀机，\n你感到近了近了，越来越近了。",
+      "objects": [
+        {
+          "path": "clone/beast/dushe",
+          "quantity": 4,
+          "raw": "\"/clone/beast/dushe\""
+        }
+      ],
+      "short": "秘道",
+      "source": "d/heimuya/didao5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/xiaohuayuan",
+        "northdown": "d/heimuya/didao4"
+      },
+      "file": "d/heimuya/didao6.c",
+      "id": "d/heimuya/didao6",
+      "line": 6,
+      "long": "你忽觉前方一亮，身前真是别有洞天，前方好想有作花园。\n不知是什么地方。\\n\"",
+      "objects": [],
+      "short": "秘道尽头",
+      "source": "d/heimuya/didao6.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/heimuya/duchuan.c",
+      "id": "d/heimuya/duchuan",
+      "line": 8,
+      "long": "黄河上的小舟都是这种很简陋的小舟。一位中年艄公正站在船尾\n吃力地掌舵，一位膀子壮硕的小伙子也在船头用劲地划水撑船。黄河\n水流湍急，船下滑很快，横渡却很慢。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "渡船",
+      "source": "d/heimuya/duchuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/heimuya/duchuan1.c",
+      "id": "d/heimuya/duchuan1",
+      "line": 7,
+      "long": "一叶小舟，一次就能载七、八个人。一名三十多岁日月教徒\n装扮的艄公手持长竹篙，正在船尾撑着船，这艄公臂力惊人，小\n舟在他的操控之下，一支箭般飞快地射向对岸。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "渡船",
+      "source": "d/heimuya/duchuan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/heimuya/road4"
+      },
+      "file": "d/heimuya/dukou1.c",
+      "id": "d/heimuya/dukou1",
+      "item_desc": [
+        {
+          "label": "【黄河】",
+          "text": "一叶小舟摇摆不定地顶风前行，喊(yell)一声试看。\n\u001b009叫船:yell boat\n"
+        }
+      ],
+      "line": 13,
+      "long": "渡口前就是汹涌澎湃的黄河(he)了。浊流滚滚，泥沙俱下，声震\n数里。两岸渡船来来往往，在波谷中穿行，甚为凶险。过了黄河，就\n是陕西了。",
+      "objects": [],
+      "short": "龙门渡口",
+      "source": "d/heimuya/dukou1.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/huanghe/weifen"
+      },
+      "file": "d/heimuya/dukou2.c",
+      "id": "d/heimuya/dukou2",
+      "item_desc": [
+        {
+          "label": "【黄河】",
+          "text": "一叶小舟摇摆不定地顶风前行，喊(yell)一声试看。\n\u001b009叫船:yell boat\n"
+        }
+      ],
+      "line": 13,
+      "long": "渡口前就是汹涌澎湃的黄河(he)了。浊流滚滚，泥沙俱下，声震\n数里。两岸渡船来来往往，在波谷中穿行，甚为凶险。过了黄河，对\n面就是山西了。",
+      "objects": [],
+      "short": "龙门渡口",
+      "source": "d/heimuya/dukou2.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/grass1"
+      },
+      "file": "d/heimuya/fen0.c",
+      "id": "d/heimuya/fen0",
+      "line": 6,
+      "long": "这里是日月神教教下第一大堂。这里距黑目崖不远，教下第\n一大堂堂主童百威把掌此堂。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/tongbw",
+          "quantity": 1,
+          "raw": "__DIR__ \"npc/tongbw\""
+        }
+      ],
+      "short": "风雷堂",
+      "source": "d/heimuya/fen0.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/fenggate1",
+        "south": "d/heimuya/dating1"
+      },
+      "file": "d/heimuya/fenggate.c",
+      "id": "d/heimuya/fenggate",
+      "line": 6,
+      "long": "这是日月神教下第一大堂风雷堂的大门，门前摆放着两座\n石狮，镇守着朱漆大门。大门两旁站着数名轻装弟子，双手握\n着钢刀，警惕地注视着周围的一切。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi3",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi3\""
+        }
+      ],
+      "short": "风雷堂大门",
+      "source": "d/heimuya/fenggate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/linjxd2",
+        "south": "d/heimuya/fenggate"
+      },
+      "file": "d/heimuya/fenggate1.c",
+      "id": "d/heimuya/fenggate1",
+      "line": 6,
+      "long": "你走在一条颇为阴暗的林间小道上，两旁是阴森森的密树\n林。向南不远便可到达日月神教下第一大堂风雷堂的大门，这\n里不时有风雷堂的弟子走动。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi3",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi3\""
+        }
+      ],
+      "short": "林间小道",
+      "source": "d/heimuya/fenggate1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/mudi",
+        "north": "d/heimuya/grass2",
+        "south": "d/heimuya/fen0"
+      },
+      "file": "d/heimuya/grass1.c",
+      "id": "d/heimuya/grass1",
+      "line": 5,
+      "long": "你走在一片草地。草地东边有一片墓地。",
+      "objects": [],
+      "short": "草地",
+      "source": "d/heimuya/grass1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/hua1",
+        "north": "d/heimuya/dating1",
+        "south": "d/heimuya/grass1",
+        "west": "d/heimuya/chufang1"
+      },
+      "file": "d/heimuya/grass2.c",
+      "id": "d/heimuya/grass2",
+      "line": 5,
+      "long": "你走在一片草地。草地西边似乎香气四逸，东边好象是一个\n小花园。",
+      "objects": [],
+      "short": "草地",
+      "source": "d/heimuya/grass2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/linjxd1",
+        "southup": "d/heimuya/dating3",
+        "west": "d/heimuya/shidao1"
+      },
+      "file": "d/heimuya/guang.c",
+      "id": "d/heimuya/guang",
+      "line": 7,
+      "long": "这里是一处山谷，上面种植着草坪。南面是『日月神教』的\n青龙堂。向西有一条上山的石道。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/kid",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "山谷",
+      "source": "d/heimuya/guang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/heimuya/huoting"
+      },
+      "file": "d/heimuya/house1.c",
+      "id": "d/heimuya/house1",
+      "line": 6,
+      "long": "这是一个精雅的小舍，一进门便可闻到一阵浓冽的花香。房\n中挂着一幅五女向凤图，图中绘着五个宫装美女，美目盼兮，艳\n丽脱俗。屋里还有一张茶几，几张椅子，椅子上铺着绣花锦垫，\n西面有一扇洞形门通向后厅。",
+      "objects": [],
+      "short": "内室",
+      "source": "d/heimuya/house1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/heimuya/grass2"
+      },
+      "file": "d/heimuya/hua1.c",
+      "id": "d/heimuya/hua1",
+      "line": 7,
+      "long": "这是一个极精致的小花园。园中，红梅绿竹，青松翠柏，布\n置得颇具匠心，往西去是一片青草地。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/heimuya/hua1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/house1",
+        "north": "d/heimuya/xs",
+        "south": "d/heimuya/chengdedian",
+        "west": "d/heimuya/restroom"
+      },
+      "file": "d/heimuya/huoting.c",
+      "id": "d/heimuya/huoting",
+      "item_desc": [
+        {
+          "label": "瓷碗",
+          "text": "这是一个自汉代流传下的古董，很别致。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是日月神教的后厅。看上去满是灰尘，但中间有一个瓷\n碗 (wan)，似乎有古怪。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/zish",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/zish\""
+        }
+      ],
+      "short": "成德殿后厅",
+      "source": "d/heimuya/huoting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/jingji/east",
+        "north": "d/heimuya/jingji/north",
+        "south": "d/heimuya/jingji/south",
+        "west": "d/heimuya/jingji/west"
+      },
+      "file": "d/heimuya/jingji/center.c",
+      "id": "d/heimuya/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/heimuya/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/heimuya/jingji/north",
+        "southwest": "d/heimuya/jingji/south",
+        "west": "d/heimuya/jingji/center"
+      },
+      "file": "d/heimuya/jingji/east.c",
+      "id": "d/heimuya/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/heimuya/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/shimen"
+      },
+      "file": "d/heimuya/jingji/enter.c",
+      "id": "d/heimuya/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 north 经静态展开解析为 d/heimuya/shimen（原文 '\"north\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/heimuya/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/heimuya/jingji/center",
+        "southeast": "d/heimuya/jingji/east",
+        "southwest": "d/heimuya/jingji/west"
+      },
+      "file": "d/heimuya/jingji/north.c",
+      "id": "d/heimuya/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/heimuya/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/jingji/center",
+        "northeast": "d/heimuya/jingji/east",
+        "northwest": "d/heimuya/jingji/west"
+      },
+      "file": "d/heimuya/jingji/south.c",
+      "id": "d/heimuya/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/heimuya/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/jingji/center",
+        "northeast": "d/heimuya/jingji/north",
+        "southeast": "d/heimuya/jingji/south"
+      },
+      "file": "d/heimuya/jingji/west.c",
+      "id": "d/heimuya/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/heimuya/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/road1",
+        "north": "d/heimuya/linjxd5",
+        "south": "d/heimuya/linjxd2",
+        "west": "d/heimuya/guang"
+      },
+      "file": "d/heimuya/linjxd1.c",
+      "id": "d/heimuya/linjxd1",
+      "line": 5,
+      "long": "你走在一条阴暗的林间小道上，两旁是阴森森的树林。一阵\n阵风吹过树梢，发出沙沙的响声，令你不寒而栗。不过西边好象\n是一个山谷。 ",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/heimuya/linjxd1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/linjxd2",
+        "north": "d/heimuya/linjxd3",
+        "south": "d/heimuya/linjxd1",
+        "west": "d/heimuya/linjxd2"
+      },
+      "file": "d/heimuya/linjxd2.c",
+      "id": "d/heimuya/linjxd2",
+      "line": 5,
+      "long": "你走在一条阴暗的林间小道上，两旁是阴森森的树林。一阵\n阵风吹过树梢，发出沙沙的响声，令你不寒而栗。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/heimuya/linjxd2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/linjxd5",
+        "north": "d/heimuya/linjxd2",
+        "south": "d/heimuya/linjxd4",
+        "west": "d/heimuya/linjxd5"
+      },
+      "file": "d/heimuya/linjxd3.c",
+      "id": "d/heimuya/linjxd3",
+      "line": 5,
+      "long": "你走在一条阴暗的林间小道上，两旁是阴森森的树林。一阵\n阵风吹过树梢，发出沙沙的响声，令你不寒而栗。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/heimuya/linjxd3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/linjxd2",
+        "north": "d/heimuya/linjxd1",
+        "south": "d/heimuya/linjxd6",
+        "west": "d/heimuya/linjxd5"
+      },
+      "file": "d/heimuya/linjxd4.c",
+      "id": "d/heimuya/linjxd4",
+      "line": 5,
+      "long": "你走在一条阴暗的林间小道上，两旁是阴森森的树林。一阵\n阵风吹过树梢，发出沙沙的响声，令你不寒而栗。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/heimuya/linjxd4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/linjxd3",
+        "north": "d/heimuya/linjxd4",
+        "southup": "d/heimuya/dating1",
+        "west": "d/heimuya/linjxd5"
+      },
+      "file": "d/heimuya/linjxd5.c",
+      "id": "d/heimuya/linjxd5",
+      "line": 5,
+      "long": "你走在一条阴暗的林间小道上，两旁是阴森森的树林。一阵\n阵风吹过树梢，发出沙沙的响声，令你不寒而栗。忽然你发现树\n丛中有两点绿芒，一闪即没！！",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/wolf",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/wolf\""
+        }
+      ],
+      "short": "林间小道",
+      "source": "d/heimuya/linjxd5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/linjxd3",
+        "north": "d/heimuya/linjxd4",
+        "south": "d/heimuya/linjxd1",
+        "west": "d/heimuya/dating2"
+      },
+      "file": "d/heimuya/linjxd6.c",
+      "id": "d/heimuya/linjxd6",
+      "line": 5,
+      "long": "你走在一条阴暗的林间小道上，两旁是阴森森的树林。一阵\n阵风吹过树梢，发出沙沙的响声，令你不寒而栗。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/heimuya/linjxd6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/heimuya/grass1"
+      },
+      "file": "d/heimuya/mudi.c",
+      "id": "d/heimuya/mudi",
+      "item_desc": [
+        {
+          "label": "bei",
+          "text": "上面刻着：神教子民，永生不灭。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是黑木崖日月神教教众的墓地。墓地周围种了一些矮矮\n的花树。树上的白花星星点点。白花中间是一高大的石碑(bei)，\n整个墓地干干净净，显然天天有人打扫。",
+      "objects": [],
+      "short": "墓地",
+      "source": "d/heimuya/mudi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/heimuya/xiaoshe"
+      },
+      "file": "d/heimuya/neishi.c",
+      "id": "d/heimuya/neishi",
+      "line": 5,
+      "long": "这里是小舍内室。收拾得精细异常。你一进去，就发现床沿\n坐着一个打扮妖艳的人。那人也诧异地抬头，你发现他居然是个\n男人，手里执着一枚绣花针！",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dongfang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dongfang\""
+        }
+      ],
+      "short": "小舍内室",
+      "source": "d/heimuya/neishi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/road3",
+        "west": "d/heimuya/road2"
+      },
+      "file": "d/heimuya/pingdingzhou.c",
+      "id": "d/heimuya/pingdingzhou",
+      "line": 6,
+      "long": "平定州在河北境内，州府不大，但地处要冲，十分重要。\n往来京城的客商穿梭频繁。但大街上日月教徒横冲直撞，出手\n抓人，虽近在京畿，却丝毫没将官府放在眼里。",
+      "objects": [],
+      "short": "平定州",
+      "source": "d/heimuya/pingdingzhou.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/tang",
+        "north": "d/heimuya/chlang2"
+      },
+      "file": "d/heimuya/qing.c",
+      "id": "d/heimuya/qing",
+      "line": 5,
+      "long": "这是『日月神教』下第三大堂：青龙堂的大厅。一位长者居\n中，神情恍惚。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/jiabu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiabu\""
+        }
+      ],
+      "short": "青龙堂大厅",
+      "source": "d/heimuya/qing.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/heimuya/guang",
+        "south": "d/heimuya/dating3"
+      },
+      "file": "d/heimuya/qinggate.c",
+      "id": "d/heimuya/qinggate",
+      "line": 6,
+      "long": "这里是日月神教下第三大堂青龙堂的大门，门前摆放着两\n座石狮，镇守着朱漆大门。大门两旁站着数名轻装弟子，双手\n握着钢刀，警惕地注视着周围的一切。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi5",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi5\""
+        }
+      ],
+      "short": "青龙堂大门",
+      "source": "d/heimuya/qinggate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/huoting"
+      },
+      "file": "d/heimuya/restroom.c",
+      "id": "d/heimuya/restroom",
+      "line": 7,
+      "long": "这里是间休息室，里面有张大床。在这里睡觉非常舒服，没\n人能打扰。南面是气派的长廊。",
+      "objects": [],
+      "short": "休息室",
+      "source": "d/heimuya/restroom.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/heimuya/huoting"
+      },
+      "file": "d/heimuya/restroom2.c",
+      "id": "d/heimuya/restroom2",
+      "line": 5,
+      "long": "这里是日月神教成德殿的后厅东侧的厢房，房内摆有一张\n熏香大床，上面铺着雕龙锦被。在这里睡觉非常舒服，没人能\n打扰。南面是气派的长廊。",
+      "objects": [],
+      "short": "东厢房",
+      "source": "d/heimuya/restroom2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/dating4",
+        "northeast": "d/heimuya/road2",
+        "southwest": "d/heimuya/road4",
+        "west": "d/heimuya/linjxd1"
+      },
+      "file": "d/heimuya/road1.c",
+      "id": "d/heimuya/road1",
+      "line": 8,
+      "long": "这是一处乱石怪异的小山岗，向东北是通往平安州的小路。\n据说前方经常有野兽出没，不可久留。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/laozhe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laozhe\""
+        }
+      ],
+      "short": "乱石坡",
+      "source": "d/heimuya/road1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/pingdingzhou",
+        "southwest": "d/heimuya/road1"
+      },
+      "file": "d/heimuya/road2.c",
+      "id": "d/heimuya/road2",
+      "line": 8,
+      "long": "你走在一条黄土路上。西南是一个小高岗，地势险恶，客旅\n断绝。东面隐隐可以看到平定州城。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/heimuya/road2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/beijing/ximenwai",
+        "north": "d/tulong/yitian/road3",
+        "west": "d/heimuya/pingdingzhou"
+      },
+      "file": "d/heimuya/road3.c",
+      "id": "d/heimuya/road3",
+      "line": 6,
+      "long": "你走在一条黄土路上。西面望去，隐隐可以看到平定州。望\n东，北京城快到了。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/heimuya/road3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/heimuya/road1",
+        "southwest": "d/heimuya/dukou1"
+      },
+      "file": "d/heimuya/road4.c",
+      "id": "d/heimuya/road4",
+      "line": 8,
+      "long": "你走在一条黄土路上。这里是山西地界，往东就进入河北了。\n现在这里不是太平时节，还是快点走吧。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/heimuya/road4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/huanghe/weifen",
+        "south": "d/heimuya/road6"
+      },
+      "file": "d/heimuya/road5.c",
+      "id": "d/heimuya/road5",
+      "line": 8,
+      "long": "你走在一条黄土路上。这里已经是陕西地面了，向南一条黄\n土大道，两边望不尽的黄土高坡，没有一丝吝啬的绿色。东北隐\n隐传来流水的声响。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/seller",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/seller\""
+        }
+      ],
+      "short": "黄土路",
+      "source": "d/heimuya/road5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/road5",
+        "southeast": "d/village/wexit"
+      },
+      "file": "d/heimuya/road6.c",
+      "id": "d/heimuya/road6",
+      "line": 8,
+      "long": "你走在一条黄土路上。陕西的地面，就是看不尽的黄土。向\n南方望，远远有高山插云，近处好象有个小小村落。隐隐传来犬\n吠鸡啼，给你长途的奔波带来一丝生气。",
+      "objects": [],
+      "short": "黄土路",
+      "source": "d/heimuya/road6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/heimuya/changtan",
+        "westup": "d/heimuya/shandao2"
+      },
+      "file": "d/heimuya/shandao1.c",
+      "id": "d/heimuya/shandao1",
+      "line": 7,
+      "long": "西面是一座高山，地势极之险峻，一条窄小陡峭的山道通往\n山上，东边山脚是一片长滩。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/heimuya/shandao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/heimuya/shandao1",
+        "westup": "d/heimuya/shijie1"
+      },
+      "file": "d/heimuya/shandao2.c",
+      "id": "d/heimuya/shandao2",
+      "line": 7,
+      "long": "这一路上山，地势极险，脚下是万丈深谷，而山道极之陡峭\n窄小，倘若一不留神，必将命丧于此。",
+      "objects": [],
+      "short": "山道",
+      "source": "d/heimuya/shandao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/chengdedian",
+        "south": "d/heimuya/shanya2"
+      },
+      "file": "d/heimuya/shanya1.c",
+      "id": "d/heimuya/shanya1",
+      "line": 5,
+      "long": "此处入云高耸，已是黑木崖上，两旁站满了日月神教的弟\n子。两旁的刻着两行大字，右首是「文成武德」，左首是「仁\n义英明」，横额上刻着「日月光明」四个大红字。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "成德殿大门",
+      "source": "d/heimuya/shanya1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/shanya1",
+        "south": "d/heimuya/shanya3"
+      },
+      "file": "d/heimuya/shanya2.c",
+      "id": "d/heimuya/shanya2",
+      "line": 5,
+      "long": "此处入云高耸，已是黑木崖上，两旁站满了日月神教的弟\n子。两旁的刻着两行大字，右首是「文成武德」，左首是「仁\n义英明」，横额上刻着「日月光明」四个大红字。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi2",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/dizi2\""
+        }
+      ],
+      "short": "山崖",
+      "source": "d/heimuya/shanya2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/shanya2"
+      },
+      "file": "d/heimuya/shanya3.c",
+      "id": "d/heimuya/shanya3",
+      "item_desc": [
+        {
+          "label": "basket",
+          "text": "一个巨大的吊篮，是供给日月神教中人下山之用。\n"
+        }
+      ],
+      "line": 6,
+      "long": "此处入云高耸，已是黑木崖上，两旁站满了日月神教的弟\n子。崖边卷着几捆碗口粗的绳索，绳索的一端系有一个供人上\n下的吊篮(basket)。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi2",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/dizi2\""
+        }
+      ],
+      "short": "山崖",
+      "source": "d/heimuya/shanya3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/chitang"
+      },
+      "file": "d/heimuya/shenggu.c",
+      "id": "d/heimuya/shenggu",
+      "line": 5,
+      "long": "这里是黑木崖的圣姑所在地“圣姑堂”。堂上五彩云罗，煞\n是漂亮。堂中一位妙龄女子，青衫小袖，明艳不可方物。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/ren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ren\""
+        },
+        {
+          "path": "d/heimuya/npc/renwoxing",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/renwoxing\""
+        },
+        {
+          "path": "d/heimuya/npc/shinu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/shinu\""
+        }
+      ],
+      "short": "圣姑堂",
+      "source": "d/heimuya/shenggu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/guang",
+        "north": "d/heimuya/shidao2"
+      },
+      "file": "d/heimuya/shidao1.c",
+      "id": "d/heimuya/shidao1",
+      "line": 7,
+      "long": "一路往北行，中间仅有一道宽约五尺的石道，两边石壁如墙，\n一路上都有日月教徒模样的人物在走动，对往来的路人都严密监\n视。",
+      "objects": [],
+      "short": "石道",
+      "source": "d/heimuya/shidao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/heimuya/shidao1",
+        "westdown": "d/heimuya/xingxingtan"
+      },
+      "file": "d/heimuya/shidao2.c",
+      "id": "d/heimuya/shidao2",
+      "line": 7,
+      "long": "一路上日月教教众把守严密，经过三处山道，来到一处水滩\n之前，西面有一道石阶通往水滩。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/wangcheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wangcheng\""
+        },
+        {
+          "path": "d/heimuya/npc/heiyiren",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/heiyiren\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/heimuya/shidao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/heimuya/shandao2",
+        "westup": "d/heimuya/shijie2"
+      },
+      "file": "d/heimuya/shijie1.c",
+      "id": "d/heimuya/shijie1",
+      "line": 7,
+      "long": "山路突然陡峭，两旁山峰笔立，中间留出一条窄窄的石阶，\n仅能两人并肩而行。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/fansong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fansong\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/heimuya/shijie1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/heimuya/shijie1",
+        "westup": "d/heimuya/shimen"
+      },
+      "file": "d/heimuya/shijie2.c",
+      "id": "d/heimuya/shijie2",
+      "line": 7,
+      "long": "越往上，山势越陡峭，中间的石阶越窄，仅能一人行走，从\n这里往上望，隐约望见一座石门。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/zhaohe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhaohe\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/heimuya/shijie2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/heimuya/shijie2",
+        "westup": "d/heimuya/up1"
+      },
+      "file": "d/heimuya/shimen.c",
+      "id": "d/heimuya/shimen",
+      "line": 7,
+      "long": "得到一道大石门前，只见两旁刻着两行大字，右首是“文成\n武德”，左首是“仁义英明”，横额上刻着“日月光明”四个大\n红字。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/zhang2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhang2\""
+        }
+      ],
+      "short": "石门",
+      "source": "d/heimuya/shimen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/heimuya/qing"
+      },
+      "file": "d/heimuya/tang.c",
+      "id": "d/heimuya/tang",
+      "item_desc": [
+        {
+          "label": "盒子",
+          "text": "这是个放令牌的盒子，不过以被人打开，空空如也 。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是黑木崖的第二大堂白虎堂的令牌室。室内青砖铺地。\n桌上有一盒子(box1).",
+      "objects": [],
+      "short": "令牌堂",
+      "source": "d/heimuya/tang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/heimuya/dating4"
+      },
+      "file": "d/heimuya/tian1.c",
+      "id": "d/heimuya/tian1",
+      "line": 5,
+      "long": "这里是黑木崖的第四大堂“天香堂”。一中年妇人横眉立在\n当地。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/shang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shang\""
+        }
+      ],
+      "short": "天香堂",
+      "source": "d/heimuya/tian1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/tianroad2",
+        "south": "d/heimuya/dating4"
+      },
+      "file": "d/heimuya/tiangate.c",
+      "id": "d/heimuya/tiangate",
+      "line": 6,
+      "long": "这是日月神教下第四大堂天香堂的大门，门前摆放着两座\n石狮，镇守着朱漆大门。大门两旁站着数名轻装女子，单手持\n着长鞭，警惕地注视着周围的一切。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi6",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/dizi6\""
+        }
+      ],
+      "short": "天香堂大门",
+      "source": "d/heimuya/tiangate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/tianroad2",
+        "west": "d/heimuya/road1"
+      },
+      "file": "d/heimuya/tianroad1.c",
+      "id": "d/heimuya/tianroad1",
+      "line": 5,
+      "long": "这是一处乱石怪异的小径，向西再迂回转东北可以通往平\n安州。据说前方经常有野兽出没，不可久留。东方不远有一座\n建筑，颇为气派。",
+      "objects": [],
+      "short": "乱石小径",
+      "source": "d/heimuya/tianroad1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/heimuya/tiangate",
+        "west": "d/heimuya/tianroad1"
+      },
+      "file": "d/heimuya/tianroad2.c",
+      "id": "d/heimuya/tianroad2",
+      "line": 5,
+      "long": "这是一处乱石怪异的小径，向西再迂回转东北可以通往平\n安州。据说前方经常有野兽出没，不可久留。南方不远有一座\n建筑，颇为气派。",
+      "objects": [],
+      "short": "乱石小径",
+      "source": "d/heimuya/tianroad2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/heimuya/tian1"
+      },
+      "file": "d/heimuya/tingpte.c",
+      "id": "d/heimuya/tingpte",
+      "line": 5,
+      "long": "偏厅布置的颇为优雅，丝毫没有正厅上的严肃气氛。一张\n红木大桌边上有个书柜，柜里摆了各式各样的书。墙上挂着几\n幅字画。堂的一边摆着几张大床，让人看了就想睡觉。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dizi6",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dizi6\""
+        }
+      ],
+      "short": "天香堂厢房",
+      "source": "d/heimuya/tingpte.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/tian1"
+      },
+      "file": "d/heimuya/tingptw.c",
+      "id": "d/heimuya/tingptw",
+      "line": 5,
+      "long": "偏厅布置的颇为优雅，丝毫没有正厅上的严肃气氛。一张\n红木大桌边上有个书柜，柜里摆了各式各样的书。墙上挂着几\n幅字画。",
+      "objects": [],
+      "short": "天香堂偏厅",
+      "source": "d/heimuya/tingptw.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/heimuya/shimen",
+        "south": "d/heimuya/jingji/enter"
+      },
+      "file": "d/heimuya/up1.c",
+      "id": "d/heimuya/up1",
+      "item_desc": [
+        {
+          "label": "basket",
+          "text": "这是一个吊篮，是传说中的交通工具。\n"
+        }
+      ],
+      "line": 13,
+      "long": "这里是半山的一片小土坪，离崖顶还有一段路途，可到这已\n经没有路上去，面前是如境般的峭壁，仰头而望，但见崖顶依稀\n耸立着楼阁，宛如仙境。可云烟缭绕，看不清晰。从悬崖上垂下\n一条绳索(rope)，看上去象是悬崖上下互通消息的工具，绳索的\n上面似乎隐约有一个吊篮(basket)。悬崖的墙上似乎有一个匣子\n(xiazi) ，你似乎走入一个雾宅，真不知如何是好。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/zhang1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhang1\""
+        }
+      ],
+      "short": "日月坪",
+      "source": "d/heimuya/up1.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/heimuya/up1"
+      },
+      "file": "d/heimuya/up2.c",
+      "id": "d/heimuya/up2",
+      "item_desc": [
+        {
+          "label": "basket",
+          "text": "这是一个掉篮，是传说中的交通工具。\n"
+        }
+      ],
+      "line": 13,
+      "long": "又一座陡峭的悬崖立在了你的面前。悬崖上仿佛有座白色的\n建筑，可云烟缭绕，看不清晰。崖上又垂下一条绳索(rope)，看\n上去象是悬崖上下互通消息的工具。绳索的上面似乎隐约有一个\n吊篮(basket)，悬崖的墙上似乎有一个匣子(xiazi)。",
+      "objects": [],
+      "short": "悬崖",
+      "source": "d/heimuya/up2.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/heimuya/up2"
+      },
+      "file": "d/heimuya/up3.c",
+      "id": "d/heimuya/up3",
+      "item_desc": [
+        {
+          "label": "basket",
+          "text": "这是一个掉篮，是传说中的交通工具。\n"
+        }
+      ],
+      "line": 13,
+      "long": "又一座陡峭的悬崖立在了你的面前。悬崖上仿佛有座白色的\n建筑，可云烟缭绕，看不清晰。崖上又垂下一条绳索(rope)，看\n上去象是悬崖上下互通消息的工具，要想办法找其他的牌子啊。\n绳索的上面似乎隐约有一个吊篮(basket)，悬崖的墙上似乎有一\n个匣子(xiazi)。",
+      "objects": [],
+      "short": "悬崖",
+      "source": "d/heimuya/up3.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/heimuya/up3"
+      },
+      "file": "d/heimuya/up4.c",
+      "id": "d/heimuya/up4",
+      "item_desc": [
+        {
+          "label": "basket",
+          "text": "这是一个掉篮，是传说中的交通工具。\n"
+        }
+      ],
+      "line": 13,
+      "long": "又一座陡峭的悬崖立在了你的面前。悬崖上仿佛有座白色的\n建筑，可云烟缭绕，看不清晰。崖上又垂下一条绳索(rope)，看\n上去象是悬崖上下互通消息的工具，要想办法找其他的牌子啊。\n绳索的上面似乎隐约有一个吊篮(basket)，悬崖的墙上似乎有一\n个匣子(xiazi)。",
+      "objects": [],
+      "short": "悬崖",
+      "source": "d/heimuya/up4.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/heimuya/xiaoshe",
+        "south": "d/heimuya/didao6"
+      },
+      "file": "d/heimuya/xiaohuayuan.c",
+      "id": "d/heimuya/xiaohuayuan",
+      "line": 7,
+      "long": "从昏暗的地道中出来，你发现自己竟是置身于一个极精致的\n小花园中，红梅绿竹，青松翠柏，布置得颇具匠心，往东去是一\n间精雅小舍。",
+      "objects": [],
+      "short": "小花园",
+      "source": "d/heimuya/xiaohuayuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/heimuya/neishi",
+        "out": "d/heimuya/xiaohuayuan"
+      },
+      "file": "d/heimuya/xiaoshe.c",
+      "id": "d/heimuya/xiaoshe",
+      "line": 7,
+      "long": "这是一间用翠竹搭成的小舍。一进门，便闻到一阵浓烈的花\n香，房中挂着一幅仕女图，椅上铺了绣花锦垫，东边有一扇门，\n挂着绣了一丛牡丹的锦缎门帏。难道这是谁家姑娘的闺房？",
+      "objects": [],
+      "short": "小舍",
+      "source": "d/heimuya/xiaoshe.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/heimuya/shidao2"
+      },
+      "file": "d/heimuya/xingxingtan.c",
+      "id": "d/heimuya/xingxingtan",
+      "item_desc": [
+        {
+          "label": "【小船】",
+          "text": "一叶小舟隐藏在芦苇中，喊(yell)一声试看。\n\u001b009叫船:yell boat\n"
+        }
+      ],
+      "line": 14,
+      "long": "只见一片长滩，山石殷红如血，水流湍急，这便是有名的猩\n猩滩，对面岸边停泊着几艘小船(boat)，要过对面就要靠这几艘\n小船了。",
+      "objects": [],
+      "short": "猩猩滩",
+      "source": "d/heimuya/xingxingtan.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/heimuya/huoting"
+      },
+      "file": "d/heimuya/xs.c",
+      "id": "d/heimuya/xs",
+      "line": 9,
+      "long": "这里是小舍，管理员尚未设定本地详细描述。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/dongfang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dongfang\""
+        }
+      ],
+      "short": "小舍",
+      "source": "d/heimuya/xs.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/heimuya/huoting",
+        "south": "d/heimuya/chengdedian"
+      },
+      "file": "d/heimuya/zoulang.c",
+      "id": "d/heimuya/zoulang",
+      "line": 5,
+      "long": "这是成德殿内的一条木制的走廊，红漆地面很是光滑，整\n个走廊被打整得一尘不染。你不时能够看到几个成德殿的侍女\n在此走动，忙碌个不停。",
+      "objects": [
+        {
+          "path": "d/heimuya/npc/zish",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zish\""
+        }
+      ],
+      "short": "走廊",
+      "source": "d/heimuya/zoulang.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/heimuya/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 185,
+    "exits_dynamic": 0,
+    "exits_resolved": 185,
+    "exits_static": 185,
+    "exits_unresolved": 0,
+    "object_ref_entries": 48,
+    "rooms": 90,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 39,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 3
+  },
+  "strict_exits": false
+}

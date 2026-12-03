@@ -1,0 +1,1139 @@
+{
+  "area": "d/city3",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "southeast": "d/city3/northroad1"
+      },
+      "file": "d/city3/bingqidian.c",
+      "id": "d/city3/bingqidian",
+      "item_desc": [
+        {
+          "label": "zhaopai",
+          "text": "请用 \"list\" 列出货物表，\"buy\" 向老板购物。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这着是一家小小店面的兵器铺，可是卖的兵器可不寻常。种类固\n然中土难得一见，能用的人更是稀少。掌柜的拿着眼瞟得你直发毛。\n你转脸就看到墙上的招牌(zhaopai)。",
+      "objects": [
+        {
+          "path": "d/city3/npc/tanghuai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tanghuai\""
+        }
+      ],
+      "short": "兵器铺",
+      "source": "d/city3/bingqidian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/city3/path2"
+      },
+      "file": "d/city3/caotang.c",
+      "id": "d/city3/caotang",
+      "line": 6,
+      "long": "这里是杜甫流寓成都的故居。草堂里流水回萦，小桥勾连，竹树\n掩映，显得既庄严肃穆，古朴典雅，又不失幽深静谧，秀丽清朗。",
+      "objects": [],
+      "short": "杜甫草堂",
+      "source": "d/city3/caotang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/city3/jiudian"
+      },
+      "file": "d/city3/chufang.c",
+      "id": "d/city3/chufang",
+      "line": 6,
+      "long": "这里是酒后后面的厨房，几个大水池前面有不少的伙计在摘菜和\n清洗碗碟，还有一些伙计站在油烟直冒的油锅面前努力的翻炒着各色\n菜肴，而一个粗手大脚的中年厨娘大声吆喝，指手画脚的却不干活。",
+      "objects": [
+        {
+          "path": "d/city3/npc/chuniang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chuniang\""
+        }
+      ],
+      "short": "酒楼厨房",
+      "source": "d/city3/chufang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/fuheqiaoe",
+        "west": "d/city3/eastroad2"
+      },
+      "file": "d/city3/eastgate.c",
+      "id": "d/city3/eastgate",
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gaoshi :)"
+        }
+      ],
+      "line": 6,
+      "long": "这是成都东城门，城门正上方刻着“东门”两个楷书大字，城墙\n上贴着几张官府告示(gaoshi)。一条笔直的青石板大道向东西两边延\n伸。东边是郊外，一片平平展展的平原风光，真是不愧天府之国的美\n称。西边是城里。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/wujiang\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "东门",
+      "source": "d/city3/eastgate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/city3/jiudian",
+        "northwest": "d/city3/northroad3",
+        "south": "d/city3/eastroad2"
+      },
+      "file": "d/city3/eastroad1.c",
+      "id": "d/city3/eastroad1",
+      "item_desc": [
+        {
+          "label": "wan",
+          "text": "香喷喷的大碗茶，来一碗吧！\n"
+        }
+      ],
+      "line": 7,
+      "long": "你走在东大街坚实的青石板地面上。南边可以通向东城门，路边\n有一个简陋的茶摊，一块洗得发白了的旧帆布正顶着头顶火辣辣的阳\n光，一张长几上放着几只大号粗瓷碗 (Wan)。碗中盛满着可口的茶水。\n    往西北通往北大街，东北方一座大店面里传出阵阵划拳的喧闹。",
+      "objects": [
+        {
+          "path": "d/city3/npc/xiaozei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaozei\""
+        }
+      ],
+      "short": "东大街",
+      "source": "d/city3/eastroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/eastgate",
+        "north": "d/city3/eastroad1",
+        "south": "d/city3/eastroad3",
+        "west": "d/city3/shuduroad1"
+      },
+      "file": "d/city3/eastroad2.c",
+      "id": "d/city3/eastroad2",
+      "line": 7,
+      "long": "你走在东大街上，踩着坚实的青石板地面。东边是东城门，可以\n听到守城官兵的吆喝声。西边是蜀都大道，那边一派肃静。原来是因\n为提督府在那头。南北是一条宽直的大道。",
+      "objects": [
+        {
+          "path": "d/city/npc/liumangtou",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/liumangtou\""
+        },
+        {
+          "path": "d/city/npc/liumang",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/liumang\""
+        }
+      ],
+      "short": "东大街",
+      "source": "d/city3/eastroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/eastroad2",
+        "southeast": "d/city3/wangjianglou",
+        "southwest": "d/city3/southroad1"
+      },
+      "file": "d/city3/eastroad3.c",
+      "id": "d/city3/eastroad3",
+      "line": 7,
+      "long": "你走在东大街上，踩着坚实的青石板地面。向北是一条宽直的大\n道。北边可以通往东城门，西南边通向南大街，东南方就是有名的望\n江楼了。",
+      "objects": [],
+      "short": "东大街",
+      "source": "d/city3/eastroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/road2",
+        "west": "d/city3/eastgate"
+      },
+      "file": "d/city3/fuheqiaoe.c",
+      "id": "d/city3/fuheqiaoe",
+      "line": 6,
+      "long": "这里是成都东门外府河桥。成都自古就是川中首府，府河和南河\n夹城而过，成为天然的护城河。由于四川外有峡江，秦岭之险，内仗\n绵渝坚城之固，成都却因之自来无坐守成功之绩。往往兵到城下，降\n旗高扯了。",
+      "objects": [],
+      "short": "府河桥",
+      "source": "d/city3/fuheqiaoe.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/qingcheng/qcroad1",
+        "south": "d/city3/northgate"
+      },
+      "file": "d/city3/fuheqiaon.c",
+      "id": "d/city3/fuheqiaon",
+      "line": 7,
+      "long": "这里是成都北门外府河桥。成都虽是川中首府，却无险可守，一\n旦敌方兵至成都平原，即使府南两河水涨，也就只有祷告对方慈悲的\n选择了。",
+      "objects": [],
+      "short": "府河桥",
+      "source": "d/city3/fuheqiaon.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/shuduroad1",
+        "north": "d/city3/tidugate",
+        "south": "d/city3/tiduroad",
+        "west": "d/city3/shuduroad2"
+      },
+      "file": "d/city3/guangchang.c",
+      "id": "d/city3/guangchang",
+      "line": 6,
+      "long": "这里是成都提督府前广场。好空旷的地方，只有稀稀落落几个没\n精打采的行人。北面就是提督府了，南边是提督街。广场周围种了一\n圈遮阳树，但骄阳仍把青石广场地面晒得滚烫冒烟。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/wujiang\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/city3/guangchang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/chufang",
+        "southwest": "d/city3/eastroad1"
+      },
+      "file": "d/city3/jiudian.c",
+      "id": "d/city3/jiudian",
+      "line": 6,
+      "long": "这是一座有着三开间门面的大酒楼，虽说不上雕梁画栋，却也气\n派不凡。正首门梁上挂着一幅黑漆匾，上写着“蜀都酒楼”四个金漆\n大字。楼中桌洁椅净，座中客人衣饰豪奢，十九是富商大贾。这是一\n家百年老店，传到现在的这位掌柜已经是第四代，据说和提督大人有\n点不清楚，却也保佑了这间酒楼的日进斗金。东南角有一道方梯通往\n楼上雅座，往西南则可以出到东大街。",
+      "objects": [
+        {
+          "path": "d/city3/npc/tanghua",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tanghua\""
+        },
+        {
+          "path": "d/city3/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "蓉城酒楼",
+      "source": "d/city3/jiudian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/majiu",
+        "northwest": "d/city3/southroad1",
+        "up": "d/city3/kedian2"
+      },
+      "file": "d/city3/kedian.c",
+      "id": "d/city3/kedian",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "楼上雅房，每夜五十两白银。\n"
+        }
+      ],
+      "line": 6,
+      "long": "锦城驿是全西南最大的客店，生意非常兴隆。外地游客多选择这\n里落脚，你可以在这里打听到各地的风土人情。店小二里里外外忙得\n团团转，沉重的川味官话你是实在听不顺耳。这是成都督府官办的客\n栈，接待着各地入川的官差浪人。墙上挂着一个牌子(paizi)。",
+      "objects": [
+        {
+          "path": "d/city3/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "锦城驿",
+      "source": "d/city3/kedian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/city3/kedian"
+      },
+      "file": "d/city3/kedian2.c",
+      "id": "d/city3/kedian2",
+      "line": 7,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，\n不少客人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，\n你蹑手蹑脚地走了过去。",
+      "objects": [],
+      "short": "客店二楼",
+      "source": "d/city3/kedian2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/shilu1",
+        "west": "d/city3/nanheqiaos"
+      },
+      "file": "d/city3/lingyundamen.c",
+      "id": "d/city3/lingyundamen",
+      "line": 6,
+      "long": "这里是凌云大门！里面便是凌云窟，火麒麟！",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "凌云大门",
+      "source": "d/city3/lingyundamen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/city3/shilu1"
+      },
+      "file": "d/city3/lingyunku.c",
+      "id": "d/city3/lingyunku",
+      "line": 6,
+      "long": "这里便是凌云窟了！",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "凌云窟",
+      "source": "d/city3/lingyunku.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/city3/wuhouci",
+        "south": "d/city3/wuhoucigate"
+      },
+      "file": "d/city3/liubeidian.c",
+      "id": "d/city3/liubeidian",
+      "line": 7,
+      "long": "这里是武侯祠的刘备殿。正中供着汉昭烈帝，高可丈许。后主却没得\n供奉，所谓 \"扶不起来\" 的阿斗吧。而哭庙玉碎的北地王刘谌得能和英父\n同祀，令人不胜唏嘘。\n    殿下左右是赵云等的武将廊和蒋琬为首的文臣廊。",
+      "objects": [],
+      "short": "刘备殿",
+      "source": "d/city3/liubeidian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/city3/kedian"
+      },
+      "file": "d/city3/majiu.c",
+      "id": "d/city3/majiu",
+      "line": 8,
+      "long": "这是成都城的马厩，常年供应新鲜草料。成都民风淳朴，马夫们会把\n马牵到马厩好生照看，将它们喂饱饮足，再洗刷得干乾净净，一直伺候到\n客人上路。马厩雨檐下的烂木柱上钉着一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/city3/majiu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/lingyundamen",
+        "north": "d/city3/southgate",
+        "south": "d/xuedao/sroad1"
+      },
+      "file": "d/city3/nanheqiaos.c",
+      "id": "d/city3/nanheqiaos",
+      "line": 6,
+      "long": "这里是成都南门外南河桥。府河和南河夹城流过，成为天然的护\n城河，滋润着这个天府之国的川中首府。向北就进城了，向南又是一\n条小路。",
+      "objects": [],
+      "short": "南河桥",
+      "source": "d/city3/nanheqiaos.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/westgate",
+        "west": "d/city3/path1"
+      },
+      "file": "d/city3/nanheqiaow.c",
+      "id": "d/city3/nanheqiaow",
+      "line": 6,
+      "long": "这里是成都西门外南河桥。府河和南河夹城流过，呵护着这个天\n府之国的首府之地。河水清新碧透。东面是西城门，往西就是浣花溪\n了。",
+      "objects": [],
+      "short": "南河桥",
+      "source": "d/city3/nanheqiaow.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/fuheqiaon",
+        "south": "d/city3/northroad2"
+      },
+      "file": "d/city3/northgate.c",
+      "id": "d/city3/northgate",
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gaoshi :)"
+        }
+      ],
+      "line": 7,
+      "long": "这是成都北城门，城门正上方刻着“北门”两个楷书大字，城墙\n上贴着几张官府告示(gaoshi)。一条笔直的青石板大道向北延伸。北\n边望去，一片绿油油的田野夹着随风摇曳的高树，长竹。城门边两行\n官兵仔细盘查进出人等。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/wujiang\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "北城门",
+      "source": "d/city3/northgate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/northroad2",
+        "northwest": "d/city3/bingqidian",
+        "southwest": "d/city3/westroad3"
+      },
+      "file": "d/city3/northroad1.c",
+      "id": "d/city3/northroad1",
+      "line": 7,
+      "long": "这里就是北大街了，空气中有着一种怪怪的气味，不是太好闻。\n路很宽，但人却不多，尤其是在黄昏以后。西南是另一条大街，北大\n街从此一直往东，西北有一家兵器铺，进进出出的人都面无表情，死\n气沉沉。",
+      "objects": [],
+      "short": "北大街",
+      "source": "d/city3/northroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/northroad3",
+        "north": "d/city3/northgate",
+        "south": "d/city3/tanggate",
+        "west": "d/city3/northroad1"
+      },
+      "file": "d/city3/northroad2.c",
+      "id": "d/city3/northroad2",
+      "line": 7,
+      "long": "这里一条北大街横贯东西。望向北边，是出城的北门。号称 \"天\n下幽\" 的青城山，就是从这里出去。这里地当当道，行人却都过往匆\n匆，小心翼翼，恨不得销声匿迹。因为南边一幢古色古香的建筑，就\n是让天下武林闻风色变的川中唐门。",
+      "objects": [],
+      "short": "北大街",
+      "source": "d/city3/northroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/city3/wuguan",
+        "southeast": "d/city3/eastroad1",
+        "west": "d/city3/northroad2"
+      },
+      "file": "d/city3/northroad3.c",
+      "id": "d/city3/northroad3",
+      "line": 7,
+      "long": "你走在北大街的青石地上，发现这里热闹非凡。原来东北角就是\n金牛武馆，据说每个武师都有绝活。许多江湖人物都慕名前来，搬运\n行李被褥的人不绝如缕。往东南是东大街，一直向西的是北大街。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/haoke",
+          "quantity": 2,
+          "raw": "\"/d/huashan/npc/haoke\""
+        },
+        {
+          "path": "d/taishan/npc/jian-ke",
+          "quantity": 1,
+          "raw": "\"/d/taishan/npc/jian-ke\""
+        }
+      ],
+      "short": "北大街",
+      "source": "d/city3/northroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/city3/obj/jiaonei.c",
+      "id": "d/city3/obj/jiaonei",
+      "line": 7,
+      "long": "你在轿里刚坐稳，快轿摇了摇，抬起来往前走了。你只觉的轿子\n慢慢摇啊摇啊，也不知道走了多久，一路上老觉得昏昏欲睡......",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "轿内",
+      "source": "d/city3/obj/jiaonei.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/nanheqiaow",
+        "north": "d/city3/path2"
+      },
+      "file": "d/city3/path1.c",
+      "id": "d/city3/path1",
+      "line": 6,
+      "long": "你走在浣花溪岸的小路上，浣花溪水晶莹剔透，岸草如茵，远远\n就能闻到水气的清香。许多睡莲散布在溪岸附近，水面飘著数不尽的\n浮萍，浮萍下有不少艳红锦鲤穿梭来去。溪岸小路随溪流曲折盘绕，\n芳草没足，花飘似海，使人不饮自醉。古人所谓 \"如行春郊\" ，诚不\n我欺。",
+      "objects": [],
+      "short": "浣花溪",
+      "source": "d/city3/path1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/caotang",
+        "south": "d/city3/path1"
+      },
+      "file": "d/city3/path2.c",
+      "id": "d/city3/path2",
+      "line": 6,
+      "long": "溪源转北，阵阵水响带着你来到草堂前。站在草堂照壁前，回首\n浣花溪，想象万红漂坠，少女清歌浣花时节，别是一般滋味。北边就\n是“万里桥西宅，百花潭北庄”的杜甫草堂了。",
+      "objects": [],
+      "short": "浣花溪",
+      "source": "d/city3/path2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/city3/wuguan"
+      },
+      "file": "d/city3/practice.c",
+      "id": "d/city3/practice",
+      "line": 9,
+      "long": "这里摆满了石锁簸箕、大刀长剑、沙袋绑腿等，还有几个精心制\n造的木人，是武馆弟子日常练功的地方。",
+      "objects": [
+        {
+          "path": "clone/npc/tong-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/tong-ren\""
+        }
+      ],
+      "short": "武馆操练房",
+      "source": "d/city3/practice.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/city3/westroad1"
+      },
+      "file": "d/city3/qingyanggong.c",
+      "id": "d/city3/qingyanggong",
+      "line": 7,
+      "long": "青羊宫是天下第一大道观。观中林木婆娑，冠盖亭亭观中道士匆\n匆来去，没人得空理你，更没人接待你。你觉得到一种宽松的失落。",
+      "objects": [],
+      "short": "青羊宫",
+      "source": "d/city3/qingyanggong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/emei/qsjie1",
+        "northwest": "d/city3/road2"
+      },
+      "file": "d/city3/road1.c",
+      "id": "d/city3/road1",
+      "line": 6,
+      "long": "这是一条通往成都的大青石道，两旁绿树荫蔽，空气十分清新。\n成都平原向称天府之国，这里四周田野稻浪滚滚，平平展展的大地\n上，偶尔会出现一大丛翠竹浓荫，细细认去，都是人家居处。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/city3/road1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/city3/road1",
+        "west": "d/city3/fuheqiaoe"
+      },
+      "file": "d/city3/road2.c",
+      "id": "d/city3/road2",
+      "line": 7,
+      "long": "这是一条通往成都的大青石道，两旁绿树荫蔽，空气十分清新。\n成都平原向称天府之国，四野鸡鸣犬吠，交替起落，一派安乐气息。\n西面隐隐可以看到成都城门了。",
+      "objects": [],
+      "short": "青石大道",
+      "source": "d/city3/road2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/lingyunku",
+        "west": "d/city3/lingyundamen"
+      },
+      "file": "d/city3/shilu1.c",
+      "id": "d/city3/shilu1",
+      "line": 6,
+      "long": "这里是凌云内！前面便是凌云窟，火麒麟！",
+      "objects": [],
+      "short": "石路",
+      "source": "d/city3/shilu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/eastroad2",
+        "west": "d/city3/guangchang"
+      },
+      "file": "d/city3/shuduroad1.c",
+      "id": "d/city3/shuduroad1",
+      "line": 7,
+      "long": "这里是蜀都大道，向西就可以到提督府了。过往的车马卷起阵阵\n尘土，来去的官差阵步如飞，有一些官兵在路上巡哨。你感到一点点\n害怕，真后悔拐进这里来。",
+      "objects": [
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "蜀都道",
+      "source": "d/city3/shuduroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/guangchang",
+        "west": "d/city3/westroad2"
+      },
+      "file": "d/city3/shuduroad2.c",
+      "id": "d/city3/shuduroad2",
+      "line": 7,
+      "long": "这里是蜀都大道，它横贯整个锦官城。向东就可以到提督府了。\n平头百姓少了，路上大多是有头有脸的爷们。几个官兵顶盔贯甲打量\n着过往行人。",
+      "objects": [
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "蜀都道",
+      "source": "d/city3/shuduroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/southroad2",
+        "south": "d/city3/nanheqiaos"
+      },
+      "file": "d/city3/southgate.c",
+      "id": "d/city3/southgate",
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gaoshi :)"
+        }
+      ],
+      "line": 6,
+      "long": "这是成都南城门，城门正上方刻着“南门”两个楷书大字，城墙\n上贴着几张官府告示(gaoshi)。一条笔直的青石板大道向南延伸。南\n边是郊外，遍地麦浪金黄迷人。北边是城里。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/wujiang\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "南城门",
+      "source": "d/city3/southgate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/city3/eastroad3",
+        "southeast": "d/city3/kedian",
+        "west": "d/city3/southroad2"
+      },
+      "file": "d/city3/southroad1.c",
+      "id": "d/city3/southroad1",
+      "line": 7,
+      "long": "你走在南大街上，踩着坚实的青石板地面。这里显得热闹多了。\n东北方向是东大街，往西一直走都是南大街。东南方向传来阵阵喧闹，\n那里有个客店，杏帘分明: 锦城驿。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "南大街",
+      "source": "d/city3/southroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/southroad1",
+        "north": "d/city3/tiduroad",
+        "south": "d/city3/southgate",
+        "west": "d/city3/southroad3"
+      },
+      "file": "d/city3/southroad2.c",
+      "id": "d/city3/southroad2",
+      "line": 6,
+      "long": "你正走在成都府的南大街上，这是一条宽敞开阔的大路，一直向\n两边延伸。路上行人来来往往，好不热闹。一些小商小贩常在这里做\n些小买卖。南面是南门，北边一条大道名叫提督街，你一看就知到为\n啥那麽安静了。",
+      "objects": [],
+      "short": "南大街",
+      "source": "d/city3/southroad2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/southroad2",
+        "northwest": "d/city3/westroad1",
+        "southwest": "d/city3/wuhoucigate"
+      },
+      "file": "d/city3/southroad3.c",
+      "id": "d/city3/southroad3",
+      "line": 7,
+      "long": "你走在南大街坚实的青石板地面上，各色人等往来其中，很是喧\n闹。有时你可能会见到一些江湖装束的人物，他们口音各异，服饰也\n五花八门，可是中气都很足，可不是好惹的。往东长长的大道就是南\n大街。西南方是个很巍峨的建筑群，人进人出，十分热闹。西北通往\n西大街。",
+      "objects": [
+        {
+          "path": "d/taishan/npc/jian-ke",
+          "quantity": 2,
+          "raw": "\"/d/taishan/npc/jian-ke\""
+        },
+        {
+          "path": "d/taishan/npc/dao-ke",
+          "quantity": 1,
+          "raw": "\"/d/taishan/npc/dao-ke\""
+        }
+      ],
+      "short": "南大街",
+      "source": "d/city3/southroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/northroad2",
+        "south": "d/city3/d/tangmen/chapu"
+      },
+      "file": "d/city3/tanggate.c",
+      "id": "d/city3/tanggate",
+      "line": 8,
+      "long": "这里就是名闻天下的唐门的大门(gate)。唐门建的十分巍峨，青\n墙碧瓦下的铜包大门紧紧关闭，两边唐门弟子一溜排开，这个架势看\n来是不好进去了。",
+      "notes": [
+        "出口 south 使用纯相对名 'd/tangmen/chapu'，按 LPC 规则相对房间目录解析为 d/city3/d/tangmen/chapu；若原意为 mudlib 根路径需写前导 \"/\""
+      ],
+      "objects": [
+        {
+          "path": "d/city3/npc/tangdun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tangdun\""
+        }
+      ],
+      "short": "唐门大门",
+      "source": "d/city3/tanggate.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/city3/tidugate"
+      },
+      "file": "d/city3/tidufu.c",
+      "id": "d/city3/tidufu",
+      "item_desc": [
+        {
+          "label": "front",
+          "text": "\n\t\t###########################\n\t\t#\t\t\t #\n\t\t#    民   安   境   靖    #\n\t\t#\t\t\t #\n\t\t###########################\n\t\t\t    !~A~!\n\t\t      @~~~~~!(O)!~~~~~@\n\t\t\t   (.@ @.)\n\t\t\t    . ~ .\n\t\t\t /   ~.你奶奶的...你这刁民...还瞧甚麽? 不认得老爷麽? ...\n\t\t\t#\t   #\n\t     HHHH     #\t       #\n\t     HHHH   #    n\t n    #\n\t  |~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~|\n\t   ```````````````````````````````````````\n\t\t  ()\t\t      ()\n\t\t ()\t\t\t()\n\t\t()\t\t\t  ()\n\t       ()\t\t\t    ()\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里便是提督大人办公事的地方。正前方 (front)大红楠木案桌\n后正经端坐着的，就是成都提督吴天德。两边站立纹风不动的是他的\n亲兵侍从，看上去都十分彪悍。",
+      "objects": [
+        {
+          "path": "d/city3/npc/wutiande",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wutiande\""
+        },
+        {
+          "path": "d/city3/npc/shicong",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/shicong\""
+        },
+        {
+          "path": "d/city3/npc/qinbing",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/qinbing\""
+        }
+      ],
+      "short": "提督府",
+      "source": "d/city3/tidufu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/tidufu",
+        "south": "d/city3/guangchang"
+      },
+      "file": "d/city3/tidugate.c",
+      "id": "d/city3/tidugate",
+      "line": 7,
+      "long": "这便是提督府门。巍峨雄伟的城墙上， \"成都提督府\" 五个大字\n十分显眼，气势辉煌。几名亲兵立在两旁。",
+      "objects": [
+        {
+          "path": "d/city3/npc/qinbing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/qinbing\""
+        }
+      ],
+      "short": "提督府门",
+      "source": "d/city3/tidugate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/guangchang",
+        "south": "d/city3/southroad2"
+      },
+      "file": "d/city3/tiduroad.c",
+      "id": "d/city3/tiduroad",
+      "line": 7,
+      "long": "提督街就是因为通往提督府而得名。这一带来往行人很少，做生\n意的就更是绝迹了。提督大人好象有甚麽想不开的，派了好多兵在这\n里守卫，连江湖人物都不敢轻率踏入。",
+      "objects": [
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 3,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "提督街",
+      "source": "d/city3/tiduroad.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/city3/eastroad3"
+      },
+      "file": "d/city3/wangjianglou.c",
+      "id": "d/city3/wangjianglou",
+      "line": 7,
+      "long": "望江楼又名崇丽阁。下两层四角，上两层八角，朱柱琉瓦，翘角\n飞甍，雕梁画栋，登临其上，远眺府南河，清风扑面，舟火穿梭，实\n为胜景。楼的周遭，翠竹千茎朝天，每当雨雾氤氲，轻烟笼翠，竹籁\n鸟音，动人心魄。楼前薛涛井，传说因为薛涛漂洗一种红色诗笺而流\n芳千古: 无波古井因涛重，有色遗笺举世珍。这也是这一才女的传世\n的唯一遗泽。",
+      "objects": [],
+      "short": "望江楼",
+      "source": "d/city3/wangjianglou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/westroad2",
+        "west": "d/city3/nanheqiaow"
+      },
+      "file": "d/city3/westgate.c",
+      "id": "d/city3/westgate",
+      "item_desc": [
+        {
+          "label": "【告示】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gaoshi :)"
+        }
+      ],
+      "line": 6,
+      "long": "你来到了西城门外，只见高大的城墙厚实凝重，卫兵仔细地盘查\n着过往行人，一切都显得井井有条。城墙上贴着几张告示(gaoshi)。\n西面远远可以看到城外的清溪碧水。东边是城里。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/wujiang\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        }
+      ],
+      "short": "西门",
+      "source": "d/city3/westgate.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/westroad2",
+        "southeast": "d/city3/southroad3",
+        "southwest": "d/city3/qingyanggong"
+      },
+      "file": "d/city3/westroad1.c",
+      "id": "d/city3/westroad1",
+      "line": 7,
+      "long": "你正走在成都府的西大街上，这是一条宽敞开阔的大路，往北面\n一直延伸。路上行人来来往往，好不热闹。小商小贩常在这里做些小\n买卖，常常可见有人骑着高头大马穿行其间。\n    西南边却显得特别清静，好象是个清幽所在，东南方向通往南大\n街。",
+      "objects": [
+        {
+          "path": "d/village/npc/seller",
+          "quantity": 1,
+          "raw": "\"/d/village/npc/seller\""
+        },
+        {
+          "path": "d/city/npc/liumang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/liumang\""
+        }
+      ],
+      "short": "西大街",
+      "source": "d/city3/westroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/shuduroad2",
+        "north": "d/city3/westroad3",
+        "south": "d/city3/westroad1",
+        "west": "d/city3/westgate"
+      },
+      "file": "d/city3/westroad2.c",
+      "id": "d/city3/westroad2",
+      "line": 7,
+      "long": "一条青石铺成的大道通向南北。路上行人络绎不绝，只见南面不\n远处的古树下有一个简陋的摊子，摊子一角的招牌在风中摇晃着，上\n面写着“诸葛再世”，居然也围了一堆人。往西就是西门了，东边是\n蜀都大道。",
+      "objects": [
+        {
+          "path": "d/taishan/npc/tangzi",
+          "quantity": 1,
+          "raw": "\"/d/taishan/npc/tangzi\""
+        }
+      ],
+      "short": "西大街",
+      "source": "d/city3/westroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/city3/northroad1",
+        "northwest": "d/city3/yaodian",
+        "south": "d/city3/westroad2"
+      },
+      "file": "d/city3/westroad3.c",
+      "id": "d/city3/westroad3",
+      "line": 7,
+      "long": "你不知不觉地就来到了成都西北角，从这里往北望，显得格外冷\n清。青石大道上只有零零落落的几个人，在慢悠悠闲逛。往南是西大\n街，东北方向是另一条大街，西北角有个好大的药店，卖一些武林中\n人常用的药，唐门弟子常来此配药。",
+      "objects": [
+        {
+          "path": "d/huashan/npc/haoke",
+          "quantity": 1,
+          "raw": "\"/d/huashan/npc/haoke\""
+        }
+      ],
+      "short": "西大街",
+      "source": "d/city3/westroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/city3/wuxiuxi",
+        "east": "d/city3/wuguanchen",
+        "north": "d/city3/wuguanliu",
+        "south": "d/city3/wuguanlong",
+        "southwest": "d/city3/northroad3",
+        "up": "d/city3/practice",
+        "west": "d/city3/wuguanxiao"
+      },
+      "file": "d/city3/wuguan.c",
+      "id": "d/city3/wuguan",
+      "item_desc": [
+        {
+          "label": "【帖子】",
+          "text": "金牛武馆敬启者：不须把所有的基本武功学全。必要的基本武功是：\n\n㈠ 基本内功\n㈡ 基本轻功\n㈢ 基本招架\n㈣ 基本拳脚：由基本爪法、基本手法、基本掌法\n　基本指法、基本爪法以及基本拳法任选一种。\n㈤ 基本兵器：由基本刀法、基本棍法、基本剑法\n　基本杖法、基本棒法以及基本暗器任选一种。\n─────────────────────────────\n「金牛武馆」所传授基本武功\n─────────────────────────────\n１）基本轻功 (dodge)       ８）基本拳法 (cuff)\n２）基本内功 (force)         ９）基本刀法 (blade)\n３）基本招架 (parry)     １０）基本棒法 (stick)\n４）基本爪法 (claw)      １１）基本棍法 (club)\n５）基本手法 (hand)     １２）基本杖法 (staff)\n６）基本掌法 (strike)    １３）基本剑法 (sword)\n７）基本指法 (finger)   １４）基本暗器 (throwing)\n─────────────────────────────\n学习命令是: xue 师傅名 武功技能"
+        }
+      ],
+      "line": 5,
+      "long": "「金牛武馆」在江湖中很有名声，很多大侠自小就是从这里走进\n江湖。虽然他们在江湖早已成名立万，这里的师傅年纪也都大了，却\n是他们的启蒙业师，他们也常回来看望师傅们，因此这里长久得到黑\n白两道的尊重，不容侵犯。这里是武馆大厅。馆主马五德在此请授：\n基本轻功，基本内功，基本招架，基本手法，基本刀法。\n    墙上贴着个贴子(tiezi)。",
+      "objects": [
+        {
+          "path": "d/city3/npc/mawude",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mawude\""
+        },
+        {
+          "path": "d/city3/npc/zhangfang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhangfang\""
+        }
+      ],
+      "short": "金牛武馆",
+      "source": "d/city3/wuguan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/city3/wuguan"
+      },
+      "file": "d/city3/wuguanchen.c",
+      "id": "d/city3/wuguanchen",
+      "line": 7,
+      "long": "这里是「金牛武馆」教授一部，师傅陈浒教授如下技能：基本轻\n功，基本内功，基本招架，基本拳法，基本杖法，基本棒法。",
+      "objects": [
+        {
+          "path": "d/city3/npc/chenhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chenhu\""
+        }
+      ],
+      "short": "金牛武馆一部",
+      "source": "d/city3/wuguanchen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/city3/wuguan"
+      },
+      "file": "d/city3/wuguanliu.c",
+      "id": "d/city3/wuguanliu",
+      "line": 7,
+      "long": "这里是「金牛武馆」教授四部，师傅刘虹瑛教授如下技能：基本\n轻功，基本内功，基本招架，基本掌法，基本剑法。",
+      "objects": [
+        {
+          "path": "d/city3/npc/liuhongying",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/liuhongying\""
+        }
+      ],
+      "short": "金牛武馆四部",
+      "source": "d/city3/wuguanliu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/wuguan"
+      },
+      "file": "d/city3/wuguanlong.c",
+      "id": "d/city3/wuguanlong",
+      "line": 7,
+      "long": "这里是「金牛武馆」教授二部，师傅龙铨教授如下技能：基本轻\n功，基本内功，基本招架，基本爪法，基本刀法。",
+      "objects": [
+        {
+          "path": "d/city3/npc/longquan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/longquan\""
+        }
+      ],
+      "short": "金牛武馆二部",
+      "source": "d/city3/wuguanlong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/city3/wuguan"
+      },
+      "file": "d/city3/wuguanxiao.c",
+      "id": "d/city3/wuguanxiao",
+      "line": 7,
+      "long": "这里是「金牛武馆」教授三部，师傅萧飞教授如下技能：基本轻\n功，基本内功，基本招架，基本指法，基本暗器。",
+      "objects": [
+        {
+          "path": "d/city3/npc/xiaofei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaofei\""
+        }
+      ],
+      "short": "金牛武馆三部",
+      "source": "d/city3/wuguanxiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/city3/liubeidian"
+      },
+      "file": "d/city3/wuhouci.c",
+      "id": "d/city3/wuhouci",
+      "item_desc": [
+        {
+          "label": "【小洞】",
+          "text": "一个在殿角边隐藏得很好的小洞。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是武侯祠的正殿诸葛亮殿。武侯羽扇纶巾一如生前。两边诸\n葛瞻和诸葛尚父子塑像也栩栩如生。挂在殿门两壁的，由诗圣杜甫笔\n下流露的千古名联：“三顾频繁天下事，两朝开济老臣心。”道尽了\n这个千古风范的一生心事。殿角旁露出一个小洞(dong)。",
+      "objects": [],
+      "short": "诸葛亮殿",
+      "source": "d/city3/wuhouci.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/city3/liubeidian",
+        "northeast": "d/city3/southroad3"
+      },
+      "file": "d/city3/wuhoucigate.c",
+      "id": "d/city3/wuhoucigate",
+      "line": 7,
+      "long": "这里原来是武侯祠。大门人进人出，大多缠着武侯巾。原来武侯生前\n治蜀，造福两川，这武侯巾乃是他去世川人为其带孝之俗。由于武侯遗爱\n甚深，虽千载以下，川人头巾仍不去首。",
+      "objects": [],
+      "short": "武侯祠大门",
+      "source": "d/city3/wuhoucigate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/city3/wuguan"
+      },
+      "file": "d/city3/wuxiuxi.c",
+      "id": "d/city3/wuxiuxi",
+      "line": 7,
+      "long": "这里是「金牛武馆」的地下室，虽然低洼，倒也干燥。只是有些昏暗，\n靠墙有几张铺的好好的床，有些人正在休息，看来是疲倦坏了。",
+      "objects": [],
+      "short": "金牛武馆地下室",
+      "source": "d/city3/wuxiuxi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/city3/westroad3"
+      },
+      "file": "d/city3/yaodian.c",
+      "id": "d/city3/yaodian",
+      "line": 7,
+      "long": "济世堂药店卖很多中原买不到的药。托唐门的福，生意一直都很\n好。一走进这家药店，就闻到一股股浓烈刺鼻的药味。你正奇怪药店\n伙计怎麽能忍受，就看到药店里还有一些人正拿奇怪的眼光看你。他\n们的腰间鼓鼓囊囊的，显然不是好惹的。",
+      "objects": [
+        {
+          "path": "d/city3/npc/huoji",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huoji\""
+        }
+      ],
+      "short": "济世堂药店",
+      "source": "d/city3/yaodian.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/city3/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 116,
+    "exits_dynamic": 0,
+    "exits_resolved": 116,
+    "exits_static": 116,
+    "exits_unresolved": 0,
+    "object_ref_entries": 46,
+    "rooms": 55,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 31,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 1
+  },
+  "strict_exits": false
+}

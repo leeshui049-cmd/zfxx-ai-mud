@@ -1,0 +1,1228 @@
+{
+  "generator": "kernel/tools/extract_items.py",
+  "items": {
+    "clone/game/dhs": {
+      "combined": false,
+      "female_only": false,
+      "file": "clone/game/dhs.c",
+      "ids": [
+        "da hua se desk",
+        "se",
+        "desk",
+        "dhs"
+      ],
+      "liquid": false,
+      "long": "这是一张大话色台，玩家可以在上面玩大话色，使用方法请使用(helpse)命令。\n",
+      "material": "wood",
+      "name": "大话色台",
+      "no_get": true,
+      "only_do_effect": false,
+      "path": "clone/game/dhs",
+      "unit": "张",
+      "value": 1,
+      "weight": 1
+    },
+    "clone/game/fxq": {
+      "combined": false,
+      "female_only": false,
+      "file": "clone/game/fxq.c",
+      "ids": [
+        "fei xing qi",
+        "qi",
+        "fxq"
+      ],
+      "liquid": false,
+      "long": "这是一副飞行棋，使用方法请使用(helpqi)命令。\n",
+      "material": "paper",
+      "name": "飞行棋",
+      "no_get": true,
+      "only_do_effect": false,
+      "path": "clone/game/fxq",
+      "unit": "副",
+      "value": 1,
+      "weight": 1
+    },
+    "clone/game/pai21": {
+      "combined": false,
+      "female_only": false,
+      "file": "clone/game/pai21.c",
+      "ids": [
+        "card desk",
+        "pai",
+        "pai21"
+      ],
+      "liquid": false,
+      "long": "一张桌子，上面放着一些牌，使用方法请使用(helppai)命令。\n",
+      "name": "21点牌桌",
+      "only_do_effect": false,
+      "path": "clone/game/pai21",
+      "unit": "张",
+      "value": 1
+    },
+    "clone/game/seaf": {
+      "combined": false,
+      "female_only": false,
+      "file": "clone/game/seaf.c",
+      "ids": [
+        "sea board",
+        "board",
+        "seaf"
+      ],
+      "liquid": false,
+      "long": "这是一副海战棋，使用方法请使用(helpboard)命令。\n",
+      "material": "wood",
+      "name": "海战棋",
+      "only_do_effect": false,
+      "path": "clone/game/seaf",
+      "unit": "副",
+      "value": 1,
+      "weight": 1
+    },
+    "clone/money/gold": {
+      "base_unit": "两",
+      "base_value": 10000,
+      "base_weight": 1,
+      "combined": true,
+      "female_only": false,
+      "file": "clone/money/gold.c",
+      "ids": [
+        "gold",
+        "ingot",
+        "gold_money"
+      ],
+      "liquid": false,
+      "long": "黄澄澄的金子，人见人爱的金子，啊～～金子！\n",
+      "name": "\u001b[33m黄金\u001b[2;37;0m",
+      "only_do_effect": false,
+      "path": "clone/money/gold",
+      "unit": "两"
+    },
+    "d/city/obj/baozi": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/baozi.c",
+      "food_remaining": 3,
+      "food_supply": 20,
+      "ids": [
+        "baozi",
+        "dumpling"
+      ],
+      "liquid": false,
+      "long": "一个香喷喷的肉包子。\n",
+      "name": "包子",
+      "only_do_effect": false,
+      "path": "d/city/obj/baozi",
+      "unit": "个",
+      "value": 50,
+      "weight": 80
+    },
+    "d/city/obj/beixin": {
+      "armor": 6,
+      "armor_type": "cloth",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/beixin.c",
+      "ids": [
+        "pi beixin",
+        "beixin"
+      ],
+      "liquid": false,
+      "material": "leather",
+      "name": "皮背心",
+      "only_do_effect": false,
+      "path": "d/city/obj/beixin",
+      "unit": "件",
+      "value": 4000,
+      "weight": 1000
+    },
+    "d/city/obj/bone": {
+      "combined": false,
+      "damage": 1,
+      "female_only": false,
+      "file": "d/city/obj/bone.c",
+      "ids": [
+        "jitui gu"
+      ],
+      "liquid": false,
+      "long": "一根啃得精光的鸡腿骨头。\n",
+      "material": "bone",
+      "name": "鸡腿骨头",
+      "only_do_effect": false,
+      "path": "d/city/obj/bone",
+      "unit": "根",
+      "weapon_type": "hammer",
+      "weight": 150,
+      "wield_msg": "$N抓起一根$n，握在手中当武器。\n"
+    },
+    "d/city/obj/box": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/box.c",
+      "ids": [
+        "gongde xiang",
+        "xiang",
+        "box"
+      ],
+      "liquid": false,
+      "long": "这是一个小庙里常见的功德箱，专门用来接受善男信女们的捐款。\n",
+      "material": "wood",
+      "name": "功德箱",
+      "no_drop": true,
+      "no_get": true,
+      "only_do_effect": false,
+      "path": "d/city/obj/box",
+      "unit": "个",
+      "value": 1000,
+      "weight": 3000
+    },
+    "d/city/obj/caoxie": {
+      "armor_type": "boots",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/caoxie.c",
+      "ids": [
+        "sandals",
+        "cao xie",
+        "xie"
+      ],
+      "liquid": false,
+      "long": "这是一双草编的草鞋，用以保护足部。\n",
+      "material": "wood",
+      "name": "草鞋",
+      "only_do_effect": false,
+      "path": "d/city/obj/caoxie",
+      "unit": "双",
+      "value": 100,
+      "weight": 200
+    },
+    "d/city/obj/changjian": {
+      "combined": false,
+      "damage": 25,
+      "female_only": false,
+      "file": "d/city/obj/changjian.c",
+      "ids": [
+        "changjian",
+        "jian"
+      ],
+      "liquid": false,
+      "long": "这是一柄普通的精钢剑，一般的剑客都配带此剑。\n",
+      "material": "steel",
+      "name": "长剑",
+      "only_do_effect": false,
+      "path": "d/city/obj/changjian",
+      "unit": "柄",
+      "unwield_msg": "$N将手中的$n插回剑鞘。\n",
+      "value": 200,
+      "weapon_type": "sword",
+      "weight": 5000,
+      "wield_msg": "$N「唰」的一声抽出一柄$n握在手中。\n"
+    },
+    "d/city/obj/cloth": {
+      "armor": 1,
+      "armor_type": "cloth",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/cloth.c",
+      "ids": [
+        "cloth"
+      ],
+      "liquid": false,
+      "material": "cloth",
+      "name": "布衣",
+      "only_do_effect": false,
+      "path": "d/city/obj/cloth",
+      "unit": "件",
+      "weight": 3000
+    },
+    "d/city/obj/cycle": {
+      "armor_type": "neck",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/cycle.c",
+      "ids": [
+        "neck-cycle",
+        "xiang quan",
+        "lian"
+      ],
+      "liquid": false,
+      "long": "这是一串铁质的项链，用以保护颈部。\n",
+      "material": "steel",
+      "name": "武者项圈",
+      "only_do_effect": false,
+      "path": "d/city/obj/cycle",
+      "unit": "串",
+      "value": 1800,
+      "weight": 1000
+    },
+    "d/city/obj/dagger": {
+      "combined": false,
+      "damage": 13,
+      "female_only": false,
+      "file": "d/city/obj/dagger.c",
+      "ids": [
+        "dagger",
+        "bishou"
+      ],
+      "liquid": false,
+      "long": "这是一把普通的小匕首。用来暗算别人比较合适。\n",
+      "material": "steel",
+      "name": "普通匕首",
+      "only_do_effect": false,
+      "path": "d/city/obj/dagger",
+      "unit": "把",
+      "unwield_msg": "$N将手中的$n放回兜里。\n",
+      "value": 2000,
+      "weapon_type": "dagger",
+      "weight": 6000,
+      "wield_msg": "$N从兜里掏出一把$n握在手中。\n"
+    },
+    "d/city/obj/duanjian": {
+      "combined": false,
+      "damage": 15,
+      "female_only": false,
+      "file": "d/city/obj/duanjian.c",
+      "ids": [
+        "duanjian",
+        "jian"
+      ],
+      "liquid": false,
+      "long": "这是一柄剑身短小的精钢剑，一般的剑客都配带此剑。\n",
+      "material": "steel",
+      "name": "短剑",
+      "only_do_effect": false,
+      "path": "d/city/obj/duanjian",
+      "unit": "柄",
+      "unwield_msg": "$N将手中的$n插回剑鞘。\n",
+      "value": 100,
+      "weapon_type": "sword",
+      "weight": 2000,
+      "wield_msg": "$N「唰」的一声抽出一柄$n握在手中。\n"
+    },
+    "d/city/obj/fake-zi": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/fake-zi.c",
+      "ids": [
+        "puti zi",
+        "zi"
+      ],
+      "liquid": false,
+      "long": "这是一颗晶莹如玉的菩提子，采自灵山佛祖座前，珍稀无比，\n乃万年菩提树之实，功能化百劫，渡千灾，与天地同寿。\n",
+      "name": "菩提子",
+      "only_do_effect": true,
+      "path": "d/city/obj/fake-zi",
+      "unit": "颗",
+      "value": 100
+    },
+    "d/city/obj/flower_shoe": {
+      "armor": 1,
+      "armor_type": "boots",
+      "combined": false,
+      "female_only": true,
+      "file": "d/city/obj/flower_shoe.c",
+      "ids": [
+        "flower shoes",
+        "shoes"
+      ],
+      "liquid": false,
+      "material": "cloth",
+      "name": "绣花小鞋",
+      "only_do_effect": false,
+      "path": "d/city/obj/flower_shoe",
+      "unit": "双",
+      "value": 300,
+      "weight": 900
+    },
+    "d/city/obj/food": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/food.c",
+      "food_remaining": 5,
+      "food_supply": 15,
+      "ids": [
+        "food"
+      ],
+      "liquid": false,
+      "long": "还没定义，给下层调用。\n",
+      "name": "食物",
+      "no_get": "1",
+      "only_do_effect": false,
+      "path": "d/city/obj/food",
+      "unit": "盘",
+      "value": 40,
+      "weight": 40
+    },
+    "d/city/obj/gangdao": {
+      "combined": false,
+      "damage": 20,
+      "female_only": false,
+      "file": "d/city/obj/gangdao.c",
+      "ids": [
+        "blade"
+      ],
+      "liquid": false,
+      "long": "这是一柄亮晃晃的钢刀，普通官兵的常备武器。\n",
+      "material": "steel",
+      "name": "钢刀",
+      "only_do_effect": false,
+      "path": "d/city/obj/gangdao",
+      "unit": "柄",
+      "unwield_msg": "$N将手中的$n插回刀鞘。\n",
+      "value": 300,
+      "weapon_type": "blade",
+      "weight": 7000,
+      "wield_msg": "$N「唰」的一声抽出一柄$n握在手中。\n"
+    },
+    "d/city/obj/gangjian": {
+      "combined": false,
+      "damage": 30,
+      "female_only": false,
+      "file": "d/city/obj/gangjian.c",
+      "ids": [
+        "jian",
+        "sword"
+      ],
+      "liquid": false,
+      "long": "这是一柄精工制成的钢剑，这种剑在将领之间非常流行。\n",
+      "material": "steel",
+      "name": "钢剑",
+      "only_do_effect": false,
+      "path": "d/city/obj/gangjian",
+      "unit": "柄",
+      "unwield_msg": "$N将手中的$n插回剑鞘。\n",
+      "value": 400,
+      "weapon_type": "sword",
+      "weight": 6000,
+      "wield_msg": "$N「唰」的一声抽出一柄$n握在手中。\n"
+    },
+    "d/city/obj/goldring": {
+      "armor": 1,
+      "armor_type": "finger",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/goldring.c",
+      "ids": [
+        "golden ring",
+        "ring"
+      ],
+      "liquid": false,
+      "material": "gold",
+      "name": "金戒指",
+      "only_do_effect": false,
+      "path": "d/city/obj/goldring",
+      "unit": "个",
+      "value": 2000,
+      "weight": 400
+    },
+    "d/city/obj/goupi": {
+      "armor": 1,
+      "armor_type": "cloth",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/goupi.c",
+      "ids": [
+        "gou pi",
+        "pi"
+      ],
+      "liquid": false,
+      "material": "fur",
+      "name": "狗皮",
+      "only_do_effect": false,
+      "path": "d/city/obj/goupi",
+      "unit": "块",
+      "value": 300,
+      "weight": 5000
+    },
+    "d/city/obj/gourou": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/gourou.c",
+      "food_remaining": 4,
+      "food_supply": 50,
+      "ids": [
+        "gou rou",
+        "gou"
+      ],
+      "liquid": false,
+      "long": "一碗香喷喷的红烧狗肉\n",
+      "name": "红烧狗肉",
+      "only_do_effect": false,
+      "path": "d/city/obj/gourou",
+      "unit": "碗",
+      "value": 200,
+      "weight": 300
+    },
+    "d/city/obj/hammer": {
+      "combined": false,
+      "damage": 15,
+      "female_only": false,
+      "file": "d/city/obj/hammer.c",
+      "ids": [
+        "hammer"
+      ],
+      "liquid": false,
+      "long": "这是一把沈重的铁锤，打造的相当坚实。\n",
+      "material": "iron",
+      "name": "铁锤",
+      "only_do_effect": false,
+      "path": "d/city/obj/hammer",
+      "unit": "把",
+      "unwield_msg": "$N放下手中的$n。\n",
+      "value": 3,
+      "weapon_type": "hammer",
+      "weight": 8000,
+      "wield_msg": "$N拿出一把$n，试了试重量，然後握在手中。\n"
+    },
+    "d/city/obj/hdjiudai": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/hdjiudai.c",
+      "ids": [
+        "jiudai",
+        "skin",
+        "huadiao"
+      ],
+      "liquid": true,
+      "long": "一个用来装高级花雕酒的大酒袋。\n",
+      "name": "花雕酒袋",
+      "only_do_effect": false,
+      "path": "d/city/obj/hdjiudai",
+      "unit": "个",
+      "value": 120,
+      "weight": 700
+    },
+    "d/city/obj/huwan": {
+      "armor": 5,
+      "armor_type": "wrists",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/huwan.c",
+      "ids": [
+        "wrists",
+        "hu wan",
+        "huwan"
+      ],
+      "liquid": false,
+      "long": "这是一件布质的护腕，用以保护腕部。\n",
+      "material": "cloth",
+      "name": "护腕",
+      "only_do_effect": false,
+      "path": "d/city/obj/huwan",
+      "unit": "双",
+      "value": 1300,
+      "weight": 500
+    },
+    "d/city/obj/huyao": {
+      "armor": 5,
+      "armor_type": "waist",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/huyao.c",
+      "ids": [
+        "waist",
+        "hu yao",
+        "huyao"
+      ],
+      "liquid": false,
+      "long": "这是一条皮质的护腰，用以保护腰部。\n",
+      "material": "leather",
+      "name": "护腰",
+      "only_do_effect": false,
+      "path": "d/city/obj/huyao",
+      "unit": "条",
+      "value": 1600,
+      "weight": 500
+    },
+    "d/city/obj/jiaohuaji": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/jiaohuaji.c",
+      "food_remaining": 3,
+      "food_supply": 70,
+      "ids": [
+        "jiaohuaji",
+        "ji",
+        "chicken"
+      ],
+      "liquid": false,
+      "long": "一只烤得香喷喷的叫化鸡\n",
+      "name": "叫化鸡",
+      "only_do_effect": false,
+      "path": "d/city/obj/jiaohuaji",
+      "unit": "只",
+      "value": 2000,
+      "weight": 300
+    },
+    "d/city/obj/jitui": {
+      "combined": false,
+      "damage": 1,
+      "female_only": false,
+      "file": "d/city/obj/jitui.c",
+      "food_remaining": 4,
+      "food_supply": 15,
+      "ids": [
+        "jitui",
+        "tui"
+      ],
+      "liquid": false,
+      "long": "一枝烤得香喷喷的鸡腿。\n",
+      "material": "bone",
+      "name": "烤鸡腿",
+      "only_do_effect": false,
+      "path": "d/city/obj/jitui",
+      "unit": "根",
+      "value": 80,
+      "weapon_type": "hammer",
+      "weight": 350,
+      "wield_msg": "$N抓起一根$n，握在手中当武器。\n"
+    },
+    "d/city/obj/jiudai": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/jiudai.c",
+      "ids": [
+        "jiudai",
+        "wineskin",
+        "skin"
+      ],
+      "liquid": true,
+      "long": "一个用来装米酒的大酒袋，大概装得八、九升的酒。\n",
+      "name": "牛皮酒袋",
+      "only_do_effect": false,
+      "path": "d/city/obj/jiudai",
+      "unit": "个",
+      "value": 100,
+      "weight": 700
+    },
+    "d/city/obj/junfu": {
+      "armor": 10,
+      "armor_type": "cloth",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/junfu.c",
+      "ids": [
+        "junfu",
+        "cloth"
+      ],
+      "liquid": false,
+      "long": "这是一件有点旧的官兵服。\n",
+      "material": "cloth",
+      "name": "军服",
+      "only_do_effect": false,
+      "path": "d/city/obj/junfu",
+      "unit": "件",
+      "value": 200,
+      "weight": 2000
+    },
+    "d/city/obj/kaoya": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/kaoya.c",
+      "food_remaining": 3,
+      "food_supply": 60,
+      "ids": [
+        "kaoya",
+        "ya"
+      ],
+      "liquid": false,
+      "long": "一只肥得流油的北京烤鸭。\n",
+      "name": "烤鸭",
+      "only_do_effect": false,
+      "path": "d/city/obj/kaoya",
+      "unit": "只",
+      "value": 150,
+      "weight": 200
+    },
+    "d/city/obj/mabudai": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/mabudai.c",
+      "ids": [
+        "budai",
+        "dai",
+        "bag"
+      ],
+      "liquid": false,
+      "long": "一只用麻布织成的袋子，好像可以装东西。\n",
+      "name": "麻布袋",
+      "only_do_effect": false,
+      "path": "d/city/obj/mabudai",
+      "unit": "个",
+      "value": 100,
+      "weight": 500
+    },
+    "d/city/obj/mian": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/mian.c",
+      "food_remaining": 1,
+      "food_supply": 50,
+      "ids": [
+        "mian"
+      ],
+      "liquid": false,
+      "long": "一碗热气腾腾的面条。\n",
+      "name": "面",
+      "only_do_effect": false,
+      "path": "d/city/obj/mian",
+      "unit": "碗",
+      "value": 50,
+      "weight": 100
+    },
+    "d/city/obj/mianju": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/mianju.c",
+      "ids": [
+        "mian ju",
+        "mask"
+      ],
+      "liquid": false,
+      "long": "这似乎是一个由人皮制成的面具。\n",
+      "name": "面具",
+      "no_drop": "这样东西不能离开你。\n",
+      "no_get": "这样东西不能离开那儿。\n",
+      "only_do_effect": false,
+      "path": "d/city/obj/mianju",
+      "unit": "个",
+      "weight": 3000
+    },
+    "d/city/obj/mooncake": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/mooncake.c",
+      "food_remaining": 3,
+      "food_supply": 100,
+      "ids": [
+        "cake",
+        "mooncake"
+      ],
+      "liquid": false,
+      "long": "一个香喷喷的中秋月饼。\n",
+      "name": "中秋月饼",
+      "only_do_effect": false,
+      "path": "d/city/obj/mooncake",
+      "unit": "个",
+      "value": 50000,
+      "weight": 150
+    },
+    "d/city/obj/necklace": {
+      "armor": 1,
+      "armor_type": "neck",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/necklace.c",
+      "ids": [
+        "golden necklace",
+        "necklace",
+        "lace"
+      ],
+      "liquid": false,
+      "material": "gold",
+      "name": "金项链",
+      "only_do_effect": false,
+      "path": "d/city/obj/necklace",
+      "unit": "串",
+      "value": 2500,
+      "weight": 500
+    },
+    "d/city/obj/peanut": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/peanut.c",
+      "food_remaining": 1,
+      "food_supply": 30,
+      "ids": [
+        "huasheng",
+        "peanut"
+      ],
+      "liquid": false,
+      "long": "一碟香喷喷的花生米。\n",
+      "name": "五香花生",
+      "only_do_effect": false,
+      "path": "d/city/obj/peanut",
+      "unit": "碟",
+      "value": 30,
+      "weight": 60
+    },
+    "d/city/obj/pink_cloth": {
+      "armor": 1,
+      "armor_type": "cloth",
+      "combined": false,
+      "female_only": true,
+      "file": "d/city/obj/pink_cloth.c",
+      "ids": [
+        "pink cloth",
+        "cloth"
+      ],
+      "liquid": false,
+      "long": "这件粉红色的绸衫上面绣着几只黄鹊，闻起来还有一股淡香。\n",
+      "material": "cloth",
+      "name": "粉红绸衫",
+      "only_do_effect": false,
+      "path": "d/city/obj/pink_cloth",
+      "unit": "件",
+      "value": 600,
+      "weight": 1000
+    },
+    "d/city/obj/pixue": {
+      "armor_type": "boots",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/pixue.c",
+      "ids": [
+        "boots",
+        "pi xue",
+        "xue"
+      ],
+      "liquid": false,
+      "long": "这是一双用上好牛皮作的皮靴，据说由上海进口。用以保护足部。\n",
+      "material": "leather",
+      "name": "皮靴",
+      "only_do_effect": false,
+      "path": "d/city/obj/pixue",
+      "unit": "双",
+      "value": 1000,
+      "weight": 800
+    },
+    "d/city/obj/rrose": {
+      "armor": 0,
+      "armor_type": "head",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/rrose.c",
+      "ids": [
+        "rose",
+        "meigui"
+      ],
+      "liquid": false,
+      "long": "\u001b[1;31m一朵红色的玫瑰，花瓣里透出一股凄然。\u001b[2;37;0m\n",
+      "material": "plant",
+      "name": "\u001b[1;31m玫瑰\u001b[2;37;0m",
+      "only_do_effect": false,
+      "path": "d/city/obj/rrose",
+      "remove_msg": "\u001b[1;36m$N\u001b[1;36m幽幽的叹了口气，把$n\u001b[1;36m从头上摘了下来。\n",
+      "unit": "朵",
+      "value": 100000,
+      "wear_msg": "\u001b[1;36m$N\u001b[1;36m轻轻地把一朵$n\u001b[1;36m戴在头上，嫣然一笑。\n",
+      "weight": 10
+    },
+    "d/city/obj/shield": {
+      "armor": 5,
+      "armor_type": "shield",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/shield.c",
+      "ids": [
+        "leather shield",
+        "shield",
+        "dun"
+      ],
+      "liquid": false,
+      "material": "leather",
+      "name": "牛皮盾",
+      "only_do_effect": false,
+      "path": "d/city/obj/shield",
+      "unit": "面",
+      "value": 1200,
+      "weight": 7000
+    },
+    "d/city/obj/shitou": {
+      "combined": false,
+      "damage": 1,
+      "female_only": false,
+      "file": "d/city/obj/shitou.c",
+      "ids": [
+        "shi tou"
+      ],
+      "liquid": false,
+      "long": "这是一平平常常的大石头。\n",
+      "material": "stone",
+      "name": "\u001b[1;37m大石头\u001b[2;37;0m",
+      "only_do_effect": false,
+      "path": "d/city/obj/shitou",
+      "unit": "块",
+      "unwield_msg": "$N放下手中的$n。\n",
+      "value": 0,
+      "weapon_type": "hammer",
+      "weight": 5000,
+      "wield_msg": "$N搬起一块$n准备战斗。\n"
+    },
+    "d/city/obj/shoutao": {
+      "armor": 3,
+      "armor_type": "hands",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/shoutao.c",
+      "ids": [
+        "gloves",
+        "pi shoutao",
+        "shoutao"
+      ],
+      "liquid": false,
+      "long": "这是一双皮手套，上面有硬物刻勒的痕迹。\n",
+      "material": "leather",
+      "name": "皮手套",
+      "only_do_effect": false,
+      "path": "d/city/obj/shoutao",
+      "unit": "双",
+      "value": 4000,
+      "weight": 500
+    },
+    "d/city/obj/shuzhi": {
+      "combined": false,
+      "damage": 5,
+      "female_only": false,
+      "file": "d/city/obj/shuzhi.c",
+      "ids": [
+        "shu zhi"
+      ],
+      "liquid": false,
+      "long": "这是一根爬山用的树枝。\n",
+      "material": "wood",
+      "name": "\u001b[32m大树枝\u001b[2;37;0m",
+      "only_do_effect": false,
+      "path": "d/city/obj/shuzhi",
+      "unit": "根",
+      "unwield_msg": "$N放下手中的$n。\n",
+      "value": 50,
+      "weapon_type": "staff",
+      "weight": 1000,
+      "wield_msg": "$N拿出一根$n，握在手中。\n"
+    },
+    "d/city/obj/surcoat": {
+      "armor_type": "surcoat",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/surcoat.c",
+      "ids": [
+        "surcoat",
+        "du dai",
+        "dai"
+      ],
+      "liquid": false,
+      "long": "这是一件皮质的肚带，用以保护腹部。\n",
+      "material": "leather",
+      "name": "肚带",
+      "only_do_effect": false,
+      "path": "d/city/obj/surcoat",
+      "unit": "条",
+      "value": 800,
+      "weight": 500
+    },
+    "d/city/obj/tiejia": {
+      "armor": 50,
+      "armor_type": "armor",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/tiejia.c",
+      "ids": [
+        "tie armor"
+      ],
+      "liquid": false,
+      "material": "steel",
+      "name": "铁甲",
+      "only_do_effect": false,
+      "path": "d/city/obj/tiejia",
+      "unit": "件",
+      "value": 2000,
+      "weight": 20000
+    },
+    "d/city/obj/tieshou": {
+      "armor": 1,
+      "armor_type": "hands",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/tieshou.c",
+      "ids": [
+        "iron hand",
+        "hand"
+      ],
+      "liquid": false,
+      "long": "这是一块铁质的手掌形护具，用以保护手掌。\n",
+      "material": "steel",
+      "name": "铁手掌",
+      "only_do_effect": false,
+      "path": "d/city/obj/tieshou",
+      "unit": "块",
+      "value": 900,
+      "weight": 2000
+    },
+    "d/city/obj/timesss": {
+      "base_unit": "个",
+      "base_value": 10000000000000,
+      "base_weight": 1,
+      "combined": true,
+      "female_only": false,
+      "file": "d/city/obj/timesss.c",
+      "ids": [
+        "timesss",
+        "tiemsss"
+      ],
+      "liquid": false,
+      "long": "timesss。\n",
+      "name": "\u001b[1;33mtimesss\u001b[2;37;0m",
+      "only_do_effect": true,
+      "path": "d/city/obj/timesss",
+      "unit": "个",
+      "weight": 1
+    },
+    "d/city/obj/tofu": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/tofu.c",
+      "food_remaining": 1,
+      "food_supply": 50,
+      "ids": [
+        "doufu",
+        "tofu"
+      ],
+      "liquid": false,
+      "long": "一块水灵灵的大豆腐，嫩的令人不禁想到阿庆嫂的脸蛋儿。\n",
+      "name": "翡翠豆腐",
+      "only_do_effect": false,
+      "path": "d/city/obj/tofu",
+      "unit": "块",
+      "value": 40,
+      "weight": 40
+    },
+    "d/city/obj/toukui": {
+      "armor_type": "head",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/toukui.c",
+      "ids": [
+        "helmet",
+        "toukui"
+      ],
+      "liquid": false,
+      "long": "这是一顶铁质的肚带，用以保护头部。\n",
+      "material": "steel",
+      "name": "头盔",
+      "only_do_effect": false,
+      "path": "d/city/obj/toukui",
+      "unit": "顶",
+      "value": 1500,
+      "weight": 2000
+    },
+    "d/city/obj/water": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/water.c",
+      "ids": [
+        "water"
+      ],
+      "liquid": true,
+      "long": "还没定义，等下层调用。\n",
+      "name": "杯盏",
+      "no_get": "1",
+      "only_do_effect": false,
+      "path": "d/city/obj/water",
+      "unit": "杯",
+      "value": 100,
+      "weight": 700
+    },
+    "d/city/obj/wine": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/wine.c",
+      "ids": [
+        "wine"
+      ],
+      "liquid": true,
+      "long": "还没定义，等下层调用。\n",
+      "name": "酒杯",
+      "no_get": "1",
+      "only_do_effect": false,
+      "path": "d/city/obj/wine",
+      "unit": "杯",
+      "value": 100,
+      "weight": 700
+    },
+    "d/city/obj/yangxin": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/yangxin.c",
+      "ids": [
+        "yangxin wan",
+        "wan"
+      ],
+      "liquid": false,
+      "long": "这是一颗暗红发亮的养心丸。\n",
+      "name": "养心丸",
+      "only_do_effect": true,
+      "path": "d/city/obj/yangxin",
+      "unit": "颗",
+      "value": 10000
+    },
+    "d/city/obj/yaofen": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/yaofen.c",
+      "ids": [
+        "yao fen",
+        "yao",
+        "fen"
+      ],
+      "liquid": false,
+      "long": "这是一包专治内伤的药粉。\n",
+      "name": "药粉",
+      "only_do_effect": true,
+      "path": "d/city/obj/yaofen",
+      "unit": "包",
+      "value": 1000
+    },
+    "d/city/obj/yaoshi": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/yaoshi.c",
+      "ids": [
+        "laofang key",
+        "key"
+      ],
+      "liquid": false,
+      "long": "这是一把很普通的钥匙。\n",
+      "name": "牢房钥匙",
+      "only_do_effect": false,
+      "path": "d/city/obj/yaoshi",
+      "unit": "把",
+      "weight": 1
+    },
+    "d/city/obj/yayifu": {
+      "armor": 5,
+      "armor_type": "cloth",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/yayifu.c",
+      "ids": [
+        "yayi cloth",
+        "cloth"
+      ],
+      "liquid": false,
+      "long": "这是一件崭新的白棉布衙役服。\n",
+      "material": "cloth",
+      "name": "衙役服",
+      "only_do_effect": false,
+      "path": "d/city/obj/yayifu",
+      "unit": "件",
+      "value": 150,
+      "weight": 2000
+    },
+    "d/city/obj/yrose": {
+      "armor": 0,
+      "armor_type": "head",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/yrose.c",
+      "ids": [
+        "rose",
+        "meigui"
+      ],
+      "liquid": false,
+      "long": "\u001b[1;33m一朵黄色的玫瑰。\u001b[2;37;0m\n",
+      "material": "plant",
+      "name": "\u001b[1;33m玫瑰\u001b[2;37;0m",
+      "only_do_effect": false,
+      "path": "d/city/obj/yrose",
+      "remove_msg": "\u001b[1;36m$N\u001b[1;36m轻轻的叹了口气，把$n\u001b[1;36m从头上摘了下来。\n",
+      "unit": "朵",
+      "value": 10,
+      "wear_msg": "\u001b[1;36m$N\u001b[1;36m轻轻地把一朵$n\u001b[1;36m戴在头上，衬得明眸好齿更加动人。\n",
+      "weight": 10
+    },
+    "d/city/obj/zaisheng": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/zaisheng.c",
+      "ids": [
+        "bailian zi",
+        "zi"
+      ],
+      "liquid": false,
+      "long": "这是一颗洁白如玉的白莲子。\n",
+      "name": "白莲子",
+      "only_do_effect": true,
+      "path": "d/city/obj/zaisheng",
+      "unit": "颗",
+      "value": 2000
+    },
+    "d/city/obj/zhitao": {
+      "armor": 5,
+      "armor_type": "hands",
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/obj/zhitao.c",
+      "ids": [
+        "finger",
+        "zhitao"
+      ],
+      "liquid": false,
+      "long": "这是五个环环相链的铁指套，前端锋利如刃，既可暗藏掌中伤人，又可保护指关节。\n",
+      "material": "iron",
+      "name": "指套",
+      "only_do_effect": false,
+      "path": "d/city/obj/zhitao",
+      "unit": "副",
+      "value": 6000,
+      "weight": 500
+    },
+    "d/city/obj/zhubang": {
+      "combined": false,
+      "damage": 25,
+      "female_only": false,
+      "file": "d/city/obj/zhubang.c",
+      "ids": [
+        "zhubang"
+      ],
+      "liquid": false,
+      "long": "这是一根发黄的竹棒，入手沉甸甸的，似乎相当结实。\n",
+      "material": "steel",
+      "name": "竹棒",
+      "only_do_effect": false,
+      "path": "d/city/obj/zhubang",
+      "unit": "根",
+      "unwield_msg": "$N将手中的$n插回腰间。\n",
+      "value": 200,
+      "weapon_type": "staff",
+      "weight": 3000,
+      "wield_msg": "$N抽出一根$n握在手中。\n"
+    },
+    "d/city/wuguan/obj/jia": {
+      "combined": false,
+      "female_only": false,
+      "file": "d/city/wuguan/obj/jia.c",
+      "ids": [
+        "bingqi jia",
+        "jia"
+      ],
+      "liquid": false,
+      "long": "这是一个专门用来放各种兵器的架子。\n里面有：\n       鞭(bian)，        刀(dao)， \n       棍(gun)，         棒(bang)，\n       杖(gangzhang)，   剑(jian)，\n       锤(chui)，        令(ling)， \n\n等武器护具。\n\n命令格式: na <兵器名称> from jia \n",
+      "material": "wood",
+      "name": "\u001b[1;37m兵器架\u001b[2;37;0m",
+      "no_get": true,
+      "only_do_effect": false,
+      "path": "d/city/wuguan/obj/jia",
+      "unit": "个",
+      "value": 10,
+      "weight": 30000000
+    }
+  },
+  "schema": "zfxx-city-items/1",
+  "source_root": "mudlib",
+  "stats": {
+    "armors": 23,
+    "candidate_paths": 62,
+    "combined": 2,
+    "excluded_room_files": [
+      "d/city/obj/jiaonei"
+    ],
+    "items": 62,
+    "missing_files": [],
+    "room_referenced": 11,
+    "weapons": 11,
+    "with_armor_value": 18,
+    "with_damage": 11,
+    "with_value": 56,
+    "with_weight": 56
+  }
+}

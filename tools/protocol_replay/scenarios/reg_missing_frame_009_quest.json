@@ -1,0 +1,34 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_missing_frame_009_quest",
+  "description": "quest：原服 007+009（返回师门/自动师门），已挂任务动作菜单。",
+  "gap_id": "missing-frame/009",
+  "gap_kind": "missing_frame",
+  "oracle_steps": [
+    25,
+    37,
+    48,
+    51,
+    56
+  ],
+  "oracle_categories": [
+    "缺失通道"
+  ],
+  "account": {
+    "id_prefix": "reg_quest9",
+    "password": "pass123",
+    "email": "reg_quest9@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "quest",
+      "send": "quest",
+      "timeout": 2.0
+    }
+  ]
+}

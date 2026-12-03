@@ -1,0 +1,1230 @@
+{
+  "area": "d/xingxiu",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "east": "d/xingxiu/house",
+        "north": "d/xingxiu/majiu",
+        "northwest": "d/xingxiu/saimachang",
+        "southeast": "d/xingxiu/shanjiao",
+        "west": "d/xingxiu/store"
+      },
+      "file": "d/xingxiu/beijiang.c",
+      "id": "d/xingxiu/beijiang",
+      "line": 8,
+      "long": "这里是一座维吾尔族聚居的小镇。镇上人来人往，十分热闹。只是\n他们说的话你听不懂。镇西有家小店铺，西北边人声鼎沸，好像在举行\n什么比赛。东面有家院落，院门口有棵大树。北边是一家马厩。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/woman",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/woman\""
+        }
+      ],
+      "short": "伊犁",
+      "source": "d/xingxiu/beijiang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/shamo4",
+        "westup": "d/xingxiu/btshan1"
+      },
+      "file": "d/xingxiu/btshan.c",
+      "id": "d/xingxiu/btshan",
+      "line": 8,
+      "long": "这是传说中神秘的白驼山。远远望去，两座白沙堆积形成的山峰好像\n一只骆驼的脊背。一座山门立在你的眼前。山门后一条小路通向一座山腰\n上的山庄。那里是「西毒」欧阳锋的秘宅，一般人闯进去非死即伤。",
+      "objects": [],
+      "short": "白驼山",
+      "source": "d/xingxiu/btshan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/xingxiu/xxroad5"
+      },
+      "file": "d/xingxiu/cangku.c",
+      "id": "d/xingxiu/cangku",
+      "line": 9,
+      "long": "这里原来是一个长在山壁上的天然溶洞，因为地点隐密而且洞中空气十分\n干燥，星宿派把这里改造成了一个仓库。",
+      "objects": [
+        {
+          "path": "d/xingxiu/obj/hulu",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/hulu\""
+        },
+        {
+          "path": "d/xingxiu/obj/menghan_yao",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/menghan_yao\""
+        },
+        {
+          "path": "d/xingxiu/obj/xxqingxin-san",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/xxqingxin-san\""
+        },
+        {
+          "path": "clone/misc/muding",
+          "quantity": 2,
+          "raw": "\"/clone/misc/muding\""
+        },
+        {
+          "path": "clone/book/dujing_1",
+          "quantity": 1,
+          "raw": "\"/clone/book/dujing_1\""
+        }
+      ],
+      "short": "星宿派储藏室",
+      "source": "d/xingxiu/cangku.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/xingxiu/tianroad5"
+      },
+      "file": "d/xingxiu/cave.c",
+      "id": "d/xingxiu/cave",
+      "line": 11,
+      "long": "这个山洞里伸手不见五指，只有出口处透进一丝光线。",
+      "objects": [],
+      "short": "山洞",
+      "source": "d/xingxiu/cave.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/house1",
+        "west": "d/xingxiu/beijiang"
+      },
+      "file": "d/xingxiu/house.c",
+      "id": "d/xingxiu/house",
+      "line": 8,
+      "long": "这是一个巴依家的庭院。门口大树的树荫投到院子里，让人觉得很凉快。\n院子东面是巴依的客厅，西边就是小镇大街。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/kid",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kid\""
+        },
+        {
+          "path": "d/xingxiu/npc/bayi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bayi\""
+        }
+      ],
+      "short": "巴依家院",
+      "source": "d/xingxiu/house.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xingxiu/house"
+      },
+      "file": "d/xingxiu/house1.c",
+      "id": "d/xingxiu/house1",
+      "line": 8,
+      "long": "这是巴依家的客厅。地上铺着波斯地毯，木架上摆这中原的瓷器。看得出\n这家的主人一定很有钱。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/afanti",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/afanti\""
+        }
+      ],
+      "short": "巴依家客厅",
+      "source": "d/xingxiu/house1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/xingxiu/xxroad3",
+        "west": "d/xingxiu/silk1"
+      },
+      "file": "d/xingxiu/jiayuguan.c",
+      "id": "d/xingxiu/jiayuguan",
+      "line": 8,
+      "long": "这是长城最西的关隘。岁月沧桑，仍掩不住它的风采。群山环抱之下，更显它\n的雄浑。由于西域安定，久无战事，边关守军已大为减少。一条大道向东延伸通向\n中原。出关向西，便是著名的“丝绸之路”。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/wujiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wujiang\""
+        },
+        {
+          "path": "d/xingxiu/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "嘉峪关",
+      "source": "d/xingxiu/jiayuguan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/jingji/east",
+        "north": "d/xingxiu/jingji/north",
+        "south": "d/xingxiu/jingji/south",
+        "west": "d/xingxiu/jingji/west"
+      },
+      "file": "d/xingxiu/jingji/center.c",
+      "id": "d/xingxiu/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/xingxiu/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xingxiu/jingji/north",
+        "southwest": "d/xingxiu/jingji/south",
+        "west": "d/xingxiu/jingji/center"
+      },
+      "file": "d/xingxiu/jingji/east.c",
+      "id": "d/xingxiu/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/xingxiu/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/xingxiu/xxh1"
+      },
+      "file": "d/xingxiu/jingji/enter.c",
+      "id": "d/xingxiu/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 west 经静态展开解析为 d/xingxiu/xxh1（原文 '\"west\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/xingxiu/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xingxiu/jingji/center",
+        "southeast": "d/xingxiu/jingji/east",
+        "southwest": "d/xingxiu/jingji/west"
+      },
+      "file": "d/xingxiu/jingji/north.c",
+      "id": "d/xingxiu/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/xingxiu/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xingxiu/jingji/center",
+        "northeast": "d/xingxiu/jingji/east",
+        "northwest": "d/xingxiu/jingji/west"
+      },
+      "file": "d/xingxiu/jingji/south.c",
+      "id": "d/xingxiu/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/xingxiu/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/jingji/center",
+        "northeast": "d/xingxiu/jingji/north",
+        "southeast": "d/xingxiu/jingji/south"
+      },
+      "file": "d/xingxiu/jingji/west.c",
+      "id": "d/xingxiu/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/xingxiu/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/xingxiu/kedian2",
+        "west": "d/xingxiu/shanjiao"
+      },
+      "file": "d/xingxiu/kedian.c",
+      "id": "d/xingxiu/kedian",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "楼上住宿，每夜五两白银。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是座落在丝绸之路上的一个小客栈，客栈虽小，不过如果你要长途跋涉，\n在这里休息一下更好哦。\n    墙上挂着一个牌子。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/shaonv",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shaonv\""
+        }
+      ],
+      "short": "客店",
+      "source": "d/xingxiu/kedian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/xingxiu/kedian",
+        "enter": "d/xingxiu/kedian3"
+      },
+      "file": "d/xingxiu/kedian2.c",
+      "id": "d/xingxiu/kedian2",
+      "line": 7,
+      "long": "你正走在客店二楼的走廊上，可以听到从客房里不时地呼呼\n的打酣声，一阵高过一阵。不时有睡意朦胧的旅客进进出出，到\n楼下那里处付了钱再上来睡觉。",
+      "objects": [],
+      "short": "客店二楼",
+      "source": "d/xingxiu/kedian2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/xingxiu/kedian2"
+      },
+      "file": "d/xingxiu/kedian3.c",
+      "id": "d/xingxiu/kedian3",
+      "line": 8,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，\n不少客人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，\n你蹑手蹑脚地走了过去。",
+      "objects": [],
+      "short": "客店二楼",
+      "source": "d/xingxiu/kedian3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/xingxiu/shanjiao",
+        "southwest": "d/xingxiu/nanjiang3"
+      },
+      "file": "d/xingxiu/luzhou.c",
+      "id": "d/xingxiu/luzhou",
+      "line": 8,
+      "long": "在沙漠的尽头出现了一个绿洲。灌木丛中有一眼坎儿井。井台上有一个木杯\n专供口渴的行人喝水。井边是一块瓜地。",
+      "objects": [
+        {
+          "path": "d/xingxiu/obj/donkey",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/donkey\""
+        },
+        {
+          "path": "d/xingxiu/obj/hamigua",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/hamigua\""
+        }
+      ],
+      "short": "沙漠绿洲",
+      "source": "d/xingxiu/luzhou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xingxiu/beijiang"
+      },
+      "file": "d/xingxiu/majiu.c",
+      "id": "d/xingxiu/majiu",
+      "line": 6,
+      "long": "这是北疆小镇的马厩，常年供应新鲜草料。这里地处会疆，边民古朴\n而好客，把所有远方来宾均作兄弟看待。马夫们会把马牵到马厩好生照看，\n将它们喂饱饮足，再梳理得清清爽爽，一直伺候到客人上路。马厩旧木柱\n上钉着一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/xingxiu/majiu.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xingxiu/yueerquan"
+      },
+      "file": "d/xingxiu/mogaoku.c",
+      "id": "d/xingxiu/mogaoku",
+      "line": 10,
+      "long": "这里墙壁上绘制着与佛教相关的画面，有仙女飞天，还有反弹琵琶。洞中\n还有很多佛像和经书。你被这些瑰丽的文化之宝惊呆了。",
+      "objects": [],
+      "short": "莫高窟",
+      "source": "d/xingxiu/mogaoku.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/nanjiang",
+        "north": "d/xingxiu/nanjiang",
+        "northeast": "d/xingxiu/shanjiao",
+        "northwest": "d/xingxiu/nanjiang1",
+        "south": "d/xingxiu/nanjiang",
+        "southeast": "d/xingxiu/nanjiang",
+        "southwest": "d/xingxiu/nanjiang",
+        "west": "d/xingxiu/nanjiang"
+      },
+      "file": "d/xingxiu/nanjiang.c",
+      "id": "d/xingxiu/nanjiang",
+      "line": 7,
+      "long": "这就是浩瀚的塔克拉马干大沙漠，一走进来，你仿佛迷失了方向。\n你感到口内十分焦渴，还是快些离开吧。",
+      "notes": [
+        "出口 southeast 经静态展开解析为 d/xingxiu/nanjiang（原文 '\"southeast\" : __FILE__'）",
+        "出口 southwest 经静态展开解析为 d/xingxiu/nanjiang（原文 '\"southwest\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xingxiu/nanjiang（原文 '\"north\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/xingxiu/nanjiang（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xingxiu/nanjiang（原文 '\"south\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/xingxiu/nanjiang（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "南疆沙漠",
+      "source": "d/xingxiu/nanjiang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/nanjiang1",
+        "north": "d/xingxiu/nanjiang1",
+        "northeast": "d/xingxiu/nanjiang",
+        "northwest": "d/xingxiu/nanjiang1",
+        "south": "d/xingxiu/nanjiang1",
+        "southeast": "d/xingxiu/nanjiang2",
+        "southwest": "d/xingxiu/nanjiang1",
+        "west": "d/xingxiu/nanjiang1"
+      },
+      "file": "d/xingxiu/nanjiang1.c",
+      "id": "d/xingxiu/nanjiang1",
+      "line": 8,
+      "long": "这就是浩瀚的塔克拉马干大沙漠，一走进来，你仿佛迷失了方向。\n你感到口内十分焦渴，还是快些离开吧。",
+      "notes": [
+        "出口 southwest 经静态展开解析为 d/xingxiu/nanjiang1（原文 '\"southwest\" : __FILE__'）",
+        "出口 northwest 经静态展开解析为 d/xingxiu/nanjiang1（原文 '\"northwest\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xingxiu/nanjiang1（原文 '\"north\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/xingxiu/nanjiang1（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xingxiu/nanjiang1（原文 '\"south\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/xingxiu/nanjiang1（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "南疆沙漠",
+      "source": "d/xingxiu/nanjiang1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/nanjiang2",
+        "north": "d/xingxiu/nanjiang2",
+        "northeast": "d/xingxiu/nanjiang",
+        "northwest": "d/xingxiu/nanjiang2",
+        "south": "d/xingxiu/nanjiang2",
+        "southeast": "d/xingxiu/nanjiang3",
+        "southwest": "d/xingxiu/nanjiang2"
+      },
+      "file": "d/xingxiu/nanjiang2.c",
+      "id": "d/xingxiu/nanjiang2",
+      "line": 8,
+      "long": "这就是浩瀚的塔克拉马干大沙漠，一走进来，你仿佛迷失了方向。\n你感到口内十分焦渴，还是快些离开吧。",
+      "notes": [
+        "出口 southwest 经静态展开解析为 d/xingxiu/nanjiang2（原文 '\"southwest\" : __FILE__'）",
+        "出口 northwest 经静态展开解析为 d/xingxiu/nanjiang2（原文 '\"northwest\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xingxiu/nanjiang2（原文 '\"north\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xingxiu/nanjiang2（原文 '\"south\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/xingxiu/nanjiang2（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "南疆沙漠",
+      "source": "d/xingxiu/nanjiang2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/nanjiang3",
+        "north": "d/xingxiu/nanjiang3",
+        "northeast": "d/xingxiu/nanjiang3",
+        "northwest": "d/xingxiu/luzhou",
+        "south": "d/xingxiu/nanjiang3",
+        "southeast": "d/xingxiu/nanjiang3",
+        "southwest": "d/xingxiu/nanjiang3",
+        "west": "d/xingxiu/nanjiang3"
+      },
+      "file": "d/xingxiu/nanjiang3.c",
+      "id": "d/xingxiu/nanjiang3",
+      "line": 8,
+      "long": "这就是浩瀚的塔克拉马干大沙漠，一走进来，你仿佛迷失了方向。\n你感到口内十分焦渴，还是快些离开吧。",
+      "notes": [
+        "出口 southeast 经静态展开解析为 d/xingxiu/nanjiang3（原文 '\"southeast\" : __FILE__'）",
+        "出口 southwest 经静态展开解析为 d/xingxiu/nanjiang3（原文 '\"southwest\" : __FILE__'）",
+        "出口 northeast 经静态展开解析为 d/xingxiu/nanjiang3（原文 '\"northeast\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xingxiu/nanjiang3（原文 '\"north\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/xingxiu/nanjiang3（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xingxiu/nanjiang3（原文 '\"south\" : __FILE__'）",
+        "出口 east 经静态展开解析为 d/xingxiu/nanjiang3（原文 '\"east\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "南疆沙漠",
+      "source": "d/xingxiu/nanjiang3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xingxiu/xxh2"
+      },
+      "file": "d/xingxiu/riyuedong.c",
+      "id": "d/xingxiu/riyuedong",
+      "item_desc": [
+        {
+          "label": "zihua",
+          "text": "都是些吹捧星宿老仙的诗词和他的画像。\n\n\n※※※※※※※※※※※※※※※※※\n※※※※　　　　　　　　　※※※※\n※※※※　古　威　德　星　※※※※\n※※※※　今　震　配　宿　※※※※\n※※※※　无　寰　天　老　※※※※\n※※※※　比　宇　地　仙　※※※※\n※※※※　　　　　　　　　※※※※\n※※※※※※※※※※※※※※※※※\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是星宿派总舵所在地日月洞。洞内灯火通明，正中一把虎皮椅上端坐着\n星宿派掌门人丁春秋。洞壁上装饰着虎皮、鹿头、雕羽，及一些字画(zihua)。\n洞两侧竖立兵器架，上面排列的大多是各种棍棒。",
+      "objects": [
+        {
+          "path": "kungfu/class/xingxiu/ding",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/xingxiu/ding\""
+        },
+        {
+          "path": "clone/weapon/tiegun",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/tiegun\""
+        }
+      ],
+      "short": "日月洞",
+      "source": "d/xingxiu/riyuedong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/xingxiu/beijiang"
+      },
+      "file": "d/xingxiu/saimachang.c",
+      "id": "d/xingxiu/saimachang",
+      "line": 8,
+      "long": "这里是小镇的赛马场。场上正在举行维吾尔族的「姑娘追」表演。\n一个小伙子可以找一个姑娘并骑慢驰到一处折返点。去的路上小伙子\n可以对姑娘随便挑逗。回来时姑娘则可以用鞭子抽打小伙子。当然，\n如果姑娘喜欢这个小伙子，落鞭就会轻些。否则的话，有小伙子好受的。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/alamuhan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/alamuhan\""
+        }
+      ],
+      "short": "赛马场",
+      "source": "d/xingxiu/saimachang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/shamo",
+        "north": "d/xingxiu/shamo",
+        "south": "d/xingxiu/shamo",
+        "west": "d/xingxiu/shamo"
+      },
+      "file": "d/xingxiu/shamo.c",
+      "id": "d/xingxiu/shamo",
+      "line": 8,
+      "long": "这是一片一望无际的大沙漠。你一进来就迷失了方向。\n看来要走出这块沙漠并非易事。",
+      "notes": [
+        "出口 east 经静态展开解析为 d/xingxiu/shamo（原文 '\"east\" : __FILE__'）",
+        "出口 west 经静态展开解析为 d/xingxiu/shamo（原文 '\"west\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/xingxiu/shamo（原文 '\"south\" : __FILE__'）",
+        "出口 north 经静态展开解析为 d/xingxiu/shamo（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "大沙漠",
+      "source": "d/xingxiu/shamo.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/kedian",
+        "north": "d/xingxiu/beijiang",
+        "southeast": "d/xingxiu/silk4",
+        "southwest": "d/xingxiu/nanjiang",
+        "westup": "d/xingxiu/tianroad1"
+      },
+      "file": "d/xingxiu/shanjiao.c",
+      "id": "d/xingxiu/shanjiao",
+      "line": 5,
+      "long": "这里是天山脚下，西面是高耸入云的天山。天晴的时候可以看到山顶\n上的冰川。一道天山将西域分为两半。北疆是西域各族的聚居区，南疆是\n无边的塔克拉马干大沙漠。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/trader",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/trader\""
+        }
+      ],
+      "short": "天山脚下",
+      "source": "d/xingxiu/shanjiao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/xingxiu/silk3",
+        "west": "d/xingxiu/yueerquan"
+      },
+      "file": "d/xingxiu/shashan.c",
+      "id": "d/xingxiu/shashan",
+      "line": 8,
+      "long": "这是一座黄沙堆积形成的山。微风吹动，沙山发出嗡嗡的响声。\n故而当地人称之为鸣沙山。沙土中似乎有一种虫子在蠕动。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/shachong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shachong\""
+        }
+      ],
+      "short": "鸣沙山",
+      "source": "d/xingxiu/shashan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/jiayuguan",
+        "west": "d/xingxiu/silk2"
+      },
+      "file": "d/xingxiu/silk1.c",
+      "id": "d/xingxiu/silk1",
+      "line": 8,
+      "long": "这是一条中原和西域之间的商道。东边有一座雄伟的关隘，西面则通往西域。",
+      "objects": [],
+      "short": "丝绸之路",
+      "source": "d/xingxiu/silk1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/silk1",
+        "northwest": "d/xingxiu/silk3",
+        "west": "d/mingjiao/westroad1"
+      },
+      "file": "d/xingxiu/silk2.c",
+      "id": "d/xingxiu/silk2",
+      "line": 8,
+      "long": "这是一条中原和西域之间的商道。南面连绵的祁连山脉在阳光的照射下\n好像是一条玉带。东边是中原，西面则通往西域。",
+      "objects": [],
+      "short": "丝绸之路",
+      "source": "d/xingxiu/silk2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/xingxiu/silk2",
+        "west": "d/xingxiu/silk4"
+      },
+      "file": "d/xingxiu/silk3.c",
+      "id": "d/xingxiu/silk3",
+      "item_desc": [
+        {
+          "label": "【山丘】",
+          "text": "这是一座黄沙堆积形成的山。微风吹动，沙山发出嗡嗡的响声。你不禁对自然的造物发出由衷的赞叹。\n\u001b009爬山:climb mount\n"
+        }
+      ],
+      "line": 6,
+      "long": "这是一条中原和西域之间的商道。南面连绵的祁连山脉在阳光的照射下\n好像是一条玉带。东边是中原，西面则通往西域。西南有一座黄沙堆积形成\n的山(mount)。",
+      "objects": [
+        {
+          "path": "d/hangzhou/honghua/huo",
+          "quantity": 1,
+          "raw": "\"/d/hangzhou/honghua/huo\""
+        }
+      ],
+      "short": "丝绸之路",
+      "source": "d/xingxiu/silk3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/silk3",
+        "northwest": "d/xingxiu/shanjiao",
+        "southwest": "d/xueshan/caoyuan",
+        "west": "d/xingxiu/shamo1"
+      },
+      "file": "d/xingxiu/silk4.c",
+      "id": "d/xingxiu/silk4",
+      "item_desc": [
+        {
+          "label": "【石碑】",
+          "text": "北至西域，东达中原。谁若西行，格杀勿论。白驼山主人启。\n\u001b009推一下:tui shibei\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一条中原和西域之间的商道。西面是一望无际的大沙漠，\n传说那里常有盗匪出没。西北则通向一片连绵的山脉，东面就是通\n向中原的路。路边有一块石碑(shibei)。",
+      "objects": [],
+      "short": "丝绸之路",
+      "source": "d/xingxiu/silk4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/beijiang"
+      },
+      "file": "d/xingxiu/store.c",
+      "id": "d/xingxiu/store",
+      "item_desc": [
+        {
+          "label": "【价目表】",
+          "text": "牌子上写道：\n中原钱币通用。\n\t马奶酒壶(hu)       一百文\n\t馕(nang)\t   五十文\n\t火折(fire)\t 一百文\n\t哈密瓜(gua)\t四十文\n\t冬不拉(dongbula)   一百文\n\t伊犁马(horse)      一千文 ( 售完 )\n\n"
+        }
+      ],
+      "line": 8,
+      "long": "这是一个杂货铺。房屋内铺着地毯。店老板坐在地毯上，\n旁边堆着他的货。墙上有个牌子，是个价目表(sign)。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/maimaiti",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/maimaiti\""
+        }
+      ],
+      "short": "杂货铺",
+      "source": "d/xingxiu/store.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xingxiu/shanjiao",
+        "north": "d/xingxiu/tianroad2"
+      },
+      "file": "d/xingxiu/tianroad1.c",
+      "id": "d/xingxiu/tianroad1",
+      "line": 10,
+      "long": "这里是天山东麓，山风从山上吹来，你冷得瑟瑟发抖。路边是一片\n草原。草原上一位牧羊人赶着一群羊。这里向东可以下山。北边传来阵\n阵猛兽的啸声。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/herdsman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/herdsman\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "天山山路",
+      "source": "d/xingxiu/tianroad1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/xingxiu/xxh1",
+        "northwest": "d/lingjiu/shanjiao",
+        "south": "d/xingxiu/tianroad1"
+      },
+      "file": "d/xingxiu/tianroad2.c",
+      "id": "d/xingxiu/tianroad2",
+      "line": 6,
+      "long": "这里是天山东麓，山风从山上吹来，你冷得瑟瑟发抖。路边是一片草原。\n路尽头松林下一位壮汉正在长啸练功。北上就是人人害怕的灵鹫宫了.",
+      "objects": [
+        {
+          "path": "kungfu/class/xingxiu/shihou",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/xingxiu/shihou\""
+        },
+        {
+          "path": "d/xingxiu/npc/gushou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gushou\""
+        },
+        {
+          "path": "d/xingxiu/npc/haoshou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/haoshou\""
+        },
+        {
+          "path": "d/xingxiu/npc/boshou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boshou\""
+        }
+      ],
+      "short": "天山山路",
+      "source": "d/xingxiu/tianroad2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xingxiu/xxh1",
+        "northup": "d/xingxiu/xxroad4"
+      },
+      "file": "d/xingxiu/tianroad3.c",
+      "id": "d/xingxiu/tianroad3",
+      "item_desc": [
+        {
+          "label": "【深涧】",
+          "text": "深涧有三丈多宽，不知道能不能跳(jump)过去。\n\u001b009跳过去:jump valley\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是天山东麓，山风从山上吹来，你冷得瑟瑟发抖。路边是一片草原。\n西面一条深涧(valley)挡住了上山的路。",
+      "objects": [
+        {
+          "path": "kungfu/class/xingxiu/azi",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/xingxiu/azi\""
+        }
+      ],
+      "short": "天山山路",
+      "source": "d/xingxiu/tianroad3.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westup": "d/xingxiu/tianroad5"
+      },
+      "file": "d/xingxiu/tianroad4.c",
+      "id": "d/xingxiu/tianroad4",
+      "item_desc": [
+        {
+          "label": "【深涧】",
+          "text": "深涧有三丈多宽，不知道能不能跳(jump)过去。\n\u001b009跳过去:jump valley\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里是天山东麓，山风从山上吹来，你冷得瑟瑟发抖。路边是一片针叶\n林。石壁上盛开着一朵洁白的天山雪莲，一个采药人正在采药。东面一条深\n涧(valley)挡住了下山的路。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/caiyaoren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/caiyaoren\""
+        },
+        {
+          "path": "d/xingxiu/obj/xuelian",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/xuelian\""
+        }
+      ],
+      "short": "天山山路",
+      "source": "d/xingxiu/tianroad4.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xingxiu/tianroad4",
+        "enter": "d/xingxiu/cave",
+        "westup": "d/xingxiu/tianroad6"
+      },
+      "file": "d/xingxiu/tianroad5.c",
+      "id": "d/xingxiu/tianroad5",
+      "item_desc": [
+        {
+          "label": "【山洞】",
+          "text": "黑黢黢的山洞里飘出一阵阴风，吓得你直打哆嗦。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是天山东麓，山风从山上吹来，你冷得瑟瑟发抖。路边是一片针叶林。\n西边望去，顶峰遥遥可见。南边有个黑黢黢的山洞(cave)。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/caiyaoren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/caiyaoren\""
+        }
+      ],
+      "short": "天山山路",
+      "source": "d/xingxiu/tianroad5.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/xingxiu/tianroad5"
+      },
+      "file": "d/xingxiu/tianroad6.c",
+      "id": "d/xingxiu/tianroad6",
+      "item_desc": [
+        {
+          "label": "【风口】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_wind :)"
+        }
+      ],
+      "line": 8,
+      "long": "这里是天山顶峰。从这里向周围望去，帕米尔高原的风光尽收眼底。东面\n一条小路可以下山。山风(wind)凛冽，极为强劲，几乎无法站立。",
+      "objects": [],
+      "short": "天山顶峰",
+      "source": "d/xingxiu/tianroad6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/xxroad6",
+        "west": "d/xingxiu/wuchang3"
+      },
+      "file": "d/xingxiu/wuchang2.c",
+      "id": "d/xingxiu/wuchang2",
+      "line": 7,
+      "long": "山间平地，地上是嫩绿的小草，周围布了几棵桦树，山边有一\n眼清泉。草地上树着几个星宿老怪当年从少林寺偷来的木人，用来\n供星宿弟子练功所用。东西边紧邻着另一个练功场。",
+      "objects": [
+        {
+          "path": "d/xingxiu/obj/yangrou",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/yangrou.c\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "山间平地",
+      "source": "d/xingxiu/wuchang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/wuchang2"
+      },
+      "file": "d/xingxiu/wuchang3.c",
+      "id": "d/xingxiu/wuchang3",
+      "line": 7,
+      "long": "这里有点荒凉，小草也长得无精打采的，看来是星宿的底子毒\n练多了，毒素都聚集在这里，连草木也遭了殃。地上零零散散的摆\n了几个木人，有些破旧。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "山间平地",
+      "source": "d/xingxiu/wuchang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/xingxiu/xxh6"
+      },
+      "file": "d/xingxiu/xiaoyao.c",
+      "id": "d/xingxiu/xiaoyao",
+      "item_desc": [
+        {
+          "label": "wall",
+          "text": "星宿淫贼人人得而株之！\n"
+        }
+      ],
+      "line": 8,
+      "long": "这是一个粗糙的石洞，里面铺了几张臭哄哄的草垫子。垫子旁边\n是一些破酒罐子。洞壁(wall)上有些字迹。",
+      "objects": [],
+      "short": "逍遥洞",
+      "source": "d/xingxiu/xiaoyao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/jingji/enter",
+        "north": "d/xingxiu/xxh2",
+        "southup": "d/xingxiu/tianroad2",
+        "westup": "d/xingxiu/tianroad3"
+      },
+      "file": "d/xingxiu/xxh1.c",
+      "id": "d/xingxiu/xxh1",
+      "line": 7,
+      "long": "这里是星宿海边。说是海，其实是片湖泊和沼泽，地形十分险恶。\n东面石壁上一道裂缝通到一个山洞。",
+      "objects": [
+        {
+          "path": "kungfu/class/xingxiu/zhaixing",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xingxiu\")+\"/zhaixing\""
+        },
+        {
+          "path": "d/xingxiu/npc/gushou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gushou\""
+        },
+        {
+          "path": "d/xingxiu/npc/haoshou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/haoshou\""
+        },
+        {
+          "path": "d/xingxiu/npc/boshou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boshou\""
+        }
+      ],
+      "short": "星宿海",
+      "source": "d/xingxiu/xxh1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xingxiu/riyuedong",
+        "northeast": "d/xingxiu/xxh3",
+        "northwest": "d/xingxiu/xxh4",
+        "south": "d/xingxiu/xxh1"
+      },
+      "file": "d/xingxiu/xxh2.c",
+      "id": "d/xingxiu/xxh2",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "星宿海福地，日月洞洞天。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是星宿海边。说是海，其实是片湖泊和沼泽，地形十分险恶。\n这里左右两厢通向星宿海的深处，南边是星宿派总舵——日月洞。\n洞口立着一个牌子。",
+      "objects": [],
+      "short": "星宿海",
+      "source": "d/xingxiu/xxh2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/xingxiu/xxh5",
+        "southwest": "d/xingxiu/xxh2"
+      },
+      "file": "d/xingxiu/xxh3.c",
+      "id": "d/xingxiu/xxh3",
+      "line": 8,
+      "long": "这里是星宿海边。说是海，其实是片湖泊和沼泽，地形十分险恶。\n这里通向星宿海的深处。",
+      "objects": [
+        {
+          "path": "kungfu/class/xingxiu/tianlang",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/xingxiu/tianlang\""
+        }
+      ],
+      "short": "星宿海",
+      "source": "d/xingxiu/xxh3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/xingxiu/xxh5",
+        "southeast": "d/xingxiu/xxh2",
+        "west": "d/xingxiu/xxh6"
+      },
+      "file": "d/xingxiu/xxh4.c",
+      "id": "d/xingxiu/xxh4",
+      "line": 8,
+      "long": "这里是星宿海边。说是海，其实是片湖泊和沼泽，地形十分险恶。\n这里通向星宿海的深处。西面有一条新铺的石头路。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/haoshou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/haoshou\""
+        }
+      ],
+      "short": "星宿海",
+      "source": "d/xingxiu/xxh4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/xingxiu/xxh3",
+        "southwest": "d/xingxiu/xxh4"
+      },
+      "file": "d/xingxiu/xxh5.c",
+      "id": "d/xingxiu/xxh5",
+      "line": 8,
+      "long": "这里是星宿海的尽头。因为附近有野羊出没，所以星宿派弟子常常在此烤羊肉串\n吃。当打不到野羊时，他们就抢山下牧人的羊。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/boshou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/boshou\""
+        },
+        {
+          "path": "d/xingxiu/obj/yangrou",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/yangrou.c\""
+        }
+      ],
+      "short": "星宿海",
+      "source": "d/xingxiu/xxh5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/xxh4",
+        "enter": "d/xingxiu/xiaoyao"
+      },
+      "file": "d/xingxiu/xxh6.c",
+      "id": "d/xingxiu/xxh6",
+      "line": 8,
+      "long": "这是星宿海边有人用石头铺成的一条小道，周围弥漫着沼泽的瘴气和一\n种说不出来的香味。路边有个石洞。",
+      "objects": [
+        {
+          "path": "d/xingxiu/npc/caihua",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/caihua\""
+        }
+      ],
+      "short": "石道",
+      "source": "d/xingxiu/xxh6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/changan/xi-chengmen",
+        "west": "d/xingxiu/xxroad2"
+      },
+      "file": "d/xingxiu/xxroad1.c",
+      "id": "d/xingxiu/xxroad1",
+      "line": 7,
+      "long": "你走在一条青石大道上，尘土飞扬。东面是一座大城池，看城\n墙上旗帜飘扬，好象就是长安了。西面望去一片黄土和荒野。",
+      "objects": [],
+      "short": "大道",
+      "source": "d/xingxiu/xxroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/xxroad1",
+        "northup": "d/xingxiu/xxroad3"
+      },
+      "file": "d/xingxiu/xxroad2.c",
+      "id": "d/xingxiu/xxroad2",
+      "line": 7,
+      "long": "这是一条青石大道。东面隐约可以看到长安城的城墙。北面有\n座小山丘。",
+      "objects": [],
+      "short": "大道",
+      "source": "d/xingxiu/xxroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/xingxiu/xxroad2",
+        "westdown": "d/xingxiu/jiayuguan"
+      },
+      "file": "d/xingxiu/xxroad3.c",
+      "id": "d/xingxiu/xxroad3",
+      "item_desc": [
+        {
+          "label": "poem",
+          "text": "崖壁上刻着一首清平乐：\n\n  何  今  红  六  屈  不  望  天\n  时  日  旗  盘  指  到  断  高\n  缚  长  漫  山  行  长  南  云\n  得  缨  卷  上  程  城  飞  淡\n  苍  在  西  高  二  非  雁  \n  龙  手  风  峰  万  好  \n\t\t      汉\n\n你现在是好汉了！\n\n"
+        },
+        {
+          "label": "sky",
+          "text": "\n\t\t\t      \\/\t     \\/\n\t\t   /*=*\t \\/       \\/\n\t\t   (*=*=)\t \\/  \\/\n\t       {/*=**=/\t    \\/\n\t\t\t __\n\t\t\t/\\.\\_   \n\t       /\\  /\\  /  ...\\   /\\\n\t      / .\\/ .\\/    .. \\_/ .\\\n\t     /  ..\\  /    ... . \\  .\\      /\\\n\t    /凸凸凸\\/凸凸凸. ..凸\\凸.\\    / .\\  \n  _凸凸凸凸/     ..凸     凸凸凸..\\__.\\凸/  ..\\_凸凸凸凸凸凸凸凸凸凸凸凸_\n\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是一座不太高的小山。山顶望去，瓦蓝的天空(sky)飘着几朵淡淡的\n白云。一群大雁发出「嘎嘎」的叫声，从头上飞过。西面山下长城的残垣断\n壁依稀可辨。长城的尽头是一座雄伟的关隘。路旁有一处悬崖之上刻着首词\n(poem)。",
+      "objects": [],
+      "short": "六盘山",
+      "source": "d/xingxiu/xxroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/xingxiu/xxroad5",
+        "southdown": "d/xingxiu/tianroad3"
+      },
+      "file": "d/xingxiu/xxroad4.c",
+      "id": "d/xingxiu/xxroad4",
+      "line": 7,
+      "long": "你走在一条在山壁上人工开凿出来崎岖的小路上，这里，寒风凛冽，西面\n是望不见底的深涧。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/xingxiu/xxroad4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/xingxiu/cangku",
+        "north": "d/xingxiu/xxroad6",
+        "south": "d/xingxiu/xxroad4"
+      },
+      "file": "d/xingxiu/xxroad5.c",
+      "id": "d/xingxiu/xxroad5",
+      "line": 7,
+      "long": "山势在这里渐渐变得平缓，你已经可以听见西边山涧底的水声。东面有一\n个山洞。",
+      "objects": [
+        {
+          "path": "kungfu/class/xingxiu/chuchen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"xingxiu\")+\"/chuchen\""
+        }
+      ],
+      "short": "小路",
+      "source": "d/xingxiu/xxroad5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/xingxiu/xxroad5",
+        "west": "d/xingxiu/wuchang2"
+      },
+      "file": "d/xingxiu/xxroad6.c",
+      "id": "d/xingxiu/xxroad6",
+      "line": 7,
+      "long": "山间平地，地上是嫩绿的小草，周围布了几棵桦树，山边有一\n眼清泉。草地上树着几个星宿老怪当年从少林寺偷来的木人，显是\n星宿弟子练功所用。西边过去还有一块平地，也是练功的去处。",
+      "objects": [
+        {
+          "path": "d/xingxiu/obj/yangrou",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/yangrou.c\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "山间平地",
+      "source": "d/xingxiu/xxroad6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/xingxiu/shashan"
+      },
+      "file": "d/xingxiu/yueerquan.c",
+      "id": "d/xingxiu/yueerquan",
+      "item_desc": [
+        {
+          "label": "【峭壁】",
+          "text": "峭壁上似乎有一个洞(hole)。\n\u001b009钻洞:enter hole\n"
+        }
+      ],
+      "line": 5,
+      "long": "出乎你的意料之外，在沙漠中竟然有泉水。一泓清澈的泉水形成一个月牙的\n形状，因而得名月儿泉。南面是一片峭壁(cliff)，东边传来嗡嗡的声响。",
+      "objects": [],
+      "short": "月儿泉",
+      "source": "d/xingxiu/yueerquan.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/xingxiu/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 143,
+    "exits_dynamic": 0,
+    "exits_resolved": 143,
+    "exits_static": 143,
+    "exits_unresolved": 0,
+    "object_ref_entries": 50,
+    "rooms": 55,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 28,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

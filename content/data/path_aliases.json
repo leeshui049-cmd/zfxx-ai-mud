@@ -1,0 +1,48 @@
+{
+  "schema": "zfxx-path-aliases/1",
+  "area": "d/city",
+  "generator": "content/tools/extract_city.py",
+  "note": "内容错路径的别名表：键是 LPC 语义下的原解析结果（纯相对名相对房间目录拼出来的 id），值给出修正后的目标。只收录能证明目标文件存在的条目；证明不了的继续按缺失处理，不建别名。别名只作用于 zfxx_next 的数据管线，不改 ZFXX 源码。",
+  "aliases": {
+    "d/city/d/city/khy/b1": {
+      "kind": "exit",
+      "target": "d/city/khy/b1",
+      "reason": "d/city/khy.c 的 up 出口写成 \"d/city/khy/b1\"，漏写前导 /；按 LPC 纯相对名规则会相对房间目录拼成 d/city/d/city/khy/b1。原意是 mudlib 根路径，根下目标文件存在。",
+      "src": "d/city/khy.c:12",
+      "evidence": "d/city/khy/b1.c 存在；d/city/khy/b1.c:7 set(\"short\", HIC\"快活温泉\"NOR\"\") → short=快活温泉",
+      "literal": "d/city/khy/b1"
+    },
+    "d/city/d/xuantian/work": {
+      "kind": "exit",
+      "target": "d/xuantian/work",
+      "reason": "d/city/work1.c 的 east 出口写成 \"d/xuantian/work\"，漏写前导 /；按 LPC 纯相对名规则会相对房间目录拼成 d/city/d/xuantian/work。原意是 mudlib 根路径，根下目标文件存在。",
+      "src": "d/city/work1.c:20",
+      "evidence": "d/xuantian/work.c 存在；d/xuantian/work.c:8 set(\"short\", \"谷物加工厂\") → short=谷物加工厂",
+      "literal": "d/xuantian/work"
+    },
+    "d/city/adm/npc/licai": {
+      "kind": "object",
+      "target": "adm/npc/licai",
+      "reason": "d/city/qianzhuang.c 的 objects 键写成 \"adm/npc/licai\"，漏写前导 /；按 LPC 纯相对名规则会相对房间目录拼成 d/city/adm/npc/licai。原意是 mudlib 根路径下的 NPC，根下目标文件存在。",
+      "src": "d/city/qianzhuang.c:22",
+      "evidence": "adm/npc/licai.c 存在；adm/npc/licai.c:10 set_name(HIY \"理财钱老板\"NOR, ({ \"lc\", \"lc\" })) → name=理财钱老板",
+      "literal": "adm/npc/licai"
+    },
+    "d/city/adm/npc/beastseller": {
+      "kind": "object",
+      "target": "adm/npc/beastseller",
+      "reason": "d/city/shiji.c 的 objects 键写成 \"adm/npc/beastseller\"，漏写前导 /；按 LPC 纯相对名规则会相对房间目录拼成 d/city/adm/npc/beastseller。原意是 mudlib 根路径下的 NPC，根下目标文件存在。",
+      "src": "d/city/shiji.c:21",
+      "evidence": "adm/npc/beastseller.c 存在；adm/npc/beastseller.c:33 set_name(HIY\"幻兽商人\"NOR, ({ \"shang ren\", \"ren\", \"shangren\" })) → name=幻兽商人",
+      "literal": "adm/npc/beastseller"
+    },
+    "d/city/wuguan/adm/npc/renou": {
+      "kind": "object",
+      "target": "adm/npc/renou",
+      "reason": "d/city/wuguan/wuchang4.c 的 objects 键写成 \"adm/npc/renou\"，漏写前导 /；按 LPC 纯相对名规则会相对房间目录拼成 d/city/wuguan/adm/npc/renou。原意是 mudlib 根路径下的 NPC，根下目标文件存在。",
+      "src": "d/city/wuguan/wuchang4.c:35",
+      "evidence": "adm/npc/renou.c 存在；adm/npc/renou.c:7 set_name(HIM \"测试人偶\"NOR, ({\"ren\"})) → name=测试人偶",
+      "literal": "adm/npc/renou"
+    }
+  }
+}

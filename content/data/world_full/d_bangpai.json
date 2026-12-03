@@ -1,0 +1,138 @@
+{
+  "area": "d/bangpai",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "south": "d/bangpai/map/guangchang"
+      },
+      "file": "d/bangpai/map/biguan.c",
+      "id": "d/bangpai/map/biguan",
+      "line": 9,
+      "long": "这里是帮内众兄弟闭关的地方，安静异常。",
+      "objects": [],
+      "short": "闭关室",
+      "source": "d/bangpai/map/biguan.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/bangpai/map/chufang"
+      },
+      "file": "d/bangpai/map/caiyuan.c",
+      "id": "d/bangpai/map/caiyuan",
+      "line": 8,
+      "long": "菜园子。\n",
+      "objects": [
+        {
+          "path": "d/bangpai/plant/laonong",
+          "quantity": 1,
+          "raw": "\"/d/bangpai/plant/laonong\""
+        }
+      ],
+      "short": "菜园",
+      "source": "d/bangpai/map/caiyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/bangpai/map/caiyuan",
+        "west": "d/bangpai/map/guangchang"
+      },
+      "file": "d/bangpai/map/chufang.c",
+      "id": "d/bangpai/map/chufang",
+      "line": 8,
+      "long": "这里是厨房，兄弟们聚餐的地方。",
+      "objects": [],
+      "short": "厨房",
+      "source": "d/bangpai/map/chufang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/bangpai/map/chufang",
+        "north": "d/bangpai/map/biguan",
+        "south": "d/bangpai/map/liangong",
+        "west": "d/bangpai/map/liandan"
+      },
+      "file": "d/bangpai/map/guangchang.c",
+      "id": "d/bangpai/map/guangchang",
+      "line": 8,
+      "long": "这里是帮派广场，是兄弟们聚会的地方。",
+      "objects": [],
+      "short": "帮会广场",
+      "source": "d/bangpai/map/guangchang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/bangpai/map/guangchang"
+      },
+      "file": "d/bangpai/map/liandan.c",
+      "id": "d/bangpai/map/liandan",
+      "line": 8,
+      "long": "这里是帮内炼丹的地方，周围炼丹炉林立，火焰升腾。",
+      "objects": [],
+      "short": "炼丹房",
+      "source": "d/bangpai/map/liandan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/bangpai/map/guangchang"
+      },
+      "file": "d/bangpai/map/liangong.c",
+      "id": "d/bangpai/map/liangong",
+      "line": 7,
+      "long": "这里是兄弟们锻炼武功的地方，宽广而偌大。",
+      "objects": [],
+      "short": "练功区",
+      "source": "d/bangpai/map/liangong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/bangpai/map/caiyuan"
+      },
+      "file": "d/bangpai/map/muchang.c",
+      "id": "d/bangpai/map/muchang",
+      "item_desc": [
+        {
+          "label": "牌子",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_paizi :)"
+        }
+      ],
+      "line": 7,
+      "long": "牧场。",
+      "objects": [
+        {
+          "path": "d/bangpai/farm/laonong",
+          "quantity": 1,
+          "raw": "\"/d/bangpai/farm/laonong\""
+        }
+      ],
+      "short": "牧场",
+      "source": "d/bangpai/map/muchang.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/bangpai/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 11,
+    "exits_dynamic": 0,
+    "exits_resolved": 11,
+    "exits_static": 11,
+    "exits_unresolved": 0,
+    "object_ref_entries": 2,
+    "rooms": 7,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 2,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

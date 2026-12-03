@@ -1,0 +1,11 @@
+{
+  "name": "npc_panel_payload",
+  "description": "非等价对照：同样 look youxun，但按完整 payload 比较 007/009，用于演示「文案差异」归类。已知原服面板多出手/武功/体质/内力/装备行，009 多出禁言/组队/查看技能等动作，新内核只有购物动作。",
+  "expect_equivalent": false,
+  "compare": {
+    "channels": [7, 9]
+  },
+  "steps": [
+    {"send": "look youxun"}
+  ]
+}

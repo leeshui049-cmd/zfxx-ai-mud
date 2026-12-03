@@ -1,0 +1,20 @@
+{
+  "telnet_port": 16001,
+  "checks": {
+    "khy_look_shows_up_short_name": true,
+    "khy_look_has_no_missing_room": true,
+    "khy_go_up_enters_room": true,
+    "work1_look_shows_grain_mill": true,
+    "work1_go_east_is_migration_boundary": true,
+    "work1_go_east_has_no_missing_room": true,
+    "qianzhuang_look_shows_licai_npc": true,
+    "qianzhuang_look_names_licai_path": true,
+    "wuchang4_look_shows_renou_npc": true,
+    "wuchang4_look_names_renou_path": true,
+    "port_16001_released": true
+  },
+  "exit_codes": {
+    "capture": 0,
+    "server": 1
+  }
+}

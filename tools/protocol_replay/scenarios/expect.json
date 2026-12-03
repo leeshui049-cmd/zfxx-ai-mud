@@ -1,0 +1,681 @@
+{
+  "login_room": {
+    "login": {
+      "channels": [
+        6,
+        21,
+        2,
+        4,
+        3,
+        100,
+        12
+      ],
+      "sequence": [
+        6,
+        21,
+        2,
+        4,
+        3
+      ],
+      "prefixes": {
+        "12": "$5,5,25,40#"
+      },
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "中央广场"
+        },
+        {
+          "channel": 6,
+          "split": "$zj#",
+          "min_count": 5
+        },
+        {
+          "channel": 12,
+          "split": "║",
+          "some": {
+            "contains": "气血"
+          }
+        }
+      ]
+    },
+    "look": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "forbidden_channels": [
+        0
+      ],
+      "prefixes": {
+        "3": "east:"
+      },
+      "not_contains": [
+        "什么？",
+        "你要看什么？"
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "中央广场"
+        },
+        {
+          "channel": 3,
+          "split": "$zj#",
+          "min_count": 5,
+          "some": {
+            "contains": "北大街"
+          }
+        },
+        {
+          "channel": 4,
+          "contains": "广场"
+        }
+      ]
+    }
+  },
+  "npc_panel": {
+    "move_north": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "北大街"
+        }
+      ]
+    },
+    "move_east": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "宝昌客栈"
+        }
+      ]
+    },
+    "look_npc": {
+      "channels": [
+        7,
+        9
+      ],
+      "sequence": [
+        7,
+        9
+      ],
+      "prefixes": {
+        "9": "$4,4,10,32#"
+      },
+      "fields": [
+        {
+          "channel": 7,
+          "split": "$br#",
+          "index": 0,
+          "equals": "店小二(xiao er)"
+        },
+        {
+          "channel": 7,
+          "split": "$br#",
+          "some": {
+            "contains": "〖气血〗"
+          }
+        },
+        {
+          "channel": 7,
+          "split": "$br#",
+          "some": {
+            "contains": "〖精神〗"
+          }
+        },
+        {
+          "channel": 9,
+          "split": "$zj#",
+          "some": {
+            "contains": "查看技能:skills /d/city/npc/xiaoer"
+          }
+        },
+        {
+          "channel": 9,
+          "split": "$zj#",
+          "some": {
+            "contains": "给予:give xiao er"
+          }
+        }
+      ]
+    }
+  },
+  "skills_learn": {
+    "move_north": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "北大街"
+        }
+      ]
+    },
+    "apprentice": {
+      "contains": [
+        "恭喜您成为",
+        "师父"
+      ],
+      "forbidden_channels": [
+        0
+      ]
+    },
+    "skills": {
+      "channels": [
+        7,
+        9,
+        20
+      ],
+      "sequence": [
+        7,
+        9,
+        20
+      ],
+      "prefixes": {
+        "9": "$2,2,9,37#"
+      },
+      "fields": [
+        {
+          "channel": 7,
+          "contains": "目前所学到的所有技能"
+        },
+        {
+          "channel": 9,
+          "contains": "评价："
+        },
+        {
+          "channel": 20,
+          "contains": "向欧阳克请教"
+        },
+        {
+          "channel": 20,
+          "contains": "learn ouyangke "
+        }
+      ]
+    },
+    "learn_prompt": {
+      "channels": [
+        1
+      ],
+      "prefixes": {
+        "1": "请输入学习次数："
+      },
+      "fields": [
+        {
+          "channel": 1,
+          "split": "$zj#",
+          "index": 0,
+          "contains": "请输入学习次数"
+        },
+        {
+          "channel": 1,
+          "split": "$zj#",
+          "index": 1,
+          "startswith": "learn ouyangke "
+        }
+      ]
+    },
+    "learn_count": {
+      "contains": [
+        "你开始向欧阳克请教"
+      ],
+      "forbidden_channels": [
+        1
+      ]
+    }
+  },
+  "status_012": {
+    "login": {
+      "channels": [
+        12
+      ],
+      "prefixes": {
+        "12": "$5,5,25,40#"
+      },
+      "fields": [
+        {
+          "channel": 12,
+          "split": "║",
+          "min_count": 8
+        },
+        {
+          "channel": 12,
+          "split": "║",
+          "index": 0,
+          "contains": "姓名："
+        },
+        {
+          "channel": 12,
+          "split": "║",
+          "some": {
+            "contains": "气血."
+          }
+        },
+        {
+          "channel": 12,
+          "split": "║",
+          "some": {
+            "contains": "内力."
+          }
+        },
+        {
+          "channel": 12,
+          "split": "║",
+          "some": {
+            "contains": "精神."
+          }
+        }
+      ]
+    },
+    "look": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "中央广场"
+        }
+      ]
+    }
+  },
+  "combat": {
+    "move_south": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "南大街"
+        }
+      ]
+    },
+    "fight": {
+      "channels": [
+        12
+      ],
+      "prefixes": {
+        "12": "$6,6,25,40#"
+      },
+      "contains": [
+        "小混混"
+      ],
+      "fields": [
+        {
+          "channel": 12,
+          "split": "║",
+          "some": {
+            "contains": "我："
+          }
+        },
+        {
+          "channel": 12,
+          "split": "║",
+          "some": {
+            "contains": "敌：小混混"
+          }
+        },
+        {
+          "channel": 12,
+          "split": "║",
+          "some": {
+            "contains": "忙乱"
+          }
+        }
+      ]
+    },
+    "halt": {
+      "channels": [
+        12
+      ],
+      "prefixes": {
+        "12": "$5,5,25,40#"
+      },
+      "fields": [
+        {
+          "channel": 12,
+          "split": "║",
+          "index": 0,
+          "contains": "姓名："
+        }
+      ]
+    }
+  },
+  "move": {
+    "north": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "北大街"
+        }
+      ]
+    },
+    "east": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "宝昌客栈"
+        }
+      ]
+    },
+    "west": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "北大街"
+        }
+      ]
+    },
+    "south": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "中央广场"
+        }
+      ]
+    }
+  },
+  "reg_command_tuna": {
+    "tuna": {
+      "channels": [
+        12
+      ],
+      "contains": [
+        "你还是先学些呼吸吐呐的技巧！"
+      ],
+      "not_contains": [
+        "什么？"
+      ],
+      "fields": [
+        {
+          "channel": 12,
+          "split": "║",
+          "index": 0,
+          "contains": "姓名："
+        }
+      ]
+    }
+  },
+  "reg_command_id": {
+    "id": {
+      "contains": [
+        "你身上没有任何东西。"
+      ],
+      "not_contains": [
+        "什么？"
+      ]
+    }
+  },
+  "reg_missing_frame_008_youxun": {
+    "look_youxun": {
+      "channels": [
+        7,
+        8,
+        9
+      ],
+      "sequence": [
+        7,
+        8,
+        9
+      ],
+      "forbidden_channels": [
+        12
+      ],
+      "fields": [
+        {
+          "channel": 7,
+          "contains": "游讯"
+        },
+        {
+          "channel": 8,
+          "contains": "发呆神功"
+        },
+        {
+          "channel": 8,
+          "contains": "打听"
+        },
+        {
+          "channel": 9,
+          "contains": "购物"
+        },
+        {
+          "channel": 9,
+          "contains": "查看技能"
+        }
+      ]
+    }
+  },
+  "reg_missing_frame_009_quest": {
+    "quest": {
+      "channels": [
+        7,
+        9
+      ],
+      "sequence": [
+        7,
+        9
+      ],
+      "prefixes": {
+        "9": "$2,2,9,31#"
+      },
+      "contains": [
+        "师门任务",
+        "返回师门",
+        "自动师门"
+      ],
+      "fields": [
+        {
+          "channel": 7,
+          "contains": "师门任务"
+        },
+        {
+          "channel": 9,
+          "split": "$zj#",
+          "some": {
+            "contains": "返回师门:recalle"
+          }
+        },
+        {
+          "channel": 9,
+          "split": "$zj#",
+          "some": {
+            "contains": "自动师门:zdsm"
+          }
+        }
+      ]
+    }
+  },
+  "reg_escape_khy_long": {
+    "look_khy": {
+      "channels": [
+        2,
+        4,
+        3
+      ],
+      "sequence": [
+        2,
+        4,
+        3
+      ],
+      "contains": [
+        "快活温泉",
+        "精神一爽!特大消息"
+      ],
+      "not_contains": [
+        "精神一爽!\\特大消息"
+      ],
+      "fields": [
+        {
+          "channel": 4,
+          "contains": "精神一爽!特大消息"
+        }
+      ]
+    }
+  },
+  "reg_trailing_br_paizi": {
+    "look_paizi": {
+      "channels": [
+        7,
+        9
+      ],
+      "contains": [
+        "楼上雅房"
+      ],
+      "fields": [
+        {
+          "channel": 7,
+          "regex": "银子。$"
+        },
+        {
+          "channel": 7,
+          "not_contains": "$br#"
+        }
+      ]
+    }
+  },
+  "reg_score_text": {
+    "score": {
+      "channels": [
+        7
+      ],
+      "contains": [
+        "【布衣平民】",
+        "普通百姓",
+        "【种族】",
+        "人类",
+        "【性别】",
+        "男性",
+        "【性格】",
+        "暂无性格",
+        "暂无人氏"
+      ],
+      "not_contains": [
+        "什么？"
+      ],
+      "fields": [
+        {
+          "channel": 7,
+          "contains": "普通百姓"
+        }
+      ]
+    }
+  },
+  "reg_arrival_text_order": {
+    "move_north": {
+      "first_label": "002",
+      "sequence_labels": [
+        2,
+        4,
+        3,
+        "text"
+      ],
+      "contains": [
+        "你来到了 北大街"
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "北大街"
+        }
+      ]
+    },
+    "move_south": {
+      "first_label": "002",
+      "sequence_labels": [
+        2,
+        4,
+        3,
+        "text"
+      ],
+      "contains": [
+        "你来到了 中央广场"
+      ],
+      "fields": [
+        {
+          "channel": 2,
+          "contains": "中央广场"
+        }
+      ]
+    }
+  }
+}

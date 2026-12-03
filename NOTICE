@@ -1,0 +1,27 @@
+ZFXX AI MUD
+Copyright (C) 2026 the ZFXX AI MUD contributors
+
+This project's own code (startup tools, AI gateway, LAN discovery, client
+patch tooling, documentation) is free software: you can redistribute it
+and/or modify it under the terms of the GNU Affero General Public License as
+published by the Free Software Foundation, either version 3 of the License,
+or (at your option) any later version. See LICENSE for the full text.
+
+Third-party components:
+
+* FluffOS (driver/) is distributed under the upstream LPmud/MudOS copyright
+  terms: modification and redistribution are permitted, but the source code
+  and binaries may not be used for monetary gain. The upstream license text
+  is included verbatim as driver/LICENSE. FluffOS is not MIT-licensed.
+
+* The ZFXX mudlib (mudlib/) and the upstream Android client are third-party
+  works. No LICENSE or COPYING file was found in the upstream packages; the
+  `grant/` directories are wizard command-authorization files, not licenses.
+  They are included here based on the rightsholder's public redistribution
+  statement. This is a statement of provenance, not a verified license.
+
+* The patched Android client in client/ is derived from the upstream client
+  with this project's patch tooling. The original APK is not redistributed.
+
+Original author credits embedded in the mudlib source comments are kept.
+See PROVENANCE.md for details.

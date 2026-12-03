@@ -1,0 +1,2280 @@
+{
+  "area": "d/wudu",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/wudu/wdsl4",
+        "south": "d/wudu/baidu2"
+      },
+      "file": "d/wudu/baidu1.c",
+      "id": "d/wudu/baidu1",
+      "line": 6,
+      "long": "这里是五毒教饲养毒物的地方，山壁旁有一个天然的石洞，里面\n黑漆漆的看不清楚。一阵山风吹来，你闻到一股腥味。洞口有几个五\n毒教弟子正在闲聊。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/jiaotu",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotu\""
+        }
+      ],
+      "short": "百毒窟外",
+      "source": "d/wudu/baidu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/baidu5",
+        "north": "d/wudu/baidu1",
+        "south": "d/wudu/baidu3",
+        "west": "d/wudu/baidu4"
+      },
+      "file": "d/wudu/baidu2.c",
+      "id": "d/wudu/baidu2",
+      "line": 15,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多\n钟乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身\n旁忽然传来一阵“咝咝”的声音。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "百毒窟",
+      "source": "d/wudu/baidu2.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/baidu2"
+      },
+      "file": "d/wudu/baidu3.c",
+      "id": "d/wudu/baidu3",
+      "line": 15,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多钟\n乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身旁忽\n然传来一阵“咝咝”的声音。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "百毒窟",
+      "source": "d/wudu/baidu3.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/baidu2"
+      },
+      "file": "d/wudu/baidu4.c",
+      "id": "d/wudu/baidu4",
+      "line": 15,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多钟\n乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身旁忽\n然传来一阵“咝咝”的声音。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "百毒窟",
+      "source": "d/wudu/baidu4.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudu/baidu2"
+      },
+      "file": "d/wudu/baidu5.c",
+      "id": "d/wudu/baidu5",
+      "line": 15,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多钟\n乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身旁忽\n然传来一阵“咝咝”的声音。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "百毒窟",
+      "source": "d/wudu/baidu5.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/bingqi",
+        "north": "d/wudu/chufang",
+        "south": "d/wudu/lianwu"
+      },
+      "file": "d/wudu/beiyuan.c",
+      "id": "d/wudu/beiyuan",
+      "line": 5,
+      "long": "这里是北院，院子里静悄悄的。北面有一个厨房，远远飘来一股\n饭香，想是该开饭了。  ",
+      "objects": [],
+      "short": "北院",
+      "source": "d/wudu/beiyuan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/milin8",
+        "southwest": "d/wudu/bianzhai3",
+        "west": "d/wudu/bianzhai2"
+      },
+      "file": "d/wudu/bianzhai1.c",
+      "id": "d/wudu/bianzhai1",
+      "line": 5,
+      "long": "这里已是苗疆地界，只觉得山清水秀，风景与中原大不相同。你\n走在路上，不时会碰到少男少女在路边田野里载歌载舞，顿时只觉心\n情舒畅，但愿终老此乡。南面就是有名的黑森林了。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "边寨风情",
+      "source": "d/wudu/bianzhai1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/bianzhai1",
+        "south": "d/wudu/bianzhai3"
+      },
+      "file": "d/wudu/bianzhai2.c",
+      "id": "d/wudu/bianzhai2",
+      "line": 5,
+      "long": "这里已是苗疆地界，只觉得山清水秀，风景与中原大不相同。你\n走在路上，不时会碰到少男少女在路边田野里载歌载舞，顿时觉得心\n情舒畅，但愿终老此乡。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/youngboy",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youngboy\""
+        }
+      ],
+      "short": "边寨风情",
+      "source": "d/wudu/bianzhai2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/jiang1",
+        "north": "d/wudu/bianzhai2",
+        "northeast": "d/wudu/bianzhai1"
+      },
+      "file": "d/wudu/bianzhai3.c",
+      "id": "d/wudu/bianzhai3",
+      "line": 5,
+      "long": "这里已是苗疆地界，只觉得山清水秀，风景与中原大不相同。你\n走在路上，不时会碰到少男少女在路边田野里载歌载舞，顿时只觉心\n情舒畅，但愿终老此乡。东面有一条江水拦住去路。",
+      "objects": [],
+      "short": "边寨风情",
+      "source": "d/wudu/bianzhai3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudu/beiyuan"
+      },
+      "file": "d/wudu/bingqi.c",
+      "id": "d/wudu/bingqi",
+      "line": 5,
+      "long": "这里是五毒教存放武器的地方，四面靠墙全是兵器架，上面插满\n了各种兵器。  ",
+      "objects": [
+        {
+          "path": "d/wudu/obj/ganggou",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/ganggou\""
+        },
+        {
+          "path": "d/wudu/obj/woodjian",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/woodjian\""
+        }
+      ],
+      "short": "兵器房",
+      "source": "d/wudu/bingqi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/sl7"
+      },
+      "file": "d/wudu/caodi.c",
+      "id": "d/wudu/caodi",
+      "line": 5,
+      "long": "这里是林中的一片空地，四周被参天的古松环抱着，当中是一片\n绿油油的草地。草地中央地上有一个拳头大小的小洞，旁边丈许方圆\n寸草不生，露出红褐色的土壤。四周一片寂静，草地上阳光明媚，但\n你的心情却一也不轻松，这里该不会有什么危险吧？",
+      "objects": [
+        {
+          "path": "clone/beast/jinshewang",
+          "quantity": 1,
+          "raw": "\"/clone/beast/jinshewang\""
+        }
+      ],
+      "short": "草地",
+      "source": "d/wudu/caodi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudu/shanlu3",
+        "south": "d/wudu/zhushe"
+      },
+      "file": "d/wudu/caoping.c",
+      "id": "d/wudu/caoping",
+      "line": 5,
+      "long": "山顶上有一大片开阔地，蓝蓝的天上飘着几朵白云，脚下是绿油\n油的草地，浅浅的刚好可以盖过脚面，散发着一种诱人的芳香舒服的\n人直想躺在上面打滚。前面有几间简陋的竹舍。",
+      "objects": [],
+      "short": "卧龙岗上",
+      "source": "d/wudu/caoping.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/beiyuan"
+      },
+      "file": "d/wudu/chufang.c",
+      "id": "d/wudu/chufang",
+      "line": 5,
+      "long": "这里是五毒教的厨房，平常弟子们饿了可以到这里要 (yao)些食\n物。房中灶火正旺，一个大厨师正忙的满头大汗。屋角放着一个大水\n缸。  ",
+      "objects": [
+        {
+          "path": "d/wudu/obj/ganchai",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/ganchai\""
+        },
+        {
+          "path": "d/wudu/obj/hulu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/hulu\""
+        },
+        {
+          "path": "d/wudu/npc/tian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tian\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/wudu/chufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/cun2",
+        "west": "d/wudu/jiang2"
+      },
+      "file": "d/wudu/cun1.c",
+      "id": "d/wudu/cun1",
+      "line": 5,
+      "long": "这里是桃花江边的一个小村，村口有几个农家的小孩正在大树底\n下玩耍。远远的升起缕缕炊烟，忙碌了一天的人们开始做饭了。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/kid",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "小村口",
+      "source": "d/wudu/cun1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/cun3",
+        "south": "d/wudu/minju1",
+        "west": "d/wudu/cun1"
+      },
+      "file": "d/wudu/cun2.c",
+      "id": "d/wudu/cun2",
+      "line": 5,
+      "long": "走在小村的石板路上，两旁都是用青石砌成的房屋。村子里静悄\n悄的，看不到行人，偶尔传来一两声狗叫。 ",
+      "objects": [],
+      "short": "小村",
+      "source": "d/wudu/cun2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/cun4",
+        "north": "d/wudu/minju2",
+        "west": "d/wudu/cun2"
+      },
+      "file": "d/wudu/cun3.c",
+      "id": "d/wudu/cun3",
+      "line": 5,
+      "long": "走在小村的石板路上，两旁都是用青石砌成的房屋。村子里静悄\n悄的，看不到行人，偶尔传来一两声狗叫。 ",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "小村",
+      "source": "d/wudu/cun3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/minju3",
+        "northeast": "d/wudu/cun5",
+        "southeast": "d/wudu/cun6",
+        "west": "d/wudu/cun3"
+      },
+      "file": "d/wudu/cun4.c",
+      "id": "d/wudu/cun4",
+      "line": 5,
+      "long": "走在小村的石板路上，两旁都是用青石砌成的房屋。村子里静悄\n悄的，看不到行人，偶尔传来一两声狗叫。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/boy",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/boy\""
+        }
+      ],
+      "short": "小村",
+      "source": "d/wudu/cun4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/minju4",
+        "southeast": "d/wudu/cun7",
+        "southwest": "d/wudu/cun4"
+      },
+      "file": "d/wudu/cun5.c",
+      "id": "d/wudu/cun5",
+      "line": 5,
+      "long": "走在小村的石板路上，两旁都是用青石砌成的房屋。村子里静悄\n悄的，看不到行人，偶尔传来一两声狗叫。 ",
+      "objects": [],
+      "short": "小村",
+      "source": "d/wudu/cun5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wudu/cun7",
+        "northwest": "d/wudu/cun4",
+        "southeast": "d/wudu/minju6",
+        "southwest": "d/wudu/minju5"
+      },
+      "file": "d/wudu/cun6.c",
+      "id": "d/wudu/cun6",
+      "line": 5,
+      "long": "走在小村的石板路上，两旁都是用青石砌成的房屋。村子里静悄\n悄的，看不到行人，偶尔传来一两声狗叫。 ",
+      "objects": [],
+      "short": "小村",
+      "source": "d/wudu/cun6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/minju7",
+        "northwest": "d/wudu/cun5",
+        "southeast": "d/wudu/cun8",
+        "southwest": "d/wudu/cun6"
+      },
+      "file": "d/wudu/cun7.c",
+      "id": "d/wudu/cun7",
+      "line": 5,
+      "long": "走在小村的石板路上，两旁都是用青石砌成的房屋。东边有一座\n学堂，里面传来朗朗的读书声。 ",
+      "objects": [],
+      "short": "小村",
+      "source": "d/wudu/cun7.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudu/cun7"
+      },
+      "file": "d/wudu/cun8.c",
+      "id": "d/wudu/cun8",
+      "line": 5,
+      "long": "这里是小村的东头。因为暴雨刚过，地上一片泥泞，路非常不好\n走。顺着这条路一直向东走一两个时辰就可到青石坪了，那里是这附\n近最大的镇子。",
+      "objects": [],
+      "short": "村东口",
+      "source": "d/wudu/cun8.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/lianwu",
+        "west": "d/wudu/wdsl7"
+      },
+      "file": "d/wudu/damen.c",
+      "id": "d/wudu/damen",
+      "line": 6,
+      "long": "这里是一座隐没于山林中的大宅院，高高的围墙，朱红色的大门，\n好象是一座有钱人家的避暑别院。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/jiaotu",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/jiaotu\""
+        },
+        {
+          "path": "kungfu/class/wudu/jiaotou",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudu\") + \"/jiaotou\""
+        }
+      ],
+      "short": "五毒教大门",
+      "source": "d/wudu/damen.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/huayuan1",
+        "north": "d/wudu/shufang",
+        "south": "d/wudu/jingshi",
+        "west": "d/wudu/lianwu"
+      },
+      "file": "d/wudu/dating.c",
+      "id": "d/wudu/dating",
+      "line": 5,
+      "long": "这里是个宽广的大厅，高大的盘龙柱一人都合抱不过来。这里是\n平日教主召集教众们议事的地方，大厅正中供奉着五圣--毒蛇，蜘蛛，\n蜈蚣，蝎子蟾蜍的画像。几位长老正坐在厅中议事 。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudu/qiyunao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudu\") + \"/qiyunao\""
+        },
+        {
+          "path": "kungfu/class/wudu/panxiuda",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudu\") + \"/panxiuda\""
+        },
+        {
+          "path": "kungfu/class/wudu/cenqisi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudu\") + \"/cenqisi\""
+        }
+      ],
+      "short": "大厅",
+      "source": "d/wudu/dating.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/wudu/dijiao.c",
+      "id": "d/wudu/dijiao",
+      "item_desc": [
+        {
+          "label": "草席",
+          "text": "\n一张厚厚的草席盖在洞口，遮住了外面的阳光。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一个阴暗的地窖，头顶被一张草席(xi)挡住了光线。地窖里\n存放着一些准备过冬的食物，都整齐的堆放在木板上。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/wudu/obj/shibing",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/shibing\""
+        },
+        {
+          "path": "d/wudu/obj/huluobu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/huluobu\""
+        },
+        {
+          "path": "d/wudu/obj/tudou",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/tudou\""
+        }
+      ],
+      "short": "地窖",
+      "source": "d/wudu/dijiao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/wudu/dongxue.c",
+      "id": "d/wudu/dongxue",
+      "line": 6,
+      "long": "这里是洞壁高处的一个洞穴，地方小得只能容纳一个人存身。这\n里黑洞洞的什么也看不见，只有洞旁的一株奇异的小草，叶面闪烁着\n点点的磷光，显得鬼魅异常。",
+      "notes": [
+        "short 定义了 2 次，取第一个可解析值",
+        "存在多个 heredoc long，取第一个",
+        "long 定义了 2 次",
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [
+        {
+          "path": "d/wudu/obj/duanchang",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/duanchang\""
+        }
+      ],
+      "short": "洞穴",
+      "source": "d/wudu/dongxue.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/wudu/duchuan.c",
+      "id": "d/wudu/duchuan",
+      "line": 5,
+      "long": "一叶小舟，最多也就能载七、八个人。一名六十多岁的老艄公手\n持长竹篙，正在船尾吃力地撑着船。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "渡船",
+      "source": "d/wudu/duchuan.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/huating3",
+        "south": "d/wudu/huating2",
+        "west": "d/wudu/huayuan1"
+      },
+      "file": "d/wudu/huating1.c",
+      "id": "d/wudu/huating1",
+      "line": 5,
+      "long": "这里是一个幽雅别致的花厅，四周挂着碧纱的幔帐，屋角香炉中\n飘着一股奇异的香气。有一个粉红衣裙的少女正坐在窗边发呆，听见\n脚步声不觉瞟了你一样，秀眉微微一颦，似乎不太高兴。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudu/hetieshou",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudu\") + \"/hetieshou\""
+        }
+      ],
+      "short": "花厅",
+      "source": "d/wudu/huating1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/huating1",
+        "west": "d/wudu/huayuan2"
+      },
+      "file": "d/wudu/huating2.c",
+      "id": "d/wudu/huating2",
+      "item_desc": [
+        {
+          "label": "香炉",
+          "text": "\u001b[33m\n这是一座青铜香炉，模样颇为古旧，香炉周围似乎有移动过的痕迹。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 6,
+      "long": "这里是一个花园中的小亭子，雕梁画栋，古色古香。亭子\n当中立着座青铜香炉(lu)，炉中正冒着许许清烟，也不知是燃\n着什么东西，烟味颇为刺鼻。",
+      "objects": [],
+      "short": "栖凤亭",
+      "source": "d/wudu/huating2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/huating1",
+        "west": "d/wudu/huayuan3"
+      },
+      "file": "d/wudu/huating3.c",
+      "id": "d/wudu/huating3",
+      "item_desc": [
+        {
+          "label": "图",
+          "text": "\u001b[1;33m\n你只见图中少女手持钢钩，含笑而立。恍惚间你似乎觉得有无\n数道剑气扑面而来。这里面似乎隐含着某种奥秘。\n\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 6,
+      "long": "这里是一个花园中的小亭子，雕梁画栋，古色古香。壁上\n挂着一幅「月下舞剑图」。",
+      "objects": [],
+      "short": "腾蛟亭",
+      "source": "d/wudu/huating3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/huating1",
+        "north": "d/wudu/huayuan3",
+        "south": "d/wudu/huayuan2",
+        "west": "d/wudu/dating"
+      },
+      "file": "d/wudu/huayuan1.c",
+      "id": "d/wudu/huayuan1",
+      "line": 5,
+      "long": "这里是个花园，一年四季都生长着各种奇异的花草，在阳光下发\n出七彩妖艳的光辉。花园里一片沉寂，竟看不到一只蜜蜂或蝴蝶飞舞。\n有一条石子小路通向前面一座花厅。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/tongzi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/tongzi\""
+        }
+      ],
+      "short": "花园",
+      "source": "d/wudu/huayuan1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/huating2",
+        "north": "d/wudu/huayuan1"
+      },
+      "file": "d/wudu/huayuan2.c",
+      "id": "d/wudu/huayuan2",
+      "line": 5,
+      "long": "这里是个花园，一年四季都生长着各种奇异的花草，在阳光下发\n出七彩妖艳的光辉。花园里一片沉寂，竟看不到一只蜜蜂或蝴蝶飞舞。\n旁边有一座小亭子。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/wudu/huayuan2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/huating3",
+        "south": "d/wudu/huayuan1"
+      },
+      "file": "d/wudu/huayuan3.c",
+      "id": "d/wudu/huayuan3",
+      "line": 5,
+      "long": "这里是个花园，一年四季都生长着各种奇异的花草，在阳光下发\n出七彩妖艳的光辉。花园里一片沉寂，竟看不到一只蜜蜂或蝴蝶飞舞。\n旁边有一座小亭子。",
+      "objects": [],
+      "short": "花园",
+      "source": "d/wudu/huayuan3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/wudu/milin7",
+        "south": "d/wudu/huxue2"
+      },
+      "file": "d/wudu/huxue1.c",
+      "id": "d/wudu/huxue1",
+      "line": 5,
+      "long": "这里是个隐藏在密林里的岩洞，里面腥味扑鼻，随处都是\n吃剩的兽骨。几只威风凛凛的大老虎正躺在洞口懒懒的晒太阳。",
+      "objects": [
+        {
+          "path": "clone/quarry/laohu",
+          "quantity": 2,
+          "raw": "\"/clone/quarry/laohu\""
+        }
+      ],
+      "short": "虎穴",
+      "source": "d/wudu/huxue1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/huxue1"
+      },
+      "file": "d/wudu/huxue2.c",
+      "id": "d/wudu/huxue2",
+      "item_desc": [
+        {
+          "label": "bone",
+          "text": "一具人类的遗骨，下面似乎压着什么东西，你可以仔细搜索(sousuo)一下。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是森林里岩洞的深处，几只刚生下几个月的小虎崽正\n在洞中嬉戏，你突然发现洞内角落里有一堆白骨，你仔细一看\n竟然是一具人类的遗骨。",
+      "objects": [
+        {
+          "path": "clone/quarry/laohu",
+          "quantity": 1,
+          "raw": "\"/clone/quarry/laohu\""
+        }
+      ],
+      "short": "虎穴深处",
+      "source": "d/wudu/huxue2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudu/bianzhai3"
+      },
+      "file": "d/wudu/jiang1.c",
+      "id": "d/wudu/jiang1",
+      "line": 6,
+      "long": "这里是桃花江 (river)边，江水清澈，水流平缓，两岸都\n是无边的桃树，不断有桃花随风飘入江中，随波逐流。江边停\n泊着一条渡船。",
+      "objects": [],
+      "short": "桃花江西岸",
+      "source": "d/wudu/jiang1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/cun1",
+        "south": "d/wudu/xiao1"
+      },
+      "file": "d/wudu/jiang2.c",
+      "id": "d/wudu/jiang2",
+      "line": 6,
+      "long": "这里是桃花江边，江水清澈，水流平缓，两岸都\n是无边的桃树，不断有桃花随风飘入江中，随波逐流。江边停\n泊着一条渡船。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "桃花江东岸",
+      "source": "d/wudu/jiang2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/jingji/east",
+        "north": "d/wudu/jingji/north",
+        "south": "d/wudu/jingji/south",
+        "west": "d/wudu/jingji/west"
+      },
+      "file": "d/wudu/jingji/center.c",
+      "id": "d/wudu/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/wudu/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudu/jingji/north",
+        "southwest": "d/wudu/jingji/south",
+        "west": "d/wudu/jingji/center"
+      },
+      "file": "d/wudu/jingji/east.c",
+      "id": "d/wudu/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/wudu/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/wdsl7"
+      },
+      "file": "d/wudu/jingji/enter.c",
+      "id": "d/wudu/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 north 经静态展开解析为 d/wudu/wdsl7（原文 '\"north\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/wudu/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/jingji/center",
+        "southeast": "d/wudu/jingji/east",
+        "southwest": "d/wudu/jingji/west"
+      },
+      "file": "d/wudu/jingji/north.c",
+      "id": "d/wudu/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/wudu/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/jingji/center",
+        "northeast": "d/wudu/jingji/east",
+        "northwest": "d/wudu/jingji/west"
+      },
+      "file": "d/wudu/jingji/south.c",
+      "id": "d/wudu/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/wudu/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/jingji/center",
+        "northeast": "d/wudu/jingji/north",
+        "southeast": "d/wudu/jingji/south"
+      },
+      "file": "d/wudu/jingji/west.c",
+      "id": "d/wudu/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/wudu/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/dating"
+      },
+      "file": "d/wudu/jingshi.c",
+      "id": "d/wudu/jingshi",
+      "line": 5,
+      "long": "这是一个昏暗的房间，除了几张床之外什么都没有。室内光线昏\n暗，你不由的打了一个哈欠。",
+      "objects": [],
+      "short": "静室",
+      "source": "d/wudu/jingshi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/wudu/milin4"
+      },
+      "file": "d/wudu/langwo.c",
+      "id": "d/wudu/langwo",
+      "line": 5,
+      "long": "这里是密林中的一个大树洞，里面腥味扑鼻，随处都是吃\n剩的兽骨残渣。几只瘦得皮包骨头的饿狼正抖擞精神，似乎要\n出去觅食了。",
+      "objects": [
+        {
+          "path": "clone/quarry/lang",
+          "quantity": 2,
+          "raw": "\"/clone/quarry/lang\""
+        },
+        {
+          "path": "clone/quarry/lang2",
+          "quantity": 1,
+          "raw": "\"/clone/quarry/lang2\""
+        }
+      ],
+      "short": "狼窝",
+      "source": "d/wudu/langwo.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/nanyuan"
+      },
+      "file": "d/wudu/liandu.c",
+      "id": "d/wudu/liandu",
+      "item_desc": [
+        {
+          "label": "练毒指南",
+          "text": "指令:lianzhi ID 例：lianzhi chixie fen\n                                  \n         配       方              \n                                  \n 赤蝎粉(chixie fen)：断肠草、蛇信子、毒囊     \n 孔雀胆(kongque dan)：腐骨草、千日醉、毒囊     \n 鹤顶红(heding hong)：蛇信子、千日醉、毒囊     \n 断肠散(duanchang san)：断肠草、穿心莲、毒囊     \n 腐肉膏(furou gao)：腐骨草、穿心莲、毒囊     \n                        \n     密   药   配   方 \n\n 五圣散(wusheng san)：分取断肠散、腐肉膏\n 鹤顶红、孔雀胆、赤蝎粉各一份，外加金蛇\n 毒液调制，即可炼成而成。\n 如将密药配法外泄者当杀无赦。\n \n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是五毒教弟子专门的练毒室，可以在这里练制各种毒\n药，案上摆着各式各样的器具。屋内正中放着一个一人多高的\n丹炉，炉火正旺，有个黑瘦的道人正手持桃木剑绕炉疾走，嘴\n里呐呐自语不知在念些什么。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/daoren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/daoren\""
+        }
+      ],
+      "short": "练毒室",
+      "source": "d/wudu/liandu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/dating",
+        "north": "d/wudu/beiyuan",
+        "south": "d/wudu/nanyuan",
+        "west": "d/wudu/damen"
+      },
+      "file": "d/wudu/lianwu.c",
+      "id": "d/wudu/lianwu",
+      "line": 5,
+      "long": "这里是院内的练武场，黄土场地上摆放着一些练功的石锁，沙袋。\n一个小头目正在指导弟子练武。 ",
+      "objects": [],
+      "short": "练武场",
+      "source": "d/wudu/lianwu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/wudu/huating2",
+        "west": "d/wudu/midao2"
+      },
+      "file": "d/wudu/midao.c",
+      "id": "d/wudu/midao",
+      "line": 5,
+      "long": "这里是五毒教花园下面的一条狭窄的暗道。阴森可怕，到\n处积满了灰尘，结满了蛛网，也不知道通往何处。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/wudu/midao.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/midao",
+        "west": "d/wudu/midao3"
+      },
+      "file": "d/wudu/midao2.c",
+      "id": "d/wudu/midao2",
+      "line": 5,
+      "long": "这里是五毒教花园下面的一条狭窄的暗道。阴森可怕，到\n处积满了灰尘，结满了蛛网，也不知道通往何处。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/wudu/midao2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/midao2",
+        "north": "d/wudu/midao4"
+      },
+      "file": "d/wudu/midao3.c",
+      "id": "d/wudu/midao3",
+      "line": 5,
+      "long": "这里是五毒教花园下面的一条狭窄的暗道。阴森可怕，到\n处积满了灰尘，结满了蛛网，也不知道通往何处。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/wudu/midao3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/midao5",
+        "south": "d/wudu/midao3"
+      },
+      "file": "d/wudu/midao4.c",
+      "id": "d/wudu/midao4",
+      "line": 5,
+      "long": "这里是五毒教花园下面的一条狭窄的暗道。阴森可怕，到\n处积满了灰尘，结满了蛛网，也不知道通往何处。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/wudu/midao4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/midao4"
+      },
+      "file": "d/wudu/midao5.c",
+      "id": "d/wudu/midao5",
+      "line": 5,
+      "long": "这里是五毒教花园下面的一条狭窄的暗道。阴森可怕，到\n处积满了灰尘，结满了蛛网，也不知道通往何处。",
+      "objects": [],
+      "short": "密道",
+      "source": "d/wudu/midao5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/milin2",
+        "north": "d/wudu/shanlu1",
+        "south": "d/wudu/milin2",
+        "west": "d/wudu/milin2"
+      },
+      "file": "d/wudu/milin1.c",
+      "id": "d/wudu/milin1",
+      "line": 5,
+      "long": "这里就是有名的黑森林，四周均是茂密的丛林，巨大的古木遮天\n蔽日，头顶看不到一片天空。脚下不时传来轻微的声响，似乎有什么\n东西从草丛中游过，远处偶尔传来一阵野兽的嚎叫声。",
+      "objects": [],
+      "short": "黑森林",
+      "source": "d/wudu/milin1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/milin3",
+        "north": "d/wudu/milin2",
+        "south": "d/wudu/milin1",
+        "west": "d/wudu/milin1"
+      },
+      "file": "d/wudu/milin2.c",
+      "id": "d/wudu/milin2",
+      "line": 5,
+      "long": "这里就是有名的黑森林，四周均是茂密的丛林，巨大的古木遮天\n蔽日，头顶看不到一片天空。脚下不时传来轻微的声响，似乎有什么\n东西从草丛中游过，远处偶尔传来一阵野兽的嚎叫声。",
+      "objects": [],
+      "short": "黑森林",
+      "source": "d/wudu/milin2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/milin1",
+        "north": "d/wudu/milin2",
+        "south": "d/wudu/milin4",
+        "west": "d/wudu/milin2"
+      },
+      "file": "d/wudu/milin3.c",
+      "id": "d/wudu/milin3",
+      "line": 5,
+      "long": "这里就是有名的黑森林，四周均是茂密的丛林，巨大的古木遮天\n蔽日，头顶看不到一片天空。脚下不时传来轻微的声响，似乎有什么\n东西从草丛中游过，远处偶尔传来一阵野兽的嚎叫声。",
+      "objects": [],
+      "short": "黑森林",
+      "source": "d/wudu/milin3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/wudu/langwo",
+        "north": "d/wudu/milin3",
+        "south": "d/wudu/milin5",
+        "west": "d/wudu/milin3"
+      },
+      "file": "d/wudu/milin4.c",
+      "id": "d/wudu/milin4",
+      "line": 5,
+      "long": "这里就是有名的黑森林，四周均是茂密的丛林，巨大的古木遮天\n蔽日，头顶看不到一片天空。脚下不时传来轻微的声响，似乎有什么\n东西从草丛中游过，远处偶尔传来一阵野兽的嚎叫声。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "黑森林",
+      "source": "d/wudu/milin4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/milin4",
+        "north": "d/wudu/milin4",
+        "south": "d/wudu/milin3",
+        "west": "d/wudu/milin6"
+      },
+      "file": "d/wudu/milin5.c",
+      "id": "d/wudu/milin5",
+      "line": 5,
+      "long": "这里就是有名的黑森林，四周均是茂密的丛林，巨大的古木遮天\n蔽日，头顶看不到一片天空。脚下不时传来轻微的声响，似乎有什么\n东西从草丛中游过，远处偶尔传来一阵野兽的嚎叫声。",
+      "objects": [],
+      "short": "黑森林",
+      "source": "d/wudu/milin5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/milin5",
+        "north": "d/wudu/milin3",
+        "south": "d/wudu/milin2",
+        "west": "d/wudu/milin7"
+      },
+      "file": "d/wudu/milin6.c",
+      "id": "d/wudu/milin6",
+      "line": 5,
+      "long": "这里就是有名的黑森林，四周均是茂密的丛林，巨大的古木遮天\n蔽日，头顶看不到一片天空。脚下不时传来轻微的声响，似乎有什么\n东西从草丛中游过，远处偶尔传来一阵野兽的嚎叫声。",
+      "objects": [],
+      "short": "黑森林",
+      "source": "d/wudu/milin6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/milin6",
+        "enter": "d/wudu/huxue1",
+        "north": "d/wudu/milin8",
+        "south": "d/wudu/milin3"
+      },
+      "file": "d/wudu/milin7.c",
+      "id": "d/wudu/milin7",
+      "line": 5,
+      "long": "这里就是有名的黑森林，四周均是茂密的丛林，巨大的古木遮天\n蔽日，头顶看不到一片天空。脚下不时传来轻微的声响，似乎有什么\n东西从草丛中游过，远处偶尔传来一阵野兽的嚎叫声。",
+      "objects": [],
+      "short": "黑森林",
+      "source": "d/wudu/milin7.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/milin4",
+        "north": "d/wudu/bianzhai1",
+        "south": "d/wudu/milin7",
+        "west": "d/wudu/milin5"
+      },
+      "file": "d/wudu/milin8.c",
+      "id": "d/wudu/milin8",
+      "line": 5,
+      "long": "这里就是有名的黑森林，四周均是茂密的丛林，巨大的古木遮天\n蔽日，头顶看不到一片天空。脚下不时传来轻微的声响，似乎有什么\n东西从草丛中游过，远处偶尔传来一阵野兽的嚎叫声。",
+      "objects": [],
+      "short": "黑森林",
+      "source": "d/wudu/milin8.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/cun2"
+      },
+      "file": "d/wudu/minju1.c",
+      "id": "d/wudu/minju1",
+      "line": 5,
+      "long": "这是一户普通的农家，屋里没有什么象样的摆设。墙边摆放着一\n些农具，除此只外四壁皆空，看来并不富裕。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/cunmin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cunmin\""
+        },
+        {
+          "path": "d/wudu/npc/cunfu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cunfu\""
+        }
+      ],
+      "short": "民居",
+      "source": "d/wudu/minju1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/minju6"
+      },
+      "file": "d/wudu/minju10.c",
+      "id": "d/wudu/minju10",
+      "item_desc": [
+        {
+          "label": "草席",
+          "text": "\n一张厚厚的草席盖在洞口，下面似乎是一个地窖。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一个用篱笆围成的简易院落，远处种着几畦蔬菜。院子中间\n一棵高大的柿树上结满了鲜红的果实，旁边的地上盖着一张厚厚的草\n席(xi)。 ",
+      "objects": [],
+      "short": "后院",
+      "source": "d/wudu/minju10.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/cun3"
+      },
+      "file": "d/wudu/minju2.c",
+      "id": "d/wudu/minju2",
+      "line": 5,
+      "long": "这是一户普通的农家，屋里没有什么象样的摆设。墙边摆放着一\n些农具，除此只外四壁皆空，看来并不富裕。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/cunfu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/cunfu\""
+        }
+      ],
+      "short": "民居",
+      "source": "d/wudu/minju2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/cun4",
+        "west": "d/wudu/minju8"
+      },
+      "file": "d/wudu/minju3.c",
+      "id": "d/wudu/minju3",
+      "line": 5,
+      "long": "这是一户普通的农家，屋里没有什么象样的摆设。墙边摆放着一\n些农具，除此只外四壁皆空，看来并不富裕。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/cuilan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cuilan\""
+        }
+      ],
+      "short": "民居",
+      "source": "d/wudu/minju3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/cun5"
+      },
+      "file": "d/wudu/minju4.c",
+      "id": "d/wudu/minju4",
+      "line": 5,
+      "long": "这是一户普通的农家，屋里没有什么象样的摆设。墙边摆放着一\n些农具，屋正中摆着一张八仙桌，村长正拿着旱烟袋坐在桌边抽着。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/cunzhang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cunzhang\""
+        }
+      ],
+      "short": "民居",
+      "source": "d/wudu/minju4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wudu/cun6"
+      },
+      "file": "d/wudu/minju5.c",
+      "id": "d/wudu/minju5",
+      "line": 5,
+      "long": "这是一户普通的农家，屋里没有什么象样的摆设。墙边摆放着一\n些农具，除此只外四壁皆空，看来并不富裕。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/cunmin",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cunmin\""
+        },
+        {
+          "path": "d/wudu/npc/cunfu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/cunfu\""
+        }
+      ],
+      "short": "民居",
+      "source": "d/wudu/minju5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudu/cun6",
+        "south": "d/wudu/minju10"
+      },
+      "file": "d/wudu/minju6.c",
+      "id": "d/wudu/minju6",
+      "line": 5,
+      "long": "这是一户普通的农家，屋里没有什么象样的摆设。墙边摆放着一\n些农具，除此只外四壁皆空，看来并不富裕。后面似乎有一个小院。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/girl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girl\""
+        }
+      ],
+      "short": "民居",
+      "source": "d/wudu/minju6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudu/cun7"
+      },
+      "file": "d/wudu/minju7.c",
+      "id": "d/wudu/minju7",
+      "item_desc": [
+        {
+          "label": "供桌",
+          "text": "一个陈旧的供桌，上面搭着黑糊糊的台布一直垂到地面。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是一座简陋的学堂，似乎是用祠堂改成。正中供桌(zhuo)上\n还供着一些牌位，上面落满了灰尘。几个八、九岁的农家小孩正跟着\n先生在念书。 ",
+      "objects": [
+        {
+          "path": "d/wudu/npc/xuetong",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/xuetong\""
+        },
+        {
+          "path": "d/wudu/npc/xiansheng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiansheng\""
+        }
+      ],
+      "short": "学堂",
+      "source": "d/wudu/minju7.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/minju3"
+      },
+      "file": "d/wudu/minju8.c",
+      "id": "d/wudu/minju8",
+      "line": 5,
+      "long": "这是一个简陋的灶房，四壁都被烟火熏的黑糊糊的，灶台旁的墙\n上贴着一张发黄的黄裱纸，旁边挂着一些风干的兽肉。灶台铁锅旁的\n水缸上摆着几只粗瓷大碗，屋的一角堆着一大堆麦秸。 ",
+      "objects": [
+        {
+          "path": "d/wudu/obj/qhcwan",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/qhcwan\""
+        },
+        {
+          "path": "d/wudu/obj/shourou2",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shourou2\""
+        },
+        {
+          "path": "d/wudu/obj/shourou1",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shourou1\""
+        }
+      ],
+      "short": "灶房",
+      "source": "d/wudu/minju8.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/wudu/minju7"
+      },
+      "file": "d/wudu/minju9.c",
+      "id": "d/wudu/minju9",
+      "line": 5,
+      "long": "你现在蜷缩在低矮的供桌下面，四周到处都是灰尘和蜘蛛\n网，稍一抬头就会碰到桌面。这张桌子的四周都被肮脏的布帘\n挡住了，你看不到外面的情况，别人也发现不了你。 ",
+      "objects": [],
+      "short": "供桌下",
+      "source": "d/wudu/minju9.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/wudu/shixi"
+      },
+      "file": "d/wudu/mishi.c",
+      "id": "d/wudu/mishi",
+      "item_desc": [
+        {
+          "label": "石匣",
+          "text": "\u001b[37m\n一只石匣，好象是和石案连在一起的，不知道敢不敢打开看看。\n \u001b[2;37;0m"
+        },
+        {
+          "label": "石壁",
+          "text": "\u001b[37m\n墙上刻着很多蝇头小字，还附着一些图画，似乎是一门极上乘的武学。\n \u001b[2;37;0m"
+        }
+      ],
+      "line": 6,
+      "long": "这里是一座不大的石室，房间落满灰尘，好象有多年没人打扫似\n的。室内只有一床一案，一缕阳光从洞顶的岩缝中射入，照射在室壁\n上，你发现石壁(wall)上似乎有一些花纹。室内光线明亮。墙边有一\n个青石床，一个宽大的石案上摆着一个石匣(xia)。",
+      "objects": [],
+      "short": "密室",
+      "source": "d/wudu/mishi.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/yaoshi",
+        "north": "d/wudu/lianwu",
+        "south": "d/wudu/liandu"
+      },
+      "file": "d/wudu/nanyuan.c",
+      "id": "d/wudu/nanyuan",
+      "line": 6,
+      "long": "这里是南跨院，院子里有棵很大的榕树，将天空大部遮住\n院子里静悄悄的。",
+      "objects": [],
+      "short": "南院",
+      "source": "d/wudu/nanyuan.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/xiaodian"
+      },
+      "file": "d/wudu/neijin.c",
+      "id": "d/wudu/neijin",
+      "line": 5,
+      "long": "这里是一间客房，靠墙布着一溜通铺，行人累可以在这里随意休\n息。窗边摆着一个破破烂烂的木桌，一个游方道人正坐在这里的桌边\n上喝茶。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudu/daoshi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudu\") + \"/daoshi\""
+        }
+      ],
+      "short": "客房",
+      "source": "d/wudu/neijin.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/qiandu2",
+        "south": "d/wudu/wdsl4"
+      },
+      "file": "d/wudu/qiandu1.c",
+      "id": "d/wudu/qiandu1",
+      "line": 6,
+      "long": "这里是五毒教饲养毒物的地方，山壁旁有一个天然的石洞，里面\n黑漆漆的看不清楚。一阵山风吹来，你闻到一股腥味。洞口站着几个\n五毒教弟子。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/dizi",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/dizi\""
+        }
+      ],
+      "short": "千毒窟外",
+      "source": "d/wudu/qiandu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/qiandu5",
+        "north": "d/wudu/qiandu3",
+        "south": "d/wudu/qiandu1",
+        "west": "d/wudu/qiandu4"
+      },
+      "file": "d/wudu/qiandu2.c",
+      "id": "d/wudu/qiandu2",
+      "line": 15,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多\n钟乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身\n旁忽然传来一阵“咝咝”的声音。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "千毒窟",
+      "source": "d/wudu/qiandu2.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/qiandu2"
+      },
+      "file": "d/wudu/qiandu3.c",
+      "id": "d/wudu/qiandu3",
+      "line": 16,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多钟\n乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身旁忽\n然传来一阵“咝咝”的声音。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "千毒窟",
+      "source": "d/wudu/qiandu3.c:16",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/qiandu2"
+      },
+      "file": "d/wudu/qiandu4.c",
+      "id": "d/wudu/qiandu4",
+      "line": 15,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多钟\n乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身旁忽\n然传来一阵“咝咝”的声音。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "千毒窟",
+      "source": "d/wudu/qiandu4.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudu/qiandu2"
+      },
+      "file": "d/wudu/qiandu5.c",
+      "id": "d/wudu/qiandu5",
+      "line": 15,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多钟\n乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身旁忽\n然传来一阵“咝咝”的声音。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "千毒窟",
+      "source": "d/wudu/qiandu5.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/luyuxi",
+        "south": "d/wudu/road2"
+      },
+      "file": "d/wudu/road1.c",
+      "id": "d/wudu/road1",
+      "line": 5,
+      "long": "这是一条向南的黄土大道，两旁是一片片绿油油的水田和悠闲的\n牧童。大道上人流熙熙攘攘，过往的行人顶着炎炎烈日满头大汗的匆\n匆赶路，似乎并无心欣赏这优美的田园风光。",
+      "objects": [],
+      "short": "黄土大道",
+      "source": "d/wudu/road1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/road1",
+        "south": "d/wudu/road3"
+      },
+      "file": "d/wudu/road2.c",
+      "id": "d/wudu/road2",
+      "line": 5,
+      "long": "这是一条向南的黄土大道，两旁是一片片绿油油的水田和悠闲的\n牧童。大道上人流熙熙攘攘，过往的行人顶着炎炎烈日满头大汗的匆\n匆赶路，似乎并无心欣赏这优美的田园风光。",
+      "objects": [
+        {
+          "path": "d/taishan/npc/tiao-fu",
+          "quantity": 2,
+          "raw": "\"/d/taishan/npc/tiao-fu\""
+        }
+      ],
+      "short": "黄土大道",
+      "source": "d/wudu/road2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/road2",
+        "south": "d/wudu/shanlu1",
+        "southeast": "d/wudu/xiaolu"
+      },
+      "file": "d/wudu/road3.c",
+      "id": "d/wudu/road3",
+      "line": 5,
+      "long": "这是一条向南的黄土大道，远处隐约看见一片翠绿的山峦。路上\n行人逐渐稀少起来，大路越走越窄，有些地方竟长出了一片片的杂草。\n东边似乎有一条岔路。",
+      "objects": [],
+      "short": "黄土大道",
+      "source": "d/wudu/road3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/road3",
+        "south": "d/wudu/milin1",
+        "west": "d/wudu/xiaodian"
+      },
+      "file": "d/wudu/shanlu1.c",
+      "id": "d/wudu/shanlu1",
+      "item_desc": [
+        {
+          "label": "bei",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_bei :)"
+        }
+      ],
+      "line": 8,
+      "long": "一条蜿蜒的小路延着山脚向前延伸，两旁是浓密的树林，脚下是\n崎岖不平的山路，前面就是可怕的黑森林了。旁边似乎有一家山野小\n店，路边有一座石碑(bei)。",
+      "objects": [],
+      "short": "山边小路",
+      "source": "d/wudu/shanlu1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudu/xiaolu",
+        "southup": "d/wudu/shanlu3"
+      },
+      "file": "d/wudu/shanlu2.c",
+      "id": "d/wudu/shanlu2",
+      "line": 5,
+      "long": "这是一条上山的小路，脚下是青石砌成的台阶，湿漉漉的长满了\n青苔，四周全是茂密的竹林。远处传来一阵悠扬的山歌声。",
+      "objects": [],
+      "short": "上山小路",
+      "source": "d/wudu/shanlu2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wudu/shanlu2",
+        "southup": "d/wudu/caoping"
+      },
+      "file": "d/wudu/shanlu3.c",
+      "id": "d/wudu/shanlu3",
+      "line": 5,
+      "long": "这是一条上山的小路，脚下是青石砌成的台阶，湿漉漉的长满了\n青苔，四周全是茂密的竹林。前面似乎就快到小山顶上了。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/qiaofu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/qiaofu\""
+        }
+      ],
+      "short": "上山小路",
+      "source": "d/wudu/shanlu3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/wudu/baidu2",
+        "westdown": "d/wudu/mishi"
+      },
+      "file": "d/wudu/shixi.c",
+      "id": "d/wudu/shixi",
+      "line": 5,
+      "long": "这里是一道岩石的缝隙，窄得要人侧身挤过。你沿着曲折的岩缝\n向前摸去，四周黑漆漆的，只有脚下的砂石发出轻微的声响。",
+      "objects": [],
+      "short": "石隙",
+      "source": "d/wudu/shixi.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/dating"
+      },
+      "file": "d/wudu/shufang.c",
+      "id": "d/wudu/shufang",
+      "line": 5,
+      "long": "这里便是教主平时日内看书的地方，房间不大，只靠窗摆着一张\n书案，案边放了几本书，看来是教主经常翻看的。",
+      "objects": [
+        {
+          "path": "d/wudu/obj/book2",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/book2\""
+        }
+      ],
+      "short": "书房",
+      "source": "d/wudu/shufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/sl2",
+        "north": "d/wudu/wdsl8",
+        "south": "d/wudu/sl4"
+      },
+      "file": "d/wudu/sl1.c",
+      "id": "d/wudu/sl1",
+      "line": 5,
+      "long": "你走进了一片浓密的松树林，前面已经没有了道路，你必须不时\n砍断横在你面前的枝桠。林内光线黑暗，静的能听到你自己的心跳声，\n只有你踩在地上厚厚的松针和枯枝上发出的沙沙声。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/wudu/sl1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/sl3",
+        "southeast": "d/wudu/sl5",
+        "southwest": "d/wudu/sl4",
+        "west": "d/wudu/sl1"
+      },
+      "file": "d/wudu/sl2.c",
+      "id": "d/wudu/sl2",
+      "line": 5,
+      "long": "你走进了一片浓密的松树林，前面已经没有了道路，你必须不时\n砍断横在你面前的枝桠。林内光线黑暗，静的能听到你自己的心跳声，\n只有你踩在地上厚厚的松针和枯枝上发出的沙沙声。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/wudu/sl2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/sl5",
+        "west": "d/wudu/sl2"
+      },
+      "file": "d/wudu/sl3.c",
+      "id": "d/wudu/sl3",
+      "line": 5,
+      "long": "这里是一片浓密的松树林，前面已经没有了道路，你必须不时砍\n断横在你面前的枝桠。林内光线黑暗，静的能让你听到自己的心跳声，\n只有你踩在地上厚厚的松针和枯枝上发出的沙沙声。前面依稀透着一\n点光亮，你不由长长的吁了一口气。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/wudu/sl3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/sl1",
+        "northeast": "d/wudu/sl2",
+        "south": "d/wudu/sl6",
+        "southeast": "d/wudu/sl7"
+      },
+      "file": "d/wudu/sl4.c",
+      "id": "d/wudu/sl4",
+      "line": 5,
+      "long": "这里是一片浓密的松树林，前面已经没有了道路，你必须不时砍\n断横在你面前的枝桠。林内光线黑暗，静的能让你听到自己的心跳声，\n只有你踩在地上厚厚的松针和枯枝上发出的沙沙声。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/wudu/sl4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/sl3",
+        "northwest": "d/wudu/sl2",
+        "south": "d/wudu/sl8",
+        "southwest": "d/wudu/sl7"
+      },
+      "file": "d/wudu/sl5.c",
+      "id": "d/wudu/sl5",
+      "line": 5,
+      "long": "这里是一片浓密的松树林，前面已经没有了道路，你必须不时砍\n断横在你面前的枝桠。林内光线黑暗，静的能让你听到自己的心跳声，\n只有你踩在地上厚厚的松针和枯枝上发出的沙沙声。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/wudu/sl5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/sl7",
+        "north": "d/wudu/sl1"
+      },
+      "file": "d/wudu/sl6.c",
+      "id": "d/wudu/sl6",
+      "line": 5,
+      "long": "这里是一片浓密的松树林，前面已经没有了道路，你必须不时砍\n断横在你面前的枝桠。林内光线黑暗，静的能让你听到自己的心跳声，\n只有你踩在地上厚厚的松针和枯枝上发出的沙沙声。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/wudu/sl6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/sl8",
+        "north": "d/wudu/caodi",
+        "northeast": "d/wudu/sl5",
+        "northwest": "d/wudu/sl4",
+        "west": "d/wudu/sl6"
+      },
+      "file": "d/wudu/sl7.c",
+      "id": "d/wudu/sl7",
+      "line": 5,
+      "long": "这里是一片松树林，连绵无尽，看不到尽头。四周都是参天的古\n松，但许多都莫名其妙的枯死了，只剩下一些树干矗立在那里。阳光\n透过枯死的树枝间隙照射到林中，暖洋洋的。四周是死一般寂静，你\n不由一阵紧张。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/wudu/sl7.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/sl5",
+        "west": "d/wudu/sl7"
+      },
+      "file": "d/wudu/sl8.c",
+      "id": "d/wudu/sl8",
+      "line": 5,
+      "long": "这里是一片浓密的松树林，前面已经没有了道路，你必须不时砍\n断横在你面前的枝桠。不远处一株千年的古松直插云霄，它下面纵横\n交错的树根似乎在向人诉说它悠久的岁月。林内光线黑暗，静的能听\n到你自己的心跳声，只有你踩在地上厚厚的松针和枯枝上发出的沙沙\n声。前面依稀透着一丝光亮，你不由高兴的紧走几步。",
+      "objects": [],
+      "short": "松树林",
+      "source": "d/wudu/sl8.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/wdsl1",
+        "northwest": "d/wudu/xiao3"
+      },
+      "file": "d/wudu/taohua.c",
+      "id": "d/wudu/taohua",
+      "line": 7,
+      "long": "你走在两山相夹的峡谷中，山上山下全是无边的野桃树，一阵山\n风吹来，落英缤纷。数百年落下的桃花，桃枝都堆积在地上，人走在\n上面软软的。日近正午了，远处的山林之间似乎飘荡着一股轻雾，越\n来越浓。",
+      "notes": [
+        "short 原文含宏 ['HIM', 'NOR']，已保留宏后的字面量"
+      ],
+      "objects": [],
+      "short": "桃花峪",
+      "source": "d/wudu/taohua.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/wudu/nanyuan"
+      },
+      "file": "d/wudu/tree.c",
+      "id": "d/wudu/tree",
+      "line": 5,
+      "long": "这里是大榕树的顶端，四周是浓密的枝叶和湿漉漉的苔藓。\n突然间一阵微风吹来，树叶发出唰啦啦的声音。从上面望下去\n你只觉得一阵眼晕，心想还是赶快下去吧。",
+      "objects": [
+        {
+          "path": "d/wudu/obj/xiang",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/xiang\""
+        }
+      ],
+      "short": "榕树上",
+      "source": "d/wudu/tree.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/wdsl3",
+        "south": "d/wudu/wandu2"
+      },
+      "file": "d/wudu/wandu1.c",
+      "id": "d/wudu/wandu1",
+      "line": 6,
+      "long": "这里是五毒教饲养毒物的地方，山壁旁有一个天然的石洞，里面\n黑漆漆的看不清楚。一阵山风吹来，你闻到一股腥味。有一个衣衫褴\n褛的枯瘦老妇正靠在洞边打盹。",
+      "objects": [
+        {
+          "path": "kungfu/class/wudu/hehongyao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"wudu\") + \"/hehongyao\""
+        }
+      ],
+      "short": "万毒窟外",
+      "source": "d/wudu/wandu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/wandu1",
+        "south": "d/wudu/wandu3"
+      },
+      "file": "d/wudu/wandu2.c",
+      "id": "d/wudu/wandu2",
+      "line": 14,
+      "long": "这里是一个天然形成的石洞，里面深邃广大。洞顶悬挂着许多\n钟乳石，不时传来几声滴答的水声。走在洞中，洞内阴暗潮湿，身\n旁忽然传来一阵“咝咝”的声音。洞内似乎还有个小一点的支洞。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "万毒窟",
+      "source": "d/wudu/wandu2.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/wandu2"
+      },
+      "file": "d/wudu/wandu3.c",
+      "id": "d/wudu/wandu3",
+      "item_desc": [
+        {
+          "label": "岩壁",
+          "text": "\u001b[37m一堵岩壁，上面突出些石笋，似乎可以顺着爬上去。\n\u001b[2;37;0m"
+        }
+      ],
+      "line": 15,
+      "long": "这里是山洞内部的支洞，这里已经没有一丝光线了，黑洞洞的\n什么也看不见。洞内岩壁上好象生着几株不知名的小草。身旁传来\n一阵“咝咝”的声音。",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "npcs[random(sizeof(npcs))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "万毒窟",
+      "source": "d/wudu/wandu3.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/wudu/wdsl2",
+        "southup": "d/wudu/wdsl3",
+        "west": "d/wudu/taohua"
+      },
+      "file": "d/wudu/wdsl1.c",
+      "id": "d/wudu/wdsl1",
+      "line": 5,
+      "long": "这里是五毒山中的山间小路，蜿蜒曲折盘旋而上。山路上寂静无\n声，看不到一丝鸟兽的痕迹。你顺手拨开伸向路中的枝条，树枝忽然\n一动，缩了回去，竟然是一条形似枯枝的毒蛇。 ",
+      "objects": [],
+      "short": "五毒山路",
+      "source": "d/wudu/wdsl1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/wudu/wdsl6",
+        "westdown": "d/wudu/wdsl1"
+      },
+      "file": "d/wudu/wdsl2.c",
+      "id": "d/wudu/wdsl2",
+      "line": 5,
+      "long": "这里是五毒山中的山间小路，蜿蜒曲折盘旋而上。山路上寂静无\n声，看不到一丝鸟兽的痕迹。你顺手拨开伸向路中的枝条，树枝忽然\n一动，缩了回去，竟然是一条形似枯枝的毒蛇。 ",
+      "objects": [],
+      "short": "五毒山路",
+      "source": "d/wudu/wdsl2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/wudu/wdsl4",
+        "northdown": "d/wudu/wdsl1",
+        "south": "d/wudu/wandu1"
+      },
+      "file": "d/wudu/wdsl3.c",
+      "id": "d/wudu/wdsl3",
+      "line": 5,
+      "long": "这里是五毒山中的山间小路，蜿蜒曲折盘旋而上。山路上寂静无\n声，看不到一丝鸟兽的痕迹。你顺手拨开伸向路中的枝条，树枝忽然\n一动，缩了回去，竟然是一条形似枯枝的毒蛇。 ",
+      "objects": [],
+      "short": "五毒山路",
+      "source": "d/wudu/wdsl3.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/wudu/wdsl5",
+        "north": "d/wudu/qiandu1",
+        "south": "d/wudu/baidu1",
+        "westdown": "d/wudu/wdsl3"
+      },
+      "file": "d/wudu/wdsl4.c",
+      "id": "d/wudu/wdsl4",
+      "line": 5,
+      "long": "这里是五毒山中的山间小路，蜿蜒曲折盘旋而上。山路上寂静无\n声，看不到一丝鸟兽的痕迹。你顺手拨开伸向路中的枝条，树枝忽然\n一动，缩了回去，竟然是一条形似枯枝的毒蛇。 ",
+      "objects": [],
+      "short": "五毒山路",
+      "source": "d/wudu/wdsl4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/wudu/wdsl8",
+        "north": "d/wudu/wdsl6",
+        "westdown": "d/wudu/wdsl4"
+      },
+      "file": "d/wudu/wdsl5.c",
+      "id": "d/wudu/wdsl5",
+      "line": 5,
+      "long": "这里是五毒山中的山间小路，蜿蜒曲折盘旋而上。山路上寂静无\n声，看不到一丝鸟兽的痕迹。你顺手拨开伸向路中的枝条，树枝忽然\n一动，缩了回去，竟然是一条形似枯枝的毒蛇。 ",
+      "objects": [],
+      "short": "五毒山路",
+      "source": "d/wudu/wdsl5.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/wdsl7",
+        "south": "d/wudu/wdsl5",
+        "westdown": "d/wudu/wdsl2"
+      },
+      "file": "d/wudu/wdsl6.c",
+      "id": "d/wudu/wdsl6",
+      "line": 5,
+      "long": "这里是五毒山中的山间小路，蜿蜒曲折盘旋而上。山路上寂静无\n声，看不到一丝鸟兽的痕迹。你顺手拨开伸向路中的枝条，树枝忽然\n一动，缩了回去，竟然是一条形似枯枝的毒蛇。 ",
+      "objects": [],
+      "short": "五毒山路",
+      "source": "d/wudu/wdsl6.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/damen",
+        "north": "d/wudu/xiangfang",
+        "south": "d/wudu/jingji/enter",
+        "west": "d/wudu/wdsl6"
+      },
+      "file": "d/wudu/wdsl7.c",
+      "id": "d/wudu/wdsl7",
+      "line": 5,
+      "long": "这里是五毒山中的山间小路，蜿蜒曲折盘旋而上。山路上寂静无\n声，看不到一丝鸟兽的痕迹。你顺手拨开伸向路中的枝条，树枝忽然\n一动，缩了回去，竟然是一条形似枯枝的毒蛇。前面现出一段绿瓦红\n墙，好象是所大宅院。",
+      "objects": [],
+      "short": "五毒山路",
+      "source": "d/wudu/wdsl7.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/sl1",
+        "westdown": "d/wudu/wdsl5"
+      },
+      "file": "d/wudu/wdsl8.c",
+      "id": "d/wudu/wdsl8",
+      "line": 5,
+      "long": "这里是五毒山中的山间小路，蜿蜒曲折盘旋而上。山路上寂静无\n声，看不到一丝鸟兽的痕迹。你顺手拨开伸向路中的枝条，树枝忽然\n一动，缩了回去，竟然是一条形似枯枝的毒蛇。 ",
+      "objects": [],
+      "short": "五毒山路",
+      "source": "d/wudu/wdsl8.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wudu/wdsl7"
+      },
+      "file": "d/wudu/xiangfang.c",
+      "id": "d/wudu/xiangfang",
+      "line": 7,
+      "long": "这是一间乱糟糟的厢房，里面到处都是各种大大小小的笼子、瓦罐之\n类的东西。不时能看到有毒虫在笼子里面上窜下跳，四处游走。一个赤着\n膀子的白胡子老者可以帮你存（cun）或取（qu）你的毒虫。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/oldman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/oldman\""
+        },
+        {
+          "path": "d/wudu/obj/zhulou",
+          "quantity": 3,
+          "raw": "__DIR__\"obj/zhulou\""
+        }
+      ],
+      "short": "存虫房",
+      "source": "d/wudu/xiangfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/jiang2",
+        "south": "d/wudu/xiao2"
+      },
+      "file": "d/wudu/xiao1.c",
+      "id": "d/wudu/xiao1",
+      "line": 5,
+      "long": "这里是桃花江边的一条泥土小路，一旁就是清澈的江水。夹岸连\n绵不断的桃花灿若云霞，暗香袭人，引来许多蜜蜂在花树间飞舞。",
+      "objects": [],
+      "short": "江边小路",
+      "source": "d/wudu/xiao1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/xiao1",
+        "southeast": "d/wudu/xiao3"
+      },
+      "file": "d/wudu/xiao2.c",
+      "id": "d/wudu/xiao2",
+      "line": 5,
+      "long": "这里是桃花江边的一条泥土小路，一旁就是清澈的江水。夹岸连\n绵不断的桃花灿若云霞，暗香袭人，引来许多蜜蜂在花树间飞舞。",
+      "objects": [],
+      "short": "江边小路",
+      "source": "d/wudu/xiao2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudu/xiao2",
+        "southeast": "d/wudu/taohua"
+      },
+      "file": "d/wudu/xiao3.c",
+      "id": "d/wudu/xiao3",
+      "item_desc": [
+        {
+          "label": "木牌",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_pai :)"
+        }
+      ],
+      "line": 8,
+      "long": "这里是桃花江边的一条泥土小路，一旁就是清澈的江水。夹岸连\n绵不断的桃花灿若云霞，暗香袭人，引来许多蜜蜂在花树间飞舞。前\n面有一个木牌 (pai)立在路中央，由于风吹日晒，字迹已经模糊了。",
+      "objects": [],
+      "short": "江边小路",
+      "source": "d/wudu/xiao3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wudu/shanlu1",
+        "west": "d/wudu/neijin"
+      },
+      "file": "d/wudu/xiaodian.c",
+      "id": "d/wudu/xiaodian",
+      "line": 5,
+      "long": "这里是一家山野小店，仅仅供应一些食物和时鲜山货。这里行人\n稀少，大概一天也没几个人路过这里，老板娘把店开在这里恐怕是要\n赔了。店内进是一间客房，行人累了可以进去休息。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/sun",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/sun\""
+        }
+      ],
+      "short": "路边小店",
+      "source": "d/wudu/xiaodian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wudu/road3",
+        "southup": "d/wudu/shanlu2"
+      },
+      "file": "d/wudu/xiaolu.c",
+      "id": "d/wudu/xiaolu",
+      "line": 5,
+      "long": "这是一条小路向东南延伸，四周尽是花香鸟语，空气顿时\n清新了许多。前面有一座小小的山冈。",
+      "objects": [
+        {
+          "path": "clone/quarry/tu",
+          "quantity": 3,
+          "raw": "\"/clone/quarry/tu\""
+        }
+      ],
+      "short": "小路",
+      "source": "d/wudu/xiaolu.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/wudu/nanyuan"
+      },
+      "file": "d/wudu/yaoshi.c",
+      "id": "d/wudu/yaoshi",
+      "line": 14,
+      "long": "这里是五毒教存放药品的地方，你只见十多个黑漆木柜一字排开，\n上面开着数百个的小抽屉，每个抽屉上面都整整齐齐的贴着一行标签。\n这里存放着各种珍贵药材，其中大多数是有毒的。旁边一个案上放着\n几束刚采来的草药。 ",
+      "objects": [
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "objs[random(sizeof(objs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "objs[random(sizeof(objs))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": "d/wudu/obj/zhulou",
+          "quantity": 2,
+          "raw": "__DIR__\"obj/zhulou\""
+        }
+      ],
+      "short": "药室",
+      "source": "d/wudu/yaoshi.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wudu/caoping"
+      },
+      "file": "d/wudu/zhushe.c",
+      "id": "d/wudu/zhushe",
+      "line": 5,
+      "long": "这是一间竹子搭成的房子，虽然简陋但却被主人收拾的干干净净。\n一个羽扇纶巾，相貌清雅的文士正坐在案边闲看三国，听见脚步声不\n由抬起头来。",
+      "objects": [
+        {
+          "path": "d/wudu/npc/zhuge",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhuge\""
+        }
+      ],
+      "short": "竹舍",
+      "source": "d/wudu/zhushe.c:5",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/wudu/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 255,
+    "exits_dynamic": 0,
+    "exits_resolved": 255,
+    "exits_static": 255,
+    "exits_unresolved": 0,
+    "object_ref_entries": 90,
+    "rooms": 114,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 51,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 3
+  },
+  "strict_exits": false
+}

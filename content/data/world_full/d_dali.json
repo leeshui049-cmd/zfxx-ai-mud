@@ -1,0 +1,4030 @@
+{
+  "area": "d/dali",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/dali/lushui",
+        "southeast": "d/dali/yixibu",
+        "westup": "d/dali/gaolishan1"
+      },
+      "file": "d/dali/atoubu.c",
+      "id": "d/dali/atoubu",
+      "line": 7,
+      "long": "阿头部是乌杂蛮的部落，和附近的乌蛮一样，也属于乌夷。这里\n山高林密，不熟的人轻率进山，很容易迷路丧命。深山对乌夷猎人来\n说却是聚宝盆，山中野物皆是美味。",
+      "objects": [
+        {
+          "path": "d/dali/npc/lieren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lieren\""
+        }
+      ],
+      "short": "阿头部",
+      "source": "d/dali/atoubu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/dali/lushuieast",
+        "north": "d/dali/zhenxiong",
+        "south": "d/dali/lushui"
+      },
+      "file": "d/dali/badidian.c",
+      "id": "d/dali/badidian",
+      "line": 7,
+      "long": "这里就是大理西部要镇巴的甸，是乌夷的重要治府，多个乌夷部\n落分布在附近。坐于东泸水谷地正中，巴的甸四周多农田，以此为中\n心，道路四通八达连接各方的部落。",
+      "objects": [],
+      "short": "巴的甸",
+      "source": "d/dali/badidian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/dahejieeast"
+      },
+      "file": "d/dali/baiyiminju.c",
+      "id": "d/dali/baiyiminju",
+      "line": 7,
+      "long": "摆夷是大理第一大族，大多散布在苍山洱海附近。摆夷民居是以\n石块垒成，别局风格。朝花节那天，家家户户都把盆栽花木摆在门口，\n摆搭成一座座的“花山”，招引四野乡村的人来观花街。",
+      "objects": [
+        {
+          "path": "d/dali/npc/oldman",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/oldman\""
+        },
+        {
+          "path": "d/dali/npc/girl1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/girl1\""
+        }
+      ],
+      "short": "摆夷民居",
+      "source": "d/dali/baiyiminju.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/dahejieeast"
+      },
+      "file": "d/dali/baiyiziguan.c",
+      "id": "d/dali/baiyiziguan",
+      "line": 7,
+      "long": "摆夷文字有悠久的历史。撒尼叙事长诗『阿诗玛』，武定石刻『\n风诏碑』，禄劝石刻『镌字崖』都是著名的摆夷文献。摆夷文一般是\n由左向右竖行书写，用毛笔或竹签写在纸或白布上。这儿就有一摆夷\n学者为人代写书信，告文，契约等等。",
+      "objects": [],
+      "short": "摆夷字馆",
+      "source": "d/dali/baiyiziguan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/buxiongbu",
+        "northup": "d/dali/shanjian"
+      },
+      "file": "d/dali/banshan.c",
+      "id": "d/dali/banshan",
+      "line": 7,
+      "long": "一大片茂密的成年竹林生长在半山腰的缓坡上。竹子对大理地区\n各民族来说是，既是重要的建筑材料，也是日常生活用品的原材料。\n山下的村庄里的摆夷人经常上山来采伐竹子。北面山上有溪流下，到\n这里水流已经颇大，山民经常把砍伐下的竹子丢在溪中，任其顺水飘\n流，到村子附近的溪水里再捞起来。",
+      "objects": [
+        {
+          "path": "d/dali/npc/kanzhuren",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/kanzhuren\""
+        }
+      ],
+      "short": "半山竹林",
+      "source": "d/dali/banshan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/dali/yanan2",
+        "westdown": "d/dali/qingxi"
+      },
+      "file": "d/dali/bijishan.c",
+      "id": "d/dali/bijishan",
+      "line": 7,
+      "long": "碧鸡山坐在滇池的西岸上，与拓东城隔水相望。山势高耸入云，\n山形有如公鸡，漫山树木苍翠欲滴。此处乃是极顶，已达云端，东眺\n滇池一片汪洋，美不胜收。山下属大理国的昆州。东西皆有下山之路。",
+      "objects": [
+        {
+          "path": "d/dali/npc/youke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youke\""
+        }
+      ],
+      "short": "碧鸡山顶",
+      "source": "d/dali/bijishan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/yixibu"
+      },
+      "file": "d/dali/biluoshan.c",
+      "id": "d/dali/biluoshan",
+      "line": 7,
+      "long": "此间正处碧罗山脚下，几层梯田沿山坡而上，土地看来一点也不\n肥沃，作物较稀疏。乌夷地区农业颇落后，行换季轮耕，村民在不同\n的季节耕作不同的田地，许多附近的梯田正荒芜着无人耕作。",
+      "objects": [
+        {
+          "path": "d/dali/npc/nongfu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nongfu\""
+        }
+      ],
+      "short": "碧罗山下",
+      "source": "d/dali/biluoshan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/dali/shanlu2",
+        "westdown": "d/dali/lushuieast"
+      },
+      "file": "d/dali/biluoxueshan.c",
+      "id": "d/dali/biluoxueshan",
+      "line": 7,
+      "long": "你身处一片大雪山之中，此地只是半山腰，却已经积雪皑皑，寒\n风刺骨了。仰头望去，银白的峰尖似在云中，天空也蓝得特别深邃。\n由此向上的山颠杳无生命的踪迹，只向下百丈的山腰便是树木苍郁、\n飞禽走兽横行的世界了。向东不远有一条大河流过，在崇山峻岭之间\n冲击出一片谷地。",
+      "objects": [],
+      "short": "碧罗雪山",
+      "source": "d/dali/biluoxueshan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/chahua1"
+      },
+      "file": "d/dali/bingqiku.c",
+      "id": "d/dali/bingqiku",
+      "line": 7,
+      "long": "这里是镇南王府的兵器房，四周放这几个兵器架，上面是王府家\n人弟子平时练剑用的竹剑。",
+      "objects": [
+        {
+          "path": "clone/weapon/zhujian",
+          "quantity": 4,
+          "raw": "\"/clone/weapon/zhujian\""
+        },
+        {
+          "path": "clone/weapon/changbian",
+          "quantity": 1,
+          "raw": "\"/clone/weapon/changbian\""
+        }
+      ],
+      "short": "兵器房",
+      "source": "d/dali/bingqiku.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/yangcanfang",
+        "north": "d/dali/nongtian5",
+        "south": "d/dali/xingyunhu",
+        "west": "d/dali/banshan"
+      },
+      "file": "d/dali/buxiongbu.c",
+      "id": "d/dali/buxiongbu",
+      "line": 7,
+      "long": "这里属江川路，是摆夷的一支--些么徒蛮聚居的地方。此地较偏\n远，镇子也不大，南面一片汪洋叫做星云湖，四面山清水秀，桑林密\n布。镇北是一片小平原，有些农田。此间桑树多，产丝，乡间民妇多\n擅纺丝织麻。",
+      "objects": [
+        {
+          "path": "d/dali/npc/bshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bshangfan\""
+        }
+      ],
+      "short": "步雄部",
+      "source": "d/dali/buxiongbu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/hongsheng",
+        "north": "d/dali/shilin",
+        "southwest": "d/dali/xiaguan"
+      },
+      "file": "d/dali/cangshan.c",
+      "id": "d/dali/cangshan",
+      "line": 7,
+      "long": "苍山之腹盛产奇石，世称大理石，又名点苍石、文石、础石。石\n质细腻，色彩丰富，有彩花、水墨、银灰、雪白等品种。水墨最为稀\n有，彩花独具特点，常用于作屏风观赏，有云树山川、人物鸟兽之形，\n姿态万千，浑朴天成，为世所宝。银灰石是精美的建筑材料，用于贴\n墙铺地，光润冰亮，气若云水，消暑生凉。雪花石又名点苍白玉，晶\n莹可爱，白如截脂，是雕刻、绘画的好材料。石本以产于大理而得名，\n而今天下凡此种花石皆称大理石，“大理”也因此石而名扬天下。",
+      "objects": [],
+      "short": "苍山",
+      "source": "d/dali/cangshan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/cangshanzhong",
+        "west": "d/dali/heshang"
+      },
+      "file": "d/dali/cangshanlu1.c",
+      "id": "d/dali/cangshanlu1",
+      "line": 7,
+      "long": "此处正当河边，两侧山壁几乎是直上直下，面前是一条大河自北\n滔滔而来，在此折向东咆哮而去，河水奔腾汹涌，拍击河岸，发出一\n阵阵骇人的轰响。这里恰缝河湾，河床较窄，河谷上并无桥梁，只有\n三根粗藤条横跨两岸，这端绑在一棵大树上，似可攀援而过。",
+      "objects": [
+        {
+          "path": "d/dali/npc/lieren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lieren\""
+        }
+      ],
+      "short": "苍山山路",
+      "source": "d/dali/cangshanlu1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/jianchuan",
+        "southeast": "d/dali/xiaguan",
+        "southwest": "d/dali/cangshanlu1"
+      },
+      "file": "d/dali/cangshanzhong.c",
+      "id": "d/dali/cangshanzhong",
+      "line": 7,
+      "long": "你行走在苍山中部山颠，此间地形极险，两边山高入云，中间一\n条崎岖不平的山路。路西不远一条大河自北略偏西方向南流过，隆隆\n水声遥遥可闻，正是南诏名川--泸水。此路是自西川和土番入大理的\n必经之途，时有客商过往。由此向南穿越苍山可抵下关城，北面不远\n则是出苍山的山口。",
+      "objects": [],
+      "short": "苍山中部",
+      "source": "d/dali/cangshanzhong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/wumeng"
+      },
+      "file": "d/dali/caopo.c",
+      "id": "d/dali/caopo",
+      "line": 7,
+      "long": "一大片山坡长满青草，正是放牧牛羊的好地方。这里地势甚高，\n天空呈深蓝色，附近山岭树木已经甚少，基本上都是低矮灌木或草地。\n不少附近的村民在此放牧。",
+      "objects": [
+        {
+          "path": "d/dali/npc/muyangren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/muyangren\""
+        },
+        {
+          "path": "d/dali/npc/muyangnu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/muyangnu\""
+        }
+      ],
+      "short": "村外草坡",
+      "source": "d/dali/caopo.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/taiheju",
+        "north": "d/dali/taihejiekou",
+        "south": "d/dali/shizilukou",
+        "west": "d/dali/jingji/enter"
+      },
+      "file": "d/dali/center.c",
+      "id": "d/dali/center",
+      "line": 7,
+      "long": "这里就是阳苜咩城的中心，彩色石块铺成的大道向四方伸延。广\n场呈菱形，一圈围的都是小贩，艺人，和看热闹的。熙熙攘攘的人群\n中也少不了几个跑江湖之人，一些在中原闻所未闻的事物令一些刚入\n江湖之人兴奋不已。",
+      "objects": [
+        {
+          "path": "d/dali/npc/jianghuyiren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jianghuyiren\""
+        }
+      ],
+      "short": "中心广场",
+      "source": "d/dali/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/chahua2",
+        "north": "d/dali/bingqiku",
+        "south": "d/dali/xiuxishi",
+        "west": "d/dali/tingyuan"
+      },
+      "file": "d/dali/chahua1.c",
+      "id": "d/dali/chahua1",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你站在茶花\n园口，对着满园春色，不禁大喜过望。东边就进园了，北边是一个库\n房。南边是一栋厢房，那里是休息的地方。",
+      "objects": [],
+      "short": "茶花园门",
+      "source": "d/dali/chahua1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/chahua7"
+      },
+      "file": "d/dali/chahua10.c",
+      "id": "d/dali/chahua10",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。这里是府中\n的茶花苑，天下名品毕聚于此，你对着满苑茶花，心花怒放，看了一\n本，喜欢一本，实在不知道哪本茶花更好些。",
+      "objects": [
+        {
+          "path": "d/dali/obj/chahua2",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua2\""
+        },
+        {
+          "path": "d/dali/obj/chahua3",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua3\""
+        },
+        {
+          "path": "d/dali/obj/chahua6",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua6\""
+        }
+      ],
+      "short": "茶花苑",
+      "source": "d/dali/chahua10.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/chahua3",
+        "southeast": "d/dali/chahua4",
+        "west": "d/dali/chahua1"
+      },
+      "file": "d/dali/chahua2.c",
+      "id": "d/dali/chahua2",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你站在茶花\n园中，看万紫千红，争奇斗妍，心胸大爽。靠东一座小石凳，凳后柳\n树成行，拖曳水面，把湖面点成一个个涟漪。",
+      "objects": [
+        {
+          "path": "d/dali/obj/chahua1",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua1\""
+        },
+        {
+          "path": "d/dali/npc/huanu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huanu\""
+        }
+      ],
+      "short": "茶花园",
+      "source": "d/dali/chahua2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/chahua6",
+        "southeast": "d/dali/chahua5",
+        "southwest": "d/dali/chahua2"
+      },
+      "file": "d/dali/chahua3.c",
+      "id": "d/dali/chahua3",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你正走在茶\n花园中，层层密密的都是争奇斗妍的茶花。靠南岸边一溜的盆栽的茶\n花，微风从水面吹来，摇曳婆娑。",
+      "objects": [
+        {
+          "path": "d/dali/obj/chahua8",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua8\""
+        },
+        {
+          "path": "d/dali/obj/chahua9",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua9\""
+        },
+        {
+          "path": "d/dali/obj/chahua10",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua10\""
+        }
+      ],
+      "short": "茶花园",
+      "source": "d/dali/chahua3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/chahua5",
+        "northwest": "d/dali/chahua2"
+      },
+      "file": "d/dali/chahua4.c",
+      "id": "d/dali/chahua4",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你站在茶花\n园中，北面是一片波光涟滟的湖面。靠岸的柳树下，有几盆茶花，娇\n艳照人，在满园烂漫的茶花围中，仍骄然出群。",
+      "objects": [
+        {
+          "path": "d/dali/obj/chahua4",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua4\""
+        }
+      ],
+      "short": "茶花园",
+      "source": "d/dali/chahua4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/dali/chahua3",
+        "southwest": "d/dali/chahua4"
+      },
+      "file": "d/dali/chahua5.c",
+      "id": "d/dali/chahua5",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你站在茶花\n园中，发现几朵娇嫩欲滴的茶花，你不禁多看了两眼。西面是一个小\n湖，湖面碧绿如玉，暖风吹来，曛曛入醉。",
+      "objects": [
+        {
+          "path": "d/dali/obj/chahua11",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua11\""
+        },
+        {
+          "path": "d/dali/obj/chahua12",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua12\""
+        },
+        {
+          "path": "d/dali/obj/chahua13",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua13\""
+        },
+        {
+          "path": "d/dali/npc/huanu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huanu\""
+        }
+      ],
+      "short": "茶花园",
+      "source": "d/dali/chahua5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/chahua7",
+        "south": "d/dali/chahua3"
+      },
+      "file": "d/dali/chahua6.c",
+      "id": "d/dali/chahua6",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你站在茶花\n园中，四周是翠绿的灌木，环绕着的是碧玉般柔润的寒茵，一条清彻\n的小溪轻轻流下南面的小湖，中间是一盆娇艳的茶花。",
+      "objects": [
+        {
+          "path": "d/dali/obj/chahua5",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua5\""
+        }
+      ],
+      "short": "茶花园",
+      "source": "d/dali/chahua6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/chahua10",
+        "northup": "d/dali/chahua9",
+        "south": "d/dali/chahua6",
+        "west": "d/dali/chahua8"
+      },
+      "file": "d/dali/chahua7.c",
+      "id": "d/dali/chahua7",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你站在茶花\n园中，北面是一座小山，山上栽满了常青乔木。地上长草委地，密密\n层层的。东面有一个小小庭院，西边望去仍是一片万紫千红。",
+      "objects": [],
+      "short": "茶花园",
+      "source": "d/dali/chahua7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/chahua7",
+        "west": "d/dali/yongdao2"
+      },
+      "file": "d/dali/chahua8.c",
+      "id": "d/dali/chahua8",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你站在茶花\n园后门口，对着满园春色，不禁大喜过望。东边就进园了，西面是一\n条石铺甬道。",
+      "objects": [],
+      "short": "茶花园后门",
+      "source": "d/dali/chahua8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/dali/chahua7"
+      },
+      "file": "d/dali/chahua9.c",
+      "id": "d/dali/chahua9",
+      "line": 7,
+      "long": "大理茶花冠绝天下，镇南王府的茶花自然更非凡品。你站在茶花\n园的最高处，低头看去，满园春色，尽在目下。西望亭台楼阁，错落\n有秩。",
+      "objects": [
+        {
+          "path": "d/dali/obj/chahua7",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/chahua7\""
+        },
+        {
+          "path": "d/dali/npc/muwanqing",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/muwanqing\""
+        }
+      ],
+      "short": "茶花园",
+      "source": "d/dali/chahua9.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/dali/chahuashan2",
+        "west": "d/dali/northgate"
+      },
+      "file": "d/dali/chahuashan1.c",
+      "id": "d/dali/chahuashan1",
+      "line": 7,
+      "long": "你站在一座小山西面脚下，大理盛产茶花，好品种的茶花遍\n地生长，东面的这片小山林也长满了好茶。西边不远就是大理城\n的北门了。",
+      "objects": [],
+      "short": "茶花山",
+      "source": "d/dali/chahuashan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/chahuashan5",
+        "north": "d/dali/chahuashan3",
+        "south": "d/dali/chahuashan4",
+        "westdown": "d/dali/chahuashan1"
+      },
+      "file": "d/dali/chahuashan2.c",
+      "id": "d/dali/chahuashan2",
+      "line": 7,
+      "long": "你走在茶花山上，这里遍地是生长茂盛的茶花。当然，大部\n分是凡品，但偶尔也会有一两株佳品藏匿其中。北望不远是大理\n城的西门，东边不远是城墙。",
+      "objects": [
+        {
+          "path": "d/dali/obj/shanchahua",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shanchahua\""
+        }
+      ],
+      "short": "茶花山",
+      "source": "d/dali/chahuashan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/chahuashan2"
+      },
+      "file": "d/dali/chahuashan3.c",
+      "id": "d/dali/chahuashan3",
+      "item_desc": [
+        {
+          "label": "fengchao",
+          "text": "这是一个野毒蜂的蜂巢。\n"
+        }
+      ],
+      "line": 7,
+      "long": "你走在茶花山上，这里遍地是生长茂盛的茶花。当然，大部\n分是凡品，但偶尔也会有一两株佳品藏匿其中。西望不远是大理\n城的北门。有一些毒蜂在飞来飞去，似乎毒蜂巢(fengchao)就在\n附近茶花丛里。",
+      "objects": [
+        {
+          "path": "d/dali/npc/bee",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/bee\""
+        }
+      ],
+      "short": "茶花山",
+      "source": "d/dali/chahuashan3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/chahuashan2"
+      },
+      "file": "d/dali/chahuashan4.c",
+      "id": "d/dali/chahuashan4",
+      "line": 7,
+      "long": "你走在茶花山上，这里遍地是生长茂盛的茶花。当然，大部\n分是凡品，但偶尔也会有一两株佳品藏匿其中。西望不远是大理\n城的北门，南边不远是城墙。",
+      "objects": [
+        {
+          "path": "d/dali/obj/shanchahua",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shanchahua\""
+        }
+      ],
+      "short": "茶花山",
+      "source": "d/dali/chahuashan4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/dali/chahuashan6",
+        "west": "d/dali/chahuashan2"
+      },
+      "file": "d/dali/chahuashan5.c",
+      "id": "d/dali/chahuashan5",
+      "line": 7,
+      "long": "你走在茶花山上，这里遍地是生长茂盛的茶花。当然，大部\n分是凡品，但偶尔也会有一两株佳品藏匿其中。西望不远是大理\n城的北门，南边不远是城墙。",
+      "objects": [
+        {
+          "path": "d/dali/obj/shanchahua",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shanchahua\""
+        }
+      ],
+      "short": "茶花山",
+      "source": "d/dali/chahuashan5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/dali/dadieshui",
+        "westup": "d/dali/chahuashan5"
+      },
+      "file": "d/dali/chahuashan6.c",
+      "id": "d/dali/chahuashan6",
+      "line": 7,
+      "long": "这儿是茶花山的南面，仍然有大量的茶花盛开着。但显然不如山上的\n品种好了，都是凡品。",
+      "objects": [],
+      "short": "茶花山南",
+      "source": "d/dali/chahuashan6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/dali/hole",
+        "northeast": "d/dali/shilin2",
+        "southdown": "d/dali/shilin",
+        "west": "d/dali/shilin1"
+      },
+      "file": "d/dali/changhu.c",
+      "id": "d/dali/changhu",
+      "line": 7,
+      "long": "长湖，周长约十余里，湖面呈狭长形，故名。在密密的丛林中。\n它宛如一弯新月，在蓝天中辉耀。湖周松柏成林，苍翠欲滴，芳草萋\n萋，色鲜叶嫩，间有山花，点缀其间。湖水碧绿，似一幅在微风中抖\n动的锦缎，绿的晶莹，绿的活跃，绿的醉人。",
+      "objects": [],
+      "short": "长湖",
+      "source": "d/dali/changhu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/tingfang",
+        "south": "d/dali/tingyuan"
+      },
+      "file": "d/dali/changlang.c",
+      "id": "d/dali/changlang",
+      "line": 7,
+      "long": "这里是镇南王府的长廊，两边都是大圆柱。边上假山小湖应有尽\n有，显得十分秀丽。北面是一座大建筑，南边是一个小庭院。",
+      "objects": [
+        {
+          "path": "d/dali/npc/duanwuwei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/duanwuwei\""
+        }
+      ],
+      "short": "长廊",
+      "source": "d/dali/changlang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/tingfang"
+      },
+      "file": "d/dali/chufang.c",
+      "id": "d/dali/chufang",
+      "line": 7,
+      "long": "这是镇南王府的厨房，中央有个大桌子，周围则放着几个圆凳，\n这里是段家弟子用餐的地方。",
+      "objects": [
+        {
+          "path": "d/dali/obj/xueli",
+          "quantity": 4,
+          "raw": "__DIR__\"obj/xueli\""
+        },
+        {
+          "path": "d/dali/npc/obj/puercha",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/obj/puercha\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/dali/chufang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/dali/xiaojing",
+        "northwest": "d/dali/chahuashan6",
+        "southdown": "d/dali/qingxi"
+      },
+      "file": "d/dali/dadieshui.c",
+      "id": "d/dali/dadieshui",
+      "line": 6,
+      "long": "延山间小路越丘陵，过村庄，穿田野，约二，三里后，隐隐听见\n水流的轰鸣，续前进，在一片坡地的前端，呈现倒丫字形深箐，那巨\n大的轰鸣声，就是从这箐沟里传出的。延坡上的之字形小路攀藤扶石\n眼前。",
+      "objects": [],
+      "short": "大叠水瀑布",
+      "source": "d/dali/dadieshui.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/dali/wunong"
+      },
+      "file": "d/dali/daduhe.c",
+      "id": "d/dali/daduhe",
+      "line": 7,
+      "long": "大渡河是蜀中名川，河谷狭窄，水流湍急，极难渡过，只有远方\n下游才有河面宽阔处，可行船渡河。此处是河谷转弯的浅滩，水流稍\n缓，不过仍可见滔滔河水汹涌而去，对岸可望而不可及。南边山上有\n座石城。",
+      "objects": [],
+      "short": "大渡河边",
+      "source": "d/dali/daduhe.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/baiyiziguan",
+        "south": "d/dali/baiyiminju",
+        "west": "d/dali/shizilukou"
+      },
+      "file": "d/dali/dahejieeast.c",
+      "id": "d/dali/dahejieeast",
+      "item_desc": [
+        {
+          "label": "菩提树",
+          "text": "两颗高大的菩提树，树下有个黑呼呼的大洞，不知道有多深。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "大道旁店铺林立，长街故朴，屋舍鳞次栉比，道上人来车往，一\n片太平热闹景象。路口种了俩颗大菩提树，树下有一个大洞(dong)。\n一踏入巷中，阵阵茶花香气扑鼻而来。",
+      "objects": [],
+      "short": "大和街",
+      "source": "d/dali/dahejieeast.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/shizilukou",
+        "north": "d/dali/tusifu"
+      },
+      "file": "d/dali/dahejiewest.c",
+      "id": "d/dali/dahejiewest",
+      "line": 7,
+      "long": "这是一条青石板路，两边种了不少柏树，显得庄严肃穆。南面是\n大理城的守军驻地，隐隐可以听到兵士们操练的号子声，向北是土司\n府，是当今皇太妃刀氏一族的世袭衙门。",
+      "objects": [],
+      "short": "大和街",
+      "source": "d/dali/dahejiewest.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/dali/dalangan2",
+        "west": "d/dali/nongtian4"
+      },
+      "file": "d/dali/dalangan1.c",
+      "id": "d/dali/dalangan1",
+      "line": 6,
+      "long": "依着一棵大榕树，摆夷人在此建了一座相当大的杆栏。下层这里\n有一满圈的十几头牛羊。旁边的楼梯修得颇宽。看来这里是本地的体\n面人家。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shanyang",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/shanyang\""
+        },
+        {
+          "path": "d/dali/npc/cow",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/cow\""
+        }
+      ],
+      "short": "大栏杆",
+      "source": "d/dali/dalangan1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/dalangan1"
+      },
+      "file": "d/dali/dalangan2.c",
+      "id": "d/dali/dalangan2",
+      "line": 5,
+      "long": "这个杆栏的中层面积颇大，宽敞开阔。正中的香案古色古香，贡\n着的神像雕制精细，显得与众不同，大盘的贡品正飘出香味，尤其当\n中的一个羊头特别抢眼。看来这里是本村的祭祀所。",
+      "objects": [
+        {
+          "path": "d/dali/npc/jisi1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jisi1\""
+        }
+      ],
+      "short": "杆栏中层",
+      "source": "d/dali/dalangan2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/taihecheng",
+        "northwest": "d/dali/ershuiqiao",
+        "south": "d/dali/northgate"
+      },
+      "file": "d/dali/dalinorth.c",
+      "id": "d/dali/dalinorth",
+      "line": 7,
+      "long": "这里是个岔路口。南边就是大理城的北门了，道路从这里分岔，\n北去可到太和城，西北通向下关城，也通苍山，是去游苍山和崇圣寺\n的必经之路。",
+      "objects": [],
+      "short": "大理城北",
+      "source": "d/dali/dalinorth.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/heisenlin",
+        "south": "d/dali/dianchi"
+      },
+      "file": "d/dali/dasenlin.c",
+      "id": "d/dali/dasenlin",
+      "line": 5,
+      "long": "此去向北是无量山区和大森林，这里已经林木茂密人迹\n罕至了，南面是大理到中原的官道大路。",
+      "objects": [],
+      "short": "大森林",
+      "source": "d/dali/dasenlin.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/louti",
+        "out": "d/dali/gudao"
+      },
+      "file": "d/dali/dating.c",
+      "id": "d/dali/dating",
+      "line": 7,
+      "long": "这里是五华楼的前大厅，异常宽敞明亮，足有一里见方，全是云\n石铺地，黑白相间，足足可以容纳二、三千人。时时可见锦衣侍者手\n托美食来回行走。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shizhe",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/shizhe\""
+        }
+      ],
+      "short": "大厅",
+      "source": "d/dali/dating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/road3",
+        "south": "d/dali/taihecheng"
+      },
+      "file": "d/dali/dehuabei.c",
+      "id": "d/dali/dehuabei",
+      "line": 7,
+      "long": "南诏阁逻风于大唐天宝年间，同大唐两次交战，歼唐军十六万。\n过后，阁逻风有悔意，为一时交恶，“岂顾前非，而忘大礼”。于是，\n派人收拾唐军阵亡将士，“祭而葬之，以存恩旧”，同时，令人撰文，\n详记天宝战争的近因和结果，表达不得已而叛唐的苦衷，将它刻成巨\n碑，于天宝十一年立于王都太和城国门外。",
+      "objects": [],
+      "short": "南诏德化碑",
+      "source": "d/dali/dehuabei.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/dasenlin",
+        "south": "d/dali/yanchi1"
+      },
+      "file": "d/dali/dianchi.c",
+      "id": "d/dali/dianchi",
+      "line": 7,
+      "long": "滇池四周的山脉均属昆仑山系，云岭山脉的东支逶迤南下，总称乌蒙山，\n有大小数十个山峰。湖身紧靠西山脚下，山环水抱，天光云影，构成天然的\n图画。滇池的“滇”在彝语中即是大坝子，兼司马迁的《史记·西南夷列传》\n记载，在古代就是这一地区的最大的部族名称，是名滇池。",
+      "objects": [],
+      "short": "滇池",
+      "source": "d/dali/dianchi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/xiaguan",
+        "southeast": "d/dali/dalinorth"
+      },
+      "file": "d/dali/ershuiqiao.c",
+      "id": "d/dali/ershuiqiao",
+      "line": 7,
+      "long": "一座长百余步的青石桥。此桥横跨洱水，连接下关城和大理城，\n桥下清澈的洱水滚滚东去。桥北正是下关城的城门，桥南一路南行十\n数里即可到大理城。",
+      "objects": [],
+      "short": "洱水桥",
+      "source": "d/dali/ershuiqiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/luwang",
+        "north": "d/dali/xizhou",
+        "southeast": "d/dali/feilihueast"
+      },
+      "file": "d/dali/feilihu.c",
+      "id": "d/dali/feilihu",
+      "line": 7,
+      "long": "你站在妃丽湖的北岸，北边不远就是喜州城。此湖不大，但湖水\n清澈，鱼鳖皆有，不少台夷村民划着竹筏在湖上捕鱼。湖之南和东边\n半山上都有台夷村镇，有道路绕湖东而过通向南边。",
+      "objects": [],
+      "short": "妃丽湖畔",
+      "source": "d/dali/feilihu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/dali/feilihu",
+        "south": "d/dali/longkou",
+        "southwest": "d/dali/hexi"
+      },
+      "file": "d/dali/feilihueast.c",
+      "id": "d/dali/feilihueast",
+      "line": 7,
+      "long": "你站在妃丽湖的东岸，脚下的土路绕湖东连接南北的村镇。眺望\n湖中只见轻舟点点，正是捕鱼的台夷竹筏。路边尽是青青竹林，台夷\n的竹楼间或出现。向西南去的岔路通往湖西的休猎部，正路向南直达\n龙口城。",
+      "objects": [],
+      "short": "妃丽湖东",
+      "source": "d/dali/feilihueast.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/hexi",
+        "west": "d/dali/huanggs"
+      },
+      "file": "d/dali/feilihusouth.c",
+      "id": "d/dali/feilihusouth",
+      "line": 7,
+      "long": "这里是休猎部的渔船码头。岸边有台夷村民正在扎制竹筏，一些\n渔民划着竹筏下湖捕鱼，新鲜的鱼鳖可以在附近的喜州、龙口等城镇\n卖出好价钱。",
+      "objects": [
+        {
+          "path": "d/dali/npc/yufu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yufu\""
+        }
+      ],
+      "short": "妃丽湖南岸",
+      "source": "d/dali/feilihusouth.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/dali/atoubu",
+        "west": "d/dali/gaolishan2"
+      },
+      "file": "d/dali/gaolishan1.c",
+      "id": "d/dali/gaolishan1",
+      "line": 7,
+      "long": "这里是高黎山的东坡，向东俯视奔淌而过的东泸水，远远眺望跨\n谷相对的碧罗雪山。此去再向西全是崇山峻岭，人烟稀少。山间林深\n兽多，乌夷族的猎人经常进山打猎。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shanyang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shanyang\""
+        }
+      ],
+      "short": "高黎山东坡",
+      "source": "d/dali/gaolishan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/gaolishan1"
+      },
+      "file": "d/dali/gaolishan2.c",
+      "id": "d/dali/gaolishan2",
+      "line": 7,
+      "long": "高黎山上地势险恶、树大林深，附近几乎毫无人烟。地处高山四\n季皆寒，熊虎等猛兽时常出没，只有勇敢的猎人才敢上这里来。东面\n下山即是泸水谷地。",
+      "objects": [
+        {
+          "path": "d/hangzhou/npc/laohu",
+          "quantity": 1,
+          "raw": "\"/d/hangzhou/npc/laohu\""
+        }
+      ],
+      "short": "高黎山密林",
+      "source": "d/dali/gaolishan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/taiheeast"
+      },
+      "file": "d/dali/garments.c",
+      "id": "d/dali/garments",
+      "line": 7,
+      "long": "这是一家老字号的估衣庄，里面摆满了各式各样的衣物。\n绸、绢、丝、布、皮袄、大红斗蓬、葱黄绫子棉裙、水绿色\n棉袄，秋香色团花。。。不一而足。",
+      "objects": [
+        {
+          "path": "d/dali/npc/xueboss",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xueboss\""
+        }
+      ],
+      "short": "薛记成衣铺",
+      "source": "d/dali/garments.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/minadian",
+        "northup": "d/dali/shanlin",
+        "south": "d/dali/zhenxiong"
+      },
+      "file": "d/dali/gelucheng.c",
+      "id": "d/dali/gelucheng",
+      "line": 7,
+      "long": "此城是乌蛮族屈部的治府，屈部领葛鲁、昌州、德昌，面积颇大。\n附近多山地丛林，居民多狩猎为生，河谷内低地也多草皮，适合放牧\n牛羊。此去北和西皆入深山，东边平原上另有村镇。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shanyang",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/shanyang\""
+        },
+        {
+          "path": "d/dali/npc/muyangren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/muyangren\""
+        }
+      ],
+      "short": "葛鲁城",
+      "source": "d/dali/gelucheng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/luyuxi",
+        "enter": "d/dali/dating",
+        "west": "d/dali/shanlu6"
+      },
+      "file": "d/dali/gudao.c",
+      "id": "d/dali/gudao",
+      "line": 7,
+      "long": "一条石板古道，两边树木苍翠，山势平缓，南面是一望无际的西\n双版纳大森林。大道北面有一片宏伟建筑，一堵里许长的红墙隔开，\n越过墙头可见一座高楼耸立，正是大理名胜五华楼。",
+      "objects": [],
+      "short": "古道",
+      "source": "d/dali/gudao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/dali/zoulang3"
+      },
+      "file": "d/dali/guibingshi1.c",
+      "id": "d/dali/guibingshi1",
+      "line": 7,
+      "long": "这是一间贵宾室，这里窗明几亮，用具考究。单是窗边一架\n紫竹软榻已是价值不菲。凭窗眺望，隐隐于淡烟之中可见苍山的\n玉局峰，只见山势清秀，翠碧欲滴，令人心旷神怡。",
+      "objects": [],
+      "short": "贵宾室",
+      "source": "d/dali/guibingshi1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/dali/zoulang4"
+      },
+      "file": "d/dali/guibingshi2.c",
+      "id": "d/dali/guibingshi2",
+      "line": 7,
+      "long": "这是一间贵宾室，这里窗明几亮，用具考究。单是窗边一架\n紫竹软榻已是价值不菲。凭窗眺望，隐隐于淡烟之中可见苍山的\n玉局峰，只见山势清秀，翠碧欲滴，令人心旷神怡。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shouling",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shouling\""
+        }
+      ],
+      "short": "贵宾室",
+      "source": "d/dali/guibingshi2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/heshang",
+        "south": "d/dali/shanlin"
+      },
+      "file": "d/dali/hebian.c",
+      "id": "d/dali/hebian",
+      "line": 7,
+      "long": "你来到河边，两侧山壁几乎是直上直下，西面是一条大河自北滚\n滚而来，在此折向东奔腾而去，河水汹涌，巨浪滔天，发出一阵阵骇\n人的轰响。此处河谷稍窄，前面有三根粗藤条绑在一棵大树上，另一\n端跨河而过，似可攀援而过。此去向南乃是崇山峻岭。",
+      "objects": [
+        {
+          "path": "d/dali/npc/wshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wshangfan\""
+        }
+      ],
+      "short": "河边",
+      "source": "d/dali/hebian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/xiaodao1",
+        "south": "d/dali/shulinwai",
+        "southwest": "d/dali/xiaodao2"
+      },
+      "file": "d/dali/heilongling.c",
+      "id": "d/dali/heilongling",
+      "line": 7,
+      "long": "黑龙岭上有红梅二株，干已剥蚀贻尽，仅存枯皮，古质斑斓，横\n卧于地，离奇乔异，如骄龙，如横峰，而花朵攒躜，又如锦片，如火\n球，清芳袭人，不知植自何代，相传以为唐梅，疑或然也。南面就是\n黑龙潭。",
+      "objects": [],
+      "short": "黑龙岭",
+      "source": "d/dali/heilongling.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/dasenlin"
+      },
+      "file": "d/dali/heisenlin.c",
+      "id": "d/dali/heisenlin",
+      "line": 5,
+      "long": "迎面一大片黑压压的森林，高大的古松参天而立。左首一排\n九株大松树，看起来有些特别。",
+      "objects": [],
+      "short": "黑森林",
+      "source": "d/dali/heisenlin.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/cangshanlu1",
+        "west": "d/dali/hebian"
+      },
+      "file": "d/dali/heshang.c",
+      "id": "d/dali/heshang",
+      "line": 7,
+      "long": "你正身处波涛滚滚的泸水之上百多尺的空中。这是一座乌夷族特\n有之藤桥，三根粗大的藤条呈一个倒“品”字形，脚踩下面一条，手\n扶左右两条，攀援而过看来惊险，实际上倒也不十分困难。一阵山风\n挟着脚下激流飞溅的水花吹过，你感到一阵寒意。",
+      "objects": [],
+      "short": "河上",
+      "source": "d/dali/heshang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/feilihusouth",
+        "northeast": "d/dali/feilihueast",
+        "south": "d/dali/zhulin2",
+        "west": "d/dali/yujia"
+      },
+      "file": "d/dali/hexi.c",
+      "id": "d/dali/hexi",
+      "line": 7,
+      "long": "此镇正处妃丽湖南，住的是阿藜蛮的休猎部。阿藜蛮属台夷，村\n民除了耕种沿湖的田地外，主要以捕鱼为生。临湖风光格外秀丽，北\n边不远就是渔船出入的小码头。南边山中有不少野兽，休猎部的男子\n经常前去狩猎。",
+      "objects": [
+        {
+          "path": "d/dali/npc/tshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tshangfan\""
+        }
+      ],
+      "short": "河西镇",
+      "source": "d/dali/hexi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/dali/changhu"
+      },
+      "file": "d/dali/hole.c",
+      "id": "d/dali/hole",
+      "line": 5,
+      "long": "带着火折进入洞内，迂回蛇行，不久，即见一厅豁然开朗，石钟\n乳，石笋，石柱，玲珑剔透，斗奇争胜。光照壁影，如月穿晓岩，溪\n云接水，壁气侵寒，石光滴翠，清幽可爱。",
+      "objects": [],
+      "short": "芝云洞",
+      "source": "d/dali/hole.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/dali/hongsheng1",
+        "south": "d/tianlongsi/damen",
+        "west": "d/dali/cangshan"
+      },
+      "file": "d/dali/hongsheng.c",
+      "id": "d/dali/hongsheng",
+      "line": 7,
+      "long": "宏圣寺塔又名“一塔”，屹立于苍山之麓，面向洱海，为云南著\n名唐塔之一。宏圣寺塔为四方形空心砖石塔，塔身各层之间用砖砌出\n跌涩椽，使其四角飞翘。整个塔身轮廓呈抛物线，优美流畅。",
+      "objects": [
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "宏圣寺塔",
+      "source": "d/dali/hongsheng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/dali/hongsheng",
+        "up": "d/dali/hongsheng2"
+      },
+      "file": "d/dali/hongsheng1.c",
+      "id": "d/dali/hongsheng1",
+      "line": 8,
+      "long": "宏圣寺塔基座系用石板砌成，与千寻塔基为砖砌不同。基座西\n面有塔门，可入内攀登而上。",
+      "objects": [],
+      "short": "塔基",
+      "source": "d/dali/hongsheng1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/hongsheng1",
+        "up": "d/dali/hongsheng3"
+      },
+      "file": "d/dali/hongsheng2.c",
+      "id": "d/dali/hongsheng2",
+      "line": 7,
+      "long": "这里是宏圣寺塔内部，四面墙壁上都辟有佛龛，龛内置佛像。\n抬头上望，可以看到中心柱、葫芦顶、伞盖、相轮及莲花座托等。\n伞盖成八角形，角上挂有风铎。",
+      "objects": [],
+      "short": "宏圣寺塔",
+      "source": "d/dali/hongsheng2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/hongsheng2",
+        "up": "d/dali/hongsheng4"
+      },
+      "file": "d/dali/hongsheng3.c",
+      "id": "d/dali/hongsheng3",
+      "line": 7,
+      "long": "这里是宏圣寺塔内部，四面墙壁上都辟有佛龛，龛内置佛像。\n抬头上望，可以看到中心柱、葫芦顶、伞盖、相轮及莲花座托等。\n伞盖成八角形，角上挂有风铎。",
+      "objects": [],
+      "short": "宏圣寺塔",
+      "source": "d/dali/hongsheng3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/hongsheng3"
+      },
+      "file": "d/dali/hongsheng4.c",
+      "id": "d/dali/hongsheng4",
+      "line": 7,
+      "long": "这里是宏圣寺塔内部，四面墙壁上都辟有佛龛，龛内置佛像。西\n面塔壁由模印砖所砌，上面用梵，汉文刻了阴形文的“阿众佛灭正保\n咒”。",
+      "objects": [],
+      "short": "宏圣寺塔",
+      "source": "d/dali/hongsheng4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/piandian",
+        "north": "d/dali/zhengdian",
+        "south": "d/dali/yuhuayuan",
+        "west": "d/dali/yushanfang"
+      },
+      "file": "d/dali/hualang.c",
+      "id": "d/dali/hualang",
+      "line": 7,
+      "long": "这里是大理国皇宫的花廊，走廊下到处是奇花异草，往北是正\n殿，往南是御花园，往西是御膳房，往东是偏殿。",
+      "objects": [
+        {
+          "path": "d/dali/npc/gongnu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gongnu\""
+        }
+      ],
+      "short": "花廊",
+      "source": "d/dali/hualang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/feilihusouth"
+      },
+      "file": "d/dali/huanggs.c",
+      "id": "d/dali/huanggs",
+      "line": 9,
+      "long": "这儿是大理闻名于天下的黄果树瀑布，河流纵横交错，瀑布成\n群，洞穴成串，峰峦叠翠，植被奇特，呈现出层次丰富的喀斯特山\n水旖旎风光。",
+      "objects": [],
+      "short": "黄果树瀑布",
+      "source": "d/dali/huanggs.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/xiaodao1",
+        "north": "d/dali/yuxuguanqian"
+      },
+      "file": "d/dali/hudiequan.c",
+      "id": "d/dali/hudiequan",
+      "line": 7,
+      "long": "蝴蝶泉就显得更加清凉湿润，大量的蝴蝶，从四面八方，汇集在树荫下，\n花丛中，翩翩起舞，成千上万只彩蝶，欢聚一处，使这里变得花团锦簇。特\n别是在蝴蝶泉上，顺着那倒垂的扬柳，无数蝴蝶，一只咬着一只的尾部，形\n成千百个蝶串，人来不惊，投石不散，构成令人惊叹的奇观。",
+      "objects": [],
+      "short": "蝴蝶泉",
+      "source": "d/dali/hudiequan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/jianchuankou",
+        "south": "d/dali/cangshanzhong"
+      },
+      "file": "d/dali/jianchuan.c",
+      "id": "d/dali/jianchuan",
+      "line": 7,
+      "long": "这里是剑川的镇中心，镇子不大，居民绝大部分是乌夷族，几乎\n全都以狩猎为生。由于山高地寒，附近山林的野兽大多皮粗毛厚，有\n不少皮货商在这里和当地猎人交易。北出山口则属大理北疆，也是入\n蜀之途，南穿苍山则可抵大理内陆。",
+      "objects": [
+        {
+          "path": "d/dali/npc/lieren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lieren\""
+        },
+        {
+          "path": "d/dali/npc/pihuoshang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pihuoshang\""
+        }
+      ],
+      "short": "剑川镇",
+      "source": "d/dali/jianchuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/shanlu1",
+        "south": "d/dali/jianchuan"
+      },
+      "file": "d/dali/jianchuankou.c",
+      "id": "d/dali/jianchuankou",
+      "line": 7,
+      "long": "这里是苍山北麓的一个乌夷城镇。此地正处山口，两边崇山峻岭\n耸立，几乎无路可行，唯有穿此镇可入苍山，因此是从蜀中至大理的\n军事要冲，大理国在此修有刁楼箭塔，常年驻军。有官兵在镇口站岗\n巡逻，盘察过往行人。",
+      "objects": [
+        {
+          "path": "d/dali/npc/jiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiang\""
+        },
+        {
+          "path": "d/dali/npc/bing",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "剑川山口",
+      "source": "d/dali/jianchuankou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/jingji/east",
+        "north": "d/dali/jingji/north",
+        "south": "d/dali/jingji/south",
+        "west": "d/dali/jingji/west"
+      },
+      "file": "d/dali/jingji/center.c",
+      "id": "d/dali/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/dali/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/dali/jingji/north",
+        "southwest": "d/dali/jingji/south",
+        "west": "d/dali/jingji/center"
+      },
+      "file": "d/dali/jingji/east.c",
+      "id": "d/dali/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/dali/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/center"
+      },
+      "file": "d/dali/jingji/enter.c",
+      "id": "d/dali/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 east 经静态展开解析为 d/dali/center（原文 '\"east\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/dali/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/jingji/center",
+        "southeast": "d/dali/jingji/east",
+        "southwest": "d/dali/jingji/west"
+      },
+      "file": "d/dali/jingji/north.c",
+      "id": "d/dali/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/dali/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/jingji/center",
+        "northeast": "d/dali/jingji/east",
+        "northwest": "d/dali/jingji/west"
+      },
+      "file": "d/dali/jingji/south.c",
+      "id": "d/dali/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/dali/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/jingji/center",
+        "northeast": "d/dali/jingji/north",
+        "southeast": "d/dali/jingji/south"
+      },
+      "file": "d/dali/jingji/west.c",
+      "id": "d/dali/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/dali/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/dali/jinzhihe",
+        "up": "d/dali/jingzhuang2"
+      },
+      "file": "d/dali/jingzhuang1.c",
+      "id": "d/dali/jingzhuang1",
+      "line": 7,
+      "long": "雕四大天王像，高约四尺，批甲戴胄，手持斧钺，威严庄重。三\n人足踏鬼奴。一鬼奴肌肉暴起，右手挽蛇，蛇嘴正触鬼奴下腭；另俩\n鬼奴戴镣。一天神足下三人，中间一人正以双手各托天王一足。天王\n之间遍刻梵文佛经。",
+      "objects": [],
+      "short": "第一层",
+      "source": "d/dali/jingzhuang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/jingzhuang1",
+        "up": "d/dali/jingzhuang3"
+      },
+      "file": "d/dali/jingzhuang2.c",
+      "id": "d/dali/jingzhuang2",
+      "line": 7,
+      "long": "为四神坐像，各有表情，衣褶隆起，筋节毕现，肌肉暴起，极富\n立体感。",
+      "objects": [],
+      "short": "第二层",
+      "source": "d/dali/jingzhuang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/jingzhuang2",
+        "up": "d/dali/jingzhuang4"
+      },
+      "file": "d/dali/jingzhuang3.c",
+      "id": "d/dali/jingzhuang3",
+      "line": 7,
+      "long": "雕绕绫坐像四座，坐像间之四面各雕佛及菩萨一组。识者谓北面\n多臂观音，南面为地藏菩萨。合神佛面目和蔼，雕刻精细，造形优美。",
+      "objects": [],
+      "short": "第三层",
+      "source": "d/dali/jingzhuang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/jingzhuang3",
+        "up": "d/dali/jingzhuang5"
+      },
+      "file": "d/dali/jingzhuang4.c",
+      "id": "d/dali/jingzhuang4",
+      "line": 7,
+      "long": "雕有八坐佛，四隅略大，其中东、南两佛面目驳落，容不可辨。\n坐佛莲花座皆有梵文佛经。经文尾处刻有“慈济和尚--大理人”字\n样。",
+      "objects": [],
+      "short": "第四层",
+      "source": "d/dali/jingzhuang4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/jingzhuang4",
+        "up": "d/dali/jingzhuang6"
+      },
+      "file": "d/dali/jingzhuang5.c",
+      "id": "d/dali/jingzhuang5",
+      "line": 7,
+      "long": "球状，无人像，四角挂有黄铜铸灵鹫。四只灵鹫，口角噙有一枚\n两头有孔的铜管，管内有金属簧片，鹫口、鹫颈、鹫腹皆是空心。每\n当劲风吹来，经鹫嘴内铜管，在鹫腹内空气回旋荡扬，便发出悦耳的\n鸣叫。不但平增灵鹫的神密气氛，亦可想见能工巧匠们的精湛技艺。",
+      "objects": [],
+      "short": "第五层",
+      "source": "d/dali/jingzhuang5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/jingzhuang5",
+        "up": "d/dali/jingzhuang7"
+      },
+      "file": "d/dali/jingzhuang6.c",
+      "id": "d/dali/jingzhuang6",
+      "line": 7,
+      "long": "有神龛五座，内中雕有佛像浮雕二百余座。布局严密，层次分明；\n表情各异，比例协条；刀痕尤劲，备极精巧；线条流畅，栩栩如生；\n不愧是滇南石雕艺术的珍品。世代金文家皆赞“滇中艺术，此及品也\n”。",
+      "objects": [],
+      "short": "第六层",
+      "source": "d/dali/jingzhuang6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/jingzhuang6"
+      },
+      "file": "d/dali/jingzhuang7.c",
+      "id": "d/dali/jingzhuang7",
+      "line": 7,
+      "long": "这里是经幢的顶部，圆弧形顶篷，向徵天穹。上面刻有诸天神佛，\n飞天力士等。",
+      "objects": [],
+      "short": "第七层",
+      "source": "d/dali/jingzhuang7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/yanchi1",
+        "north": "d/dali/jingzhuang1",
+        "west": "d/dali/xiaojing"
+      },
+      "file": "d/dali/jinzhihe.c",
+      "id": "d/dali/jinzhihe",
+      "item_desc": [
+        {
+          "label": "【经幢】",
+          "text": "这是个稀世经幢，进去看看也不坏。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里位处金汁河畔，原本建有一座地藏寺，如今寺院早废。唯有一座\n石刻经幢(jingzhuang)半埋土中。此幢为方锥状，七层石雕。高约丈五尺，\n基座为八角形的磐石，边上刻有莲花；层与层之间有界石。即是本层之盖\n檐，又是上层之基石。",
+      "objects": [
+        {
+          "path": "d/dali/npc/seng",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/seng\""
+        }
+      ],
+      "short": "金汁河畔",
+      "source": "d/dali/jinzhihe.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/dali/wuyiminju3"
+      },
+      "file": "d/dali/jisidawu1.c",
+      "id": "d/dali/jisidawu1",
+      "line": 7,
+      "long": "这是乌撒部的祭祀大屋，颇为宽敞。屋子正中一张竹台，台上摆\n放着一排竹制牌位，上书乌蛮族祖先之名。牌位后的墙上挂有大幅兽\n皮，上绘龙形花纹，似是该族的图腾。一位老祭司常年守在祭台前，\n负责全族的祭司活动。",
+      "objects": [
+        {
+          "path": "d/dali/npc/laojisi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/laojisi\""
+        }
+      ],
+      "short": "祭祀大屋",
+      "source": "d/dali/jisidawu1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/dali/kedian2",
+        "west": "d/dali/xizhou"
+      },
+      "file": "d/dali/kedian.c",
+      "id": "d/dali/kedian",
+      "line": 7,
+      "long": "这是喜州城里唯一的一家客栈，专门接待过往客商，生意非常兴\n隆。店小二里里外外忙得团团转。此间虽偏远，却不因势坑宰客人，\n住店一宿只要五两银子。",
+      "objects": [
+        {
+          "path": "d/dali/npc/xiaoer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer\""
+        }
+      ],
+      "short": "客店",
+      "source": "d/dali/kedian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/kedian"
+      },
+      "file": "d/dali/kedian2.c",
+      "id": "d/dali/kedian2",
+      "line": 7,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，\n不少客人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，\n你蹑手蹑脚地走了过去。",
+      "objects": [],
+      "short": "客店二楼",
+      "source": "d/dali/kedian2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/dali/zoulang2"
+      },
+      "file": "d/dali/kefang.c",
+      "id": "d/dali/kefang",
+      "line": 7,
+      "long": "这是一间客房，靠墙放了一张梨木大床，上面的被褥尽是苏\n绣，工美绝伦。正中放了一张八仙桌，几个奇服南人正在高谈阔\n论。",
+      "objects": [
+        {
+          "path": "d/dali/npc/peicong",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/peicong\""
+        }
+      ],
+      "short": "客房",
+      "source": "d/dali/kefang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/nongtian2",
+        "up": "d/dali/langan2"
+      },
+      "file": "d/dali/langan1.c",
+      "id": "d/dali/langan1",
+      "line": 7,
+      "long": "摆夷族大多依树积木以居其上，就是杆栏，在夷语里叫做榔盘。\n其构造大致略似楼，侧面开门，有梯可上下，上阁如车盖状，中层住\n人，这里是下层，一般为牛羊圈。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shanyang",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/shanyang\""
+        }
+      ],
+      "short": "杆栏",
+      "source": "d/dali/langan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/langan1"
+      },
+      "file": "d/dali/langan2.c",
+      "id": "d/dali/langan2",
+      "line": 7,
+      "long": "这里是杆栏的中层，从楼梯一上来就是祭所。南诏蛮夷大多信奉\n自己部族特有的神明，家家户户都居中室设案供奉。中层的其余房间\n则为寝所。",
+      "objects": [
+        {
+          "path": "d/dali/npc/kid",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "杆栏中层",
+      "source": "d/dali/langan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/dali/langan4",
+        "west": "d/dali/nongtian5"
+      },
+      "file": "d/dali/langan3.c",
+      "id": "d/dali/langan3",
+      "line": 7,
+      "long": "一间摆夷族的杆栏民居，此间下层没有牛羊，却用竹席围成一个养\n桑蚕的小棚屋，有竹架竹盘。楼上传来阵阵纺纱机的梭飞声。",
+      "objects": [
+        {
+          "path": "d/dali/npc/yangcannu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yangcannu\""
+        }
+      ],
+      "short": "杆栏",
+      "source": "d/dali/langan3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/langan3"
+      },
+      "file": "d/dali/langan4.c",
+      "id": "d/dali/langan4",
+      "line": 7,
+      "long": "这里是杆栏的中层，从楼梯一上来就是祭所。南诏蛮夷大多信奉\n自己部族特有的神明，家家户户都居中室设案供奉。中层的其余房间\n则为寝所。此屋靠窗摆了一部纺纱机。",
+      "objects": [
+        {
+          "path": "d/dali/npc/fangshanu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fangshanu\""
+        },
+        {
+          "path": "d/dali/obj/fangshaji",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fangshaji\""
+        }
+      ],
+      "short": "杆栏中层",
+      "source": "d/dali/langan4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/liangong2",
+        "southeast": "d/dali/yongdao1"
+      },
+      "file": "d/dali/liangong.c",
+      "id": "d/dali/liangong",
+      "line": 7,
+      "long": "这里是一个不太的院子，是锻炼武功的地方。段家虽然世代皇族，\n但是和江湖却有着割不断的联系。因此段家子孙有无数武道高手，这\n里就是他们练功的场地。东南就是王府内院，北面则通往另一个练武\n场。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/dali/liangong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/liangong3",
+        "south": "d/dali/liangong"
+      },
+      "file": "d/dali/liangong2.c",
+      "id": "d/dali/liangong2",
+      "line": 7,
+      "long": "这里摆着一些铜人，他们比木人更加结实，也就不容易坏，因此\n也是高手修炼上乘绝艺的地方。向南走穿过练功场就是王府内院。",
+      "objects": [
+        {
+          "path": "clone/npc/tong-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/tong-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/dali/liangong2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/liangong2"
+      },
+      "file": "d/dali/liangong3.c",
+      "id": "d/dali/liangong3",
+      "line": 7,
+      "long": "这里摆着一些铜人，他们比木人更加结实，也就不容易坏，因此\n也是高手修炼上乘绝艺的地方。向南一直走穿过练功场就是王府内院。",
+      "objects": [
+        {
+          "path": "clone/npc/tong-ren",
+          "quantity": 3,
+          "raw": "\"/clone/npc/tong-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/dali/liangong3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/feilihueast"
+      },
+      "file": "d/dali/longkou.c",
+      "id": "d/dali/longkou",
+      "line": 7,
+      "long": "这里已到大理南疆了，龙口城南临元江，属临江路。大理国南部\n虽广有千多里，但大城镇较稀少，此地虽离大理中心不远，却也算南\n部的重要关口之一了，是和南方临国通商的口岸。由此北去二十五里\n即是喜州城，南边沿元江有不少台夷村庄。大理官府在此有些驻军。",
+      "objects": [
+        {
+          "path": "d/dali/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "龙口城",
+      "source": "d/dali/longkou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/dating",
+        "up": "d/dali/zoulang1"
+      },
+      "file": "d/dali/louti.c",
+      "id": "d/dali/louti",
+      "line": 7,
+      "long": "这就是通往二楼“迎宾斋”的楼梯，楼梯高有五十余级，上面铺\n了鲜红的毛毡，楼梯两侧站了一些素衣卫士，楼上则是贵宾休息的地\n方。",
+      "objects": [
+        {
+          "path": "d/dali/npc/weishi",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/weishi\""
+        },
+        {
+          "path": "kungfu/class/dali/gaoshengtai",
+          "quantity": 1,
+          "raw": "CLASS_D(\"dali\")+\"/gaoshengtai\""
+        }
+      ],
+      "short": "楼梯",
+      "source": "d/dali/louti.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/nongtian2",
+        "northwest": "d/dali/yanchi3",
+        "southwest": "d/dali/yanan1"
+      },
+      "file": "d/dali/luojiadian.c",
+      "id": "d/dali/luojiadian",
+      "line": 7,
+      "long": "这里是滇池的东南，是么些蛮的罗伽部落聚居的地方。么些蛮族\n属摆夷。摆夷喜居平原沿水，（沿水的平原坝子，即为“甸”）。这\n里土壤肥沃，灌溉便易。罗伽是一个大部落，罗伽甸是个相当大的镇\n子，大理国在这里设有治府。",
+      "objects": [],
+      "short": "罗伽甸",
+      "source": "d/dali/luojiadian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/badidian",
+        "south": "d/dali/atoubu"
+      },
+      "file": "d/dali/lushui.c",
+      "id": "d/dali/lushui",
+      "line": 7,
+      "long": "一条土路沿着泸水纵贯谷地南北，脚下泸水滔滔流去，长年累月冲刷着谷中大地，东面碧罗雪山、西面的高黎山皆高耸蔽日。土路北通此谷中心大镇巴的甸，南连数个乌夷小部落。",
+      "objects": [],
+      "short": "泸水沿岸",
+      "source": "d/dali/lushui.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/dali/biluoxueshan",
+        "westdown": "d/dali/badidian"
+      },
+      "file": "d/dali/lushuieast.c",
+      "id": "d/dali/lushuieast",
+      "line": 7,
+      "long": "西面这一大片河谷处在碧罗雪山和高黎山之间，由东泸水冲刷而\n成，地势低洼，因而气候较温暖，聚居了大量乌夷族人。乌夷先民沿\n河谷开发了一些梯田。四周山高林密，男子多从事狩猎。沿着脚下的\n向西直抵一个大镇子。",
+      "objects": [],
+      "short": "东泸水河谷",
+      "source": "d/dali/lushuieast.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/yulin",
+        "north": "d/dali/zhulou3",
+        "south": "d/dali/shuitian",
+        "west": "d/dali/feilihu"
+      },
+      "file": "d/dali/luwang.c",
+      "id": "d/dali/luwang",
+      "line": 7,
+      "long": "这里是普麽部的鲁望镇，普麽部属台夷，领属还有附近的越州。\n这是一座建在山坡上的小镇，东面和北面是高耸的群山，向西和南眺\n望均可见村庄和城镇。",
+      "objects": [
+        {
+          "path": "d/dali/npc/tshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tshangfan\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "鲁望镇",
+      "source": "d/dali/luwang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/shuangheqiao",
+        "west": "d/dali/gudao"
+      },
+      "file": "d/dali/luyuxi.c",
+      "id": "d/dali/luyuxi",
+      "line": 7,
+      "long": "一条颇宽敞的土路沿着绿玉溪南岸横贯东西，一边是涓涓溪流碧\n波荡漾，另一边是青山翠柳，郁郁葱葱的林木。东面有桥渡溪通向大\n理城南门，西去不远就是五华楼了。",
+      "objects": [],
+      "short": "绿玉溪沿岸",
+      "source": "d/dali/luyuxi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/yangzong",
+        "southup": "d/dali/shanjian"
+      },
+      "file": "d/dali/milin.c",
+      "id": "d/dali/milin",
+      "line": 7,
+      "long": "此处山道狭窄，林木特别茂密，山民踏出来的小道被纵横交错的\n林木遮挡阻碍着，行路者不停地用刀劈砍开路，才能顺利前进。四面\n青山峭立，丛林中时常有鸟兽惊走，偶尔还能看见美丽的孔雀飞过。",
+      "objects": [
+        {
+          "path": "clone/beast/qingshe",
+          "quantity": 1,
+          "raw": "\"/clone/beast/qingshe\""
+        }
+      ],
+      "short": "密林",
+      "source": "d/dali/milin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/dali/zhenxiong",
+        "west": "d/dali/gelucheng"
+      },
+      "file": "d/dali/minadian.c",
+      "id": "d/dali/minadian",
+      "line": 7,
+      "long": "这里是乌夷分支乌蒙族阔部聚居的镇子，阔部领蜜纳甸和阔州。\n附近有溪流汇入泸水，灌溉颇便利，因而农业相对谷中其他地区较发\n达。镇中尽是些简陋的民居，也无甚客商过往。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shaonu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shaonu\""
+        }
+      ],
+      "short": "蜜纳甸",
+      "source": "d/dali/minadian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/yongdao2"
+      },
+      "file": "d/dali/neitang.c",
+      "id": "d/dali/neitang",
+      "line": 5,
+      "long": "这里是镇南王府的内堂。十分宽阔明亮。正面墙上挂着一幅水墨\n画，两边各有一个窗子，透过窗户可以看见外面的青山绿水。",
+      "objects": [
+        {
+          "path": "kungfu/class/duan/duanzc",
+          "quantity": 1,
+          "raw": "CLASS_D(\"duan\")+\"/duanzc\""
+        }
+      ],
+      "short": "内堂",
+      "source": "d/dali/neitang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/dali/nianhuasi"
+      },
+      "file": "d/dali/nianhua1.c",
+      "id": "d/dali/nianhua1",
+      "line": 7,
+      "long": "你举步入寺，只听得叮叮两声清磬，悠悠从后院传出，霎时之间，\n只感遍体清凉，意静神闲。你踏实着寺院中落叶，走进后院。你站在\n庭中，眼见庭中一株公孙树上一片黄叶缓缓飞落，俗念全消。",
+      "objects": [],
+      "short": "拈花寺后院",
+      "source": "d/dali/nianhua1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/dali/nianhua1",
+        "southdown": "d/dali/shanlu2"
+      },
+      "file": "d/dali/nianhuasi.c",
+      "id": "d/dali/nianhuasi",
+      "line": 7,
+      "long": "山路越走越荒僻，转过四个山坳，来到一座小小的古庙前，庙门\n上写着‘拈花寺’三字。佛教是大理国教。大理京城内外，大寺数十，\n小庙以百计，这座‘拈花寺’地处偏僻，无甚香火，即是世居大理之\n人，多半也不知晓。",
+      "objects": [
+        {
+          "path": "d/dali/npc/pochen",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/pochen\""
+        },
+        {
+          "path": "d/dali/npc/poyi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/poyi\""
+        }
+      ],
+      "short": "拈花寺",
+      "source": "d/dali/nianhuasi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/wuding"
+      },
+      "file": "d/dali/nongtian1.c",
+      "id": "d/dali/nongtian1",
+      "line": 7,
+      "long": "一小片在山坡下的竹林里开垦出来的农田，临有溪流，种植着水\n稻。台夷生活很大程度上依靠农业，从事农业的却基本上是妇女。男\n子大都专司狩猎和捕鱼。",
+      "objects": [
+        {
+          "path": "d/dali/npc/nongfu1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nongfu1\""
+        }
+      ],
+      "short": "农田",
+      "source": "d/dali/nongtian1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/nongtian3",
+        "south": "d/dali/langan1",
+        "west": "d/dali/luojiadian"
+      },
+      "file": "d/dali/nongtian2.c",
+      "id": "d/dali/nongtian2",
+      "line": 8,
+      "long": "这是一小块普通的水田地，南诏温暖潮湿，自古以来就以种植水\n稻为主。这附近是大理地区少见的平原地形，主要以耕作为生的摆夷\n人开垦了一些的农田。田地划分成小块，一些摆夷男子正在田里引着\n水牛耕作。有道路穿过农田向东而去。",
+      "objects": [
+        {
+          "path": "d/dali/npc/nongfu2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nongfu2\""
+        },
+        {
+          "path": "d/dali/npc/cow",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cow\""
+        }
+      ],
+      "short": "农田",
+      "source": "d/dali/nongtian2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/dali/shanlu7",
+        "west": "d/dali/nongtian2"
+      },
+      "file": "d/dali/nongtian3.c",
+      "id": "d/dali/nongtian3",
+      "line": 7,
+      "long": "这里已经是平原的尽头，对面就是险峻的山岭了，一些的农田和\n罗伽部村民的房屋零星地分布在山脚下，一些村民正在田里耕作。有\n条道路向东南的山上蜿蜒而去。",
+      "objects": [
+        {
+          "path": "d/dali/npc/nongfu2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nongfu2\""
+        }
+      ],
+      "short": "农田",
+      "source": "d/dali/nongtian3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/dalangan1",
+        "southwest": "d/dali/yangzong"
+      },
+      "file": "d/dali/nongtian4.c",
+      "id": "d/dali/nongtian4",
+      "line": 5,
+      "long": "一片临湖的稻田，田里积满了水，田埂很高，且干燥，可以供走\n动，田间挖掘了相当多的引水沟渠。南诏雨水充足，河湖众多，虽然\n是山地地区，灌溉也不成问题。此去东边有些杆栏民居。",
+      "objects": [
+        {
+          "path": "d/dali/npc/nongfu2",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/nongfu2\""
+        }
+      ],
+      "short": "农田",
+      "source": "d/dali/nongtian4.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/langan3",
+        "south": "d/dali/buxiongbu"
+      },
+      "file": "d/dali/nongtian5.c",
+      "id": "d/dali/nongtian5",
+      "line": 7,
+      "long": "这是一小块普通的水田，附近有溪流流过，灌溉十分方便。围绕\n农田的是一片片桑林，摆夷人采桑、养蚕，纺织相当精致的丝织品。\n西边有所民居。",
+      "objects": [
+        {
+          "path": "d/dali/npc/nongfu2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nongfu2\""
+        },
+        {
+          "path": "d/dali/npc/cow",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cow\""
+        }
+      ],
+      "short": "农田",
+      "source": "d/dali/nongtian5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/chahuashan1",
+        "north": "d/dali/dalinorth",
+        "south": "d/dali/paifang",
+        "west": "d/dali/shanlu3"
+      },
+      "file": "d/dali/northgate.c",
+      "id": "d/dali/northgate",
+      "line": 5,
+      "long": "阳苜咩城，或简称苜咩城，是大理国的都城。自南诏于初创，历\n经陈氏“长大和国”、赵氏“大天兴国”、杨氏“大义宁国”诸代而\n至当今的段氏的“大理国”，均以此城为都。此处乃是北城门，以梅\n\"溪为护河，城墙建在溪南，由石块和土垒成，高二丈五，厚达二丈，\n门上有重楼，驻有了哨。青石官道从城里直向北延伸，另有一条黄土\n大路向西通去。",
+      "objects": [
+        {
+          "path": "d/dali/npc/bing",
+          "quantity": 4,
+          "raw": "__DIR__\"npc/bing\""
+        },
+        {
+          "path": "d/dali/npc/jiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiang\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "北城门",
+      "source": "d/dali/northgate.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/wangfulu",
+        "north": "d/dali/northgate",
+        "south": "d/dali/taihejiekou",
+        "west": "d/dali/yujie"
+      },
+      "file": "d/dali/paifang.c",
+      "id": "d/dali/paifang",
+      "line": 8,
+      "long": "这是大理城的牌坊，正中一个牌坊上写着四个金色大字: 圣道广\n慈。西边是皇宫，东边是一条青石大道，由于大理国主体民如子，虽\n皇宫近在咫尺，但金吾不禁，百姓往来如潮。",
+      "objects": [
+        {
+          "path": "kungfu/class/hu/huyizhi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"hu\") + \"/huyizhi\""
+        }
+      ],
+      "short": "牌坊",
+      "source": "d/dali/paifang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/hualang"
+      },
+      "file": "d/dali/piandian.c",
+      "id": "d/dali/piandian",
+      "line": 7,
+      "long": "这里是大理国皇宫的偏殿，大理皇帝常在这里接见心腹大臣，\n但现在显得空空荡荡的，往西是长廊。",
+      "objects": [],
+      "short": "偏殿",
+      "source": "d/dali/piandian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/yuhuayuan",
+        "south": "d/dali/gongmen"
+      },
+      "file": "d/dali/qiandian.c",
+      "id": "d/dali/qiandian",
+      "line": 7,
+      "long": "这里是大理国皇宫的前殿，红砖绿瓦建得十分精巧，大理历代国\n主勤政爱民，万几宸函，都在此殿。因此大理虽偏处西南的小国，百\n姓对当朝君臣的爱戴均出自肺腑，十分真诚。往北就到了御花园, 往\n南是皇宫大门。",
+      "objects": [
+        {
+          "path": "kungfu/class/duan/duanzm",
+          "quantity": 1,
+          "raw": "CLASS_D(\"duan\")+\"/duanzm\""
+        }
+      ],
+      "short": "前殿",
+      "source": "d/dali/qiandian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/sheguta"
+      },
+      "file": "d/dali/qingchi.c",
+      "id": "d/dali/qingchi",
+      "line": 4,
+      "long": "在这里你能享受到城内少有的清净。清池建于南诏年间，后有修\n复，在大宋园林工匠的帮助下，更添姿彩。池内鱼虾龟虫倒也养了不\n少，在这四季如春的气候下，荷花睡莲无比妖娆。",
+      "objects": [
+        {
+          "path": "kungfu/class/duan/yideng",
+          "quantity": 1,
+          "raw": "\"/kungfu/class/duan/yideng\""
+        }
+      ],
+      "short": "清池",
+      "source": "d/dali/qingchi.c:4",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/dali/bijishan",
+        "northup": "d/dali/dadieshui",
+        "southdown": "d/dali/xiaodao1"
+      },
+      "file": "d/dali/qingxi.c",
+      "id": "d/dali/qingxi",
+      "line": 7,
+      "long": "清溪三潭，又名翠盆水，隐藏在苍山马龙峰与圣应峰之间幽深的\n峡谷中。山泉岩根涌出，喷珠泻玉，岩溪汇池，壮若大盆，分三叠，\n水清石丽，翠碧交加，故俗称清碧溪。",
+      "objects": [
+        {
+          "path": "d/dali/npc/biaotou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/biaotou\""
+        }
+      ],
+      "short": "清溪三潭",
+      "source": "d/dali/qingxi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/wuding"
+      },
+      "file": "d/dali/qingzhulin.c",
+      "id": "d/dali/qingzhulin",
+      "line": 7,
+      "long": "一大片茂密的青竹林向西面山里蔓延出去。此间竹子青嫩，竹笋\n遍地，附近卢鹿族的台夷妇女常前来采摘竹笋为食，另外也砍伐些青\n竹用来制做竹筒和编织的竹篾筐篓。",
+      "objects": [
+        {
+          "path": "d/dali/npc/caisunren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/caisunren\""
+        }
+      ],
+      "short": "青竹林",
+      "source": "d/dali/qingzhulin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/emei/qsjie2",
+        "southwest": "d/dali/road2"
+      },
+      "file": "d/dali/road1.c",
+      "id": "d/dali/road1",
+      "line": 7,
+      "long": "这是一条蜿蜒崎岖的山间土路，是由中原通向大理的官道。此处\n属川南，向西南去的盘山路通上云贵山区，继而可达南昭大理国，此\n去向北不远就是蜀中名川--峨嵋山。",
+      "objects": [],
+      "short": "官道",
+      "source": "d/dali/road1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/road1",
+        "southwest": "d/dali/road3"
+      },
+      "file": "d/dali/road2.c",
+      "id": "d/dali/road2",
+      "item_desc": [
+        {
+          "label": "mountain",
+          "text": "中国大西南的横断山脉，山势陡峭，延绵千里，实乃壮哉！\n"
+        },
+        {
+          "label": "forest",
+          "text": "横断山脉最有名的就是这大原始森林了。由于地形太崎岖，难以采伐，\n千年的参天古木覆盖了整片山区。\n"
+        }
+      ],
+      "line": 7,
+      "long": "脚下崎岖的土路穿越川南的山区连接南北，这里已经进入云贵，\n横断山脉延绵耸立，乃是一道天然屏障隔绝南昭和蜀中。继续向西南\n穿过山区，可达大理，北去下山即是天府之国。道路两旁都是一望无\n际的崇山峻岭(mountain)，和联绵不绝的大森林(forest)。",
+      "objects": [],
+      "short": "官道",
+      "source": "d/dali/road2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/road2",
+        "northwest": "d/wanjiegu/riverside2",
+        "south": "d/dali/dehuabei"
+      },
+      "file": "d/dali/road3.c",
+      "id": "d/dali/road3",
+      "line": 7,
+      "long": "你走在一条青石官道上，这里已经是南诏境内了，路上时时可以\n看到各色各样的商人来来往往，络驿不绝。路边站了些个衣饰华艳的\n摆夷女子，其中一个身穿白衣的显得格外秀丽。此去向南即是大理国\n北关口太和城，沿官道向东北可达中原。",
+      "objects": [
+        {
+          "path": "d/dali/npc/girl",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/girl\""
+        }
+      ],
+      "short": "官道",
+      "source": "d/dali/road3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/shuangheqiao",
+        "south": "d/dali/tianweijing"
+      },
+      "file": "d/dali/road4.c",
+      "id": "d/dali/road4",
+      "line": 7,
+      "long": "一条贯通南北的大路，是由大理城往南边疆土的官道。沿路向南\n丛林愈发茂密，大片雨林覆盖山岭，此间地势较平坦，大路笔直地连\n接着北边的大理城和南边的喜州等城镇。",
+      "objects": [],
+      "short": "大路",
+      "source": "d/dali/road4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/dali/shuangheqiao",
+        "southeast": "d/foshan/road1"
+      },
+      "file": "d/dali/road5.c",
+      "id": "d/dali/road5",
+      "line": 7,
+      "long": "这里是大理境内，你走在一条黄土大路上，行人多是本地的摆\n夷族人。也间或有些中原打扮的人事走动，此路北面通向官道，向\n西北有路通往大理城的南门，东行可达广东佛山。",
+      "objects": [
+        {
+          "path": "d/dali/npc/yetu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/yetu\""
+        }
+      ],
+      "short": "黄土路",
+      "source": "d/dali/road5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/dali/yangzong"
+      },
+      "file": "d/dali/sanglin.c",
+      "id": "d/dali/sanglin",
+      "line": 7,
+      "long": "一大片桑树林生长在低山的缓坡山腰上。养蚕、纺丝是摆夷族的\n重要副业，摆夷妇女大都擅织丝，编织自己穿着的短裙，也用来和临\n\"近部落交换些其它物品。一群摆夷姑娘正在林间忙着采摘桑叶。",
+      "objects": [
+        {
+          "path": "d/dali/npc/caisangnu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/caisangnu\""
+        }
+      ],
+      "short": "桑林",
+      "source": "d/dali/sanglin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/dali/milin",
+        "southdown": "d/dali/banshan"
+      },
+      "file": "d/dali/shanjian.c",
+      "id": "d/dali/shanjian",
+      "line": 7,
+      "long": "密林深处豁然开朗，一道激流从上上飞溅下来，山涧并不宽，更\n谈不上深，行人尽可徒步通过。涧水清凉干净，路人往往停下来用竹\n筒装水解渴。四面皆是青竹林，竹叶随山风沙沙作响。有些摆夷村民\n不远数里上山来采新鲜竹笋为食。",
+      "objects": [
+        {
+          "path": "d/dali/npc/caisunren1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/caisunren1\""
+        }
+      ],
+      "short": "林中山涧",
+      "source": "d/dali/shanjian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/hebian",
+        "southdown": "d/dali/gelucheng"
+      },
+      "file": "d/dali/shanlin.c",
+      "id": "d/dali/shanlin",
+      "line": 7,
+      "long": "你走在一片茂密的山林中，时而有飞禽走兽横过，百鸟在林间飞\n鸣，南边乌夷部落里的村民经常来此狩猎。山林北面不远传来隆隆水\n声，看来有大河流过，南边是一片低洼的河谷盆地，颇有人烟。",
+      "objects": [
+        {
+          "path": "d/dali/npc/lieren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lieren\""
+        }
+      ],
+      "short": "山林",
+      "source": "d/dali/shanlin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/dali/wunong",
+        "south": "d/dali/jianchuankou"
+      },
+      "file": "d/dali/shanlu1.c",
+      "id": "d/dali/shanlu1",
+      "line": 7,
+      "long": "你走在川西山间的一条土路上。此间属古蜀国境内，地势甚高，\n可山势相对较平缓。西面可见白雪皑皑的青藏高原群山，向南一路穿\n越山陵直通向云南大理。附近山间有些乌夷人的村落。",
+      "objects": [],
+      "short": "川西山路",
+      "source": "d/dali/shanlu1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/shanlu3",
+        "northup": "d/dali/nianhuasi",
+        "south": "d/dali/shanlu4",
+        "westup": "d/dali/biluoxueshan"
+      },
+      "file": "d/dali/shanlu2.c",
+      "id": "d/dali/shanlu2",
+      "line": 7,
+      "long": "一条山路，四面皆是茂密的树林和延绵不绝的大山，道路两旁间\n或可见一些夷族的村镇，西面一片高山高耸入云，山颠白雪皑皑终年\n不化。正路向西上山，一条岔路向南北蜿蜒着。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/dali/shanlu2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/northgate",
+        "west": "d/dali/shanlu2"
+      },
+      "file": "d/dali/shanlu3.c",
+      "id": "d/dali/shanlu3",
+      "line": 7,
+      "long": "一条的山路蜿蜒穿行在茂密的森林中，向东不远可达大理国的中\n心--大理城，西去则进入深山。由于接近大理中心，这条路修整的相\n当平整，尽管山势崎岖，行路并不困难。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/dali/shanlu3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/shanlu2",
+        "southwest": "d/dali/shanlu5"
+      },
+      "file": "d/dali/shanlu4.c",
+      "id": "d/dali/shanlu4",
+      "line": 7,
+      "long": "一条山路，两边是茂密的树林，西面是延绵不绝的大山，道路两\n旁间或可见一些夷族的村镇。山路向南蜿蜒着。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shennongdizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shennongdizi\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/dali/shanlu4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/shanlu4",
+        "southeast": "d/dali/shanlu6"
+      },
+      "file": "d/dali/shanlu5.c",
+      "id": "d/dali/shanlu5",
+      "line": 7,
+      "long": "一条山路，两边是茂密的树林，西面是延绵不绝的大山，道路两\n旁间或可见一些夷族的村镇。山路向南蜿蜒着。",
+      "objects": [
+        {
+          "path": "d/dali/npc/wuliangdizi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wuliangdizi\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/dali/shanlu5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/gudao",
+        "northwest": "d/dali/shanlu5"
+      },
+      "file": "d/dali/shanlu6.c",
+      "id": "d/dali/shanlu6",
+      "line": 7,
+      "long": "一条山路，两边是茂密的树林，西面是延绵不绝的大山，南面是一\n望无际的西双版纳大森林，传说有邪教教众在其中活动。道路两旁间或\n可见一些夷族的村镇。山路转向东蜿蜒着。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/dali/shanlu6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/dali/shanlu8",
+        "northwest": "d/dali/nongtian3"
+      },
+      "file": "d/dali/shanlu7.c",
+      "id": "d/dali/shanlu7",
+      "line": 7,
+      "long": "行进在南诏崎岖的山林中。高山耸立，雨林茂密繁盛，树木大都\n枝杈横生，给行路带来额外困难。附近山民经常行走才开出这样的道\n路来，尽管如此，行旅仍然需要挟带砍刀，随时准备砍除路边树木横\n出的障碍。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/dali/shanlu7.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/dali/yangzong",
+        "westdown": "d/dali/shanlu7"
+      },
+      "file": "d/dali/shanlu8.c",
+      "id": "d/dali/shanlu8",
+      "line": 7,
+      "long": "道路在山林中蜿蜒继续，从西面的山岭通向东面的低洼地带。这\n里山势较为平缓，山丛中偶有人烟，透过丛林的缝隙中向东望去，隐\n约可见一汪碧水和些许人烟。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/dali/shanlu8.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/taihejiekou",
+        "west": "d/dali/qingchi"
+      },
+      "file": "d/dali/sheguta.c",
+      "id": "d/dali/sheguta",
+      "line": 5,
+      "long": "蛇骨塔位于大理城内，建在点苍山斜阳峰东坡。相传洱海有妖蛇\n名“薄劫”，其尾塞海口，洪水泛滥，有勇士段赤城只身入洱海与妖\n蛇同归于尽。后人建塔以震水势，用蛇骨灰塔，水势自息。这是一座\n密椽式方形砖塔。",
+      "objects": [
+        {
+          "path": "d/dali/npc/kid",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "蛇骨塔",
+      "source": "d/dali/sheguta.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/tingyuan",
+        "west": "d/dali/wfdating"
+      },
+      "file": "d/dali/shijing.c",
+      "id": "d/dali/shijing",
+      "line": 7,
+      "long": "你走在大理镇南王府中的石径上。路边长木遮天，微风习习，十\n分凉爽。路南是一个碧绿透亮的小湖，水禽游鱼，映影其间。西边通\n向大厅，东面好象是个花园。",
+      "objects": [
+        {
+          "path": "d/dali/npc/xianhe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xianhe\""
+        }
+      ],
+      "short": "石径",
+      "source": "d/dali/shijing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/dali/changhu",
+        "south": "d/dali/cangshan"
+      },
+      "file": "d/dali/shilin.c",
+      "id": "d/dali/shilin",
+      "line": 7,
+      "long": "在绿树丛中随处可见峭石插天，石笋丛集，石柱挺立，奇异诡质，\n各呈异姿。这里石峰攒聚，如剑戟排空，莽莽苍苍，俨然一片林海，\n蔚为壮观。更加丛山之中或飞瀑直泻，成叠水喷云，或山泉汇聚，成\n明镜长湖。",
+      "objects": [],
+      "short": "路南石林",
+      "source": "d/dali/shilin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/changhu"
+      },
+      "file": "d/dali/shilin1.c",
+      "id": "d/dali/shilin1",
+      "line": 7,
+      "long": "相传优人于隆冬遥见石上有李二株，结实鲜红，晚不及收，次日\n寻之不复见，故称李子箐。面积约一千二百亩，包括大石林，小石林，\n和外石林，是路南石林最精华者之一。千峰比肩，大小高矮，较为接\n近，远观但见一片密密簇簇，似缺少变化跃动，近赏则大不相同，那\n神奇的大自然的精雕细琢，使得顽石无论壮鸟，壮兽，或拟人，拟物，\n均表情逼肖，疑真还假。",
+      "objects": [],
+      "short": "李子箐石林",
+      "source": "d/dali/shilin1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/dali/changhu"
+      },
+      "file": "d/dali/shilin2.c",
+      "id": "d/dali/shilin2",
+      "line": 7,
+      "long": "旧名石门峰或石门峭，石质黝黑古朴，气势磅礴，有如大海怒涛\n冲天而起，境巧细致的东西较少，当你身临其境，踏石磴，入石门，\n拨野草，探幽林，但觉山禽鸣岗，危石森森，其间原野开阔，山风阵\n阵，花香悠悠，一股强烈的山野味迎面而来，不加修饰的粗犷的自然\n美，令人耳目一新。",
+      "objects": [
+        {
+          "path": "d/wudang/npc/tufei1",
+          "quantity": 2,
+          "raw": "\"/d/wudang/npc/tufei1\""
+        },
+        {
+          "path": "d/wudang/npc/tufei2",
+          "quantity": 1,
+          "raw": "\"/d/wudang/npc/tufei2\""
+        }
+      ],
+      "short": "和摩赛石林",
+      "source": "d/dali/shilin2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/dahejieeast",
+        "north": "d/dali/center",
+        "south": "d/dali/southgate",
+        "west": "d/dali/dahejiewest"
+      },
+      "file": "d/dali/shizilukou.c",
+      "id": "d/dali/shizilukou",
+      "line": 7,
+      "long": "这是大理城内的主要商贸场所。形形色色的叫卖声在耳边此起彼\n伏，连绵不绝。路上车水马龙，各色行人摩肩接踵，热闹非凡。大道\n两旁高立了两座楼牌，西首是御林军的驻地，东面则是民居。",
+      "objects": [],
+      "short": "十字路口",
+      "source": "d/dali/shizilukou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/southgate",
+        "south": "d/dali/road4",
+        "southeast": "d/dali/road5",
+        "west": "d/dali/luyuxi"
+      },
+      "file": "d/dali/shuangheqiao.c",
+      "id": "d/dali/shuangheqiao",
+      "line": 7,
+      "long": "这是一个岔路口，北边是座青石拱桥名叫双鹤桥，此桥跨在绿玉\n溪上，桥北即是大理城，由此南去是通往南方的喜州、龙口等城镇的\n官道，东去的岔路通往广西，沿绿玉溪南岸西行可达五华楼。",
+      "objects": [],
+      "short": "双鹤桥",
+      "source": "d/dali/shuangheqiao.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/tingfang"
+      },
+      "file": "d/dali/shufang.c",
+      "id": "d/dali/shufang",
+      "line": 5,
+      "long": "这是大理国镇南王的书房，靠窗放着一个大木桌桌上放着不少书，\n靠墙的地方还有一个书架，镇南王经常在这里看书。",
+      "objects": [
+        {
+          "path": "kungfu/class/duan/zhu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"duan\") + \"/zhu\""
+        }
+      ],
+      "short": "书房",
+      "source": "d/dali/shufang.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/luwang"
+      },
+      "file": "d/dali/shuitian.c",
+      "id": "d/dali/shuitian",
+      "line": 7,
+      "long": "这是一片低洼平地的农田，除了田埂，全部都被水淹没着，一些\n普麽部的妇女赤着脚在田里插秧。这个地区雨水充足，虽然没有江河\n流过，无需特别的灌溉，每至春夏田里自然雨水溢满。",
+      "objects": [
+        {
+          "path": "d/dali/npc/cow",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cow\""
+        },
+        {
+          "path": "d/dali/npc/nongfu1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nongfu1\""
+        }
+      ],
+      "short": "水田",
+      "source": "d/dali/shuitian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/heilongling"
+      },
+      "file": "d/dali/shulinwai.c",
+      "id": "d/dali/shulinwai",
+      "line": 8,
+      "long": "你来到了一片黑森森的树林面前，放眼望去，密密麻麻的都是\n树木，而且荆棘丛生，隐约可见有些小路东盘西曲。你仔细观察，\n发现这显然是个人造的迷宫。其中暗合五行八卦，奇门遁甲，端的\n非同小可，千万不要冒然进去。",
+      "objects": [],
+      "short": "树林外",
+      "source": "d/dali/shulinwai.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/zonglichu"
+      },
+      "file": "d/dali/sikong.c",
+      "id": "d/dali/sikong",
+      "line": 7,
+      "long": "这里是大理国司空堂。堂内无余物，四壁却堆满了书籍。想来主\n人爱书如命，即便工余亦手不释卷。",
+      "objects": [
+        {
+          "path": "kungfu/class/dali/batianshi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"dali\")+\"/batianshi\""
+        }
+      ],
+      "short": "司空堂",
+      "source": "d/dali/sikong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/zonglichu"
+      },
+      "file": "d/dali/sima.c",
+      "id": "d/dali/sima",
+      "line": 7,
+      "long": "这里是大理国司马堂。大理东北强宋，西北吐蕃，历年来边疆宁\n靖，皆司马劳顿之功。盖吐蕃垂涎大理已久，每每强辞胁迫，大理不\n得不重兵于西北。",
+      "objects": [
+        {
+          "path": "kungfu/class/dali/fanye",
+          "quantity": 1,
+          "raw": "CLASS_D(\"dali\")+\"/fanye\""
+        }
+      ],
+      "short": "司马堂",
+      "source": "d/dali/sima.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/zonglichu"
+      },
+      "file": "d/dali/situ.c",
+      "id": "d/dali/situ",
+      "line": 5,
+      "long": "这里是大理国司徒堂。大理君臣勤政爱民，三公劳作自不带言。\n堂内无余物，奇怪的是地上角落还摆了些铁铲，孔明灯之类的物事。",
+      "objects": [
+        {
+          "path": "kungfu/class/duan/hua",
+          "quantity": 1,
+          "raw": "CLASS_D(\"duan\") + \"/hua\""
+        }
+      ],
+      "short": "司徒堂",
+      "source": "d/dali/situ.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/xiaodao2",
+        "north": "d/dali/shizilukou",
+        "south": "d/dali/shuangheqiao"
+      },
+      "file": "d/dali/southgate.c",
+      "id": "d/dali/southgate",
+      "line": 5,
+      "long": "此间是大理国都大理城的南门，大理城实名阳苜咩城，南诏于初\n建来，经历代而至当今的段氏的“大理国”，皆以此城为都。城墙由\n石块和土垒成，高二丈五，厚达二丈。城下三两个盔甲鲜明的军士瞪\n大了眼睛观察着来来往往的行人，偶尔盘问几个形迹可疑份子。",
+      "objects": [
+        {
+          "path": "d/dali/npc/jiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiang\""
+        },
+        {
+          "path": "d/dali/npc/bing",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/bing\""
+        }
+      ],
+      "short": "南城门",
+      "source": "d/dali/southgate.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/taiheeast"
+      },
+      "file": "d/dali/stoneshop.c",
+      "id": "d/dali/stoneshop",
+      "line": 7,
+      "long": "大理地段有一山石以其天然的花纹而闻名天下，那便是大名鼎鼎\n的大理石。用大理石中的水墨花石制作的画屏，其奇妙程度，使人叹\n而观止。唐宋时代，许多官商将儒都好以大理石作家居摆设。石铺里\n人头济济，敲打钻磨之声不绝于耳。一个白族老头光着膀子，来回踱\n着小步，指导着新伙计。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shijiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shijiang\""
+        }
+      ],
+      "short": "石铺",
+      "source": "d/dali/stoneshop.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/dehuabei",
+        "south": "d/dali/dalinorth"
+      },
+      "file": "d/dali/taihecheng.c",
+      "id": "d/dali/taihecheng",
+      "line": 7,
+      "long": "此城是乌夷族的治府，全城巷陌都以石垒成，高丈余，连绵数里\n不断。太和不算大城，但人口为数并不少，地理上和军事上是大理城\n的北门户，历代大理王朝都在此加固城池，派驻精兵。附近有一些乌\n夷部族聚居。此南是一片平原，下十五里便达大理城。",
+      "objects": [
+        {
+          "path": "d/dali/npc/bing",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bing\""
+        },
+        {
+          "path": "d/dali/npc/jiang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiang\""
+        }
+      ],
+      "short": "太和城",
+      "source": "d/dali/taihecheng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/stoneshop",
+        "north": "d/dali/garments",
+        "south": "d/dali/yaoshop",
+        "west": "d/dali/taihejiekou"
+      },
+      "file": "d/dali/taiheeast.c",
+      "id": "d/dali/taiheeast",
+      "line": 7,
+      "long": "太和街连贯阳苜咩城南北门，延伸三里，是城内主要街道。街面\n是由碗口大的彩色石块铺成，青兰紫绿，煞是好看。城内居民族裔繁\n杂，习俗各异，饮食穿着无不异于中原。北面是薛氏成衣铺，南面是\n药铺。",
+      "objects": [],
+      "short": "太和东街",
+      "source": "d/dali/taiheeast.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/taiheeast",
+        "north": "d/dali/paifang",
+        "south": "d/dali/center",
+        "west": "d/dali/sheguta"
+      },
+      "file": "d/dali/taihejiekou.c",
+      "id": "d/dali/taihejiekou",
+      "line": 7,
+      "long": "太和街连贯阳苜咩城南北门，延伸三里，是城内主要街道。街面\n是由碗口大的彩色石块铺成，青兰紫绿，煞是好看。街上行人络绎不\n绝。大道两边遍植松柏，满目苍翠。城内居民族裔繁杂，习俗各异，\n饮食穿着无不异于中原。太学生们的朗朗之声透室可闻。北面出城门\n有官道通中原。",
+      "objects": [],
+      "short": "太和街口",
+      "source": "d/dali/taihejiekou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/dali/taiheju2",
+        "west": "d/dali/center"
+      },
+      "file": "d/dali/taiheju.c",
+      "id": "d/dali/taiheju",
+      "line": 7,
+      "long": "这是大理城内最大的酒楼，楼下卖些大理的小吃，过往行人\n常常买来作路菜。楼上是雅座。",
+      "objects": [
+        {
+          "path": "d/dali/npc/xiaoer2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiaoer2\""
+        }
+      ],
+      "short": "太和居",
+      "source": "d/dali/taiheju.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/taiheju"
+      },
+      "file": "d/dali/taiheju2.c",
+      "id": "d/dali/taiheju2",
+      "line": 7,
+      "long": "这里是太和居的二楼，楼梯边上坐了些手持云板，瑶琴的歌\n女。富商土豪在这里边吃喝作乐，也有文人墨客在此饮酒清谈，\n从南面窗口望出，可以看道城外五华楼前的一波碧水。",
+      "objects": [
+        {
+          "path": "d/dali/npc/genu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/genu\""
+        }
+      ],
+      "short": "太和居二楼",
+      "source": "d/dali/taiheju2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/road4",
+        "south": "d/dali/xizhou"
+      },
+      "file": "d/dali/tianweijing.c",
+      "id": "d/dali/tianweijing",
+      "line": 7,
+      "long": "此处据说是三国时蜀汉诸葛孔明第七次擒孟获之处，孟获曰：“\n公，天威也，吾既降，南人不复反也。”，故此得名。这是一条贯通\n南北的大路，南去十里是喜州城，北上约三十里可达大理城。",
+      "objects": [],
+      "short": "天威径",
+      "source": "d/dali/tianweijing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/shufang",
+        "north": "d/dali/yongdao1",
+        "south": "d/dali/changlang",
+        "west": "d/dali/chufang"
+      },
+      "file": "d/dali/tingfang.c",
+      "id": "d/dali/tingfang",
+      "line": 7,
+      "long": "这里是镇南王府的内厅。整个大厅十分宽阔。虽说是王府，但摆\n设很简单，正中间有两张太师椅，边上摆满了各种各样的山茶花。",
+      "objects": [
+        {
+          "path": "kungfu/class/dali/guducheng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"dali\")+\"/guducheng\""
+        }
+      ],
+      "short": "花厅",
+      "source": "d/dali/tingfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/chahua1",
+        "north": "d/dali/changlang",
+        "west": "d/dali/shijing"
+      },
+      "file": "d/dali/tingyuan.c",
+      "id": "d/dali/tingyuan",
+      "line": 7,
+      "long": "这里是镇南王府的庭院，中间一个小水潭，边上种着许多不知名\n的花，几只喜鹊在花丛中蹦来跳去，花丛边有片小竹林，竹影下放着\n石桌石凳，经常有人在这下棋。",
+      "objects": [],
+      "short": "庭院",
+      "source": "d/dali/tingyuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/zhenxiong"
+      },
+      "file": "d/dali/titian1.c",
+      "id": "d/dali/titian1",
+      "line": 7,
+      "long": "东泸水河谷气候较温暖，乌夷先民沿山坡开垦了不少梯田。此间\n乃是低坡，层层梯田沿坡而上，土地看来并不肥沃，作物较稀疏，乌\n夷地区农业颇为落后，多行换季轮耕，附近山上的一些梯田在这个季\n节正荒芜着。",
+      "objects": [
+        {
+          "path": "d/dali/npc/nongfu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/nongfu\""
+        }
+      ],
+      "short": "梯田",
+      "source": "d/dali/titian1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/dali/tusimentang",
+        "south": "d/dali/dahejiewest"
+      },
+      "file": "d/dali/tusifu.c",
+      "id": "d/dali/tusifu",
+      "line": 7,
+      "long": "土司府是当地傣族世袭土司刀氏的衙门，一座古老的砖木建筑物，\n门庭居高临下，庄严坚实，门前是宽广的石阶，有点象衙门气势，房\n屋共三台，占地约八百亩，分作正厅，议事厅，后厅，厢房。",
+      "objects": [
+        {
+          "path": "d/dali/npc/datusi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/datusi\""
+        },
+        {
+          "path": "d/dali/npc/shicong",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/shicong\""
+        }
+      ],
+      "short": "土司府",
+      "source": "d/dali/tusifu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/tusimentang"
+      },
+      "file": "d/dali/tusihouting.c",
+      "id": "d/dali/tusihouting",
+      "line": 7,
+      "long": "议事厅后是后厅，是一楼一底的中式建筑。屋角雕刻细密，纹饰\n精美，各种图案和禽兽花木的雕刻，栩栩如生，纹路新颖。这是云南\n十八座土司府中保留最好的一座。",
+      "objects": [],
+      "short": "后厅",
+      "source": "d/dali/tusihouting.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/tusihouting",
+        "out": "d/dali/tusifu",
+        "up": "d/dali/tusiyishi"
+      },
+      "file": "d/dali/tusimentang.c",
+      "id": "d/dali/tusimentang",
+      "line": 7,
+      "long": "门堂以及其他一些附属建筑，如谷仓，厨房，坚狱，外有二米多\n高重修的围墙。主体建筑是规模最大的议事厅，三层大屋系三重蟾歇\n山顶干栏式建筑，长六十尺，宽四十有五，高三十尺。二楼是宣抚召\n集大小头领议会地点，也是审判室。",
+      "objects": [],
+      "short": "门堂",
+      "source": "d/dali/tusimentang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/tusimentang"
+      },
+      "file": "d/dali/tusiyishi.c",
+      "id": "d/dali/tusiyishi",
+      "line": 7,
+      "long": "议事厅中央有神龛，龛下陈列着刀、叉、矛、戟等兵器。宽阔的大楼上\n下，柱梁粗实。厅堂宽敞，前后各有一长排坐栏，供人纳凉憩息。",
+      "objects": [
+        {
+          "path": "d/dali/npc/datusi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/datusi\""
+        },
+        {
+          "path": "d/dali/npc/zutouren",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/zutouren\""
+        }
+      ],
+      "short": "议事厅",
+      "source": "d/dali/tusiyishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/dali/wfdating",
+        "south": "d/dali/wangfulu"
+      },
+      "file": "d/dali/wangfugate.c",
+      "id": "d/dali/wangfugate",
+      "line": 7,
+      "long": "你正站在一座豪华的府门前，门前有两只极大的石狮子，门上高\n悬一块横匾，上书「镇南王府」四个金字。门口站着两排侍卫，身着\n锦衣，手执钢刀，气宇轩昂。",
+      "objects": [
+        {
+          "path": "kungfu/class/dali/chuwanli",
+          "quantity": 1,
+          "raw": "CLASS_D(\"dali\")+\"/chuwanli\""
+        },
+        {
+          "path": "d/dali/npc/weishi2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/weishi2\""
+        },
+        {
+          "path": "d/dali/npc/weishi1",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/weishi1\""
+        }
+      ],
+      "short": "王府大门",
+      "source": "d/dali/wangfugate.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/wangfugate",
+        "west": "d/dali/paifang"
+      },
+      "file": "d/dali/wangfulu.c",
+      "id": "d/dali/wangfulu",
+      "line": 7,
+      "long": "镇南王府前大道，延伸两里余。街面是由碗口大的彩色石块铺砌\n而成，青兰紫绿，煞是好看。城内居民族裔繁杂，习俗各异，饮食穿\n着无不异于中原。太学生们的朗朗之声透室可闻。北面是一座连云府\n院，‘镇南’、‘保国’两面大旗矗立门前。",
+      "objects": [
+        {
+          "path": "kungfu/class/dali/fusigui",
+          "quantity": 1,
+          "raw": "CLASS_D(\"dali\")+\"/fusigui\""
+        }
+      ],
+      "short": "王府路",
+      "source": "d/dali/wangfulu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/shijing",
+        "north": "d/dali/zonglichu",
+        "out": "d/dali/wangfugate",
+        "west": "d/dali/zhangfang"
+      },
+      "file": "d/dali/wfdating.c",
+      "id": "d/dali/wfdating",
+      "line": 7,
+      "long": "进了大厅，放眼看那大厅，只见正中一块，横匾，写着‘邦国柱\n石’四个大字，下首署着‘丁卯御笔’四个小字，楹柱中堂悬满了字\n画，一时也看不了这许多。向北是镇南王总理国务见人办公之处，西\n边是帐房往东，是一条石径通往内宅。",
+      "objects": [
+        {
+          "path": "d/dali/npc/jiading",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jiading\""
+        }
+      ],
+      "short": "镇南王府大厅",
+      "source": "d/dali/wfdating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/zhulou1",
+        "northeast": "d/dali/zhulin",
+        "south": "d/dali/nongtian1",
+        "west": "d/dali/qingzhulin"
+      },
+      "file": "d/dali/wuding.c",
+      "id": "d/dali/wuding",
+      "line": 7,
+      "long": "这里是台夷分支卢鹿族罗蝥部的治府，罗蝥部除了这武定州外还\n辖元谋、禄定两镇。此镇不大，正处山中竹林深处，显得格外清幽。\n卢鹿族人的竹楼四散分布在竹林中。",
+      "objects": [
+        {
+          "path": "d/dali/npc/guniang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guniang\""
+        }
+      ],
+      "short": "武定镇",
+      "source": "d/dali/wuding.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/caopo",
+        "north": "d/dali/wuyiminju1",
+        "south": "d/dali/wuyiminju2",
+        "west": "d/dali/wunong"
+      },
+      "file": "d/dali/wumeng.c",
+      "id": "d/dali/wumeng",
+      "line": 7,
+      "long": "这里是山的缓坡，乌夷人搬石去土，把这里修成一层层阶梯状的\n平台，民居分别建在各处平台上，互不连接，各自有石砌围墙，村中\n道路也由石头铺成。",
+      "objects": [],
+      "short": "乌蒙村落",
+      "source": "d/dali/wumeng.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/wumeng",
+        "northdown": "d/dali/daduhe",
+        "southdown": "d/dali/shanlu1"
+      },
+      "file": "d/dali/wunong.c",
+      "id": "d/dali/wunong",
+      "line": 7,
+      "long": "此处已到大理的北疆，是乌蒙的珙部的治府，乌蒙属乌夷，居民\n多居于高山上。这里正处高山之腰，北临波涛汹涌的大渡河。巷陌皆\n用山石垒成，高丈余，延绵全城。此城不大，四面山上分布着些乌蒙\n民居，有牧人赶着牛羊穿镇而过。",
+      "objects": [
+        {
+          "path": "d/dali/npc/wshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wshangfan\""
+        }
+      ],
+      "short": "乌弄城",
+      "source": "d/dali/wunong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/wumeng"
+      },
+      "file": "d/dali/wuyiminju1.c",
+      "id": "d/dali/wuyiminju1",
+      "line": 7,
+      "long": "这是一所乌夷族的房屋。乌夷民居的建地和走向讲究依傍四面山\n势，一般以石为墙和基，以木为梁，结构大致和汉人房屋相仿，皆是\n平房，石砌围墙。这家院内有一圈牲畜，猪牛羊皆有。",
+      "objects": [
+        {
+          "path": "d/dali/npc/muyangnu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/muyangnu\""
+        }
+      ],
+      "short": "乌夷民居",
+      "source": "d/dali/wuyiminju1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/wumeng"
+      },
+      "file": "d/dali/wuyiminju2.c",
+      "id": "d/dali/wuyiminju2",
+      "line": 7,
+      "long": "这是一所乌夷族的房屋。乌夷民居的建地和走向讲究依傍四面山\n势，一般以石为墙和基，以木为梁，结构大致和汉人房屋相仿，皆是\n平房，石砌围墙。这家院内有一排木架，挂了些山鸡、野鸭、羚羊等\n猎物，一个猎人正在给猎物剥皮开膛。",
+      "objects": [
+        {
+          "path": "d/dali/npc/lieren",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lieren\""
+        }
+      ],
+      "short": "乌夷民居",
+      "source": "d/dali/wuyiminju2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/zhenxiong",
+        "enter": "d/dali/jisidawu1"
+      },
+      "file": "d/dali/wuyiminju3.c",
+      "id": "d/dali/wuyiminju3",
+      "line": 7,
+      "long": "这是一所乌夷族的房屋。此间正处市镇，四周无山势可依，门口\n正对巷陌。青石大房，装修颇为不俗，大门是精心雕制的，刻有\n日、月、虎豹等精美的图案，看来这里是乌撒部的祭祀大屋。",
+      "objects": [],
+      "short": "乌夷民居",
+      "source": "d/dali/wuyiminju3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/yixibu"
+      },
+      "file": "d/dali/wuyiminju4.c",
+      "id": "d/dali/wuyiminju4",
+      "line": 7,
+      "long": "这是一座用木柴及兽皮搭成的乌夷民居。此地的村民主要从事耕\n作，由于实行换季轮耕，不得不经常迁徙，因而房舍都颇简陋，说是\n房舍，倒不如说更象帐篷，拆、建都甚方便。",
+      "objects": [
+        {
+          "path": "d/dali/npc/kid",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "乌夷民居",
+      "source": "d/dali/wuyiminju4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/cangshan",
+        "northwest": "d/dali/cangshanzhong",
+        "south": "d/dali/ershuiqiao"
+      },
+      "file": "d/dali/xiaguan.c",
+      "id": "d/dali/xiaguan",
+      "line": 7,
+      "long": "下关城，又名龙尾城，为阁罗凤所筑，唐代已极繁荣。城区萦抱\n苍山南麓数里，洱水绕城南而过，端的风景如画。此去南边不远即是\n大理城，东面有太和城，另有道路通向西北。此附近居民以乌夷、台\n夷为主，也有少量摆夷。",
+      "objects": [
+        {
+          "path": "d/dali/npc/tshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/tshangfan\""
+        },
+        {
+          "path": "d/dali/npc/wshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wshangfan\""
+        }
+      ],
+      "short": "下关城",
+      "source": "d/dali/xiaguan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/dali/qingxi",
+        "south": "d/dali/heilongling",
+        "west": "d/dali/hudiequan"
+      },
+      "file": "d/dali/xiaodao1.c",
+      "id": "d/dali/xiaodao1",
+      "line": 7,
+      "long": "沿林荫小道曲折前行约四十公尺，只见古树林立，浓荫蔽天，一方清\n泉嵌于其间，底铺青石，泉水明澈，常有人掷钱币于池中，观其缓缓旋落，\n阳光从树顶筛下，池底银光闪烁，倍感泉水清冽。池边距地面约二三尺的\n地方有一粗可合抱的树干，伸过泉上，池旁建有小亭，小坐生凉，十分清\n幽。 ",
+      "objects": [
+        {
+          "path": "d/dali/npc/maque",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/maque\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "林荫小道",
+      "source": "d/dali/xiaodao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/heilongling",
+        "west": "d/dali/southgate"
+      },
+      "file": "d/dali/xiaodao2.c",
+      "id": "d/dali/xiaodao2",
+      "line": 7,
+      "long": "这是一条卵石铺成的小道，曲曲折折地通向前方。两边是密密的\n树林这里人迹罕至，惟闻足底叩击路面，微风吹拂树叶，沙沙作响。",
+      "objects": [],
+      "short": "林间小道",
+      "source": "d/dali/xiaodao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/jinzhihe",
+        "westup": "d/dali/dadieshui"
+      },
+      "file": "d/dali/xiaojing.c",
+      "id": "d/dali/xiaojing",
+      "line": 7,
+      "long": "这是清源山区的碎石小径，曲折蜿蜒，两旁林木茂盛，遮天蔽日。满径落\n叶，柔软稀松。虫鸟啾啾。凉风习习。",
+      "objects": [],
+      "short": "山区小径",
+      "source": "d/dali/xiaojing.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/dali/yuxiashan",
+        "north": "d/dali/buxiongbu"
+      },
+      "file": "d/dali/xingyunhu.c",
+      "id": "d/dali/xingyunhu",
+      "line": 7,
+      "long": "星云湖又名小镜湖，方圆有十数里。东靠玉霞山，碧水清澈，风\n光妩媚，乃是大理东部名景。明月之夜，皎洁的月光映照湖面，风拂\n水波，摇曳生姿，如繁星落入湖中，晶亮如云，故名之。在此远眺湖\n之东南岸，可见青青翠竹，似有房舍隐在其中。",
+      "objects": [],
+      "short": "星云湖畔",
+      "source": "d/dali/xingyunhu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/chahua1"
+      },
+      "file": "d/dali/xiuxishi.c",
+      "id": "d/dali/xiuxishi",
+      "line": 7,
+      "long": "这是间整洁的厢房，因门窗常闭着，光线很昏暗。房里别无他物，\n只有中间放着几张收拾得舒舒服服的大床，看着就让人想睡觉。这里\n是休息的地方，有时候练功累了，段家弟子也会在这里休息。",
+      "objects": [],
+      "short": "厢房",
+      "source": "d/dali/xiuxishi.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/kedian",
+        "north": "d/dali/tianweijing",
+        "south": "d/dali/feilihu",
+        "southwest": "d/dali/zhulin"
+      },
+      "file": "d/dali/xizhou.c",
+      "id": "d/dali/xizhou",
+      "line": 7,
+      "long": "喜州又名大鳖城，是大理南部大城，自唐代已极繁荣，邑居人户\n尤众，商贸甚繁荣，有大量他国客商来此交易，采购大理产的金银、\n丝织品、象牙、皮毛等，其中又以来自印度的客商最多，前来贩丝绸\n往波斯甚至更远的西方。",
+      "objects": [
+        {
+          "path": "d/dali/npc/keshang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/keshang\""
+        }
+      ],
+      "short": "喜州城",
+      "source": "d/dali/xizhou.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/luojiadian",
+        "west": "d/dali/yanan2"
+      },
+      "file": "d/dali/yanan1.c",
+      "id": "d/dali/yanan1",
+      "line": 7,
+      "long": "滇池名曰池，实际上是个很大的湖，四面山上水源众多，也浇灌\n了大片的农田。池水清澈凉爽，许多罗伽部的妇女在此洗衣挑水。摆\n夷并不以渔业为主，不过岸边仍然建有小码头，时常有游船停靠，也\n有少量竹舟下水打鱼。西边有条弯弯曲曲的小路沿着滇池南岸而去。",
+      "objects": [
+        {
+          "path": "d/dali/npc/cunfu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/cunfu\""
+        }
+      ],
+      "short": "滇池沿岸",
+      "source": "d/dali/yanan1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/yanan1",
+        "westup": "d/dali/bijishan"
+      },
+      "file": "d/dali/yanan2.c",
+      "id": "d/dali/yanan2",
+      "line": 7,
+      "long": "这是一条沿着滇池南岸的小路，柳荫夹岸，清风袭人。远望滇池\n湖面，碧波荡漾，飞鸟戏水，遥遥可见游船、渔船轻帆浮云。端地是\n人间仙境。此路向西直上滇池西岸的群山。",
+      "objects": [],
+      "short": "沿池小路",
+      "source": "d/dali/yanan2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/dali/yanchi2",
+        "north": "d/dali/dianchi",
+        "west": "d/dali/jinzhihe"
+      },
+      "file": "d/dali/yanchi1.c",
+      "id": "d/dali/yanchi1",
+      "line": 7,
+      "long": "这里沿湖堤岸遍植白色的素馨花，故又称“银棱河”；而它的一条分支，\n堤岸栽种黄色的迎春花，故称“金棱河”，或金汁河。两河同为滇池的出水\n口，又称海口。",
+      "objects": [],
+      "short": "沿池堤岸",
+      "source": "d/dali/yanchi1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/yanchi3",
+        "westdown": "d/dali/yanchi1"
+      },
+      "file": "d/dali/yanchi2.c",
+      "id": "d/dali/yanchi2",
+      "line": 7,
+      "long": "滇池风景怡人，沿堤岸漫步，遵堤行湖中，堤南北皆碧水。盖其碧波即\n草海之余，南连于滇池，北抵黄土坡，西濒与赤鼻山之簏。东行湖中，遥顾\n四周山色，掩映重波间，青蒲偃水，高柳潆堤，天然绝胜。",
+      "objects": [],
+      "short": "沿池堤岸",
+      "source": "d/dali/yanchi2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/dali/luojiadian",
+        "west": "d/dali/yanchi2"
+      },
+      "file": "d/dali/yanchi3.c",
+      "id": "d/dali/yanchi3",
+      "line": 7,
+      "long": "这里是滇池游客聚集之处，演鄯候高生世就时时承舟优胜于烟水\n缈蔼的滇池，欣赏“梵刹于滇波向仰抑”的美景，并常停舟官渡，饮\n酒赋诗，被称之为“停舟烟会”。这里的东浦彩虹、西山白雨、空中\n鹭鸶、晚霞潮红、归帆远影、无不给人以美的享受。",
+      "objects": [
+        {
+          "path": "d/dali/npc/guigongzi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/guigongzi\""
+        },
+        {
+          "path": "d/dali/npc/enu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/enu\""
+        }
+      ],
+      "short": "沿池堤岸",
+      "source": "d/dali/yanchi3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/buxiongbu"
+      },
+      "file": "d/dali/yangcanfang.c",
+      "id": "d/dali/yangcanfang",
+      "line": 7,
+      "long": "这是一间摆夷族的杆栏民居，此间下层却没有牛羊，三面用竹席\n围住，似一个棚屋，中置数座竹架竹盘，饲养着一些桑蚕。一位摆夷\n姑娘正在用新鲜的桑叶喂养桑蚕。",
+      "objects": [
+        {
+          "path": "d/dali/npc/yangcannu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yangcannu\""
+        }
+      ],
+      "short": "养蚕房",
+      "source": "d/dali/yangcanfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/nongtian4",
+        "southup": "d/dali/sanglin",
+        "southwest": "d/dali/milin",
+        "westup": "d/dali/shanlu8"
+      },
+      "file": "d/dali/yangzong.c",
+      "id": "d/dali/yangzong",
+      "line": 5,
+      "long": "这里是强宗部的村镇，是么些蛮族的聚居区域，么些蛮族是摆夷\n的一支。此处也是山间的小型平原，北面临着一片绿水，叫做明湖，\n这地方略微偏远些，但有相当不少的摆夷人生活在附近。西南方有道\n路通向其它村镇。",
+      "objects": [
+        {
+          "path": "d/dali/npc/bshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/bshangfan\""
+        }
+      ],
+      "short": "阳宗镇",
+      "source": "d/dali/yangzong.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/taiheeast"
+      },
+      "file": "d/dali/yaoshop.c",
+      "id": "d/dali/yaoshop",
+      "line": 7,
+      "long": "这是一家神秘的药铺，座落在大和街和市中心的交界处，普通的\n门面和招牌，街坊们都说这家药铺的药灵验的很。从药柜上的几百个\n小抽屉里散发出来的一股浓浓的药味，让你几欲窒息。据说这家店铺\n有一种很神密的药物。",
+      "objects": [
+        {
+          "path": "d/dali/npc/hehongyao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/hehongyao\""
+        }
+      ],
+      "short": "药铺",
+      "source": "d/dali/yaoshop.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/biluoshan",
+        "northwest": "d/dali/atoubu",
+        "south": "d/dali/wuyiminju4"
+      },
+      "file": "d/dali/yixibu.c",
+      "id": "d/dali/yixibu",
+      "line": 7,
+      "long": "易溪部也是乌夷族乌杂蛮的部落。这里处半坡地，附近有不少农\n田，但农业落后，需要换季轮耕，因而村民经常迁徙，镇子里除了祭\n祀大屋外，其它房屋都很简陋。",
+      "objects": [
+        {
+          "path": "d/dali/npc/shaonu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shaonu\""
+        }
+      ],
+      "short": "易溪部",
+      "source": "d/dali/yixibu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/yongdao2",
+        "northwest": "d/dali/liangong",
+        "south": "d/dali/tingfang"
+      },
+      "file": "d/dali/yongdao1.c",
+      "id": "d/dali/yongdao1",
+      "line": 7,
+      "long": "这是镇南王府的甬道。两边是密密的树林，风吹得树叶沙沙声响\n石砌的甬道路面两侧，是如茵的绿草，点缀着一星半点的小花，周围\n十分安静。唯独西北角传来一阵阵打斗的声音，在这谧静的环境越发\n听得真切。",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/dali/yongdao1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/chahua8",
+        "north": "d/dali/neitang",
+        "southwest": "d/dali/yongdao1"
+      },
+      "file": "d/dali/yongdao2.c",
+      "id": "d/dali/yongdao2",
+      "line": 7,
+      "long": "这是镇南王府的甬道。两边是密密的参天乔木，天光透过树叶，\n在地上洒下星星斑点。石砌的甬道路面两侧，是如茵的绿草，点缀着\n一星半点的小花，周围十分安静，偶尔虫鸣悠扬。",
+      "objects": [],
+      "short": "甬道",
+      "source": "d/dali/yongdao2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/hualang",
+        "south": "d/dali/qiandian"
+      },
+      "file": "d/dali/yuhuayuan.c",
+      "id": "d/dali/yuhuayuan",
+      "line": 7,
+      "long": "这里是大理国皇宫的御花园，两旁的花开得争奇斗艳，边上有\n一个小水池，山上流下来的泉水就会集在那里，\n几只仙鹤在水边抓鱼，一副旁若无人的样子，\n往北是花廊，往南是前殿。",
+      "objects": [
+        {
+          "path": "d/dali/npc/xianhe",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xianhe\""
+        }
+      ],
+      "short": "御花园",
+      "source": "d/dali/yuhuayuan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/hexi"
+      },
+      "file": "d/dali/yujia.c",
+      "id": "d/dali/yujia",
+      "line": 7,
+      "long": "休猎部专事渔猎，很少蓄养牲畜或耕作。这是一座普通的竹楼，\n下层通常的牲畜圈是修补竹筏渔网的工棚，一位台夷妇女正在细心地\n\"编织渔网。楼边有一排木架，挂满开过膛的鱼，正在凉晒鱼干。",
+      "objects": [
+        {
+          "path": "d/dali/npc/funu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/funu\""
+        }
+      ],
+      "short": "渔家",
+      "source": "d/dali/yujia.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/paifang",
+        "north": "d/dali/gongmen"
+      },
+      "file": "d/dali/yujie.c",
+      "id": "d/dali/yujie",
+      "line": 7,
+      "long": "这里就是大理的皇宫前御街，北面宫门上的匾额写着‘圣慈宫’\n三个金字。大理保定帝段正明已到天龙寺出家为僧了，大理的军国大\n事就都在镇南王府处置了。",
+      "objects": [
+        {
+          "path": "d/dali/npc/weishi2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/weishi2\""
+        }
+      ],
+      "short": "御街",
+      "source": "d/dali/yujie.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/dali/luwang"
+      },
+      "file": "d/dali/yulin.c",
+      "id": "d/dali/yulin",
+      "line": 7,
+      "long": "这是一片湿润的雨林，脚下水汪汪的无路可行，十数丈高的巨大\n榕树盘根错节，树干粗得几个人合抱也围不住。榕树的树枝下垂到泥\n水中反过来扎根，成为特意的景致。雨林虽然少有走兽，却是飞禽聚\n居的乐土，身手零活的台夷猎人攀越在大榕树浮露的根枝上，用短弩\n射猎飞鸟。",
+      "objects": [
+        {
+          "path": "d/dali/npc/lieshou",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/lieshou\""
+        }
+      ],
+      "short": "榕树雨林",
+      "source": "d/dali/yulin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/hualang"
+      },
+      "file": "d/dali/yushanfang.c",
+      "id": "d/dali/yushanfang",
+      "line": 7,
+      "long": "这里是大理国皇宫的御膳坊，这里的厨具都是金银做成的。皇\n帝不在这里也就息火了，往东是长廊。",
+      "objects": [
+        {
+          "path": "d/dali/npc/taijian",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/taijian\""
+        }
+      ],
+      "short": "御膳坊",
+      "source": "d/dali/yushanfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "westdown": "d/dali/xingyunhu"
+      },
+      "file": "d/dali/yuxiashan.c",
+      "id": "d/dali/yuxiashan",
+      "line": 7,
+      "long": "玉霞山东镇星云湖，山清林秀，许多游人来此欣赏湖光山色，无\n不为之倾倒。古人有诗曰：\n      玉霞凄清秋气凉，\n      星云湖水澄明光，\n      近屿含烟凝紫翠，\n      远山峭壁摩青苍，\n      水光山色相辉映，\n      万里无云碧天净。",
+      "objects": [
+        {
+          "path": "d/dali/npc/youke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/youke\""
+        }
+      ],
+      "short": "玉霞山",
+      "source": "d/dali/yuxiashan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/yuxuguanqian"
+      },
+      "file": "d/dali/yuxuguan.c",
+      "id": "d/dali/yuxuguan",
+      "line": 7,
+      "long": "玉虚观内十分清检，正中供着张果老、吕洞宾、何香姑等八仙的\n塑像，香火缭绕，供桌上摆着些蟠桃。正中放了几个蒲团。旁边一个\n小间里摆着桌椅，是玉虚散人休息和授徒的地方。",
+      "objects": [
+        {
+          "path": "kungfu/class/duan/daobf",
+          "quantity": 1,
+          "raw": "CLASS_D(\"duan\")+\"/daobf\""
+        }
+      ],
+      "short": "玉虚观",
+      "source": "d/dali/yuxuguan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/yuxuguan",
+        "south": "d/dali/hudiequan"
+      },
+      "file": "d/dali/yuxuguanqian.c",
+      "id": "d/dali/yuxuguanqian",
+      "line": 7,
+      "long": "东面一座庙观，门前匾上写着“玉虚观”三个大字，西边一个\n碧水荡漾的小湖，四周绿柳成荫，实乃修心养性的好地方。",
+      "objects": [
+        {
+          "path": "d/dali/npc/xiaodaogu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/xiaodaogu\""
+        }
+      ],
+      "short": "玉虚观前",
+      "source": "d/dali/yuxuguanqian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/wfdating"
+      },
+      "file": "d/dali/zhangfang.c",
+      "id": "d/dali/zhangfang",
+      "line": 7,
+      "long": "这里是镇南王府的帐房，王府每天的银米出入，往来消耗，\n全由这里经手，包括家丁下人的薪俸赏赐，在在都是麻烦多多。\n这里却从来没出过差错。",
+      "objects": [
+        {
+          "path": "d/dali/npc/huo",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/huo\""
+        }
+      ],
+      "short": "帐房",
+      "source": "d/dali/zhangfang.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/hualang"
+      },
+      "file": "d/dali/zhengdian.c",
+      "id": "d/dali/zhengdian",
+      "line": 7,
+      "long": "这里是大理国皇宫的正殿，大理皇帝通常都在这里处理国事，\n但现在皇帝不在，所以显得不那么拘谨，往南是长廊。",
+      "objects": [],
+      "short": "正殿",
+      "source": "d/dali/zhengdian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/titian1",
+        "north": "d/dali/gelucheng",
+        "northeast": "d/dali/minadian",
+        "south": "d/dali/badidian",
+        "west": "d/dali/wuyiminju3"
+      },
+      "file": "d/dali/zhenxiong.c",
+      "id": "d/dali/zhenxiong",
+      "line": 7,
+      "long": "这里是乌撒部的聚居中心，乌撒是乌蛮族的大部，属乌夷，领有\n巴的甸、镇雄、和附近的威宁。这是一座石砌小城，人口不多，居民\n散居在镇子附近，镇子上主要是一些商铺和祭祀所。",
+      "objects": [
+        {
+          "path": "d/dali/npc/muyangnu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/muyangnu\""
+        },
+        {
+          "path": "d/dali/npc/wshangfan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/wshangfan\""
+        }
+      ],
+      "short": "镇雄",
+      "source": "d/dali/zhenxiong.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/dali/xizhou",
+        "southwest": "d/dali/wuding"
+      },
+      "file": "d/dali/zhulin.c",
+      "id": "d/dali/zhulin",
+      "line": 7,
+      "long": "一条小路穿竹林而过，西南方竹林深处是一大片台夷人聚居的村\n镇，东北可遥遥望见喜州城的城墙。道路两边竹林茂密，时有台夷人\n来砍伐。",
+      "objects": [],
+      "short": "竹林小路",
+      "source": "d/dali/zhulin.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/dali/hexi"
+      },
+      "file": "d/dali/zhulin2.c",
+      "id": "d/dali/zhulin2",
+      "line": 7,
+      "long": "这是一大片茂密的竹林，向南上山则是更茂密的阔叶林，鸟兽众\n多。有经验的台夷猎人擅在竹林中下套、陷肼，捕捉兔、鹿等小兽，\n或结伙持利刃上深山捕捉大些的猛兽。",
+      "objects": [
+        {
+          "path": "d/dali/npc/lieshou",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/lieshou\""
+        }
+      ],
+      "short": "竹林深处",
+      "source": "d/dali/zhulin2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/wuding",
+        "up": "d/dali/zhulou2"
+      },
+      "file": "d/dali/zhulou1.c",
+      "id": "d/dali/zhulou1",
+      "line": 7,
+      "long": "台夷人喜居竹林深处，房舍自然少不了用竹子搭成，竹为梁，竹\n为墙，竹楼建的相当精致。下层基本上只是四根柱子架空的，既可以\n作兽圈，也为了防蛇。一架竹梯通向上层的房舍。",
+      "objects": [
+        {
+          "path": "d/dali/npc/cow",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/cow\""
+        }
+      ],
+      "short": "竹楼下",
+      "source": "d/dali/zhulou1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/zhulou1"
+      },
+      "file": "d/dali/zhulou2.c",
+      "id": "d/dali/zhulou2",
+      "line": 7,
+      "long": "一间标准的台夷竹楼，四面墙壁皆是竹子，正中砌了一座正方形\n的灶台，其内架置着铁炉。夷族传统席地而睡，是以屋内无床，延墙\n摆有垫褥，屋舍内除了石堆祭台外别无家具。",
+      "objects": [
+        {
+          "path": "d/dali/npc/kid",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/kid\""
+        }
+      ],
+      "short": "竹楼",
+      "source": "d/dali/zhulou2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/dali/luwang",
+        "up": "d/dali/zhulou4"
+      },
+      "file": "d/dali/zhulou3.c",
+      "id": "d/dali/zhulou3",
+      "line": 7,
+      "long": "这是一座普通样式的台夷竹楼，建在鲁望镇中心，与四周其它竹\n楼比占地广大得多，也特别高大，似有三层，正是普麽部的祭祀大屋。\n此处下层也不养牲畜，打扫得干干净净。宽大的竹梯直通上层。",
+      "objects": [],
+      "short": "大竹楼",
+      "source": "d/dali/zhulou3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/zhulou3",
+        "up": "d/dali/zhulou5"
+      },
+      "file": "d/dali/zhulou4.c",
+      "id": "d/dali/zhulou4",
+      "line": 7,
+      "long": "这间大竹楼的中层是普麽部的议事堂，村中长老逢要日便在此聚\n议族内大事，也在此接待外族贵客，或会晤大理国官府派来的使者。\n屋内以本族的图腾壁画、鸟兽皮毛装饰四壁。",
+      "objects": [
+        {
+          "path": "d/dali/npc/zuzhang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zuzhang\""
+        }
+      ],
+      "short": "议事堂",
+      "source": "d/dali/zhulou4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/zhulou4"
+      },
+      "file": "d/dali/zhulou5.c",
+      "id": "d/dali/zhulou5",
+      "line": 7,
+      "long": "此间乃竹楼顶层，是一间宽敞的大屋，正中一座祭台上十二白石\n围成一圈，当中立有一面竹牌，上绘本族的蛇神图画；圈内另有几面\n稍小的竹牌，上书族内祖先姓名尊号；祭台前香火贡品整齐放置，时\n有族人前来顶礼膜拜。",
+      "objects": [
+        {
+          "path": "d/dali/npc/jisi",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/jisi\""
+        }
+      ],
+      "short": "祭祀屋",
+      "source": "d/dali/zhulou5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/sima",
+        "north": "d/dali/sikong",
+        "south": "d/dali/wfdating",
+        "west": "d/dali/situ"
+      },
+      "file": "d/dali/zonglichu.c",
+      "id": "d/dali/zonglichu",
+      "line": 7,
+      "long": "总理处是镇南王皇太弟总理国务之处，满桌的奏章整理得井井有\n条。四周摆了很多茶花，争奇斗艳。茶花是大理国花，看来主人对它\n也是钟爱有加。",
+      "objects": [
+        {
+          "path": "d/dali/obj/shanchahua",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/shanchahua\""
+        }
+      ],
+      "short": "国务总理处",
+      "source": "d/dali/zonglichu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/dali/louti",
+        "east": "d/dali/zoulang3",
+        "west": "d/dali/zoulang2"
+      },
+      "file": "d/dali/zoulang1.c",
+      "id": "d/dali/zoulang1",
+      "line": 7,
+      "long": "这是一条长长的走廊，通向各个客人的寝室。到了二楼，毛\n毡已经换成纯白，两侧木壁上或刻有花鸟鱼虫，或挂了些许时人\n的字画，每隔七八步，就有一处香台，缕缕青烟从铜鹤嘴里游出，\n闻之精神一振。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/dali/zoulang1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/zoulang1",
+        "enter": "d/dali/kefang"
+      },
+      "file": "d/dali/zoulang2.c",
+      "id": "d/dali/zoulang2",
+      "line": 7,
+      "long": "这是一条长长的走廊，通向各个客人的寝室。到了二楼，毛\n毡已经换成纯白，两侧木壁上或刻有花鸟鱼虫，或挂了些许时人\n的字画，每隔七八步，就有一处香台，缕缕青烟从铜鹤嘴里游出，\n闻之精神一振。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/dali/zoulang2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/dali/zoulang4",
+        "enter": "d/dali/guibingshi1",
+        "west": "d/dali/zoulang1"
+      },
+      "file": "d/dali/zoulang3.c",
+      "id": "d/dali/zoulang3",
+      "line": 7,
+      "long": "这是一条长长的走廊，通向各个客人的寝室。到了二楼，毛\n毡已经换成纯白，两侧木壁上或刻有花鸟鱼虫，或挂了些许时人\n的字画，每隔七八步，就有一处香台，缕缕青烟从铜鹤嘴里游出，\n闻之精神一振。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/dali/zoulang3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/dali/guibingshi2",
+        "west": "d/dali/zoulang3"
+      },
+      "file": "d/dali/zoulang4.c",
+      "id": "d/dali/zoulang4",
+      "line": 7,
+      "long": "这是一条长长的走廊，通向各个客人的寝室。到了二楼，毛\n毡已经换成纯白，两侧木壁上或刻有花鸟鱼虫，或挂了些许时人\n的字画，每隔七八步，就有一处香台，缕缕青烟从铜鹤嘴里游出，\n闻之精神一振。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/dali/zoulang4.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/dali/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 454,
+    "exits_dynamic": 0,
+    "exits_resolved": 454,
+    "exits_static": 454,
+    "exits_unresolved": 0,
+    "object_ref_entries": 161,
+    "rooms": 216,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 124,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

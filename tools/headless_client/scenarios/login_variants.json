@@ -1,0 +1,69 @@
+{
+  "name": "login_variants",
+  "description": "空邮箱登录变体：客户端发 id║pass║key║（第 4 段为空串）→ 0008 待建角 → 0007 建角成功 → 首屏；断言 0008/0007、不被判「客户端非法」、100 欢迎广播里带账号 id，随后 look 与 mycmds help 仍正常。",
+  "version_line": "客户端任意一行",
+  "account": {
+    "id": "hcli_variants",
+    "password": "pass123",
+    "version_key": "byz0rmpISExtQ",
+    "email": ""
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "糖果"
+  },
+  "handshake": {
+    "greeting": {
+      "timeout": 1.5,
+      "raw_prefix_hex": "fffd18fffd1ffffd27fffb56fffb46fffb2a",
+      "contains": ["ver1.0:"]
+    },
+    "version_gate": {
+      "timeout": 1.5,
+      "contains": ["版本验证成功"]
+    },
+    "login": {
+      "timeout": 1.5,
+      "channels": [0],
+      "contains": ["0008"],
+      "not_contains": ["0007", "客户端非法"]
+    },
+    "create_immediate": {
+      "timeout": 1.5,
+      "channels": [0],
+      "contains": ["0007"],
+      "not_contains": ["0008", "客户端非法"]
+    },
+    "create_world": {
+      "timeout": 4.0,
+      "channels": [2, 3, 4, 6, 21, 100],
+      "sequence": [6, 21, 2, 4, 3, 100],
+      "contains": ["中央广场", "hcli_variants"],
+      "not_contains": ["0008", "客户端非法"]
+    }
+  },
+  "steps": [
+    {
+      "name": "look",
+      "send": "look",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [2, 3, 4],
+        "sequence": [2, 4, 3],
+        "contains": ["中央广场"]
+      }
+    },
+    {
+      "name": "mycmds help",
+      "send": "mycmds help",
+      "expect": {
+        "timeout": 2.0,
+        "visible": true,
+        "channels": [6],
+        "contains": ["更新", "help anews"]
+      }
+    }
+  ]
+}

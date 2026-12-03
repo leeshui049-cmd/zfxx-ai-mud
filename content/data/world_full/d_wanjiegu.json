@@ -1,0 +1,536 @@
+{
+  "area": "d/wanjiegu",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "south": "d/wanjiegu/hall"
+      },
+      "file": "d/wanjiegu/backyard.c",
+      "id": "d/wanjiegu/backyard",
+      "item_desc": [
+        {
+          "label": "rock",
+          "text": "一块很大的石头，挡住了石屋的入口。\n"
+        }
+      ],
+      "line": 9,
+      "long": "后院是一大片开阔的草地，绿草如荫，几朵野花点缀其间，草\n地中间放着一块大石刻成的棋盘，一个黄眉老僧和一个青袍客正在\n下棋。北边有一间石屋，门口被一块大石头(rock)挡住了。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/monk",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/monk\""
+        },
+        {
+          "path": "kungfu/class/duan/duanyq",
+          "quantity": 1,
+          "raw": "CLASS_D(\"duan\") + \"/duanyq\""
+        }
+      ],
+      "short": "后院",
+      "source": "d/wanjiegu/backyard.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wanjiegu/left_room"
+      },
+      "file": "d/wanjiegu/bed_room.c",
+      "id": "d/wanjiegu/bed_room",
+      "line": 7,
+      "long": "这是钟谷主的卧室，室内大红的帏帐挂在大红的木床之上。墙\n上贴满了各种花花绿绿的东西。床边有个小柜，柜上放着一盏豆油\n灯。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/zhongling",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhongling\""
+        }
+      ],
+      "short": "卧室",
+      "source": "d/wanjiegu/bed_room.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanjiegu/port",
+        "west": "d/wanjiegu/port2"
+      },
+      "file": "d/wanjiegu/bridge.c",
+      "id": "d/wanjiegu/bridge",
+      "line": 8,
+      "long": "一座横跨澜沧江的铁索桥，此桥共有四道铁索，两条在下，上\n铺木板，以供行走，两条在旁，作为扶手。一踏上桥，几条铁索便\n即晃动。江水荡荡，如快马奔腾从脚底飞过，只要一个失足，卷入\n江水，任你多好的水性也难活命。",
+      "objects": [],
+      "short": "铁索桥",
+      "source": "d/wanjiegu/bridge.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wanjiegu/right_room"
+      },
+      "file": "d/wanjiegu/drug_room.c",
+      "id": "d/wanjiegu/drug_room",
+      "item_desc": [
+        {
+          "label": "架子",
+          "text": "架子上摆满了药瓶。\n"
+        }
+      ],
+      "line": 7,
+      "long": "刚进这间屋子，就有一股浓重的药味扑面而来。房子中间有一\n个练药用的石臼，还有几只药匙放在一边。靠墙一排架子，架子上\n摆满了药瓶，数百个瓶子上都写着药物的名字。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/obj/mortar",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/mortar\""
+        }
+      ],
+      "short": "药房",
+      "source": "d/wanjiegu/drug_room.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanjiegu/shan_road4"
+      },
+      "file": "d/wanjiegu/entrance.c",
+      "id": "d/wanjiegu/entrance",
+      "item_desc": [
+        {
+          "label": "草丛",
+          "text": "一片茂密的草丛，你可以试着把它拨开(pushaside)。\n"
+        },
+        {
+          "label": "grass",
+          "text": "一片茂密的草丛，你可以试着把它拨开(pushaside)。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这里是好大一座森林，黑压压的一片望不到边。最特别是左首\n一排并列着九株参天大松树，每颗树都高耸入云。树下草丛茂密，\n挡住了去路。",
+      "objects": [],
+      "short": "大森林",
+      "source": "d/wanjiegu/entrance.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/wanjiegu/tunnel2"
+      },
+      "file": "d/wanjiegu/grassland.c",
+      "id": "d/wanjiegu/grassland",
+      "item_desc": [
+        {
+          "label": "铁锤",
+          "text": "一个铁锤，可以用来敲(knock)东西。\n"
+        },
+        {
+          "label": "hammer",
+          "text": "一个铁锤，可以用来敲(knock)东西。\n"
+        }
+      ],
+      "line": 7,
+      "long": "这是一大片草地，前面一排松树挡住了去路。只见一株大松上\n削下了丈许长、尺许宽的一片，漆着白漆，写着九个大字，“姓段\n者入此谷杀无赦”。树上挂着一个铁锤。",
+      "objects": [],
+      "short": "草地",
+      "source": "d/wanjiegu/grassland.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanjiegu/right_room",
+        "north": "d/wanjiegu/backyard",
+        "south": "d/wanjiegu/xiaoting",
+        "west": "d/wanjiegu/left_room"
+      },
+      "file": "d/wanjiegu/hall.c",
+      "id": "d/wanjiegu/hall",
+      "line": 7,
+      "long": "这里放着一张大桌子，靠墙有两张凳子，白白的墙壁一尘不染\n，有一个人正在屋里走来走去，显的心情焦操。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/zhong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/zhong\""
+        }
+      ],
+      "short": "内堂",
+      "source": "d/wanjiegu/hall.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanjiegu/hall",
+        "north": "d/wanjiegu/bed_room"
+      },
+      "file": "d/wanjiegu/left_room.c",
+      "id": "d/wanjiegu/left_room",
+      "line": 7,
+      "long": "这是一间普通的房间，里面放着一些日常用品。桌子上放着一\n壶茶，还没有冷掉。旁边一个大柜子，里面放着许多衣服。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/xier",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xier\""
+        }
+      ],
+      "short": "左厢房",
+      "source": "d/wanjiegu/left_room.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanjiegu/riverside3",
+        "west": "d/wanjiegu/bridge"
+      },
+      "file": "d/wanjiegu/port.c",
+      "id": "d/wanjiegu/port",
+      "line": 7,
+      "long": "这里从前是澜沧江的一个渡口，后来大理国在此修了一座铁索\n桥，人们便不用再乘船过江了。桥边石上清清楚楚地刻着三个大字\n“善人渡”。",
+      "objects": [],
+      "short": "善人渡",
+      "source": "d/wanjiegu/port.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanjiegu/bridge",
+        "westup": "d/wanjiegu/slide3"
+      },
+      "file": "d/wanjiegu/port2.c",
+      "id": "d/wanjiegu/port2",
+      "line": 7,
+      "long": "这里是一个小山坡，西面是上山的路，东面一条铁索桥横跨江\n面，只见江水奔腾，呼啸而过，江风吹得铁索桥晃来晃去。",
+      "objects": [],
+      "short": "澜沧江畔",
+      "source": "d/wanjiegu/port2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanjiegu/drug_room",
+        "west": "d/wanjiegu/hall"
+      },
+      "file": "d/wanjiegu/right_room.c",
+      "id": "d/wanjiegu/right_room",
+      "line": 7,
+      "long": "这是一间普通的房间，里面放着一些日常用品，墙角落里堆着\n一堆药草，是钟谷主采集而来，日后要用它制造各种药物。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/fuer",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/fuer\""
+        },
+        {
+          "path": "d/wanjiegu/obj/cao",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/cao\""
+        }
+      ],
+      "short": "右厢房",
+      "source": "d/wanjiegu/right_room.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/wanjiegu/riverside2"
+      },
+      "file": "d/wanjiegu/riverside1.c",
+      "id": "d/wanjiegu/riverside1",
+      "line": 7,
+      "long": "这是澜沧江边的一条小路，江水滔滔，从下面奔腾而过，江面\n上不时传来艄公的号子声，与江风的呼啸声形成一曲动人的交响乐。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/duck",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/duck\""
+        }
+      ],
+      "short": "江边小路",
+      "source": "d/wanjiegu/riverside1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wanjiegu/riverside3",
+        "southdown": "d/wanjiegu/riverside1",
+        "southeast": "d/dali/road3"
+      },
+      "file": "d/wanjiegu/riverside2.c",
+      "id": "d/wanjiegu/riverside2",
+      "line": 7,
+      "long": "这是澜沧江边的一条小路，江水滔滔，从下面奔腾而过，江面\n上不时传来艄公的号子声，与江风的呼啸声形成一曲动人的交响乐。",
+      "objects": [],
+      "short": "江边小路",
+      "source": "d/wanjiegu/riverside2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanjiegu/riverside4",
+        "southup": "d/wanjiegu/riverside2",
+        "west": "d/wanjiegu/port"
+      },
+      "file": "d/wanjiegu/riverside3.c",
+      "id": "d/wanjiegu/riverside3",
+      "line": 7,
+      "long": "这是澜沧江边的一条小路，江水滔滔，从下面奔腾而过，江面\n上不时传来艄公的号子声，与江风的呼啸声形成一曲动人的交响乐。",
+      "objects": [],
+      "short": "江边小路",
+      "source": "d/wanjiegu/riverside3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wanjiegu/wlshan",
+        "south": "d/wanjiegu/riverside3"
+      },
+      "file": "d/wanjiegu/riverside4.c",
+      "id": "d/wanjiegu/riverside4",
+      "line": 7,
+      "long": "这是澜沧江边的一条小路，江水滔滔，从下面奔腾而过，江面\n上不时传来艄公的号子声，与江风的呼啸声形成一曲动人的交响乐。",
+      "objects": [],
+      "short": "江边小路",
+      "source": "d/wanjiegu/riverside4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/wanjiegu/slide3",
+        "westup": "d/wanjiegu/shan_road2"
+      },
+      "file": "d/wanjiegu/shan_road1.c",
+      "id": "d/wanjiegu/shan_road1",
+      "line": 7,
+      "long": "这是一条山间小路，两边山坡上张了许多树木，北风吹过，发\n出沙沙的响声。路上张着许多杂草，看起来这里很少有人走动。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/wanjiegu/shan_road1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wanjiegu/shan_road1",
+        "westdown": "d/wanjiegu/shan_road3"
+      },
+      "file": "d/wanjiegu/shan_road2.c",
+      "id": "d/wanjiegu/shan_road2",
+      "line": 7,
+      "long": "这是一条山间小路，两边山坡上张了许多树木，北风吹过，发\n出沙沙的响声。路上张着许多杂草，看起来这里很少有人走动。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/bee",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/bee\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/wanjiegu/shan_road2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/wanjiegu/shan_road2",
+        "northdown": "d/wanjiegu/shan_road4"
+      },
+      "file": "d/wanjiegu/shan_road3.c",
+      "id": "d/wanjiegu/shan_road3",
+      "line": 7,
+      "long": "这是一条山间小路，两边山坡上张了许多树木，北风吹过，发\n出沙沙的响声。路上张着许多杂草，看起来这里很少有人走动。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/wanjiegu/shan_road3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southup": "d/wanjiegu/shan_road3",
+        "west": "d/wanjiegu/entrance"
+      },
+      "file": "d/wanjiegu/shan_road4.c",
+      "id": "d/wanjiegu/shan_road4",
+      "line": 7,
+      "long": "这是一条山间小路，两边山坡上张了许多树木，北风吹过，发\n出沙沙的响声。路上张着许多杂草，看起来这里很少有人走动。往\n西看，远远可见黑压压一片大森林。",
+      "objects": [],
+      "short": "山路",
+      "source": "d/wanjiegu/shan_road4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/wanjiegu/port2",
+        "southup": "d/wanjiegu/shan_road1"
+      },
+      "file": "d/wanjiegu/slide3.c",
+      "id": "d/wanjiegu/slide3",
+      "line": 7,
+      "long": "山坡之上张着一些不知名的杂草，以及三三两两分布其间的灌\n木丛，这里很少有大树，几朵野花在路边悄悄开放，偶尔有几只蝴\n蝶飞来飞去。",
+      "objects": [],
+      "short": "山坡",
+      "source": "d/wanjiegu/slide3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/wanjiegu/backyard"
+      },
+      "file": "d/wanjiegu/stone_room.c",
+      "id": "d/wanjiegu/stone_room",
+      "line": 8,
+      "long": "一间用花岗岩砌成的房子，坚固无比。南面有一个小孔，西边\n有一张小床，屋内光线黑暗，又有些潮湿。一人女子正坐在床上不\n停地喘气，身上的衣服都被汗水湿透了。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/mu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/mu\""
+        }
+      ],
+      "short": "石屋",
+      "source": "d/wanjiegu/stone_room.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/wanjiegu/entrance"
+      },
+      "file": "d/wanjiegu/tree_hole.c",
+      "id": "d/wanjiegu/tree_hole",
+      "item_desc": [
+        {
+          "label": "枯草",
+          "text": "一堆枯草，里面有一个大铁环(ring)。\n"
+        },
+        {
+          "label": "grass",
+          "text": "一堆枯草，里面有一个大铁环(ring)。\n"
+        }
+      ],
+      "line": 7,
+      "long": "树洞内非常狭窄，光线黑暗，地上铺满是枯草。洞的墙上有一\n只大蜘蛛正在编织一个蜘蛛网。",
+      "objects": [],
+      "short": "树洞",
+      "source": "d/wanjiegu/tree_hole.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanjiegu/tunnel2",
+        "out": "d/wanjiegu/tree_hole"
+      },
+      "file": "d/wanjiegu/tunnel1.c",
+      "id": "d/wanjiegu/tunnel1",
+      "line": 7,
+      "long": "地道里光线黑暗，空气浑浊，一股霉味扑鼻而来。地道里石台\n阶异常粗糙，两边土墙上不时渗出水滴掉到地上。",
+      "objects": [],
+      "short": "地道",
+      "source": "d/wanjiegu/tunnel1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/wanjiegu/grassland",
+        "south": "d/wanjiegu/tunnel1"
+      },
+      "file": "d/wanjiegu/tunnel2.c",
+      "id": "d/wanjiegu/tunnel2",
+      "line": 7,
+      "long": "地道里光线黑暗，空气浑浊，一股霉味扑鼻而来。地道里石台\n阶异常粗糙，两边土墙上不时渗出水滴掉到地上。",
+      "objects": [],
+      "short": "地道",
+      "source": "d/wanjiegu/tunnel2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northeast": "d/wanjiegu/wlroad2"
+      },
+      "file": "d/wanjiegu/wlhoushan.c",
+      "id": "d/wanjiegu/wlhoushan",
+      "line": 7,
+      "long": "这里是无量山的后山，你四处看了看，还是无法找到上山的路\n径。眼前有一片湖泊，看上去幽静安然。远远的看过去，对面山壁\n十分光滑，宛若一面镜子。",
+      "objects": [],
+      "short": "后山",
+      "source": "d/wanjiegu/wlhoushan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/wanjiegu/wlshan",
+        "west": "d/wanjiegu/wlroad2"
+      },
+      "file": "d/wanjiegu/wlroad1.c",
+      "id": "d/wanjiegu/wlroad1",
+      "line": 7,
+      "long": "这里长满了杂草，到处都是灌木。树木遮天蔽日，偶然有一些\n小动物突然串出，有飞快的跑开。地处偏僻，十分幽静。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/wanjiegu/wlroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/wanjiegu/wlroad1",
+        "southwest": "d/wanjiegu/wlhoushan"
+      },
+      "file": "d/wanjiegu/wlroad2.c",
+      "id": "d/wanjiegu/wlroad2",
+      "line": 7,
+      "long": "这里长满了杂草，到处都是灌木。树木遮天蔽日，偶然有一些\n小动物突然串出，有飞快的跑开。地处偏僻，十分幽静。",
+      "objects": [],
+      "short": "小路",
+      "source": "d/wanjiegu/wlroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/wanjiegu/wlroad1",
+        "southeast": "d/wanjiegu/riverside4"
+      },
+      "file": "d/wanjiegu/wlshan.c",
+      "id": "d/wanjiegu/wlshan",
+      "line": 7,
+      "long": "这里就是无量山区。山上树木丛生，很少有人走动，你都无法\n找到一条能够上山的路。沿着山脚有一条蜿蜒的小路。",
+      "objects": [],
+      "short": "无量山",
+      "source": "d/wanjiegu/wlshan.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/wanjiegu/hall",
+        "south": "d/wanjiegu/grassland"
+      },
+      "file": "d/wanjiegu/xiaoting.c",
+      "id": "d/wanjiegu/xiaoting",
+      "line": 7,
+      "long": "这是一间小厅，桌上点着一对巨烛。东壁四幅屏条，绘的是梅\n兰竹菊，西壁上的四幅是春夏秋冬。可是全挂错了方位，看来这里\n的主人并不懂得书画。",
+      "objects": [
+        {
+          "path": "d/wanjiegu/npc/gan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/gan\""
+        }
+      ],
+      "short": "小厅",
+      "source": "d/wanjiegu/xiaoting.c:7",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/wanjiegu/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 53,
+    "exits_dynamic": 0,
+    "exits_resolved": 53,
+    "exits_static": 53,
+    "exits_unresolved": 0,
+    "object_ref_entries": 12,
+    "rooms": 29,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 10,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}

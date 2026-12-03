@@ -1,0 +1,33 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_score_panel_rows_gap",
+  "description": "score：面板仍缺原服的「生辰」「注册时间」整行；本场景固化这两行的剩余缺口。",
+  "known_gap": true,
+  "gap_id": "text/score-panel-rows",
+  "gap_kind": "text",
+  "known_gap_reason": "新内核 score 的 birthday/注册时间未建模，【生辰】与注册时间整行不输出；原服有这两行。缺口复现时本场景通过，补齐后转为 gap_changed。",
+  "oracle_steps": [
+    45,
+    54
+  ],
+  "oracle_categories": [
+    "文案差异"
+  ],
+  "account": {
+    "id_prefix": "reg_scoregap",
+    "password": "pass123",
+    "email": "reg_scoregap@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "score",
+      "send": "score",
+      "timeout": 2.5
+    }
+  ]
+}

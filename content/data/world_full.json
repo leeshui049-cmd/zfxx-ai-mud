@@ -1,0 +1,552 @@
+{
+  "border_shorts_file": "world_full/world_border_shorts.json",
+  "districts": [
+    {
+      "area": "cmds/bz",
+      "path": "world_full/cmds_bz.json",
+      "rooms": 5
+    },
+    {
+      "area": "d/aaa",
+      "path": "world_full/d_aaa.json",
+      "rooms": 3
+    },
+    {
+      "area": "d/ahuo",
+      "path": "world_full/d_ahuo.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/ajin",
+      "path": "world_full/d_ajin.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/ashui",
+      "path": "world_full/d_ashui.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/atu",
+      "path": "world_full/d_atu.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/baituo",
+      "path": "world_full/d_baituo.json",
+      "rooms": 61
+    },
+    {
+      "area": "d/baiyun",
+      "path": "world_full/d_baiyun.json",
+      "rooms": 74
+    },
+    {
+      "area": "d/bangpai",
+      "path": "world_full/d_bangpai.json",
+      "rooms": 7
+    },
+    {
+      "area": "d/beijing",
+      "path": "world_full/d_beijing.json",
+      "rooms": 176
+    },
+    {
+      "area": "d/changan",
+      "path": "world_full/d_changan.json",
+      "rooms": 141
+    },
+    {
+      "area": "d/city",
+      "path": "world_full/d_city.json",
+      "rooms": 217
+    },
+    {
+      "area": "d/city3",
+      "path": "world_full/d_city3.json",
+      "rooms": 55
+    },
+    {
+      "area": "d/dali",
+      "path": "world_full/d_dali.json",
+      "rooms": 216
+    },
+    {
+      "area": "d/death",
+      "path": "world_full/d_death.json",
+      "rooms": 11
+    },
+    {
+      "area": "d/dujie",
+      "path": "world_full/d_dujie.json",
+      "rooms": 11
+    },
+    {
+      "area": "d/emei",
+      "path": "world_full/d_emei.json",
+      "rooms": 110
+    },
+    {
+      "area": "d/foshan",
+      "path": "world_full/d_foshan.json",
+      "rooms": 31
+    },
+    {
+      "area": "d/fuben",
+      "path": "world_full/d_fuben.json",
+      "rooms": 67
+    },
+    {
+      "area": "d/fuben_caoren",
+      "path": "world_full/d_fuben_caoren.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/fuben_gaoshou",
+      "path": "world_full/d_fuben_gaoshou.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/fuben_huanjing",
+      "path": "world_full/d_fuben_huanjing.json",
+      "rooms": 2
+    },
+    {
+      "area": "d/fuben_jiaofei",
+      "path": "world_full/d_fuben_jiaofei.json",
+      "rooms": 5
+    },
+    {
+      "area": "d/fuben_langhuan",
+      "path": "world_full/d_fuben_langhuan.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/fuben_moku",
+      "path": "world_full/d_fuben_moku.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/fuben_wutad",
+      "path": "world_full/d_fuben_wutad.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/fuzhou",
+      "path": "world_full/d_fuzhou.json",
+      "rooms": 65
+    },
+    {
+      "area": "d/gaibang",
+      "path": "world_full/d_gaibang.json",
+      "rooms": 63
+    },
+    {
+      "area": "d/guanwai",
+      "path": "world_full/d_guanwai.json",
+      "rooms": 75
+    },
+    {
+      "area": "d/guiyun",
+      "path": "world_full/d_guiyun.json",
+      "rooms": 25
+    },
+    {
+      "area": "d/gumu",
+      "path": "world_full/d_gumu.json",
+      "rooms": 80
+    },
+    {
+      "area": "d/hainan",
+      "path": "world_full/d_hainan.json",
+      "rooms": 65
+    },
+    {
+      "area": "d/hangzhou",
+      "path": "world_full/d_hangzhou.json",
+      "rooms": 120
+    },
+    {
+      "area": "d/heimuya",
+      "path": "world_full/d_heimuya.json",
+      "rooms": 90
+    },
+    {
+      "area": "d/hengshan",
+      "path": "world_full/d_hengshan.json",
+      "rooms": 26
+    },
+    {
+      "area": "d/henshan",
+      "path": "world_full/d_henshan.json",
+      "rooms": 67
+    },
+    {
+      "area": "d/huanggon",
+      "path": "world_full/d_huanggon.json",
+      "rooms": 14
+    },
+    {
+      "area": "d/huanghe",
+      "path": "world_full/d_huanghe.json",
+      "rooms": 56
+    },
+    {
+      "area": "d/huashan",
+      "path": "world_full/d_huashan.json",
+      "rooms": 91
+    },
+    {
+      "area": "d/item",
+      "path": "world_full/d_item.json",
+      "rooms": 6
+    },
+    {
+      "area": "d/jfjwm",
+      "path": "world_full/d_jfjwm.json",
+      "rooms": 31
+    },
+    {
+      "area": "d/jinshe",
+      "path": "world_full/d_jinshe.json",
+      "rooms": 4
+    },
+    {
+      "area": "d/jueqing",
+      "path": "world_full/d_jueqing.json",
+      "rooms": 63
+    },
+    {
+      "area": "d/kuangchang",
+      "path": "world_full/d_kuangchang.json",
+      "rooms": 5
+    },
+    {
+      "area": "d/kunlun",
+      "path": "world_full/d_kunlun.json",
+      "rooms": 57
+    },
+    {
+      "area": "d/lingjiu",
+      "path": "world_full/d_lingjiu.json",
+      "rooms": 64
+    },
+    {
+      "area": "d/lingxiao",
+      "path": "world_full/d_lingxiao.json",
+      "rooms": 85
+    },
+    {
+      "area": "d/lingzhou",
+      "path": "world_full/d_lingzhou.json",
+      "rooms": 50
+    },
+    {
+      "area": "d/lunjian",
+      "path": "world_full/d_lunjian.json",
+      "rooms": 2
+    },
+    {
+      "area": "d/lunjians",
+      "path": "world_full/d_lunjians.json",
+      "rooms": 2
+    },
+    {
+      "area": "d/meizhuang",
+      "path": "world_full/d_meizhuang.json",
+      "rooms": 43
+    },
+    {
+      "area": "d/migong",
+      "path": "world_full/d_migong.json",
+      "rooms": 42
+    },
+    {
+      "area": "d/mingjiao",
+      "path": "world_full/d_mingjiao.json",
+      "rooms": 136
+    },
+    {
+      "area": "d/motianya",
+      "path": "world_full/d_motianya.json",
+      "rooms": 10
+    },
+    {
+      "area": "d/newbie",
+      "path": "world_full/d_newbie.json",
+      "rooms": 7
+    },
+    {
+      "area": "d/newtt",
+      "path": "world_full/d_newtt.json",
+      "rooms": 18
+    },
+    {
+      "area": "d/npc",
+      "path": "world_full/d_npc.json",
+      "rooms": 1
+    },
+    {
+      "area": "d/pk",
+      "path": "world_full/d_pk.json",
+      "rooms": 14
+    },
+    {
+      "area": "d/qingcheng",
+      "path": "world_full/d_qingcheng.json",
+      "rooms": 23
+    },
+    {
+      "area": "d/quanzhen",
+      "path": "world_full/d_quanzhen.json",
+      "rooms": 124
+    },
+    {
+      "area": "d/quanzhou",
+      "path": "world_full/d_quanzhou.json",
+      "rooms": 29
+    },
+    {
+      "area": "d/register",
+      "path": "world_full/d_register.json",
+      "rooms": 7
+    },
+    {
+      "area": "d/room",
+      "path": "world_full/d_room.json",
+      "rooms": 29
+    },
+    {
+      "area": "d/shaolin",
+      "path": "world_full/d_shaolin.json",
+      "rooms": 191
+    },
+    {
+      "area": "d/shenlong",
+      "path": "world_full/d_shenlong.json",
+      "rooms": 27
+    },
+    {
+      "area": "d/songshan",
+      "path": "world_full/d_songshan.json",
+      "rooms": 30
+    },
+    {
+      "area": "d/suzhou",
+      "path": "world_full/d_suzhou.json",
+      "rooms": 69
+    },
+    {
+      "area": "d/taishan",
+      "path": "world_full/d_taishan.json",
+      "rooms": 33
+    },
+    {
+      "area": "d/tangmen",
+      "path": "world_full/d_tangmen.json",
+      "rooms": 90
+    },
+    {
+      "area": "d/taohua",
+      "path": "world_full/d_taohua.json",
+      "rooms": 37
+    },
+    {
+      "area": "d/tianlongsi",
+      "path": "world_full/d_tianlongsi.json",
+      "rooms": 28
+    },
+    {
+      "area": "d/tiezhang",
+      "path": "world_full/d_tiezhang.json",
+      "rooms": 75
+    },
+    {
+      "area": "d/tulong",
+      "path": "world_full/d_tulong.json",
+      "rooms": 30
+    },
+    {
+      "area": "d/village",
+      "path": "world_full/d_village.json",
+      "rooms": 30
+    },
+    {
+      "area": "d/wanjiegu",
+      "path": "world_full/d_wanjiegu.json",
+      "rooms": 29
+    },
+    {
+      "area": "d/wanmei",
+      "path": "world_full/d_wanmei.json",
+      "rooms": 35
+    },
+    {
+      "area": "d/wizard",
+      "path": "world_full/d_wizard.json",
+      "rooms": 2
+    },
+    {
+      "area": "d/wudang",
+      "path": "world_full/d_wudang.json",
+      "rooms": 108
+    },
+    {
+      "area": "d/wudie",
+      "path": "world_full/d_wudie.json",
+      "rooms": 56
+    },
+    {
+      "area": "d/wudu",
+      "path": "world_full/d_wudu.json",
+      "rooms": 114
+    },
+    {
+      "area": "d/xiakedao",
+      "path": "world_full/d_xiakedao.json",
+      "rooms": 98
+    },
+    {
+      "area": "d/xiangyang",
+      "path": "world_full/d_xiangyang.json",
+      "rooms": 160
+    },
+    {
+      "area": "d/xiaoyao",
+      "path": "world_full/d_xiaoyao.json",
+      "rooms": 28
+    },
+    {
+      "area": "d/xingxiu",
+      "path": "world_full/d_xingxiu.json",
+      "rooms": 55
+    },
+    {
+      "area": "d/xuanminggu",
+      "path": "world_full/d_xuanminggu.json",
+      "rooms": 19
+    },
+    {
+      "area": "d/xuantian",
+      "path": "world_full/d_xuantian.json",
+      "rooms": 28
+    },
+    {
+      "area": "d/xuedao",
+      "path": "world_full/d_xuedao.json",
+      "rooms": 31
+    },
+    {
+      "area": "d/xueshan",
+      "path": "world_full/d_xueshan.json",
+      "rooms": 46
+    },
+    {
+      "area": "d/yanziwu",
+      "path": "world_full/d_yanziwu.json",
+      "rooms": 52
+    },
+    {
+      "area": "d/yihua",
+      "path": "world_full/d_yihua.json",
+      "rooms": 36
+    },
+    {
+      "area": "d/zhenhun",
+      "path": "world_full/d_zhenhun.json",
+      "rooms": 247
+    },
+    {
+      "area": "fuben/jlj",
+      "path": "world_full/fuben_jlj.json",
+      "rooms": 100
+    }
+  ],
+  "generator": "content/tools/extract_world_full.py",
+  "note": "世界全量接入（S02）：d/ 下全部片区按区抽取。默认世界仍是 world_connected.json（955 房），本清单只提供可加载的全量数据集，不改变任何默认世界配置。strict_exits=false：数据集外出口按可拒绝出口处理，不伪造房间。",
+  "npc_combat_file": "world_full/npc_combat.json",
+  "objects_file": "objects_full.json",
+  "schema": "zfxx-world-full-manifest/1",
+  "source_root": "mudlib",
+  "start": "d/city/guangchang",
+  "stats": {
+    "areas_scanned": 92,
+    "areas_with_rooms": 92,
+    "districts": 92,
+    "dynamic_exit_candidates": 3238,
+    "dynamic_exit_expansions": {
+      "by_offset": {
+        "0": 160,
+        "1": 148,
+        "2": 18,
+        "6": 20
+      },
+      "candidates": 3238,
+      "dynamic_exits": 346,
+      "rooms_affected": 77
+    },
+    "dynamic_exits": 346,
+    "dynamic_exits_by_offset": {
+      "0": 160,
+      "1": 148,
+      "2": 18,
+      "6": 20
+    },
+    "exit_entries": 10771,
+    "exit_resolution_rate": 0.99935,
+    "exits_dynamic": 346,
+    "exits_resolved": 10764,
+    "exits_static": 10418,
+    "exits_unresolved": 7,
+    "extra_room_files": 105,
+    "npc_combat": {
+      "candidates": 1489,
+      "missing": 0,
+      "no_fight_rooms": 419,
+      "parsed": 1489,
+      "unresolved": 89
+    },
+    "object_ref_entries": 2996,
+    "objects": {
+      "distinct_object_paths": 1731,
+      "missing_object_files": 15,
+      "object_refs": 2996,
+      "object_refs_unresolved": 106,
+      "rooms_indexed": 2336
+    },
+    "room_files": 4776,
+    "rooms": 4774,
+    "rooms_with_dynamic_exits": 77,
+    "rooms_with_objects": 2087,
+    "rooms_with_unresolved_exits": 3,
+    "rooms_without_exits": 108,
+    "skipped": [
+      {
+        "area": "d/dali",
+        "file": "d/dali/gongmen.c",
+        "reason": "short 缺失、为空或无法静态解析"
+      },
+      {
+        "area": "d/jfjwm",
+        "file": "d/jfjwm/sys/j_sys.c",
+        "reason": "short 缺失、为空或无法静态解析"
+      }
+    ],
+    "skipped_no_short": 2,
+    "static_exit_expansions": {
+      "__FILE__": 185,
+      "object_macro": 36,
+      "resolved": 221,
+      "rooms_affected": 104
+    },
+    "unresolved_by_reason": {
+      "not-a-mapping-literal": 1,
+      "函数调用/数组": 6
+    },
+    "whitelist_outside_exits": {
+      "exits": 0,
+      "rooms": 0
+    }
+  },
+  "strict_exits": false
+}

@@ -1,0 +1,4364 @@
+{
+  "area": "d/shaolin",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "north": "d/shaolin/jianyu1",
+        "south": "d/shaolin/rukou"
+      },
+      "file": "d/shaolin/andao1.c",
+      "id": "d/shaolin/andao1",
+      "line": 9,
+      "long": "这是一个阴暗潮湿的地道，四壁用粗糙的片岩垒垛而成，一\n颗颗水珠沿着墙壁滚下来，溅在地上。也许是因为长时间无人通\n行的缘故，整个地道弥漫着一股腐尸般的恶臭。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/ad-laoshu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/ad-laoshu\""
+        }
+      ],
+      "short": "暗道",
+      "source": "d/shaolin/andao1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/shaolin/gulou1"
+      },
+      "file": "d/shaolin/andao2.c",
+      "id": "d/shaolin/andao2",
+      "line": 11,
+      "long": "这是一个阴暗潮湿的地道，四壁用粗糙的片岩垒垛而成，一\n颗颗水珠沿着墙壁滚下来，溅在地上。也许是因为长时间无人通\n行的缘故，整个地道弥漫着一股腐尸般的恶臭。",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/shaolin/andao2.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/shaolin/bagua0",
+        "up": "d/shaolin/zhonglou1"
+      },
+      "file": "d/shaolin/andao3.c",
+      "id": "d/shaolin/andao3",
+      "line": 11,
+      "long": "这是一个阴暗潮湿的地道，四壁用粗糙的片岩垒垛而成，一\n颗颗水珠沿着墙壁滚下来，溅在地上。也许是因为长时间无人通\n行的缘故，整个地道弥漫着一股腐尸般的恶臭。",
+      "objects": [],
+      "short": "暗道",
+      "source": "d/shaolin/andao3.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "up": "d/shaolin/andao3"
+      },
+      "file": "d/shaolin/bagua.c",
+      "id": "d/shaolin/bagua",
+      "item_desc": [
+        {
+          "label": "tan",
+          "text": "深潭边的岩石上刻着四个巨大的古篆：“万古寒潭”，\n再有五个小字：“苍松子谨书”。 潭边都是极硬的玄武岩，\n潭水澄碧透明，鱼虾不生。水面隐隐泛着一股幽幽的深绿色，\n走近便觉一股彻骨寒气扑面而来。  粗看似乎只有几十丈深，\n仔细望下去却是越看越深，直如无底深渊一般！\n"
+        }
+      ],
+      "line": 9,
+      "long": "这里就是洪荒古阵的中心。站在这里，才能看清楚四周\n的情形，只见周围暮蔼沉沉，云气弥漫，不见边际。一道道\n闪电如奔蛇般穿梭其间，发出阵阵闷雷。间夹着几声惨厉的\n哭叫声，与雷电着地的劈裂声混合在一起，整个场面说不出\n的诡异可惧。阵心正中处有一口深潭(tan)，望之深不见底。",
+      "objects": [],
+      "short": "八卦阵阵心",
+      "source": "d/shaolin/bagua.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "乾": "d/shaolin/bagua7",
+        "兑": "d/shaolin/bagua3",
+        "坎": "d/shaolin/bagua2",
+        "坤": "d/shaolin/bagua0",
+        "巽": "d/shaolin/bagua6",
+        "离": "d/shaolin/bagua5",
+        "艮": "d/shaolin/bagua4",
+        "震": "d/shaolin/bagua1"
+      },
+      "file": "d/shaolin/bagua0.c",
+      "id": "d/shaolin/bagua0",
+      "line": 10,
+      "long": "这是便是八卦阵，四壁全由粗糙的片岩垒垛而成。巨石\n狰狞，缺口及合缝处犬牙交错，如洪荒怪兽，其势似欲择人\n而噬。壁上刻着一行小篆：“八卦通天地，金刚泣鬼神”。\n四周灰尘厚积，蛛网密布，看来已久无人行。地上似乎躺着\n几具尸体，早已腐烂化灰，脚步经过，连尸首身上的衣物也\n随风飘散。",
+      "objects": [],
+      "short": "八卦阵",
+      "source": "d/shaolin/bagua0.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "乾": "d/shaolin/bagua7",
+        "兑": "d/shaolin/bagua3",
+        "坎": "d/shaolin/bagua2",
+        "坤": "d/shaolin/bagua0",
+        "巽": "d/shaolin/bagua6",
+        "离": "d/shaolin/bagua5",
+        "艮": "d/shaolin/bagua4",
+        "震": "d/shaolin/bagua1"
+      },
+      "file": "d/shaolin/bagua1.c",
+      "id": "d/shaolin/bagua1",
+      "line": 10,
+      "long": "这是便是八卦阵，四壁全由粗糙的片岩垒垛而成。巨石\n狰狞，缺口及合缝处犬牙交错，如洪荒怪兽，其势似欲择人\n而噬。壁上刻着一行小篆：“八卦通天地，金刚泣鬼神”。\n四周灰尘厚积，蛛网密布，看来已久无人行。地上似乎躺着\n几具尸体，早已腐烂化灰，脚步经过，连尸首身上的衣物也\n随风飘散。",
+      "objects": [],
+      "short": "八卦阵",
+      "source": "d/shaolin/bagua1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "乾": "d/shaolin/bagua7",
+        "兑": "d/shaolin/bagua3",
+        "坎": "d/shaolin/bagua2",
+        "坤": "d/shaolin/bagua0",
+        "巽": "d/shaolin/bagua6",
+        "离": "d/shaolin/bagua5",
+        "艮": "d/shaolin/bagua4",
+        "震": "d/shaolin/bagua1"
+      },
+      "file": "d/shaolin/bagua2.c",
+      "id": "d/shaolin/bagua2",
+      "line": 10,
+      "long": "这是便是八卦阵，四壁全由粗糙的片岩垒垛而成。巨石\n狰狞，缺口及合缝处犬牙交错，如洪荒怪兽，其势似欲择人\n而噬。壁上刻着一行小篆：“八卦通天地，金刚泣鬼神”。\n四周灰尘厚积，蛛网密布，看来已久无人行。地上似乎躺着\n几具尸体，早已腐烂化灰，脚步经过，连尸首身上的衣物也\n随风飘散。",
+      "objects": [],
+      "short": "八卦阵",
+      "source": "d/shaolin/bagua2.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "乾": "d/shaolin/bagua7",
+        "兑": "d/shaolin/bagua3",
+        "坎": "d/shaolin/bagua2",
+        "坤": "d/shaolin/bagua0",
+        "巽": "d/shaolin/bagua6",
+        "离": "d/shaolin/bagua5",
+        "艮": "d/shaolin/bagua4",
+        "震": "d/shaolin/bagua1"
+      },
+      "file": "d/shaolin/bagua3.c",
+      "id": "d/shaolin/bagua3",
+      "line": 10,
+      "long": "这是便是八卦阵，四壁全由粗糙的片岩垒垛而成。巨石\n狰狞，缺口及合缝处犬牙交错，如洪荒怪兽，其势似欲择人\n而噬。壁上刻着一行小篆：“八卦通天地，金刚泣鬼神”。\n四周灰尘厚积，蛛网密布，看来已久无人行。地上似乎躺着\n几具尸体，早已腐烂化灰，脚步经过，连尸首身上的衣物也\n随风飘散。",
+      "objects": [],
+      "short": "八卦阵",
+      "source": "d/shaolin/bagua3.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "乾": "d/shaolin/bagua7",
+        "兑": "d/shaolin/bagua3",
+        "坎": "d/shaolin/bagua2",
+        "坤": "d/shaolin/bagua0",
+        "巽": "d/shaolin/bagua6",
+        "离": "d/shaolin/bagua5",
+        "艮": "d/shaolin/bagua4",
+        "震": "d/shaolin/bagua1"
+      },
+      "file": "d/shaolin/bagua4.c",
+      "id": "d/shaolin/bagua4",
+      "line": 10,
+      "long": "这是便是八卦阵，四壁全由粗糙的片岩垒垛而成。巨石\n狰狞，缺口及合缝处犬牙交错，如洪荒怪兽，其势似欲择人\n而噬。壁上刻着一行小篆：“八卦通天地，金刚泣鬼神”。\n四周灰尘厚积，蛛网密布，看来已久无人行。地上似乎躺着\n几具尸体，早已腐烂化灰，脚步经过，连尸首身上的衣物也\n随风飘散。",
+      "objects": [],
+      "short": "八卦阵",
+      "source": "d/shaolin/bagua4.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "乾": "d/shaolin/bagua7",
+        "兑": "d/shaolin/bagua3",
+        "坎": "d/shaolin/bagua2",
+        "坤": "d/shaolin/bagua0",
+        "巽": "d/shaolin/bagua6",
+        "离": "d/shaolin/bagua5",
+        "艮": "d/shaolin/bagua4",
+        "震": "d/shaolin/bagua1"
+      },
+      "file": "d/shaolin/bagua5.c",
+      "id": "d/shaolin/bagua5",
+      "line": 10,
+      "long": "这是便是八卦阵，四壁全由粗糙的片岩垒垛而成。巨石\n狰狞，缺口及合缝处犬牙交错，如洪荒怪兽，其势似欲择人\n而噬。壁上刻着一行小篆：“八卦通天地，金刚泣鬼神”。\n四周灰尘厚积，蛛网密布，看来已久无人行。地上似乎躺着\n几具尸体，早已腐烂化灰，脚步经过，连尸首身上的衣物也\n随风飘散。",
+      "objects": [],
+      "short": "八卦阵",
+      "source": "d/shaolin/bagua5.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "乾": "d/shaolin/bagua7",
+        "兑": "d/shaolin/bagua3",
+        "坎": "d/shaolin/bagua2",
+        "坤": "d/shaolin/bagua0",
+        "巽": "d/shaolin/bagua6",
+        "离": "d/shaolin/bagua5",
+        "艮": "d/shaolin/bagua4",
+        "震": "d/shaolin/bagua1"
+      },
+      "file": "d/shaolin/bagua6.c",
+      "id": "d/shaolin/bagua6",
+      "line": 10,
+      "long": "这是便是八卦阵，四壁全由粗糙的片岩垒垛而成。巨石\n狰狞，缺口及合缝处犬牙交错，如洪荒怪兽，其势似欲择人\n而噬。壁上刻着一行小篆：“八卦通天地，金刚泣鬼神”。\n四周灰尘厚积，蛛网密布，看来已久无人行。地上似乎躺着\n几具尸体，早已腐烂化灰，脚步经过，连尸首身上的衣物也\n随风飘散。",
+      "objects": [],
+      "short": "八卦阵",
+      "source": "d/shaolin/bagua6.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "乾": "d/shaolin/bagua7",
+        "兑": "d/shaolin/bagua3",
+        "坎": "d/shaolin/bagua2",
+        "坤": "d/shaolin/bagua0",
+        "巽": "d/shaolin/bagua6",
+        "离": "d/shaolin/bagua5",
+        "艮": "d/shaolin/bagua4",
+        "震": "d/shaolin/bagua1"
+      },
+      "file": "d/shaolin/bagua7.c",
+      "id": "d/shaolin/bagua7",
+      "line": 10,
+      "long": "这是便是八卦阵，四壁全由粗糙的片岩垒垛而成。巨石\n狰狞，缺口及合缝处犬牙交错，如洪荒怪兽，其势似欲择人\n而噬。壁上刻着一行小篆：“八卦通天地，金刚泣鬼神”。\n四周灰尘厚积，蛛网密布，看来已久无人行。地上似乎躺着\n几具尸体，早已腐烂化灰，脚步经过，连尸首身上的衣物也\n随风飘散。",
+      "objects": [],
+      "short": "八卦阵",
+      "source": "d/shaolin/bagua7.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "northeast": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"northeast\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "northwest": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"northwest\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "southeast": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"southeast\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "south": "d/shaolin/qfdian",
+        "southwest": "d/shaolin/bamboo2"
+      },
+      "file": "d/shaolin/bamboo1.c",
+      "id": "d/shaolin/bamboo1",
+      "line": 9,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "north": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "south": "d/shaolin/bamboo11"
+      },
+      "file": "d/shaolin/bamboo10.c",
+      "id": "d/shaolin/bamboo10",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "north": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "west": "d/shaolin/bamboo12"
+      },
+      "file": "d/shaolin/bamboo11.c",
+      "id": "d/shaolin/bamboo11",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo11.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "north": "d/shaolin/bamboo13"
+      },
+      "file": "d/shaolin/bamboo12.c",
+      "id": "d/shaolin/bamboo12",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo12.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "northeast": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"northeast\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "southeast": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"southeast\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "southwest": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"southwest\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "northwest": "d/shaolin/bamboo14"
+      },
+      "file": "d/shaolin/bamboo13.c",
+      "id": "d/shaolin/bamboo13",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 southwest 无法静态解析（函数调用/数组）：'\"southwest\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo13.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "north": "d/shaolin/damodong"
+      },
+      "file": "d/shaolin/bamboo14.c",
+      "id": "d/shaolin/bamboo14",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo14.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "northeast": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"northeast\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "northwest": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"northwest\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "southeast": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"southeast\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "southwest": "d/shaolin/bamboo3"
+      },
+      "file": "d/shaolin/bamboo2.c",
+      "id": "d/shaolin/bamboo2",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 northeast 无法静态解析（函数调用/数组）：'\"northeast\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 northwest 无法静态解析（函数调用/数组）：'\"northwest\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 southeast 无法静态解析（函数调用/数组）：'\"southeast\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "north": "d/shaolin/bamboo4"
+      },
+      "file": "d/shaolin/bamboo3.c",
+      "id": "d/shaolin/bamboo3",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "north": "d/shaolin/bamboo5"
+      },
+      "file": "d/shaolin/bamboo4.c",
+      "id": "d/shaolin/bamboo4",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "north": "d/shaolin/bamboo6"
+      },
+      "file": "d/shaolin/bamboo5.c",
+      "id": "d/shaolin/bamboo5",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "north": "d/shaolin/bamboo7"
+      },
+      "file": "d/shaolin/bamboo6.c",
+      "id": "d/shaolin/bamboo6",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"east\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "north": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "south": "d/shaolin/bamboo8"
+      },
+      "file": "d/shaolin/bamboo7.c",
+      "id": "d/shaolin/bamboo7",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "east": "d/shaolin/bamboo9"
+      },
+      "file": "d/shaolin/bamboo8.c",
+      "id": "d/shaolin/bamboo8",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"north\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "south": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"south\" : __DIR__\"bamboo\"+(random(13)+1)"
+        },
+        "west": {
+          "base": "d/shaolin/bamboo",
+          "count": 13,
+          "offset": 1,
+          "raw": "\"west\" : __DIR__\"bamboo\"+(random(13)+1)"
+        }
+      },
+      "exits": {
+        "east": "d/shaolin/bamboo10"
+      },
+      "file": "d/shaolin/bamboo9.c",
+      "id": "d/shaolin/bamboo9",
+      "line": 8,
+      "long": "这是一片密密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧\n敲木鱼声；微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，\n真是绝佳的禅修所在。",
+      "notes": [
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"bamboo\"+(random(13)+1)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"bamboo\"+(random(13)+1)'"
+      ],
+      "objects": [],
+      "short": "竹林",
+      "source": "d/shaolin/bamboo9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/banruo2",
+        "south": "d/shaolin/zoulang1"
+      },
+      "file": "d/shaolin/banruo1.c",
+      "id": "d/shaolin/banruo1",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-xin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-xin\""
+        }
+      ],
+      "short": "般若堂一部",
+      "source": "d/shaolin/banruo1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/banruo3",
+        "south": "d/shaolin/banruo1"
+      },
+      "file": "d/shaolin/banruo2.c",
+      "id": "d/shaolin/banruo2",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-yi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-yi\""
+        }
+      ],
+      "short": "般若堂二部",
+      "source": "d/shaolin/banruo2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/banruo4",
+        "south": "d/shaolin/banruo2"
+      },
+      "file": "d/shaolin/banruo3.c",
+      "id": "d/shaolin/banruo3",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-si",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-si\""
+        }
+      ],
+      "short": "般若堂三部",
+      "source": "d/shaolin/banruo3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/banruo5",
+        "south": "d/shaolin/banruo3"
+      },
+      "file": "d/shaolin/banruo4.c",
+      "id": "d/shaolin/banruo4",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-shi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-shi\""
+        }
+      ],
+      "short": "般若堂四部",
+      "source": "d/shaolin/banruo4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuchang1",
+        "north": "d/shaolin/banruo6",
+        "south": "d/shaolin/banruo4"
+      },
+      "file": "d/shaolin/banruo5.c",
+      "id": "d/shaolin/banruo5",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。一位小\n沙弥在一边垂手站立。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xuan-nan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/xuan-nan\""
+        },
+        {
+          "path": "kungfu/class/shaolin/cheng-zhi2",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-zhi2\""
+        },
+        {
+          "path": "d/shaolin/npc/xiao-nan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-nan\""
+        }
+      ],
+      "short": "般若堂五部",
+      "source": "d/shaolin/banruo5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/banruo7",
+        "south": "d/shaolin/banruo5"
+      },
+      "file": "d/shaolin/banruo6.c",
+      "id": "d/shaolin/banruo6",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-xin2",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-xin2\""
+        }
+      ],
+      "short": "般若堂六部",
+      "source": "d/shaolin/banruo6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/banruo8",
+        "south": "d/shaolin/banruo6"
+      },
+      "file": "d/shaolin/banruo7.c",
+      "id": "d/shaolin/banruo7",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-ling",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-ling\""
+        }
+      ],
+      "short": "般若堂七部",
+      "source": "d/shaolin/banruo7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/banruo9",
+        "south": "d/shaolin/banruo7"
+      },
+      "file": "d/shaolin/banruo8.c",
+      "id": "d/shaolin/banruo8",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-yu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-yu\""
+        }
+      ],
+      "short": "般若堂八部",
+      "source": "d/shaolin/banruo8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/shaolin/zoulang5",
+        "south": "d/shaolin/banruo8"
+      },
+      "file": "d/shaolin/banruo9.c",
+      "id": "d/shaolin/banruo9",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-shang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-shang\""
+        }
+      ],
+      "short": "般若堂九部",
+      "source": "d/shaolin/banruo9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/shaolin/taijie"
+      },
+      "file": "d/shaolin/beilin1.c",
+      "id": "d/shaolin/beilin1",
+      "item_desc": [
+        {
+          "label": "tower",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_tower :)"
+        },
+        {
+          "label": "stone",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_stone :)"
+        }
+      ],
+      "line": 11,
+      "long": "这里是一大片碑林。虽说是碑林，主要是少林历代高僧的\n佛塔灵藏(tower)。一座座佛塔约有二三人高，有汉白玉的，\n花冈石的，精工雕凿，薄薄的浮雕面上飞禽走兽，佛谒禅诗，\n诸佛众生，可谓无所不包。底座有须弥座的，也有莲花座的，\n各态纷呈。佛塔间疏疏落落的立着几块碑(stone)，有的题着\n几句诗。",
+      "objects": [],
+      "short": "东碑林",
+      "source": "d/shaolin/beilin1.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/taijie"
+      },
+      "file": "d/shaolin/beilin2.c",
+      "id": "d/shaolin/beilin2",
+      "item_desc": [
+        {
+          "label": "tower",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_tower :)"
+        },
+        {
+          "label": "stone",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_stone :)"
+        }
+      ],
+      "line": 17,
+      "long": "这里是一大片碑林。虽说是碑林，主要是少林历代高僧的\n佛塔灵藏(tower)。一座座佛塔约有二三人高，有汉白玉的，\n花冈石的，精工雕凿，薄薄的浮雕面上飞禽走兽，佛谒禅诗，\n诸佛众生，可谓无所不包。底座有须弥座的，也有莲花座的，\n各态纷呈。佛塔间疏疏落落的立着几块碑(stone)，有的题着\n几句诗。",
+      "objects": [],
+      "short": "西碑林",
+      "source": "d/shaolin/beilin2.c:17",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/beilin2"
+      },
+      "file": "d/shaolin/beilin3.c",
+      "id": "d/shaolin/beilin3",
+      "item_desc": [
+        {
+          "label": "table",
+          "text": "这是一整块巨石雕成的石桌，上面刻了些奇怪的图形。\n\u001b009研读:study1 table\n"
+        }
+      ],
+      "line": 11,
+      "long": "这里是佛塔底下的地下密室。密室虽小，却也五脏俱全，\n石桌石椅，石几石床，连室内放的几件器皿，也都是石制的。\n看来似乎很久以前有人在这里住过。正中的石桌上平放着一块\n薄薄的石板，上面好象刻着些什么。",
+      "objects": [
+        {
+          "path": "clone/book/book-stone",
+          "quantity": 1,
+          "raw": "\"/clone/book/book-stone\""
+        }
+      ],
+      "short": "地下室",
+      "source": "d/shaolin/beilin3.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/shaolin/guangchang5"
+      },
+      "file": "d/shaolin/bydian.c",
+      "id": "d/shaolin/bydian",
+      "line": 6,
+      "long": "这是白衣殿，供奉白衣观音大士。大士高居须弥座上，手托\n净瓶，眉含微愁，唇绽浅笑，仿佛对人间疾苦既存忧心，又觉释\n怀。殿中放了红木大香案，香案上供品齐备，香火十分旺盛。",
+      "objects": [],
+      "short": "白衣殿",
+      "source": "d/shaolin/bydian.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/fanting1"
+      },
+      "file": "d/shaolin/chufang.c",
+      "id": "d/shaolin/chufang",
+      "line": 6,
+      "long": "炊烟缭绕，蒸汽腾腾，香味扑鼻而来。靠墙是一排数丈长的\n灶台，支着十来口大锅，最大的一口饭锅上方竟有人从梁上悬空\n而下，手持木棍在搅拌。除了烧饭的僧人外，几位火工头陀忙着\n劈柴运薪，灶下炉火熊熊。一位中年僧人正来回催促着。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/shaofan-seng",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/shaofan-seng\""
+        }
+      ],
+      "short": "厨房",
+      "source": "d/shaolin/chufang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southwest": "d/shaolin/houshan"
+      },
+      "file": "d/shaolin/chufang2.c",
+      "id": "d/shaolin/chufang2",
+      "item_desc": [
+        {
+          "label": "【石板】",
+          "text": "西...东...北...东...南...北...东...西\n"
+        },
+        {
+          "label": "【大洞】",
+          "text": "墙角被扒开了个大洞，里面黑沉沉的，不知通往哪里。\n\u001b009钻洞:enter dong\n"
+        }
+      ],
+      "line": 5,
+      "long": "这里是一间厨房。厨房很大，可能也是因为兼作仓库的缘故。\n灶头砌在北首，一根大烟囱直通出屋顶。房子四壁被常年烟火熏得\n发黑，连房梁也是焦黑焦黑。墙角堆满了柴火，另一边放了些晒干\n的辣椒，稻谷等。东边的墙灰剥落了一块，露出犬牙交错的砖缝来。\n屋角边有个大洞。",
+      "objects": [],
+      "short": "厨房",
+      "source": "d/shaolin/chufang2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zhulin5",
+        "up": "d/shaolin/cjlou1"
+      },
+      "file": "d/shaolin/cjlou.c",
+      "id": "d/shaolin/cjlou",
+      "line": 8,
+      "long": "不愧为中原佛法的总源，少林寺此处藏经之富，天下罕有其\n匹。这里都是密密麻麻，高及顶棚的书架，书架间仅有容身一人\n通行的空隙。几排大书架中间，间隔地放着数丈长的书桌。目光\n及处，你看到桌上放了几本佛经。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-yi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-yi\""
+        },
+        {
+          "path": "kungfu/class/shaolin/wuming",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/wuming\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "\"d/shaolin/obj/fojing1\"+random(2)",
+          "unresolved_reason": "宏/变量：2"
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "\"d/shaolin/obj/fojing2\"+random(2)",
+          "unresolved_reason": "宏/变量：2"
+        }
+      ],
+      "short": "藏经阁一楼",
+      "source": "d/shaolin/cjlou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/cjlou"
+      },
+      "file": "d/shaolin/cjlou1.c",
+      "id": "d/shaolin/cjlou1",
+      "line": 8,
+      "long": "千余年来少林寺执中原武林之牛耳，自达摩老祖以下，历代\n人材辈出。其中有不少高僧遗著留存，汇集至今，终成名震天下\n的少林七十二绝艺。少林精华，尽集于此。二楼四面开窗，确保\n通风。中间排列着五排大书架。四周则陈列矮几，以供阅读。几\n位老僧手执经卷，正在闭目凝思。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-zhen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-zhen\""
+        },
+        {
+          "path": "clone/book/wuji1",
+          "quantity": 1,
+          "raw": "\"/clone/book/wuji1\""
+        },
+        {
+          "path": "clone/book/wuji2",
+          "quantity": 1,
+          "raw": "\"/clone/book/wuji2\""
+        },
+        {
+          "path": "clone/book/wuji3",
+          "quantity": 1,
+          "raw": "\"/clone/book/wuji3\""
+        }
+      ],
+      "short": "藏经阁二楼",
+      "source": "d/shaolin/cjlou1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/shaolin/bamboo1"
+      },
+      "file": "d/shaolin/damodong.c",
+      "id": "d/shaolin/damodong",
+      "line": 8,
+      "long": "这里是达摩古洞。五百年前南天竺僧人菩提达摩来到少林寺，见\n此风水宝地，就住下来广罗弟子，传授禅宗，开创少林寺佛教禅宗千\n年不败之基。达摩祖师常在此面壁悟道，一坐十年，壁间隐隐似仍可\n看到他面壁时的打坐姿态。除地上的几块竹片外，洞中空无一物。",
+      "objects": [
+        {
+          "path": "clone/book/book-bamboo",
+          "quantity": 1,
+          "raw": "\"/clone/book/book-bamboo\""
+        },
+        {
+          "path": "kungfu/class/shaolin/da-mo",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\")+\"/da-mo\""
+        }
+      ],
+      "short": "达摩洞",
+      "source": "d/shaolin/damodong.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northdown": "d/shaolin/guangchang5",
+        "southdown": "d/shaolin/wuchang3",
+        "up": "d/shaolin/dmyuan2"
+      },
+      "file": "d/shaolin/dmyuan.c",
+      "id": "d/shaolin/dmyuan",
+      "line": 8,
+      "long": "这是一座古朴的殿堂。西首的墙上挂满了各类武功图谱，不\n少白须白眉的老僧们正端坐在图谱画轴之前，似乎在苦苦思索。\n南北山墙是高及屋顶的大书架，走近细看，它们是各门各派的武\n功秘笈，屋正中摆着几张矮几诃和几个团，几位老僧正在入定中。\n西首有个楼梯上楼。",
+      "objects": [],
+      "short": "达摩院",
+      "source": "d/shaolin/dmyuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/dmyuan"
+      },
+      "file": "d/shaolin/dmyuan2.c",
+      "id": "d/shaolin/dmyuan2",
+      "line": 8,
+      "long": "这是一座古朴的殿堂。西首的墙上挂满了各类武功图谱，不\n少白须白眉的老僧们正端坐在图谱画轴之前，似乎在苦苦思索。\n南北山墙是高及屋顶的大书架，走近细看，它们是各门各派的武\n功秘笈，屋正中摆着几张矮几诃和几个团，几位老僧正在入定中。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xuan-bei",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/xuan-bei\""
+        },
+        {
+          "path": "clone/book/xisuijing",
+          "quantity": 1,
+          "raw": "\"/clone/book/xisuijing\""
+        },
+        {
+          "path": "d/shaolin/npc/xiao-bei",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-bei\""
+        }
+      ],
+      "short": "达摩院二楼",
+      "source": "d/shaolin/dmyuan2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/shaolin/duchuan.c",
+      "id": "d/shaolin/duchuan",
+      "line": 8,
+      "long": "一叶小舟，最多也就能载七、八个人。一名六十多岁的老艄公\n手持长竹篙，正在船尾吃力地撑着船。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "渡船",
+      "source": "d/shaolin/duchuan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/shaolin/guangchang2"
+      },
+      "file": "d/shaolin/dxbdian.c",
+      "id": "d/shaolin/dxbdian",
+      "line": 7,
+      "long": "这里是少林寺的大雄宝殿。正中供奉着如来三宝，左右各是\n文殊、普贤菩萨。一群青衣小和尚们正在佛像前的地上诵经。\n缕缕香烟与梵唱交错在一起，仰视佛祖拈花浅笑的面容，令人顿\n时生起几分脱俗之感。身边经常有一队队僧人鱼贯而入，看他们\n手持戒刀，似乎是巡寺的僧人。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-zheng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-zheng\""
+        },
+        {
+          "path": "d/shaolin/npc/xiang-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiang-ke\""
+        }
+      ],
+      "short": "大雄宝殿",
+      "source": "d/shaolin/dxbdian.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/guangchang5"
+      },
+      "file": "d/shaolin/dzdian.c",
+      "id": "d/shaolin/dzdian",
+      "line": 8,
+      "long": "这是地藏殿。供奉地藏王菩萨。地藏王主宰阴间，手下自然有\n不少鬼兵鬼卒，罗列帐前。菩萨眉横煞气，手断阴阳。令人一见之\n下，顿觉心惊胆战，惶恐不已。",
+      "objects": [],
+      "short": "地藏殿",
+      "source": "d/shaolin/dzdian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/yaopinku",
+        "south": "d/shaolin/wuqiku"
+      },
+      "file": "d/shaolin/fangjuku.c",
+      "id": "d/shaolin/fangjuku",
+      "line": 8,
+      "long": "这是一间很大的房间，靠墙整齐地放着一个个大柜子，不少\n柜子门敞开着，露出里面的各种防具，品种之多，是你生平仅见。\n一位灰衣僧人正埋头整理一堆破损的护具。连你进来也没有注意。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-xiang",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-xiang\""
+        }
+      ],
+      "short": "防具库",
+      "source": "d/shaolin/fangjuku.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/guangchang3",
+        "north": "d/shaolin/fanting1"
+      },
+      "file": "d/shaolin/fanting.c",
+      "id": "d/shaolin/fanting",
+      "line": 15,
+      "long": "这里便是少林全寺寺僧用斋的地方。斋厅极大，足可容纳上\n千人同时进餐。从东到西一排排摆满了长长的餐桌和长凳，几位\n小和尚正来回忙碌着布置素斋。桌上摆了几盆豆腐，花生，青菜\n以及素鸭等美味素食。",
+      "objects": [
+        {
+          "path": "d/shaolin/obj/qingshui-hulu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/qingshui-hulu\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "斋厅",
+      "source": "d/shaolin/fanting.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/chufang",
+        "south": "d/shaolin/fanting"
+      },
+      "file": "d/shaolin/fanting1.c",
+      "id": "d/shaolin/fanting1",
+      "line": 15,
+      "long": "这里便是少林全寺寺僧用斋的地方。斋厅极大，足可容纳上\n千人同时进膳。从东到西一排排摆满了长长的餐桌和长凳，几位\n小和尚正来回忙碌着布置素斋。桌上摆了几盆豆腐，花生，青菜\n以及素鸭等美味素食。北面是个厨房。",
+      "objects": [
+        {
+          "path": "d/shaolin/obj/qingshui-hulu",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/qingshui-hulu\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "names[random(sizeof(names))]",
+          "unresolved_reason": "宏/变量：["
+        }
+      ],
+      "short": "斋厅",
+      "source": "d/shaolin/fanting1.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/shaolin/qyping"
+      },
+      "file": "d/shaolin/fumoquan.c",
+      "id": "d/shaolin/fumoquan",
+      "line": 10,
+      "long": "三棵大松树的树干上各挖了个可容身一人的大洞，有个洞口\n露出黑色僧袍一角，似乎住得有人。中央是一片大草坪，中心处\n光秃秃的，似乎经常受大力击打，以致寸草不生。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/du-nan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/du-nan\""
+        },
+        {
+          "path": "kungfu/class/shaolin/du-e",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/du-e\""
+        },
+        {
+          "path": "kungfu/class/shaolin/du-jie",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/du-jie\""
+        }
+      ],
+      "short": "金刚伏魔圈",
+      "source": "d/shaolin/fumoquan.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zoulang7",
+        "north": "d/shaolin/wuchang3",
+        "south": "d/shaolin/wuchang",
+        "up": "d/shaolin/fzlou1",
+        "west": "d/shaolin/zoulang6"
+      },
+      "file": "d/shaolin/fzlou.c",
+      "id": "d/shaolin/fzlou",
+      "line": 8,
+      "long": "这里的地上整整齐齐的排放着数十个黄布蒲团，北首有一个\n红木讲坛，讲坛上放着个竹制的木鱼。东西边各放着一对美轮美\n奂的大花瓶，上插檀香数枝，香烟缭绕，氤氲芬芳，室内一片祥\n和之气。看来这里是方丈对僧众讲经说法的地方。",
+      "objects": [],
+      "short": "方丈楼",
+      "source": "d/shaolin/fzlou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/fzlou",
+        "north": "d/shaolin/fzlou2"
+      },
+      "file": "d/shaolin/fzlou1.c",
+      "id": "d/shaolin/fzlou1",
+      "line": 9,
+      "long": "这里是方丈待客的地方，靠墙左右两侧摆着一溜太师椅。北\n面墙上挂了一付对联。墙角一几，放着几个茶壶。有个茶壶壶身\n上题了“碧螺春”三个篆字，壶嘴热气腾腾，似乎是刚沏的新茶。\n往北是方丈室。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-le",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-le\""
+        }
+      ],
+      "short": "茶室",
+      "source": "d/shaolin/fzlou1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/fzlou1"
+      },
+      "file": "d/shaolin/fzlou2.c",
+      "id": "d/shaolin/fzlou2",
+      "line": 5,
+      "long": "方丈室陈设简洁，正中一几，一蒲团，一矮床。北面墙上写\n着大大的一个『禅』字。一位慈眉善目的灰衣老僧正端坐于蒲团\n上打坐。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xuan-ci",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/xuan-ci\""
+        }
+      ],
+      "short": "方丈室",
+      "source": "d/shaolin/fzlou2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/guangchang1e",
+        "south": "d/shaolin/shijie11",
+        "west": "d/shaolin/guangchang1w"
+      },
+      "file": "d/shaolin/guangchang1.c",
+      "id": "d/shaolin/guangchang1",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gate :)"
+        }
+      ],
+      "line": 13,
+      "long": "这里是少林寺前的广场，整个广场由大块的青石铺成，极为\n平坦。但因年代久远，都有些破损。丛丛小草从石板的缝隙中长\n了出来。广场周围都是密密的松树林，四角上各放了几块石碑，\n字迹都甚为模糊。正前方黄墙碧瓦，飞檐翘檩，正中一道二丈来\n宽，三丈来高的朱红杉木包铜大门(gate)。上方一块大匾，龙飞\n凤舞地书着『少林寺』三个大字。寺前三三两两的站着几个僧人。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-fa",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-fa\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/shaolin/guangchang1.c:13",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/shulin1",
+        "southdown": "d/shaolin/shijie11",
+        "west": "d/shaolin/guangchang1"
+      },
+      "file": "d/shaolin/guangchang1e.c",
+      "id": "d/shaolin/guangchang1e",
+      "item_desc": [
+        {
+          "label": "mupai",
+          "text": "少林寺护法松林，违令擅入者杀无赦！\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是少林寺前的广场，整个广场由大块的青石铺成，极为\n平坦。但因年代久远，都有些破损。丛丛小草从石板的缝隙中长\n了出来。广场周围都是密密的松树林，四角上各放了几块石碑，\n字迹都甚为模糊。边上立了块木牌(mupai)，寺前三三两两的站着\n几个僧人。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-wu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-wu\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/shaolin/guangchang1e.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/guangchang1",
+        "southdown": "d/shaolin/shijie11",
+        "west": "d/shaolin/shulin1"
+      },
+      "file": "d/shaolin/guangchang1w.c",
+      "id": "d/shaolin/guangchang1w",
+      "item_desc": [
+        {
+          "label": "mupai",
+          "text": "少林寺护法松林，违令擅入者杀无赦！\n"
+        }
+      ],
+      "line": 8,
+      "long": "这里是少林寺前的广场，整个广场由大块的青石铺成，极为\n平坦。但因年代久远，都有些破损。丛丛小草从石板的缝隙中长\n了出来。广场周围都是密密的松树林，四角上各放了几块石碑，\n字迹都甚为模糊。边上立了块木牌(mupai)，寺前三三两两的站着\n几个僧人。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-wei",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-wei\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/shaolin/guangchang1w.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zhonglou",
+        "north": "d/shaolin/guangchang3",
+        "south": "d/shaolin/twdian",
+        "up": "d/shaolin/dxbdian",
+        "west": "d/shaolin/gulou"
+      },
+      "file": "d/shaolin/guangchang2.c",
+      "id": "d/shaolin/guangchang2",
+      "line": 5,
+      "long": "过了天王殿，又有三道平行的青石台阶引正前方的一个大广\n场。台阶上刻的是诸天众佛，五百罗汉以及三千伽蓝的坐像。上\n了平台，正中方也有个丈许高的大香炉，香炉前的香台上，红烛\n高烧，香烟飘绕，几位香客正对大殿虔诚叩拜。左右各通向一个\n小院，两座高塔高耸天际。正前方就是大雄宝殿。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/xiang-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiang-ke\""
+        },
+        {
+          "path": "d/shaolin/npc/seng-bing3",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/seng-bing3\""
+        },
+        {
+          "path": "kungfu/class/shaolin/qing-shan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-shan\""
+        }
+      ],
+      "short": "广场",
+      "source": "d/shaolin/guangchang2.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/guangchang4",
+        "south": "d/shaolin/guangchang2",
+        "up": "d/shaolin/jlyuan",
+        "west": "d/shaolin/fanting"
+      },
+      "file": "d/shaolin/guangchang3.c",
+      "id": "d/shaolin/guangchang3",
+      "line": 6,
+      "long": "这是戒律院前的勤修场。这里是全寺交通最密集的地方，只\n见一队队僧人来来去去，身着各种服色，有的携带刀，枪，棍，\n杖等兵器，个个身姿矫健，神态庄重。北面的大殿就是戒律院，\n四位僧兵持刀守在两侧。西边通向斋厅。",
+      "objects": [],
+      "short": "勤修场",
+      "source": "d/shaolin/guangchang3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/houdian",
+        "south": "d/shaolin/guangchang3",
+        "up": "d/shaolin/putiyuan"
+      },
+      "file": "d/shaolin/guangchang4.c",
+      "id": "d/shaolin/guangchang4",
+      "line": 6,
+      "long": "这是后殿前的精进场，广场青砖铺地，因为多年的踩踏而凹\n凸不平。前后各是两堵高墙，把整个广场夹在中间，形成一个窄\n窄的长方形。西边开了扇小门，一股香气袅袅地飘了过来。北面\n是个大门，几位僧人在此把守。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-kong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-kong\""
+        },
+        {
+          "path": "d/shaolin/npc/seng-bing3",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/seng-bing3\""
+        }
+      ],
+      "short": "精进场",
+      "source": "d/shaolin/guangchang4.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/bydian",
+        "northup": "d/shaolin/qfdian",
+        "southup": "d/shaolin/dmyuan",
+        "southwest": "d/shaolin/wuchang3",
+        "west": "d/shaolin/dzdian"
+      },
+      "file": "d/shaolin/guangchang5.c",
+      "id": "d/shaolin/guangchang5",
+      "line": 8,
+      "long": "这是千佛殿前的一个广场。往北上了台阶就是供奉西天诸佛\n的千佛殿。往西是供奉地藏王菩萨的地藏殿，往东是供奉白衣观\n音大士的白衣殿。这里每年都有不少香客聚集举办水陆大法会。",
+      "objects": [],
+      "short": "广场",
+      "source": "d/shaolin/guangchang5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/guangchang2",
+        "enter": "d/shaolin/gulou1"
+      },
+      "file": "d/shaolin/gulou.c",
+      "id": "d/shaolin/gulou",
+      "line": 8,
+      "long": "这是一座砖木结构的宝塔，塔高七层，塔身作八角形，飞檐\n翘翎，檐角上挂满了一串串小铜铃，随风叮叮作响。塔身墙上镂\n空雕绘着无数佛陀们的坐像。一个个形态维肖，看来出自名匠之\n手。塔底入口处开了一扇拱形的小木门，门扇两侧用彩漆涂绘，\n画的是释祖在灵山对诸天众佛讲经时的情形。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/seng-bing3",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/seng-bing3\""
+        }
+      ],
+      "short": "鼓楼小院",
+      "source": "d/shaolin/gulou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/shaolin/gulou",
+        "up": "d/shaolin/gulou2"
+      },
+      "file": "d/shaolin/gulou1.c",
+      "id": "d/shaolin/gulou1",
+      "line": 8,
+      "long": "这里是塔楼的底层，一缕缕阳光从墙上的花砖缝隙里透射\n进来，在青砖地上投下别致的光影，如同一格格棋盘相似。往\n上看，长长的木楼梯盘绕而上，似乎永无尽头。墙角，梯级都\n相当洁净，看来经常有僧人打扫。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/saodi-seng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/saodi-seng\""
+        }
+      ],
+      "short": "鼓楼一层",
+      "source": "d/shaolin/gulou1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/gulou1",
+        "up": "d/shaolin/gulou3"
+      },
+      "file": "d/shaolin/gulou2.c",
+      "id": "d/shaolin/gulou2",
+      "line": 8,
+      "long": "每个楼层上都铺设了结实的木楼板，八角形的墙身上则开\n了四扇大窗。从窗孔看，墙体也是极为厚实。从这里往外眺望，\n可以看到围绕塔周的小园以及北边的竹林，随风飘来阵阵竹叶\n的清香。",
+      "objects": [],
+      "short": "鼓楼二层",
+      "source": "d/shaolin/gulou2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/gulou2",
+        "up": "d/shaolin/gulou4"
+      },
+      "file": "d/shaolin/gulou3.c",
+      "id": "d/shaolin/gulou3",
+      "line": 8,
+      "long": "塔身往上似乎越来越窄，楼梯也渐为挤仄。扶手上不少朽\n坏处续接了新木，漆色也是新旧不同。从窗孔往外望，往北可\n以看到竹林中的藏经楼和方丈楼露出飞檐一角，往西则是后殿\n的屋顶，屋脊上塑了个大大的“佛”字。",
+      "objects": [],
+      "short": "鼓楼三层",
+      "source": "d/shaolin/gulou3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/gulou3",
+        "up": "d/shaolin/gulou5"
+      },
+      "file": "d/shaolin/gulou4.c",
+      "id": "d/shaolin/gulou4",
+      "line": 8,
+      "long": "到这里楼梯大概只能容一人上下，墙身也略薄了些。视线\n越过窗棂，南边的练武场，罗汉堂，般若堂历历在目，不少僧\n人正汇集在练武场上习武，吆喝声一阵阵传进耳鼓。北边的藏\n经楼，方丈楼也尽露全貌。",
+      "objects": [],
+      "short": "鼓楼四层",
+      "source": "d/shaolin/gulou4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/gulou4",
+        "up": "d/shaolin/gulou6"
+      },
+      "file": "d/shaolin/gulou5.c",
+      "id": "d/shaolin/gulou5",
+      "line": 8,
+      "long": "一眼望去，只见蓝天白云，青山列列，令人将尘俗之气，\n顿为一一扫。南至前三殿，北到方丈楼，整个少林寺尽在眼底。\n北面竹林随风起伏，犹如一片竹海。东西面围绕全寺的是密密\n匝匝的松林，一眼往不到边。",
+      "objects": [],
+      "short": "鼓楼五层",
+      "source": "d/shaolin/gulou5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/gulou5",
+        "up": "d/shaolin/gulou7"
+      },
+      "file": "d/shaolin/gulou6.c",
+      "id": "d/shaolin/gulou6",
+      "line": 8,
+      "long": "沿窗洞吹进一阵阵凌厉的山风，寒意浸人。北望可见松林的\n尽头，少室山的顶峰处，有一片小小的平地，正中植着三棵巨松；\n中间又似乎有什么东西正闪闪发光。楼上传来一阵阵沉闷的鼓声。",
+      "objects": [],
+      "short": "鼓楼六层",
+      "source": "d/shaolin/gulou6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/gulou6"
+      },
+      "file": "d/shaolin/gulou7.c",
+      "id": "d/shaolin/gulou7",
+      "item_desc": [
+        {
+          "label": "drum",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_drum :)"
+        },
+        {
+          "label": "out",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_out :)"
+        }
+      ],
+      "line": 11,
+      "long": "这里就是鼓楼之顶。直入眼帘的便是一只大鼓。大鼓鼓身通红，\n似由白杨木箍成。两头包以水牛皮，用一匝大铜钉钉在鼓身边缘。\n鼓心有一圈白渍，看来是因为多次击打形成的。整个大鼓放在一\n个一人高的架子上，架子底层搁着两根大鼓槌。尽管山风吹人欲\n倒，谁都禁不住想击一下鼓(drum)试试。往外看，有个很大的汉\n白玉窗台(out)，上面足可站一个人。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-wen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-wen\""
+        }
+      ],
+      "short": "鼓楼七层",
+      "source": "d/shaolin/gulou7.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/yidao2"
+      },
+      "file": "d/shaolin/hanshui1.c",
+      "id": "d/shaolin/hanshui1",
+      "item_desc": [
+        {
+          "label": "【岸边】",
+          "text": "近岸处有一叶小舟，也许喊(yell)一声船家就能听见。\n\u001b009叫船:yell boat$zj#一苇渡江:cross\n"
+        }
+      ],
+      "line": 14,
+      "long": "面前是一条波涛翻滚的大江(river)。浊流滚滚，万舟竞发。\n两岸渡船来来往往，江边一长溜摆满了鱼摊。过\n去不远，是有名的老河口，不少过江客都在这里等待渡船摆渡。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/chuanfu1",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chuanfu1\""
+        }
+      ],
+      "short": "汉水南岸",
+      "source": "d/shaolin/hanshui1.c:14",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/nanyang"
+      },
+      "file": "d/shaolin/hanshui2.c",
+      "id": "d/shaolin/hanshui2",
+      "item_desc": [
+        {
+          "label": "【岸边】",
+          "text": "近岸处有一叶小舟，也许喊(yell)一声船家就能听见。\n\u001b009叫船:yell boat$zj#一苇渡江:cross\n"
+        }
+      ],
+      "line": 15,
+      "long": "汉水北岸也是相当热闹，自北岸渡口往北，一条笔直的官道\n直通南阳。此地民风淳朴，路旁夹柳成阴，酒厮林立，且都有一\n面大大的「酒」旗迎风飘扬，蔚为壮观。也有不少小贩沿路叫买，\n语多难辨，却也令人盛情难却。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/chuanfu2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/chuanfu2\""
+        }
+      ],
+      "short": "汉水北岸",
+      "source": "d/shaolin/hanshui2.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/shaolin/hanshuim.c",
+      "id": "d/shaolin/hanshuim",
+      "line": 9,
+      "long": "这是汉水的货运渡船，波涛翻滚的江水将船摇得一晃一晃的。\n但是船夫们将船操得稳稳的，不出一点岔子。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "汉水",
+      "source": "d/shaolin/hanshuim.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/shaolin/hantan1.c",
+      "id": "d/shaolin/hantan1",
+      "line": 9,
+      "long": "这是寒潭之中。四周水声哗哗，似乎有一股暗流在极力牵扯\n着你往下沉。透过潭水隐约可见潭周的岩壁，被数万年水流冲激\n磨削得十分光滑。虽然口中含了辟水珠，身上却仍然感觉到丝丝\n寒意侵入肌肤，而且越是往下，水底的吸力越强，寒意更甚。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "万古寒潭",
+      "source": "d/shaolin/hantan1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/shaolin/hantan2.c",
+      "id": "d/shaolin/hantan2",
+      "line": 9,
+      "long": "这是寒潭之中。从这里已可感觉到深水下的巨大压力，彻骨\n冰凉的潭水在身体四周凝成一层薄薄的冰壳，四肢也已开始麻木，\n令你感到举手投足都甚为困难。水中的吸力也渐渐加强，你不由\n自主地往下沉去。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "万古寒潭",
+      "source": "d/shaolin/hantan2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {},
+      "file": "d/shaolin/hantan3.c",
+      "id": "d/shaolin/hantan3",
+      "line": 8,
+      "long": "这是寒潭之中。冰与水混合在一起，使整个潭水在此处变得\n跟稀粥一样，身周的冰壳已凝成一个大块，除了双眼尚能透过冰\n层视物外，全身各处都已动弹不得，只能听任水流带你继续往下\n沉去。",
+      "notes": [
+        "未找到 set(\"exits\", ...)"
+      ],
+      "objects": [],
+      "short": "万古寒潭",
+      "source": "d/shaolin/hantan3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zoulang3",
+        "north": "d/shaolin/wuchang",
+        "south": "d/shaolin/guangchang4",
+        "west": "d/shaolin/zoulang2"
+      },
+      "file": "d/shaolin/houdian.c",
+      "id": "d/shaolin/houdian",
+      "line": 8,
+      "long": "后殿规模不大。两边都是水磨石壁，镂刻着十八罗汉的肖像\n及佛谒，正中有一口水井，水面净如明镜，纯若菩提，名曰佛心\n乃寺内有名的清水井。东西面各有个门洞，通向两侧长长的走廊。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-ru",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-ru\""
+        },
+        {
+          "path": "kungfu/class/shaolin/kong-jian",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/kong-jian\""
+        },
+        {
+          "path": "d/shaolin/npc/seng-bing3",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/seng-bing3\""
+        }
+      ],
+      "short": "后殿",
+      "source": "d/shaolin/houdian.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/xiaojing2",
+        "north": "d/shaolin/xiaowu",
+        "northeast": "d/shaolin/chufang2",
+        "northwest": "d/shaolin/zhushe"
+      },
+      "file": "d/shaolin/houshan.c",
+      "id": "d/shaolin/houshan",
+      "line": 8,
+      "long": "你站在最中间的土屋前。土屋似乎是用本地的山岭土夯筑的，\n结实而且耐水。屋顶是茅草铺的，角上露出几个被风吹开的破洞。\n左边的屋子好象是间猪舍，右边的土屋门边挂着几串晒干的辣椒。\n正中间土屋的门是开着的。",
+      "objects": [],
+      "short": "小院",
+      "source": "d/shaolin/houshan.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zhulin1",
+        "north": "d/shaolin/hsyuan2",
+        "south": "d/shaolin/zoulang7",
+        "west": "d/shaolin/wuchang3"
+      },
+      "file": "d/shaolin/hsyuan1.c",
+      "id": "d/shaolin/hsyuan1",
+      "line": 8,
+      "long": "这里是和尚院待客的地方，靠墙左右两侧摆着一溜太师椅。\n墙角一几，放着几个茶壶。有个茶壶壶身上题了“碧螺春”三\n个篆字，壶嘴热气腾腾，似乎是刚沏的新茶。一位小沙弥在一\n边垂手站立。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-he",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-he\""
+        }
+      ],
+      "short": "和尚院一部",
+      "source": "d/shaolin/hsyuan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zhulin2",
+        "north": "d/shaolin/hsyuan3",
+        "south": "d/shaolin/hsyuan1"
+      },
+      "file": "d/shaolin/hsyuan2.c",
+      "id": "d/shaolin/hsyuan2",
+      "line": 8,
+      "long": "这里是僧众们饮食起居的地方。靠墙一溜摆着几张木床，床\n上铺的是篾席。床头叠着床薄被，冬天想必很冷，僧侣们全靠扎\n实的内功根基御寒。地上整齐的放着几个蒲团和木鱼。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-xiu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-xiu\""
+        }
+      ],
+      "short": "和尚院二部",
+      "source": "d/shaolin/hsyuan2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zhulin3",
+        "south": "d/shaolin/hsyuan2"
+      },
+      "file": "d/shaolin/hsyuan3.c",
+      "id": "d/shaolin/hsyuan3",
+      "line": 8,
+      "long": "这里是僧众们饮食起居的地方。靠墙一溜摆着几张木床，床\n上铺的是篾席。床头叠着床薄被，冬天想必很冷，僧侣们全靠扎\n实的内功根基御寒。地上整齐的放着几个蒲团和木鱼。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-se",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-se\""
+        }
+      ],
+      "short": "和尚院三部",
+      "source": "d/shaolin/hsyuan3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuchang3",
+        "north": "d/shaolin/hsyuan5",
+        "south": "d/shaolin/zoulang6",
+        "west": "d/shaolin/zhulin4"
+      },
+      "file": "d/shaolin/hsyuan4.c",
+      "id": "d/shaolin/hsyuan4",
+      "line": 8,
+      "long": "这里是和尚院待客的地方，靠墙左右两侧摆着一溜太师椅。\n墙角一几，放着几个茶壶。有个茶壶壶身上题了“碧螺春”三\n个篆字，壶嘴热气腾腾，似乎是刚沏的新茶。一位小沙弥在一\n边垂手站立。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-xu",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-xu\""
+        }
+      ],
+      "short": "和尚院四部",
+      "source": "d/shaolin/hsyuan4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/hsyuan6",
+        "south": "d/shaolin/hsyuan4",
+        "west": "d/shaolin/zhulin5"
+      },
+      "file": "d/shaolin/hsyuan5.c",
+      "id": "d/shaolin/hsyuan5",
+      "line": 8,
+      "long": "这里是僧众们饮食起居的地方。靠墙一溜摆着几张木床，床\n上铺的是篾席。床头叠着床薄被，冬天想必很冷，僧侣们全靠扎\n实的内功根基御寒。地上整齐的放着几个蒲团和木鱼。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-ming",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-ming\""
+        }
+      ],
+      "short": "和尚院五部",
+      "source": "d/shaolin/hsyuan5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/hsyuan5",
+        "west": "d/shaolin/zhulin6"
+      },
+      "file": "d/shaolin/hsyuan6.c",
+      "id": "d/shaolin/hsyuan6",
+      "line": 8,
+      "long": "这里是僧众们饮食起居的地方。靠墙一溜摆着几张木床，床\n上铺的是篾席。床头叠着床薄被，冬天想必很冷，僧侣们全靠扎\n实的内功根基御寒。地上整齐的放着几个蒲团和木鱼。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/hui-jie",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/hui-jie\""
+        }
+      ],
+      "short": "和尚院六部",
+      "source": "d/shaolin/hsyuan6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/jianyu1"
+      },
+      "file": "d/shaolin/jianyu.c",
+      "id": "d/shaolin/jianyu",
+      "line": 10,
+      "long": "这里黑沉沉的，即无一丝光亮，也无半分声息。黑暗中依稀\n可以看到身边似乎有几个人影，看到你转过头去，他们立刻屏住\n呼吸，紧张地瞪着你。四壁摸上去冰凉，且极硬，似乎都是钢铁\n铸成，只有南北面各有一道小门，门上开了个巴掌大的洞，象是\n送饭用的。脚边有一堆东西踢上去克剌剌地散了开来，细看却是\n一具白得发亮的枯骨。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-yuan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-yuan\""
+        },
+        {
+          "path": null,
+          "quantity": 1,
+          "raw": "\"d/shaolin/obj/fojing1\"+random(2)",
+          "unresolved_reason": "宏/变量：2"
+        }
+      ],
+      "short": "监狱",
+      "source": "d/shaolin/jianyu.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/jianyu"
+      },
+      "file": "d/shaolin/jianyu1.c",
+      "id": "d/shaolin/jianyu1",
+      "line": 9,
+      "long": "这里黑沉沉的，即无一丝光亮，也无半分声息。黑暗中依稀\n可以看到身边似乎有几个人影，看到你转过头去，他们立刻屏住\n呼吸，紧张地瞪着你。四壁摸上去冰凉，且极硬，似乎都是钢铁\n铸成，只有南北面各有一道小门，门上开了个巴掌大的洞，象是\n送饭用的。脚边有一堆东西踢上去克剌剌地散了开来，细看却是\n一具白得发亮的枯骨。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/yu-zu",
+          "quantity": 1,
+          "raw": "\"/d/shaolin/npc/yu-zu\""
+        }
+      ],
+      "short": "监狱",
+      "source": "d/shaolin/jianyu1.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/shulin14",
+        "northup": "d/shaolin/qyping"
+      },
+      "file": "d/shaolin/jiebei.c",
+      "id": "d/shaolin/jiebei",
+      "item_desc": [
+        {
+          "label": "stone",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_jiebei :)"
+        }
+      ],
+      "line": 10,
+      "long": "界碑——未连接好的区域(jiebei)。",
+      "objects": [],
+      "short": "界碑",
+      "source": "d/shaolin/jiebei.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/jingji/east",
+        "north": "d/shaolin/jingji/north",
+        "south": "d/shaolin/jingji/south",
+        "west": "d/shaolin/jingji/west"
+      },
+      "file": "d/shaolin/jingji/center.c",
+      "id": "d/shaolin/jingji/center",
+      "line": 7,
+      "long": "这里是门派竞技场的中央。",
+      "objects": [],
+      "short": "竞技场中",
+      "source": "d/shaolin/jingji/center.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northwest": "d/shaolin/jingji/north",
+        "southwest": "d/shaolin/jingji/south",
+        "west": "d/shaolin/jingji/center"
+      },
+      "file": "d/shaolin/jingji/east.c",
+      "id": "d/shaolin/jingji/east",
+      "line": 7,
+      "long": "这里是门派竞技场的东部。",
+      "objects": [],
+      "short": "竞技场东",
+      "source": "d/shaolin/jingji/east.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/shanmen"
+      },
+      "file": "d/shaolin/jingji/enter.c",
+      "id": "d/shaolin/jingji/enter",
+      "line": 10,
+      "long": "这里是门派竞技场的入口。",
+      "notes": [
+        "long 原文含宏 ['FAMILY']，已保留宏后的内容",
+        "出口 south 经静态展开解析为 d/shaolin/shanmen（原文 '\"south\" : OUTROOM'）"
+      ],
+      "objects": [],
+      "short": "竞技场",
+      "source": "d/shaolin/jingji/enter.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/jingji/center",
+        "southeast": "d/shaolin/jingji/east",
+        "southwest": "d/shaolin/jingji/west"
+      },
+      "file": "d/shaolin/jingji/north.c",
+      "id": "d/shaolin/jingji/north",
+      "line": 7,
+      "long": "这里是门派竞技场的北部。",
+      "objects": [],
+      "short": "竞技场北",
+      "source": "d/shaolin/jingji/north.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/jingji/center",
+        "northeast": "d/shaolin/jingji/east",
+        "northwest": "d/shaolin/jingji/west"
+      },
+      "file": "d/shaolin/jingji/south.c",
+      "id": "d/shaolin/jingji/south",
+      "line": 7,
+      "long": "这里是门派竞技场的南部。",
+      "objects": [],
+      "short": "竞技场南",
+      "source": "d/shaolin/jingji/south.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/jingji/center",
+        "northeast": "d/shaolin/jingji/north",
+        "southeast": "d/shaolin/jingji/south"
+      },
+      "file": "d/shaolin/jingji/west.c",
+      "id": "d/shaolin/jingji/west",
+      "line": 7,
+      "long": "这里是门派竞技场的西部。",
+      "objects": [],
+      "short": "竞技场西",
+      "source": "d/shaolin/jingji/west.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/nanyang",
+        "up": "d/shaolin/jiulou2"
+      },
+      "file": "d/shaolin/jiulou1.c",
+      "id": "d/shaolin/jiulou1",
+      "line": 8,
+      "long": "方圆数百里内提起迎宾楼可以说是无人不知，无人不晓。当年苏\n学士云游到此，对迎宾楼的素齐赞不绝口，欣然为其题匾，流下一段\n传遍海内的佳话，从此迎宾楼名声大震。楼下布置简易，顾客多是匆\n匆的行人，买点包子，鸡腿、米酒就赶路去了。楼上是雅座。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/xiao-er2",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-er2\""
+        }
+      ],
+      "short": "迎宾楼",
+      "source": "d/shaolin/jiulou1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/jiulou1"
+      },
+      "file": "d/shaolin/jiulou2.c",
+      "id": "d/shaolin/jiulou2",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "本店专办上等素齐。\n"
+        }
+      ],
+      "line": 6,
+      "long": "这里是雅座，文人学士经常在这里吟诗作画，富商土豪也在这里\n边吃喝边作交易。这里也是城里举办喜宴的最佳场所。你站在楼上眺\n望，只觉得心旷神怡。东面是一池湖水，碧波荡漾。北面是崇山峻岭。\n墙上挂着价格牌子。",
+      "objects": [],
+      "short": "迎宾楼二楼",
+      "source": "d/shaolin/jiulou2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/shaolin/guangchang3"
+      },
+      "file": "d/shaolin/jlyuan.c",
+      "id": "d/shaolin/jlyuan",
+      "line": 11,
+      "long": "整个大殿门户紧闭，密不透风。即便是在白昼，也犹如黑\n夜一般，每隔几步的墙上，点燃着几枝牛油巨烛。下方摆着一\n排排烙铁、水牛皮鞭、穿孔竹板及狼牙棒等刑具。四周站满了\n手持兵刃的执法僧兵。他们正用冷酷的眼神打量着你，令你不\n禁浑身哆嗦起来。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xuan-tong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/xuan-tong\""
+        },
+        {
+          "path": "d/shaolin/npc/seng-bing2",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/seng-bing2\""
+        },
+        {
+          "path": "d/shaolin/npc/xiao-tong",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-tong\""
+        }
+      ],
+      "short": "戒律院",
+      "source": "d/shaolin/jlyuan.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/majiu1",
+        "up": "d/shaolin/kedian2",
+        "west": "d/shaolin/nanyang"
+      },
+      "file": "d/shaolin/kedian1.c",
+      "id": "d/shaolin/kedian1",
+      "item_desc": [
+        {
+          "label": "【牌子】",
+          "text": "楼上雅房，每夜五两白银。\n"
+        }
+      ],
+      "line": 5,
+      "long": "这是一家远近闻名的悦来客栈，生意非常兴隆。外地游客多选择\n在这里落脚，你可以在这里打听到各地的风土人情。店小二里里外外\n忙得团团转，接待着南腔北调的客人。墙上挂着一个牌子。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/xiao-er",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-er\""
+        },
+        {
+          "path": "kungfu/class/misc/xuxiake",
+          "quantity": 1,
+          "raw": "CLASS_D(\"misc\") + \"/xuxiake\""
+        }
+      ],
+      "short": "悦来客栈",
+      "source": "d/shaolin/kedian1.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/kedian1"
+      },
+      "file": "d/shaolin/kedian2.c",
+      "id": "d/shaolin/kedian2",
+      "line": 8,
+      "long": "这是一间很大的客房，陈设十分简陋。靠墙放了十几张小木床，\n不少客人正和衣而卧，满屋子都是呼呼的打酣声。西边有张床是空的，\n你蹑手蹑脚地走了过去。",
+      "objects": [],
+      "short": "客店二楼",
+      "source": "d/shaolin/kedian2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan2",
+        "south": "d/shaolin/zoulang4"
+      },
+      "file": "d/shaolin/luohan1.c",
+      "id": "d/shaolin/luohan1",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-guan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-guan\""
+        }
+      ],
+      "short": "罗汉堂一部",
+      "source": "d/shaolin/luohan1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan3",
+        "south": "d/shaolin/luohan1"
+      },
+      "file": "d/shaolin/luohan2.c",
+      "id": "d/shaolin/luohan2",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-zhi",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-zhi\""
+        }
+      ],
+      "short": "罗汉堂二部",
+      "source": "d/shaolin/luohan2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan4",
+        "south": "d/shaolin/luohan2"
+      },
+      "file": "d/shaolin/luohan3.c",
+      "id": "d/shaolin/luohan3",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-ming",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-ming\""
+        }
+      ],
+      "short": "罗汉堂三部",
+      "source": "d/shaolin/luohan3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan5",
+        "south": "d/shaolin/luohan3"
+      },
+      "file": "d/shaolin/luohan4.c",
+      "id": "d/shaolin/luohan4",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-jing",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-jing\""
+        }
+      ],
+      "short": "罗汉堂四部",
+      "source": "d/shaolin/luohan4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan6",
+        "south": "d/shaolin/luohan4",
+        "west": "d/shaolin/wuchang2"
+      },
+      "file": "d/shaolin/luohan5.c",
+      "id": "d/shaolin/luohan5",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。一位小\n沙弥在一边垂手站立。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xuan-ku",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/xuan-ku\""
+        },
+        {
+          "path": "kungfu/class/shaolin/cheng-jian",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-jian\""
+        },
+        {
+          "path": "d/shaolin/npc/xiao-ku",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-ku\""
+        }
+      ],
+      "short": "罗汉堂五部",
+      "source": "d/shaolin/luohan5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan7",
+        "south": "d/shaolin/luohan5"
+      },
+      "file": "d/shaolin/luohan6.c",
+      "id": "d/shaolin/luohan6",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-xing",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-xing\""
+        }
+      ],
+      "short": "罗汉堂六部",
+      "source": "d/shaolin/luohan6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan8",
+        "south": "d/shaolin/luohan6"
+      },
+      "file": "d/shaolin/luohan7.c",
+      "id": "d/shaolin/luohan7",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-ji",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-ji\""
+        }
+      ],
+      "short": "罗汉堂七部",
+      "source": "d/shaolin/luohan7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan9",
+        "south": "d/shaolin/luohan7"
+      },
+      "file": "d/shaolin/luohan8.c",
+      "id": "d/shaolin/luohan8",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-mie",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-mie\""
+        }
+      ],
+      "short": "罗汉堂八部",
+      "source": "d/shaolin/luohan8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/shaolin/zoulang8",
+        "south": "d/shaolin/luohan8"
+      },
+      "file": "d/shaolin/luohan9.c",
+      "id": "d/shaolin/luohan9",
+      "line": 8,
+      "long": "这是一间极为简陋的禅房。环视四周，除了几幅佛竭外，室\n内空荡荡地别无他物。地上整齐的摆放着几个破烂且发黑的黄布\n蒲团，几位须发花白的老僧正在坐在上面闭目入定。这里是本寺\n十八罗汉参禅修行的地方，不少绝世武功便是在此悟出。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/cheng-he",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/cheng-he\""
+        }
+      ],
+      "short": "罗汉堂九部",
+      "source": "d/shaolin/luohan9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/shaolin/kedian1"
+      },
+      "file": "d/shaolin/majiu1.c",
+      "id": "d/shaolin/majiu1",
+      "line": 6,
+      "long": "这是南阳城的马厩，常年供应新鲜草料。南阳地处中原，来往的行人\n络绎不绝。马厩雨檐下的烂木柱上钉着一块破木牌。\n    马厩中堆放著几堆草料，正中有一口泔槽。",
+      "objects": [
+        {
+          "path": "clone/horse/zaohongma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/zaohongma\""
+        },
+        {
+          "path": "clone/horse/huangbiaoma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/huangbiaoma\""
+        },
+        {
+          "path": "clone/horse/ziliuma",
+          "quantity": 1,
+          "raw": "\"/clone/horse/ziliuma\""
+        },
+        {
+          "path": "clone/npc/mafu",
+          "quantity": 1,
+          "raw": "\"/clone/npc/mafu\""
+        }
+      ],
+      "short": "马厩",
+      "source": "d/shaolin/majiu1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/songshan/taishique"
+      },
+      "file": "d/shaolin/maowu.c",
+      "id": "d/shaolin/maowu",
+      "line": 7,
+      "long": "这是一件不大的茅屋，残破不全。向上望去可以看到点点阳光\n洒降下来，难以想象这里下雨的日子会是怎样一番情景。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/miao",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/miao\""
+        }
+      ],
+      "short": "茅屋",
+      "source": "d/shaolin/maowu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/kedian1",
+        "north": "d/shaolin/yidao3",
+        "south": "d/shaolin/hanshui2",
+        "west": "d/shaolin/jiulou1"
+      },
+      "file": "d/shaolin/nanyang.c",
+      "id": "d/shaolin/nanyang",
+      "line": 6,
+      "long": "这里便是当年诸葛先生的故居。南阳城不大，因为地出要冲，\n南来北往的客人特别多，所以也五脏俱全，酒楼，客栈，马店，\n满城子都是。本地人口甚少，到处都是行色匆匆的江湖客人。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/xiao-fan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-fan\""
+        }
+      ],
+      "short": "南阳城",
+      "source": "d/shaolin/nanyang.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/shaolin/guangchang4"
+      },
+      "file": "d/shaolin/putiyuan.c",
+      "id": "d/shaolin/putiyuan",
+      "item_desc": [
+        {
+          "label": "铜镜",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_jing :)"
+        },
+        {
+          "label": "洞",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_hole :)"
+        }
+      ],
+      "line": 24,
+      "long": "这里是少林寺的菩提院。殿上并列这三尊铜像，佛像之前安\n着一座屏风，屏风上装着一面极大的铜镜，擦得晶光净亮，镜中\n将你的人影照了出来，铜镜(jing)上镌着四句经偈，佛像前点着\n几盏油灯，昏黄的灯光之下，依稀看到的是：“一切有为法，如\n梦幻泡影，如露亦如电，当作如是观。”",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xuan-ji",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/xuan-ji\""
+        }
+      ],
+      "short": "菩提院",
+      "source": "d/shaolin/putiyuan.c:24",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/bamboo1",
+        "southdown": "d/shaolin/guangchang5"
+      },
+      "file": "d/shaolin/qfdian.c",
+      "id": "d/shaolin/qfdian",
+      "line": 9,
+      "long": "这是千佛殿。大殿入口是朱红格扇，七宝玲珑。内里供奉的西\n天诸佛，计有八菩萨，四金刚，五百阿罗，三千揭谛，十一大曜，\n十八伽蓝，以及众优婆塞，优婆夷等。直看得你眼花缭乱。边上\n有道小木门。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-guan",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-guan\""
+        }
+      ],
+      "short": "千佛殿",
+      "source": "d/shaolin/qfdian.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/shaolin/fumoquan",
+        "southdown": "d/shaolin/shulin14"
+      },
+      "file": "d/shaolin/qyping.c",
+      "id": "d/shaolin/qyping",
+      "line": 8,
+      "long": "这里便是少室绝顶。极目望去，只见白云缕缕，如苍龙绕岭；\n嵩山拔翠，似金刚擎天。山腰五道瀑布飞泻而下，石级蜿延曲折，\n宛若一条长虫，游人纷纷其上，已如蚁蛭。面前的平地上寸草不\n生，正中三棵巨松围成一圈，圈中央似乎有什么东西在闪闪发光。",
+      "objects": [],
+      "short": "青云坪",
+      "source": "d/shaolin/qyping.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "south": {
+          "base": "d/shaolin/wuxing",
+          "count": 5,
+          "offset": 0,
+          "raw": "\"south\" : __DIR__\"wuxing\"+random(5)"
+        }
+      },
+      "exits": {
+        "north": "d/shaolin/andao1"
+      },
+      "file": "d/shaolin/rukou.c",
+      "id": "d/shaolin/rukou",
+      "line": 8,
+      "long": "这里是五行洞的入口。四面黑沉沉的，巨石削凿成的墙壁上\n镶嵌了几颗鹅蛋大小的珠子，放出蒙蒙的黄光。就是这样，也只\n能照射到几丈远的地方。地上湿漉漉的，脚边不时会踢到断裂的\n枯骨，发出的脆响声在甬道内回响，使你从心底里冒出一股凌凌\n的寒意。四周歧路重重，迷茫难辨。你不知道该往哪里迈步。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"wuxing\"+random(5)'"
+      ],
+      "objects": [],
+      "short": "五行洞入口",
+      "source": "d/shaolin/rukou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/beijing/road10",
+        "south": "d/shaolin/yidao3",
+        "west": "d/songshan/taishique"
+      },
+      "file": "d/shaolin/ruzhou.c",
+      "id": "d/shaolin/ruzhou",
+      "line": 6,
+      "long": "汝州城是本府的大城，立来是兵家必争之地。故州治在此驻\n扎重兵，盘查南来北往的行人，并负责翦灭附近山上的草寇。城\n内一队队官兵来来去去，一派森严气象。再折向西，就是五岳之\n一的嵩山。",
+      "objects": [
+        {
+          "path": "d/city/npc/wujiang",
+          "quantity": 1,
+          "raw": "\"/d/city/npc/wujiang\""
+        },
+        {
+          "path": "d/city/npc/bing",
+          "quantity": 2,
+          "raw": "\"/d/city/npc/bing\""
+        },
+        {
+          "path": "clone/npc/walker",
+          "quantity": 1,
+          "raw": "\"/clone/npc/walker\""
+        }
+      ],
+      "short": "汝州城",
+      "source": "d/shaolin/ruzhou.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastup": "d/shaolin/shijie8",
+        "north": "d/shaolin/jingji/enter",
+        "west": "d/shaolin/shijie7"
+      },
+      "file": "d/shaolin/shanmen.c",
+      "id": "d/shaolin/shanmen",
+      "line": 7,
+      "long": "一个巨大的牌坊横架在两片山壁之间，牌坊正上方刻着三个\n斗大的字：『少林寺』。字迹有些剥落，看上去年代久远。两位\n三十来岁的僧人手持戒刀守在山门两侧。左侧立着一块石碑。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/xu-tong",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/xu-tong\""
+        },
+        {
+          "path": "kungfu/class/shaolin/xu-ming",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/xu-ming\""
+        }
+      ],
+      "short": "少林寺",
+      "source": "d/shaolin/shanmen.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/songshan/taishique",
+        "northup": "d/shaolin/shijie2",
+        "west": "d/shaolin/xiaojing1"
+      },
+      "file": "d/shaolin/shijie1.c",
+      "id": "d/shaolin/shijie1",
+      "line": 6,
+      "long": "这里是嵩山南麓的少室山山脚。一条长长的石阶如同巨龙般\n蜿蜒而上，直没云端。嵩山群峰壁立，翠色满山，令人俯仰间顿\n生渺小之意。边上有几个叫卖的小贩和挑夫，似乎在嚷嚷着争吵\n些什么。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/xiao-fan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-fan\""
+        },
+        {
+          "path": "d/shaolin/npc/tiao-fu",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/tiao-fu\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/shaolin/shijie1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/shaolin/shijie11",
+        "southdown": "d/shaolin/shijie9"
+      },
+      "file": "d/shaolin/shijie10.c",
+      "id": "d/shaolin/shijie10",
+      "line": 8,
+      "long": "松树与松树似乎都挤在一块生长，阳光到这里变得格外黯淡\n只在地上留下斑驳的碎影。静听不远处格的一声，象是松枝断落\n的声音。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/guangchang1",
+        "southdown": "d/shaolin/shijie10"
+      },
+      "file": "d/shaolin/shijie11.c",
+      "id": "d/shaolin/shijie11",
+      "line": 8,
+      "long": "松林渐渐开阔，面前出现了一条宽广的石板道，笔直通向前方。\n沿道稀稀落落地种着几棵柏树，却显得高大挺拔，蝤龙般的枝干\n向天空高高伸展着。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie11.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/shaolin/shijie3",
+        "southdown": "d/shaolin/shijie1"
+      },
+      "file": "d/shaolin/shijie2.c",
+      "id": "d/shaolin/shijie2",
+      "line": 8,
+      "long": "长长的石阶往上依然看不到尽头。身边的山壁受着长年风雨\n的浸润，长出了薄薄的青苔。上面依稀有些刻凿的痕迹。有一行\n字特别清晰：“金刚伏邪魔，宝塔镇群妖”",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/shaolin/shijie2",
+        "westup": "d/shaolin/shijie4"
+      },
+      "file": "d/shaolin/shijie3.c",
+      "id": "d/shaolin/shijie3",
+      "line": 8,
+      "long": "石级到这里似乎变得宽阔了些。清新的山风扑面而来，令人\n精神顿为一爽。远处传来淙淙水声，渐行渐远。山壁上挂满\n了厚密的藤萝，随风轻轻摇弋。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/xiao-hai",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiao-hai\""
+        }
+      ],
+      "short": "石阶",
+      "source": "d/shaolin/shijie3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "eastdown": "d/shaolin/shijie3",
+        "northup": "d/shaolin/shijie5"
+      },
+      "file": "d/shaolin/shijie4.c",
+      "id": "d/shaolin/shijie4",
+      "line": 8,
+      "long": "水声越来越大，山间充满了浓浓的水气。石阶上，断裂的山\n隙中，都流出一道道细细的泉水，汇成一股澄碧的小溪，向山下\n蜿蜒流去。周围绿意荡漾，鸟语鹦声，如置身仙境。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/shaolin/shijie6",
+        "southdown": "d/shaolin/shijie4"
+      },
+      "file": "d/shaolin/shijie5.c",
+      "id": "d/shaolin/shijie5",
+      "line": 9,
+      "long": "一挂巨大的瀑布白龙出霄般横越山间，水气已浓得仿佛可以\n滴下水珠儿来。山峦间升起薄薄的青雾，凝聚不散。哗哗的水声\n震耳欲聋。石阶上满是水渍，走上去滑得可以让人打跌。。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie5.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/shaolin/shijie7",
+        "southdown": "d/shaolin/shijie5"
+      },
+      "file": "d/shaolin/shijie6.c",
+      "id": "d/shaolin/shijie6",
+      "line": 10,
+      "long": "这里是瀑布上方一道窄窄的山梁，浑然天成。石梁上面人工\n凿出一格格阶梯。边上钉了几棵木桩，绕上粗长的麻绳作为扶手。\n瀑布在脚下奔腾而过，在不远的山脚下汇成一个深潭。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie6.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/shanmen",
+        "southdown": "d/shaolin/shijie6"
+      },
+      "file": "d/shaolin/shijie7.c",
+      "id": "d/shaolin/shijie7",
+      "line": 8,
+      "long": "石级继续向上延伸，瀑布在脚下越来越小，水声也渐行远去\n几位身着灰黄色僧衣的僧人擦肩而过，看他们下山的时後脚步沉\n稳，好象是个会家子。往上远眺，似乎可以看到石檐一角。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/shaolin/shijie9",
+        "westdown": "d/shaolin/shanmen"
+      },
+      "file": "d/shaolin/shijie8.c",
+      "id": "d/shaolin/shijie8",
+      "line": 8,
+      "long": "这里看来是半山腰了。不远的前面有一座小石亭，几位游客\n在这里歇息。山路到这里变得十分平坦，东边的山壁上提满了名\n人即兴题下的诗句。远望山林间层峦迭嶂，满目滴翠。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "northup": "d/shaolin/shijie10",
+        "southdown": "d/shaolin/shijie8"
+      },
+      "file": "d/shaolin/shijie9.c",
+      "id": "d/shaolin/shijie9",
+      "line": 8,
+      "long": "眼前遽然出现一大片松林。松林长得极密，石阶上铺满了厚\n厚的朽黄的松针。踩在脚下，发出察察的响声。一只小松鼠吱地\n在眼前闪过，消失在林海里。",
+      "objects": [],
+      "short": "石阶",
+      "source": "d/shaolin/shijie9.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"east\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "south": "d/shaolin/shulin2",
+        "west": "d/shaolin/guangchang1e"
+      },
+      "file": "d/shaolin/shulin1.c",
+      "id": "d/shaolin/shulin1",
+      "line": 8,
+      "long": "这是一片松树林。几十丈高的大松树簇在一块，密实的枝叶\n象一蓬蓬巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针\n积在地上，一脚踩下去，半天拔不出来。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [
+        {
+          "path": "d/shaolin/obj/fake-gold",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/fake-gold\""
+        }
+      ],
+      "short": "松树林",
+      "source": "d/shaolin/shulin1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"east\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(8)+6)"
+        }
+      },
+      "exits": {},
+      "file": "d/shaolin/shulin10.c",
+      "id": "d/shaolin/shulin10",
+      "line": 8,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(8)+6)'"
+      ],
+      "objects": [
+        {
+          "path": "d/shaolin/npc/seng-bing1",
+          "quantity": 3,
+          "raw": "__DIR__\"npc/seng-bing1\""
+        }
+      ],
+      "short": "松树林",
+      "source": "d/shaolin/shulin10.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"east\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(8)+6)"
+        }
+      },
+      "exits": {},
+      "file": "d/shaolin/shulin11.c",
+      "id": "d/shaolin/shulin11",
+      "line": 10,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(8)+6)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin11.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"east\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(8)+6)"
+        }
+      },
+      "exits": {},
+      "file": "d/shaolin/shulin12.c",
+      "id": "d/shaolin/shulin12",
+      "line": 8,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(8)+6)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin12.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"east\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(8)+6)"
+        }
+      },
+      "exits": {},
+      "file": "d/shaolin/shulin13.c",
+      "id": "d/shaolin/shulin13",
+      "line": 10,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(8)+6)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin13.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"east\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "south": "d/shaolin/qyping",
+        "west": "d/shaolin/shulin8"
+      },
+      "file": "d/shaolin/shulin14.c",
+      "id": "d/shaolin/shulin14",
+      "line": 8,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin14.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "east": "d/shaolin/shulin3",
+        "west": "d/shaolin/shulin1"
+      },
+      "file": "d/shaolin/shulin2.c",
+      "id": "d/shaolin/shulin2",
+      "line": 8,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "east": "d/shaolin/shulin2",
+        "south": "d/shaolin/shulin4"
+      },
+      "file": "d/shaolin/shulin3.c",
+      "id": "d/shaolin/shulin3",
+      "line": 8,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "east": "d/shaolin/shulin5",
+        "north": "d/shaolin/shulin3"
+      },
+      "file": "d/shaolin/shulin4.c",
+      "id": "d/shaolin/shulin4",
+      "line": 8,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"east\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "north": "d/shaolin/shulin6",
+        "south": "d/shaolin/shulin4"
+      },
+      "file": "d/shaolin/shulin5.c",
+      "id": "d/shaolin/shulin5",
+      "line": 8,
+      "long": "地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "east": "d/shaolin/shulin5",
+        "north": "d/shaolin/shulin7"
+      },
+      "file": "d/shaolin/shulin6.c",
+      "id": "d/shaolin/shulin6",
+      "line": 8,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "east": "d/shaolin/shulin8",
+        "north": "d/shaolin/shulin6"
+      },
+      "file": "d/shaolin/shulin7.c",
+      "id": "d/shaolin/shulin7",
+      "line": 6,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin7.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(10)+2)"
+        },
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 10,
+          "offset": 2,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(10)+2)"
+        }
+      },
+      "exits": {
+        "east": "d/shaolin/shulin7",
+        "west": "d/shaolin/shulin14"
+      },
+      "file": "d/shaolin/shulin8.c",
+      "id": "d/shaolin/shulin8",
+      "line": 8,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(10)+2)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(10)+2)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin8.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "dynamic_exits": {
+        "east": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"east\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "north": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"north\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "south": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"south\" : __DIR__\"shulin\"+(random(8)+6)"
+        },
+        "west": {
+          "base": "d/shaolin/shulin",
+          "count": 8,
+          "offset": 6,
+          "raw": "\"west\" : __DIR__\"shulin\"+(random(8)+6)"
+        }
+      },
+      "exits": {},
+      "file": "d/shaolin/shulin9.c",
+      "id": "d/shaolin/shulin9",
+      "line": 10,
+      "long": "你眼前骤然一黑，朦胧中，只见左右前后，到处都是铺天盖\n地的松树林。几十丈高的大松树簇在一块，密实的枝叶象一蓬蓬\n巨伞般伸向天空，把阳光遮得丝毫也无。尺把厚的松针积在地上，\n一脚踩下去，半天拔不出来。你似乎迷失了方向，象没头苍蝇般\n到处乱闯。",
+      "notes": [
+        "出口 east 无法静态解析（函数调用/数组）：'\"east\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 south 无法静态解析（函数调用/数组）：'\"south\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 west 无法静态解析（函数调用/数组）：'\"west\" : __DIR__\"shulin\"+(random(8)+6)'",
+        "出口 north 无法静态解析（函数调用/数组）：'\"north\" : __DIR__\"shulin\"+(random(8)+6)'"
+      ],
+      "objects": [],
+      "short": "松树林",
+      "source": "d/shaolin/shulin9.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/smdian1",
+        "north": "d/shaolin/taijie",
+        "west": "d/shaolin/smdian2"
+      },
+      "file": "d/shaolin/smdian.c",
+      "id": "d/shaolin/smdian",
+      "item_desc": [
+        {
+          "label": "【大门】",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_gate :)"
+        }
+      ],
+      "line": 12,
+      "long": "这里是少林寺的前殿山门殿。殿内青砖铺地，两侧分列哼、\n哈二将。身躯雄伟，面相忿怒，头带宝冠，上半身裸露，手执\n金刚杵，一鼓鼻，一张口，露牙睁目，凶猛可畏。两边各放一\n红木供桌，陈列香烛，以供僧俗叩拜。自此左右各有一间偏殿，\n供比丘们打坐诵经之用。南面是一道三丈来高的朱红杉木包铜\n大门(gate)。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/seng-bing3",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/seng-bing3\""
+        },
+        {
+          "path": "d/shaolin/npc/xiang-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiang-ke\""
+        }
+      ],
+      "short": "山门殿",
+      "source": "d/shaolin/smdian.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/shaolin/smdian"
+      },
+      "file": "d/shaolin/smdian1.c",
+      "id": "d/shaolin/smdian1",
+      "line": 8,
+      "long": "这里是东侧殿。房间四周悬挂着达摩祖师、观音大士的画\n像，以及一些寺内元老的字画。地下散乱地放着许多蒲团，木\n鱼等。看来此处是本派弟子打坐修行之所。几位年轻僧人正肃\n容入定，看来已颇得禅宗三昧。",
+      "objects": [
+        {
+          "path": "d/shaolin/obj/muchui",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/muchui\""
+        }
+      ],
+      "short": "东侧殿",
+      "source": "d/shaolin/smdian1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/smdian"
+      },
+      "file": "d/shaolin/smdian2.c",
+      "id": "d/shaolin/smdian2",
+      "line": 8,
+      "long": "这里是西侧殿。房间四周悬挂着达摩祖师、观音大士的画\n像，以及一些寺内元老的字画。地下散乱地放着许多蒲团，木\n鱼等。看来此处是本派弟子打坐修行之所。几位年轻僧人正肃\n容入定，看来已颇得禅宗三昧。",
+      "objects": [
+        {
+          "path": "d/shaolin/obj/muchui",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/muchui\""
+        }
+      ],
+      "short": "西侧殿",
+      "source": "d/shaolin/smdian2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/beilin1",
+        "northup": "d/shaolin/twdian",
+        "south": "d/shaolin/smdian",
+        "west": "d/shaolin/beilin2"
+      },
+      "file": "d/shaolin/taijie.c",
+      "id": "d/shaolin/taijie",
+      "line": 8,
+      "long": "穿过山门殿，面前三道平行的青石台阶通向前方的一个高\n台。台阶上精工镂刻着麒麟，玄龟，松鹤等瑞兽，形态逼真动\n人。高台正中方着个二人高的青铜大香炉，前面摆着个香台，\n几位香客正在虔诚谟拜。再往前就是天王殿。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/xiang-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiang-ke\""
+        }
+      ],
+      "short": "台阶",
+      "source": "d/shaolin/taijie.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/twdian1",
+        "north": "d/shaolin/guangchang2",
+        "southdown": "d/shaolin/taijie",
+        "west": "d/shaolin/twdian2"
+      },
+      "file": "d/shaolin/twdian.c",
+      "id": "d/shaolin/twdian",
+      "line": 5,
+      "long": "这里是少林寺的中殿天王殿。殿内香烟燎绕，幔角叮咚。\n香火比前殿要旺盛的多。正前方供着个大肚子，似乎永远都笑\n咪咪的弥勒佛。四大天王分列两旁，分执“风调雨顺”。两侧\n香桌上摆满了四季果蔬，弥勒的身后站立的是韦驮。只见他金\n盔金甲，年轻英俊，威风凛凛，双手合十，金刚杵横放腕上。\n左右两边各有一间偏殿。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-guo",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-guo\""
+        },
+        {
+          "path": "d/shaolin/npc/xiang-ke",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xiang-ke\""
+        }
+      ],
+      "short": "天王殿",
+      "source": "d/shaolin/twdian.c:5",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/shaolin/twdian"
+      },
+      "file": "d/shaolin/twdian1.c",
+      "id": "d/shaolin/twdian1",
+      "line": 8,
+      "long": "这里是东侧殿。房间四周悬挂着达摩祖师、观音大士的画\n像，以及一些寺内元老的字画。地下散乱地放着许多蒲团，木\n鱼等。看来此处是本派弟子打坐修行之所。几位中年和尚手持\n数珠，正在喃喃念经。",
+      "objects": [],
+      "short": "东侧殿",
+      "source": "d/shaolin/twdian1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/twdian"
+      },
+      "file": "d/shaolin/twdian2.c",
+      "id": "d/shaolin/twdian2",
+      "line": 8,
+      "long": "这里是西侧殿。房间四周悬挂着达摩祖师、观音大士的画\n像，以及一些寺内元老的字画。地下散乱地放着许多蒲团，木\n鱼等。看来此处是本派弟子打坐修行之所。几位中年和尚手持\n数珠，正在喃喃念经。",
+      "objects": [],
+      "short": "西侧殿",
+      "source": "d/shaolin/twdian2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/xiaowu"
+      },
+      "file": "d/shaolin/woshi.c",
+      "id": "d/shaolin/woshi",
+      "line": 8,
+      "long": "卧房里只有一张竹制的矮床上面铺了半破烂的篾席。席子上的\n一角耷拉到地上。席腿边有一把断了的单刀。地上斑斑点点似乎是\n好多天前留下的血迹。",
+      "objects": [],
+      "short": "卧室",
+      "source": "d/shaolin/woshi.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuchang2",
+        "north": "d/shaolin/fzlou",
+        "south": "d/shaolin/houdian",
+        "west": "d/shaolin/wuchang1"
+      },
+      "file": "d/shaolin/wuchang.c",
+      "id": "d/shaolin/wuchang",
+      "line": 8,
+      "long": "这里是少林寺的练武场。由无数块巨大的花岗岩石板铺就。\n上千年的踩踏已使得这些石板如同镜子般平整光滑。西边角上还\n有两个大大的沙坑，十来个僧人正在练习武艺。东西两面各都有一练武\n场。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-jue",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-jue\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/shaolin/wuchang.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuchang",
+        "north": "d/shaolin/zoulang6",
+        "south": "d/shaolin/zoulang2",
+        "west": "d/shaolin/banruo5"
+      },
+      "file": "d/shaolin/wuchang1.c",
+      "id": "d/shaolin/wuchang1",
+      "line": 8,
+      "long": "这里是少林寺的练武场。由无数块巨大的花岗岩石板铺就。\n上千年的踩踏已使得这些石板如同镜子般平整光滑。练武场中间\n竖立着不少木人。十来个僧人正在练习武艺。东面有一长溜僧房。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/shaolin/wuchang1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/luohan5",
+        "north": "d/shaolin/zoulang7",
+        "south": "d/shaolin/zoulang3",
+        "west": "d/shaolin/wuchang"
+      },
+      "file": "d/shaolin/wuchang2.c",
+      "id": "d/shaolin/wuchang2",
+      "line": 6,
+      "long": "这里是少林寺的练武场。由无数块巨大的花岗岩石板铺就。\n上千年的踩踏已使得这些石板如同镜子般平整光滑。练武场中间\n竖立着不少草靶。十来个僧人正在练习武艺。西面有一长溜僧房。",
+      "objects": [
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/shaolin/wuchang2.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/hsyuan1",
+        "north": "d/shaolin/guangchang5",
+        "south": "d/shaolin/fzlou",
+        "up": "d/shaolin/dmyuan",
+        "west": "d/shaolin/hsyuan4"
+      },
+      "file": "d/shaolin/wuchang3.c",
+      "id": "d/shaolin/wuchang3",
+      "line": 6,
+      "long": "这里是少林寺的练武场。由无数块巨大的花岗岩石板铺就。\n上千年的踩踏已使得这些石板如同镜子般平整光滑。练武场中间\n竖立着不少木人和草靶。西边角上还有两个大沙坑，十来个僧人\n正在练习武艺。东西两面各有一长溜僧房。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-cheng",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-cheng\""
+        },
+        {
+          "path": "clone/npc/mu-ren",
+          "quantity": 4,
+          "raw": "\"/clone/npc/mu-ren\""
+        }
+      ],
+      "short": "练武场",
+      "source": "d/shaolin/wuchang3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/fangjuku",
+        "west": "d/shaolin/zhulin2"
+      },
+      "file": "d/shaolin/wuqiku.c",
+      "id": "d/shaolin/wuqiku",
+      "line": 9,
+      "long": "少林寺的武器库可称天下第一，十八般兵器，这里可谓应有\n尽有。四面一望，令你顿感眼花缭乱。墙上砌了一个个小格子，\n每个都插满了各种各样的兵器。墙角一个健壮的僧人正乒乒乓\n乓地在打造一根禅杖。另一位灰衣僧人正在墙角拂拭一把戒刀。\n看到你进来，他缓缓起身，向你迎了过来。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-chen",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-chen\""
+        },
+        {
+          "path": "d/shaolin/npc/datie-seng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/datie-seng\""
+        },
+        {
+          "path": "d/shaolin/obj/zhujian",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/zhujian\""
+        },
+        {
+          "path": "d/shaolin/obj/mudao",
+          "quantity": 1,
+          "raw": "__DIR__\"obj/mudao\""
+        }
+      ],
+      "short": "武器库",
+      "source": "d/shaolin/wuqiku.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuxing4",
+        "north": "d/shaolin/wuxing2",
+        "south": "d/shaolin/wuxing3",
+        "west": "d/shaolin/wuxing1"
+      },
+      "file": "d/shaolin/wuxing0.c",
+      "id": "d/shaolin/wuxing0",
+      "line": 12,
+      "long": "这是五行洞。四周一片亮晶晶的，定睛细看，却是无数锋利\n的刀尖从墙上，地上，顶上，四面八方向你伸过来，稍不留神就\n会自己撞到刀尖上去。刀光眩目，更添彻骨寒意。几具血淋淋的\n断肢残骸挂在刀尖上，看来已经有些时日了。墙壁黑乎乎的，似\n是钢铁铸成。",
+      "notes": [
+        "short 原文含宏 ['HIY', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIY', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "五行洞",
+      "source": "d/shaolin/wuxing0.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuxing0",
+        "north": "d/shaolin/wuxing2",
+        "south": "d/shaolin/wuxing3",
+        "west": "d/shaolin/wuxing4"
+      },
+      "file": "d/shaolin/wuxing1.c",
+      "id": "d/shaolin/wuxing1",
+      "line": 12,
+      "long": "这是五行洞。这里地面相对比较干燥些，四壁由宽厚的木板\n严严实实的地封了起来，叩上去发出沉闷的笃笃声，看来不是实\n心的就是有几尺厚，没有斧凿等利器休想劈开它们。不过你还是\n想下手试一试，希望能从这里打开缺口。",
+      "notes": [
+        "short 原文含宏 ['HIG', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIG', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "五行洞",
+      "source": "d/shaolin/wuxing1.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuxing1",
+        "north": "d/shaolin/wuxing3",
+        "south": "d/shaolin/wuxing4",
+        "west": "d/shaolin/wuxing0"
+      },
+      "file": "d/shaolin/wuxing2.c",
+      "id": "d/shaolin/wuxing2",
+      "line": 12,
+      "long": "这是五行洞。一进这里，你就陷在齐腰深的水里，脚底是厚\n厚的淤泥，一踩上去就松松地散开，还带出一大串气泡冒出水面。\n最可怖的是水面上不时飘过来一两具浸得发肿的浮尸，几只老鼠\n在上面爬上爬下，把尸体咬得面木全非。四壁用粗糙的片岩垒垛\n而成，一颗颗水珠沿着墙壁滚下来，溅在水中．",
+      "notes": [
+        "short 原文含宏 ['HIB', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIB', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "五行洞",
+      "source": "d/shaolin/wuxing2.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuxing1",
+        "north": "d/shaolin/wuxing4",
+        "south": "d/shaolin/wuxing2",
+        "west": "d/shaolin/wuxing0"
+      },
+      "file": "d/shaolin/wuxing3.c",
+      "id": "d/shaolin/wuxing3",
+      "line": 12,
+      "long": "这是五行洞。进来顿觉一股热浪扑面而来，冲得你差点晕了\n过去。四周一片通红，地面上冒着丝丝白气，脚底剧烈的炙痛使\n你几乎立脚不住。热风带着隆隆巨响冲击着耳鼓，令你觉得置身\n洪炉之中，全身的水分都在被一滴滴地烤干。墙角上几具枯柴般\n的干尸就证明了这一点。",
+      "notes": [
+        "short 原文含宏 ['HIR', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIR', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "五行洞",
+      "source": "d/shaolin/wuxing3.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuxing1",
+        "north": "d/shaolin/wuxing2",
+        "south": "d/shaolin/wuxing3",
+        "west": "d/shaolin/wuxing0"
+      },
+      "file": "d/shaolin/wuxing4.c",
+      "id": "d/shaolin/wuxing4",
+      "line": 12,
+      "long": "这是五行洞。地面是泥洼地，踩上去凹凸不平。四壁也都是\n土墙筑成，摸上去相当干燥，时而还会掉下一大块灰土来。从墙\n角还能看到一些老鼠洞。地面有时会隆起一长条，似乎有什么东\n西从土下钻了过去。",
+      "notes": [
+        "short 原文含宏 ['HIW', 'NOR']，已保留宏后的字面量",
+        "long 原文含宏 ['HIW', 'NOR']，已保留宏后的内容"
+      ],
+      "objects": [],
+      "short": "五行洞",
+      "source": "d/shaolin/wuxing4.c:12",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/shijie1",
+        "northup": "d/shaolin/xiaojing2"
+      },
+      "file": "d/shaolin/xiaojing1.c",
+      "id": "d/shaolin/xiaojing1",
+      "line": 8,
+      "long": "这里是少室山之阳的一座山坡山坡上长满了艳红色的不知名的\n野花采密的蜂蝶们簇成一团团忙碌着。不时有几只好奇的小密蜂飞\n近来似乎对你这个不速之客感到极大的惊奇。",
+      "objects": [],
+      "short": "山坡",
+      "source": "d/shaolin/xiaojing1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southdown": "d/shaolin/xiaojing1",
+        "west": "d/shaolin/houshan"
+      },
+      "file": "d/shaolin/xiaojing2.c",
+      "id": "d/shaolin/xiaojing2",
+      "line": 8,
+      "long": "转过山坡只见几棵果实累累的大枣树孤零零地栽在田埂边，上\n面挂满了红熟的枣子，使人忍不住想摘下几颗尝尝。田里种着半熟\n的青稞麦。西首有三间简陋的土屋。",
+      "objects": [],
+      "short": "田埂边",
+      "source": "d/shaolin/xiaojing2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/woshi",
+        "south": "d/shaolin/houshan"
+      },
+      "file": "d/shaolin/xiaowu.c",
+      "id": "d/shaolin/xiaowu",
+      "line": 8,
+      "long": "土屋中间挂着一张大竹席，将后边的那半间隔作了卧房。地上\n放了架木制的纺车，上面已经积满了灰尘，看来是好久没人用了。\n地面上的尘土上留有几行散乱的足迹，通向席后的卧房。",
+      "objects": [],
+      "short": "小土屋",
+      "source": "d/shaolin/xiaowu.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/fangjuku"
+      },
+      "file": "d/shaolin/yaopinku.c",
+      "id": "d/shaolin/yaopinku",
+      "line": 9,
+      "long": "这里是全寺僧侣领用药品的地方。房间里弭漫着股浓浓\n的药味。靠墙是一排排高及房顶的药柜，每个药柜都由上百\n个装药的小抽屉，上面贴满了密密麻麻的各种草头药名。东\n首墙边放着个巨大的暗红色杉木药柜，上面贴着个盖有方丈\n印签的大封条。一位中年僧人正来回忙碌着称量药品，熬药\n煎汤。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-xiang2",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-xiang2\""
+        }
+      ],
+      "short": "药品库",
+      "source": "d/shaolin/yaopinku.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/yidao1",
+        "south": "d/city/beimen"
+      },
+      "file": "d/shaolin/yidao.c",
+      "id": "d/shaolin/yidao",
+      "line": 8,
+      "long": "一条尘土飞扬的大驿道。四周人来人往。挑担子的\n行商，赶着大车的马夫，上京赶考的书生，熙熙攘攘，非常热闹。\n不时还有两三骑快马从身边飞驰而过，扬起一路尘埃，看来扬州快到\n了。",
+      "objects": [],
+      "short": "大驿道",
+      "source": "d/shaolin/yidao.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/yidao2",
+        "south": "d/shaolin/yidao"
+      },
+      "file": "d/shaolin/yidao1.c",
+      "id": "d/shaolin/yidao1",
+      "line": 6,
+      "long": "一条尘土飞扬的大驿道。四周人来人往。挑担子的\n行商，赶着大车的马夫，上京赶考的书生，熙熙攘攘，非常热闹。\n不时还有两三骑快马从身边飞驰而过，扬起一路尘埃。道路两旁是整整齐齐的杨树林。",
+      "objects": [],
+      "short": "大驿道",
+      "source": "d/shaolin/yidao1.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/room/xiaoyuan",
+        "north": "d/shaolin/hanshui1",
+        "south": "d/shaolin/yidao1"
+      },
+      "file": "d/shaolin/yidao2.c",
+      "id": "d/shaolin/yidao2",
+      "line": 8,
+      "long": "一条尘土飞扬的大驿道。四周人来人往。挑担子的\n行商，赶着大车的马夫，上京赶考的书生，熙熙攘攘，非常热闹。\n不时还有两三骑快马从身边飞驰而过，扬起一路尘埃。东边有一个小院，据说名匠鲁班就在那里。",
+      "objects": [],
+      "short": "大驿道",
+      "source": "d/shaolin/yidao2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/ruzhou",
+        "south": "d/shaolin/nanyang"
+      },
+      "file": "d/shaolin/yidao3.c",
+      "id": "d/shaolin/yidao3",
+      "line": 6,
+      "long": "一条尘土飞扬的大驿道。四周人来人往。挑担子的\n行商，赶着大车的马夫，上京赶考的书生，熙熙攘攘，非常热闹。\n不时还有两三骑快马从身边飞驰而过，扬起一路尘埃。道路两旁\n是整整齐齐的杨树林。",
+      "objects": [],
+      "short": "大驿道",
+      "source": "d/shaolin/yidao3.c:6",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "enter": "d/shaolin/zhonglou1",
+        "west": "d/shaolin/guangchang2"
+      },
+      "file": "d/shaolin/zhonglou.c",
+      "id": "d/shaolin/zhonglou",
+      "line": 8,
+      "long": "这是一座砖木结构的宝塔，塔高七层，塔身作八角形，飞檐\n翘翎，檐角上挂满了一串串小铜铃，随风叮叮作响。塔身墙上镂\n空雕绘着无数佛陀们的坐像。一个个形态维肖，看来出自名匠之\n手。塔底入口处开了一扇拱形的小木门，门扇两侧用彩漆涂绘，\n画的是释祖在灵山对诸天众佛讲经时的情形。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/seng-bing3",
+          "quantity": 2,
+          "raw": "__DIR__\"npc/seng-bing3\""
+        }
+      ],
+      "short": "钟楼小院",
+      "source": "d/shaolin/zhonglou.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "out": "d/shaolin/zhonglou",
+        "up": "d/shaolin/zhonglou2"
+      },
+      "file": "d/shaolin/zhonglou1.c",
+      "id": "d/shaolin/zhonglou1",
+      "item_desc": [
+        {
+          "label": "floor",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_floor :)"
+        }
+      ],
+      "line": 15,
+      "long": "这里是塔楼的底层，一缕缕阳光从墙上的花砖缝隙里透射\n进来，在青砖地上投下别致的光影，如同一格格棋盘相似。往\n上看，长长的木楼梯盘绕而上，似乎永无尽头。墙角，梯级都\n相当洁净，看来经常有僧人打扫。",
+      "objects": [
+        {
+          "path": "d/shaolin/npc/saodi-seng",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/saodi-seng\""
+        }
+      ],
+      "short": "钟楼一层",
+      "source": "d/shaolin/zhonglou1.c:15",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/zhonglou1",
+        "up": "d/shaolin/zhonglou3"
+      },
+      "file": "d/shaolin/zhonglou2.c",
+      "id": "d/shaolin/zhonglou2",
+      "line": 8,
+      "long": "每个楼层上都铺设了结实的木楼板，八角形的墙身上则开\n了四扇大窗。从窗孔看，墙体也是极为厚实。从这里往外眺望，\n可以看到围绕塔周的小园以及北边的竹林，随风飘来阵阵竹叶\n的清香。",
+      "objects": [],
+      "short": "钟楼二层",
+      "source": "d/shaolin/zhonglou2.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/zhonglou2",
+        "up": "d/shaolin/zhonglou4"
+      },
+      "file": "d/shaolin/zhonglou3.c",
+      "id": "d/shaolin/zhonglou3",
+      "line": 8,
+      "long": "塔身往上似乎越来越窄，楼梯也渐为挤仄。扶手上不少朽\n坏处续接了新木，漆色也是新旧不同。从窗孔往外望，往北可\n以看到竹林中的藏经楼和方丈楼露出飞檐一角，往西则是后殿\n的屋顶，屋脊上塑了个大大的“佛”字。",
+      "objects": [],
+      "short": "钟楼三层",
+      "source": "d/shaolin/zhonglou3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/zhonglou3",
+        "up": "d/shaolin/zhonglou5"
+      },
+      "file": "d/shaolin/zhonglou4.c",
+      "id": "d/shaolin/zhonglou4",
+      "line": 8,
+      "long": "到这里楼梯大概只能容一人上下，墙身也略薄了些。视线\n越过窗棂，南边的练武场，罗汉堂，般若堂历历在目，不少僧\n人正汇集在练武场上习武，吆喝声一阵阵传进耳鼓。北边的藏\n经楼，方丈楼也尽露全貌。",
+      "objects": [],
+      "short": "钟楼四层",
+      "source": "d/shaolin/zhonglou4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/zhonglou4",
+        "up": "d/shaolin/zhonglou6"
+      },
+      "file": "d/shaolin/zhonglou5.c",
+      "id": "d/shaolin/zhonglou5",
+      "line": 8,
+      "long": "一眼望去，只见蓝天白云，青山列列，令人将尘俗之气，\n顿为一一扫。南至前三殿，北到方丈楼，整个少林寺尽在眼底。\n北面竹林随风起伏，犹如一片竹海。东西面围绕全寺的是密密\n匝匝的松林，一眼往不到边。",
+      "objects": [],
+      "short": "钟楼五层",
+      "source": "d/shaolin/zhonglou5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/zhonglou5",
+        "up": "d/shaolin/zhonglou7"
+      },
+      "file": "d/shaolin/zhonglou6.c",
+      "id": "d/shaolin/zhonglou6",
+      "line": 8,
+      "long": "沿窗洞吹进一阵阵凌厉的山风，寒意浸人。北望可见松林的\n尽头，少室山的顶峰处，有一片小小的平地，正中植着三棵巨松；\n又似乎有什么东西正闪闪发光。头顶上的楼板开了个大洞，挂下\n一口大钟。从这里只能看到巨钟的下边缘，内里黑洞洞的，什么\n也看不见。",
+      "objects": [],
+      "short": "钟楼六层",
+      "source": "d/shaolin/zhonglou6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "down": "d/shaolin/zhonglou6"
+      },
+      "file": "d/shaolin/zhonglou7.c",
+      "id": "d/shaolin/zhonglou7",
+      "item_desc": [
+        {
+          "label": "bell",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_bell :)"
+        },
+        {
+          "label": "out",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_out :)"
+        }
+      ],
+      "line": 11,
+      "long": "这里就是钟楼之顶。直入眼帘的便是那口大钟和一根悬挂空\n中的巨杵。细看大钟，整整有两丈来高，直径也有丈许。钟身似\n由青铜浇铸，上面满是密密麻麻的印文古篆，估计重逾数千斤。\n巨杵粗可合抱，丈把来长，一头裹以厚皮，正对着钟腰。尽管山\n风吹人欲倒，谁都禁不住想撞一下钟(bell)试试。往外看，有个很\n大的汉白玉窗台(out)，上面足可站一个人。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/qing-xiao",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/qing-xiao\""
+        }
+      ],
+      "short": "钟楼七层",
+      "source": "d/shaolin/zhonglou7.c:11",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/zhulin2",
+        "south": "d/shaolin/zoulang8",
+        "west": "d/shaolin/hsyuan1"
+      },
+      "file": "d/shaolin/zhulin1.c",
+      "id": "d/shaolin/zhulin1",
+      "line": 8,
+      "long": "这是一条卵石铺成的小道，曲曲折折地通向前方。两边是密\n密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧敲木鱼声；\n微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，真是绝佳\n的禅修所在。",
+      "objects": [],
+      "short": "竹林小道",
+      "source": "d/shaolin/zhulin1.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/wuqiku",
+        "north": "d/shaolin/zhulin3",
+        "south": "d/shaolin/zhulin1",
+        "west": "d/shaolin/hsyuan2"
+      },
+      "file": "d/shaolin/zhulin2.c",
+      "id": "d/shaolin/zhulin2",
+      "line": 9,
+      "long": "这是一条卵石铺成的小道，曲曲折折地通向前方。两边是密\n密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧敲木鱼声；\n微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，真是绝佳\n的禅修所在。",
+      "objects": [],
+      "short": "竹林小道",
+      "source": "d/shaolin/zhulin2.c:9",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "south": "d/shaolin/zhulin2",
+        "west": "d/shaolin/hsyuan3"
+      },
+      "file": "d/shaolin/zhulin3.c",
+      "id": "d/shaolin/zhulin3",
+      "line": 8,
+      "long": "这是一条卵石铺成的小道，曲曲折折地通向前方。两边是密\n密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧敲木鱼声；\n微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，真是绝佳\n的禅修所在。",
+      "objects": [],
+      "short": "竹林小道",
+      "source": "d/shaolin/zhulin3.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/hsyuan4",
+        "north": "d/shaolin/zhulin5",
+        "south": "d/shaolin/zoulang5"
+      },
+      "file": "d/shaolin/zhulin4.c",
+      "id": "d/shaolin/zhulin4",
+      "line": 8,
+      "long": "这是一条卵石铺成的小道，曲曲折折地通向前方。两边是密\n密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧敲木鱼声；\n微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，真是绝佳\n的禅修所在。",
+      "objects": [],
+      "short": "竹林小道",
+      "source": "d/shaolin/zhulin4.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/hsyuan5",
+        "north": "d/shaolin/zhulin6",
+        "south": "d/shaolin/zhulin4",
+        "west": "d/shaolin/cjlou"
+      },
+      "file": "d/shaolin/zhulin5.c",
+      "id": "d/shaolin/zhulin5",
+      "line": 8,
+      "long": "这是一条卵石铺成的小道，曲曲折折地通向前方。两边是密\n密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧敲木鱼声；\n微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，真是绝佳\n的禅修所在。",
+      "objects": [],
+      "short": "竹林小道",
+      "source": "d/shaolin/zhulin5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/hsyuan6",
+        "south": "d/shaolin/zhulin5"
+      },
+      "file": "d/shaolin/zhulin6.c",
+      "id": "d/shaolin/zhulin6",
+      "line": 8,
+      "long": "这是一条卵石铺成的小道，曲曲折折地通向前方。两边是密\n密的竹林。这里人迹罕至，惟闻足底叩击路面，有僧敲木鱼声；\n微风吹拂竹叶，又如簌簌禅唱。令人尘心为之一涤，真是绝佳\n的禅修所在。",
+      "objects": [],
+      "short": "竹林小道",
+      "source": "d/shaolin/zhulin6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "southeast": "d/shaolin/houshan"
+      },
+      "file": "d/shaolin/zhushe.c",
+      "id": "d/shaolin/zhushe",
+      "item_desc": [
+        {
+          "label": "石块",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_stone :)"
+        }
+      ],
+      "line": 20,
+      "long": "这是间破烂的农家猪舍。圈里养着几头瘦猪，泔槽已经干涸了，\n草料也开始发霉腐烂。由于好多天没人清理牲口的粪便，满屋子弥\n漫着一股恶臭。屋角堆了一大堆石块(stone)，足有半人高。",
+      "objects": [],
+      "short": "猪舍",
+      "source": "d/shaolin/zhushe.c:20",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zoulang2",
+        "north": "d/shaolin/banruo1"
+      },
+      "file": "d/shaolin/zoulang1.c",
+      "id": "d/shaolin/zoulang1",
+      "item_desc": [
+        {
+          "label": "字",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_writing :)"
+        }
+      ],
+      "line": 10,
+      "long": "这里是禅房走廊。房顶一侧支在南面的高墙上，另一侧则与\n北边般若堂的屋顶相连。彩梁画栋，连顶棚也用彩漆绘满了各种\n飞天的图形，每幅画似乎都在诉说一个娓娓动人的佛经故事。南\n边墙上题着一个字(writing)。往北通往般若堂。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/shaolin/zoulang1.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/houdian",
+        "north": "d/shaolin/wuchang1",
+        "west": "d/shaolin/zoulang1"
+      },
+      "file": "d/shaolin/zoulang2.c",
+      "id": "d/shaolin/zoulang2",
+      "item_desc": [
+        {
+          "label": "画",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_picture :)"
+        }
+      ],
+      "line": 10,
+      "long": "这里是禅房走廊。房顶一侧支在南面的高墙上，另一侧凌空\n架在几根细细的石柱上。彩梁画栋，连顶棚也用彩漆绘满了各种\n飞天的图形，每幅画似乎都在诉说一个娓娓动人的佛经故事。南\n边墙上也画着一幅画(picture)。北望可以观赏僧众们练武的场面。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/shaolin/zoulang2.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zoulang4",
+        "north": "d/shaolin/wuchang2",
+        "west": "d/shaolin/houdian"
+      },
+      "file": "d/shaolin/zoulang3.c",
+      "id": "d/shaolin/zoulang3",
+      "item_desc": [
+        {
+          "label": "对子",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_duizi :)"
+        }
+      ],
+      "line": 10,
+      "long": "这里是禅房走廊。房顶一侧支在南面的高墙上，另一侧则与\n北边和尚院的屋顶相连。彩梁画栋，连顶棚也用彩漆绘满了各种\n飞天的图形，每幅画似乎都在诉说一个娓娓动人的佛经故事。南\n边墙上挂着一幅对子(duizi)。北望可以观赏僧众们练武的场面。",
+      "objects": [
+        {
+          "path": "kungfu/class/shaolin/dao-pin",
+          "quantity": 1,
+          "raw": "CLASS_D(\"shaolin\") + \"/dao-pin\""
+        }
+      ],
+      "short": "走廊",
+      "source": "d/shaolin/zoulang3.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/luohan1",
+        "west": "d/shaolin/zoulang3"
+      },
+      "file": "d/shaolin/zoulang4.c",
+      "id": "d/shaolin/zoulang4",
+      "item_desc": [
+        {
+          "label": "诗",
+          "text": null,
+          "text_kind": "function",
+          "text_raw": "(: look_poem :)"
+        }
+      ],
+      "line": 10,
+      "long": "这里是禅房走廊。房顶一侧支在南面的高墙上，另一侧则与\n北边罗汉堂的屋顶相连。彩梁画栋，连顶棚也用彩漆绘满了各种\n飞天的图形，每幅画似乎都在诉说一个娓娓动人的佛经故事。南\n边墙上题着一首诗(poem)。往北通往罗汉堂。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/shaolin/zoulang4.c:10",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zoulang6",
+        "north": "d/shaolin/zhulin4",
+        "southdown": "d/shaolin/banruo9"
+      },
+      "file": "d/shaolin/zoulang5.c",
+      "id": "d/shaolin/zoulang5",
+      "line": 8,
+      "long": "这里是禅房走廊。走廊南侧的房顶倚着南面的高墙，另一侧\n凌空架在几根细细的石柱上，倚在栏杆上，北望是一大片竹林，\n馨香满怀，竹影摇曳，诗意顿上心头，别有一番韵趣。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/shaolin/zoulang5.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/fzlou",
+        "north": "d/shaolin/hsyuan4",
+        "south": "d/shaolin/wuchang1",
+        "west": "d/shaolin/zoulang5"
+      },
+      "file": "d/shaolin/zoulang6.c",
+      "id": "d/shaolin/zoulang6",
+      "line": 8,
+      "long": "这里是禅房走廊。走廊南侧的房顶倚着南面的高墙，另一侧\n则与北边和尚院的屋顶相连。南面墙上挂了一付对联：“悟彻菩\n提真妙理，断魔归本合元神”。往北通向和尚院。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/shaolin/zoulang6.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/shaolin/zoulang8",
+        "north": "d/shaolin/hsyuan1",
+        "south": "d/shaolin/wuchang2",
+        "west": "d/shaolin/fzlou"
+      },
+      "file": "d/shaolin/zoulang7.c",
+      "id": "d/shaolin/zoulang7",
+      "line": 8,
+      "long": "这里是禅房走廊。走廊南侧的房顶倚着南面的高墙，另一侧\n则与北边和尚院的屋顶相连。南面墙上挂了一付对联：“灵根孕\n育源流出，心性修持大道生”。往北通向和尚院。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/shaolin/zoulang7.c:8",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/shaolin/zhulin1",
+        "southdown": "d/shaolin/luohan9",
+        "west": "d/shaolin/zoulang7"
+      },
+      "file": "d/shaolin/zoulang8.c",
+      "id": "d/shaolin/zoulang8",
+      "line": 8,
+      "long": "这里是禅房走廊。走廊南侧的房顶倚着南面的高墙，另一侧\n凌空架在几根细细的石柱上，倚在栏杆上，北望是一大片竹林，\n馨香满怀，竹影摇曳，诗意顿上心头，别有一番韵趣。",
+      "objects": [],
+      "short": "走廊",
+      "source": "d/shaolin/zoulang8.c:8",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/shaolin/**/*.c",
+  "stats": {
+    "dynamic_exits": 81,
+    "exit_entries": 521,
+    "exits_dynamic": 81,
+    "exits_resolved": 521,
+    "exits_static": 440,
+    "exits_unresolved": 0,
+    "object_ref_entries": 122,
+    "rooms": 191,
+    "rooms_with_dynamic_exits": 29,
+    "rooms_with_objects": 80,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 5
+  },
+  "strict_exits": false
+}

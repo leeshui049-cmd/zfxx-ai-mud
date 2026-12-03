@@ -1,0 +1,43 @@
+{
+  "oracle_seed": 20261128,
+  "name": "reg_npc_panel_007_gap",
+  "description": "look youxun：007 面板仍缺原服的「出手/武功/体质/内力/装备」行；008/009 已接线，本场景固化 007 payload 的剩余缺口。",
+  "known_gap": true,
+  "gap_id": "text/npc-panel-007",
+  "gap_kind": "text",
+  "known_gap_reason": "新内核 007 面板只有身份行、气血/精神、资料展示设置与年龄/伤情；原服还输出出手轻重、武功/体质/内力等级与装备列表。缺口复现时本场景通过，补齐后转为 gap_changed。",
+  "oracle_steps": [
+    2,
+    7
+  ],
+  "oracle_categories": [
+    "文案差异"
+  ],
+  "account": {
+    "id_prefix": "reg_npc007",
+    "password": "pass123",
+    "email": "reg_npc007@example.com"
+  },
+  "create": {
+    "gender": "男性",
+    "avatar": "",
+    "nickname": "回归探针"
+  },
+  "steps": [
+    {
+      "name": "move_north",
+      "send": "north",
+      "timeout": 2.0
+    },
+    {
+      "name": "move_east",
+      "send": "east",
+      "timeout": 2.0
+    },
+    {
+      "name": "look_youxun",
+      "send": "look youxun",
+      "timeout": 2.5
+    }
+  ]
+}

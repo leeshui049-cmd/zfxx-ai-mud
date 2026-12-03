@@ -1,0 +1,222 @@
+{
+  "area": "d/motianya",
+  "generator": "content/tools/extract_world_full.py",
+  "rooms": [
+    {
+      "exits": {
+        "down": "d/motianya/mtyadi",
+        "east": "d/motianya/mtxiaowu"
+      },
+      "file": "d/motianya/mtdating.c",
+      "id": "d/motianya/mtdating",
+      "line": 7,
+      "long": "这就是摩天崖了。上面光秃秃的，连一棵小树也没有，峰顶到也\n十分开阔，但身周云雾缭绕，当真是置身云端之中，使人心惊肉跳。\n东面有一个小木屋。",
+      "objects": [
+        {
+          "path": "d/motianya/npc/xieyan",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/xieyan\""
+        }
+      ],
+      "short": "崖顶",
+      "source": "d/motianya/mtdating.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/motianya/mtroad1",
+        "south": "d/motianya/mtyadi"
+      },
+      "file": "d/motianya/mtroad.c",
+      "id": "d/motianya/mtroad",
+      "line": 7,
+      "long": "这是一条山路，两旁是茂盛的森林，有一个女孩在这眼望南边发\n呆，南边就是摩天崖了，一股阴森恐怖的气氛随之而来，你不禁告诉\n自己，还是快走吧。",
+      "objects": [
+        {
+          "path": "d/motianya/npc/dingdang",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/dingdang\""
+        }
+      ],
+      "short": "山路",
+      "source": "d/motianya/mtroad.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/henshan/hsroad5",
+        "north": "d/motianya/mtroad1",
+        "south": "d/motianya/mtroad2",
+        "west": "d/motianya/mtroad"
+      },
+      "file": "d/motianya/mtroad1.c",
+      "id": "d/motianya/mtroad1",
+      "line": 7,
+      "long": "这里是茂密的森林。四周都是数不清的长草，一股阴森恐怖的气\n氛。远处不时传来野兽的嚎叫，你实在不想在这里多留。",
+      "notes": [
+        "出口 north 经静态展开解析为 d/motianya/mtroad1（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/motianya/mtroad1.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/motianya/mtroad1",
+        "north": "d/motianya/mtroad3",
+        "south": "d/motianya/mtroad2",
+        "west": "d/motianya/mtroad2"
+      },
+      "file": "d/motianya/mtroad2.c",
+      "id": "d/motianya/mtroad2",
+      "line": 7,
+      "long": "这里是茂密的森林。四周都是数不清的长草，一股阴森恐怖的气\n氛。远处不时传来野兽的嚎叫，你实在不想在这里多留。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/motianya/mtroad2（原文 '\"west\"  : __FILE__'）",
+        "出口 south 经静态展开解析为 d/motianya/mtroad2（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/motianya/mtroad2.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/motianya/mtroad2",
+        "north": "d/motianya/mtroad3",
+        "south": "d/motianya/mtroad4",
+        "west": "d/motianya/mtroad3"
+      },
+      "file": "d/motianya/mtroad3.c",
+      "id": "d/motianya/mtroad3",
+      "line": 7,
+      "long": "这里是茂密的森林。四周都是数不清的长草，一股阴森恐怖的气\n氛。远处不时传来野兽的嚎叫，你实在不想在这里多留。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/motianya/mtroad3（原文 '\"west\"  : __FILE__'）",
+        "出口 north 经静态展开解析为 d/motianya/mtroad3（原文 '\"north\" : __FILE__'）"
+      ],
+      "objects": [
+        {
+          "path": "d/motianya/npc/qiaofu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/qiaofu\""
+        }
+      ],
+      "short": "树林",
+      "source": "d/motianya/mtroad3.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/motianya/mtroad3",
+        "north": "d/motianya/mtroad6",
+        "south": "d/motianya/mtroad4",
+        "west": "d/motianya/mtroad5"
+      },
+      "file": "d/motianya/mtroad4.c",
+      "id": "d/motianya/mtroad4",
+      "line": 7,
+      "long": "这里是茂密的森林。四周都是数不清的长草，一股阴森恐怖的气\n氛。远处不时传来野兽的嚎叫，你实在不想在这里多留。",
+      "notes": [
+        "出口 south 经静态展开解析为 d/motianya/mtroad4（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [],
+      "short": "树林",
+      "source": "d/motianya/mtroad4.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/motianya/mtroad4",
+        "north": "d/motianya/mtroad5",
+        "south": "d/motianya/mtroad5",
+        "west": "d/motianya/mtroad5"
+      },
+      "file": "d/motianya/mtroad5.c",
+      "id": "d/motianya/mtroad5",
+      "line": 7,
+      "long": "这里是茂密的森林。四周都是数不清的长草，一股阴森恐怖的气\n氛。远处不时传来野兽的嚎叫，你实在不想在这里多留。",
+      "notes": [
+        "出口 west 经静态展开解析为 d/motianya/mtroad5（原文 '\"west\"  : __FILE__'）",
+        "出口 north 经静态展开解析为 d/motianya/mtroad5（原文 '\"north\" : __FILE__'）",
+        "出口 south 经静态展开解析为 d/motianya/mtroad5（原文 '\"south\" : __FILE__'）"
+      ],
+      "objects": [
+        {
+          "path": "d/motianya/npc/yezhu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/yezhu\""
+        }
+      ],
+      "short": "树林",
+      "source": "d/motianya/mtroad5.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "east": "d/motianya/mtroad4",
+        "north": "d/motianya/mtroad4",
+        "south": "d/motianya/mtroad4",
+        "west": "d/motianya/mtroad4"
+      },
+      "file": "d/motianya/mtroad6.c",
+      "id": "d/motianya/mtroad6",
+      "line": 7,
+      "long": "这里是森林中的一块小平地。长草没胫，野花浪漫，四周都是密\n密的森林。时不时传来阵阵野兽嘶叫，飞鸟啼鸣。西南有一高崖突兀\n而起，极是险峻。",
+      "objects": [],
+      "short": "树林",
+      "source": "d/motianya/mtroad6.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "west": "d/motianya/mtdating"
+      },
+      "file": "d/motianya/mtxiaowu.c",
+      "id": "d/motianya/mtxiaowu",
+      "line": 7,
+      "long": "这里是一个很小的木屋，室中放着一些乱七八遭的家具，墙角边\n还有一张破烂的小床，有一个英俊的少年在屋内走来走去，似乎有什\n么心事，不时的发出几声长叹...... ",
+      "objects": [
+        {
+          "path": "d/motianya/npc/shizhongyu",
+          "quantity": 1,
+          "raw": "__DIR__\"npc/shizhongyu\""
+        }
+      ],
+      "short": "木屋",
+      "source": "d/motianya/mtxiaowu.c:7",
+      "unresolved_exits": []
+    },
+    {
+      "exits": {
+        "north": "d/motianya/mtroad"
+      },
+      "file": "d/motianya/mtyadi.c",
+      "id": "d/motianya/mtyadi",
+      "line": 9,
+      "long": "你的面前是一座比直的山峰，高若千丈，峰顶在云雾中隐约可见，\n山峰光秃秃的，更无置手足处，山峰垂下一条铁链(lian)，仔细一看，\n铁链并无锈迹，似乎有人用它爬(climb)上爬下。",
+      "objects": [],
+      "short": "崖底",
+      "source": "d/motianya/mtyadi.c:9",
+      "unresolved_exits": []
+    }
+  ],
+  "schema": "zfxx-world-full-area/1",
+  "source": "d/motianya/**/*.c",
+  "stats": {
+    "dynamic_exits": 0,
+    "exit_entries": 30,
+    "exits_dynamic": 0,
+    "exits_resolved": 30,
+    "exits_static": 30,
+    "exits_unresolved": 0,
+    "object_ref_entries": 5,
+    "rooms": 10,
+    "rooms_with_dynamic_exits": 0,
+    "rooms_with_objects": 5,
+    "rooms_with_unresolved_exits": 0,
+    "rooms_without_exits": 0
+  },
+  "strict_exits": false
+}
